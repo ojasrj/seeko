@@ -77,7 +77,8 @@
       "color": "#6b8e23",
       "blurb": "GI hormones, acid secretion, bile and bilirubin, absorption and diarrhea.",
       "pages": [
-       "gi-physiology"
+       "gi-physiology",
+       "gi-anatomy-pathology"
       ]
      },
      {
@@ -207,7 +208,8 @@
        "cardiovascular-pathology",
        "respiratory-pathology-pharmacology",
        "renal-pathology",
-       "endocrine-pathology-pharmacology"
+       "endocrine-pathology-pharmacology",
+       "gi-anatomy-pathology"
       ],
       "soon": [
        "Organ system pathology pages"
@@ -250,7 +252,8 @@
        "neuroanatomy",
        "special-senses",
        "limb-anatomy",
-       "embryology"
+       "embryology",
+       "gi-anatomy-pathology"
       ]
      },
      {

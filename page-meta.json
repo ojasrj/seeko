@@ -363,5 +363,9 @@
  "usmle/35-endocrine-pathology-pharmacology.html": {
   "nav": "Endocrine pathology and drugs",
   "description": "Thyroid disease and cancers, pituitary tumors, aldosteronism, adrenal crisis, pheochromocytoma, neuroblastoma, MEN, neuroendocrine tumors, diabetes complications, hypoglycemia and endocrine drugs."
+ },
+ "usmle/36-gi-anatomy-pathology.html": {
+  "nav": "GI anatomy and pathology",
+  "description": "Gut blood supply, ligaments, hernias, oral and salivary lesions, esophagus, gastritis and ulcers, gastric cancer, malabsorption, IBD, obstruction, ischemia, polyps, polyposis syndromes and colorectal cancer."
  }
 }
