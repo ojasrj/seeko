@@ -179,14 +179,157 @@ th{background:var(--pink);font-family:Figtree,sans-serif}
 <p><b>Features:</b> headache worse lying down and in the morning (CO<sub>2</sub> rises overnight, dilating vessels), vomiting, <span class="t">papilloedema</span> <span class="d">(swollen optic discs seen with an ophthalmoscope)</span>, falling consciousness, sixth nerve palsy (a <span class="t">false localising sign</span>: the long-coursing nerve gets stretched, so it doesn't point to the lesion's site), and late <b>Cushing's triad</b>: rising blood pressure (to keep the brain perfused), slowing heart rate and irregular breathing.</p>
 <h4>Hydrocephalus</h4>
 <ul><li><b>Obstructive (non-communicating):</b> flow blocked within the ventricles, e.g. aqueduct stenosis, posterior fossa tumour, colloid cyst. Ventricles above the block enlarge.</li><li><b>Communicating:</b> CSF can't be reabsorbed by the arachnoid granulations, e.g. after SAH or meningitis. All ventricles enlarge.</li><li><b>Normal pressure hydrocephalus</b> (elderly): wobbly gait, urinary incontinence and dementia ("wet, wobbly and wacky"); improves after CSF drainage.</li></ul>
-<h4>Brain herniation</h4>
-<p><span class="t">Herniation</span> <span class="d">(brain pushed through a gap in the rigid dural partitions or skull)</span>:</p>
-<div class="steps">
-<div><b>Subfalcine</b>Cingulate gyrus pushed under the falx (the dural sheet between the hemispheres); can compress the anterior cerebral artery</div>
-<div><b>Transtentorial (uncal)</b>The uncus (medial temporal lobe) pushes over the edge of the tentorium and compresses the <b>third nerve</b>: fixed dilated pupil on the same side, then reduced consciousness and contralateral weakness</div>
-<div><b>Tonsillar (coning)</b>Cerebellar tonsils pushed through the foramen magnum compress the medulla: breathing and heart control fail, causing death</div>
+<style>
+.hn-fig svg text{fill:var(--ink);font:14px "Source Sans 3",system-ui,sans-serif}
+.hn-fig svg .s{font-size:12.5px;fill:var(--mut)}
+.hn-fig svg .h{font:700 14px Figtree,system-ui,sans-serif}
+.hn-fig svg .hr{font:700 14px Figtree,system-ui,sans-serif;fill:var(--rose)}
+.hn-bone{fill:none;stroke:var(--ink);stroke-width:2.5}
+.hn-brain{fill:light-dark(#f4e9ee,#2a2025);stroke:var(--line);stroke-width:1}
+.hn-dura{stroke:var(--ink);stroke-width:3.5;stroke-linecap:round;fill:none}
+.hn-stem{fill:light-dark(#d9efe9,#17352f);stroke:var(--teal,#0f766e);stroke-width:1.5}
+.hn-mass{fill:var(--amb,#b45309)}
+.hn-arr{stroke:var(--rose);stroke-width:3;fill:none;stroke-linecap:round}
+.hn-head{fill:var(--rose)}
+.hn-lead{stroke:var(--mut);stroke-width:1;stroke-dasharray:3 3;fill:none}
+.hn-nerve{stroke:var(--amb,#b45309);stroke-width:3;fill:none;stroke-linecap:round}
+.hn-art{stroke:var(--bad,#b42318);stroke-width:3;fill:none;stroke-linecap:round}
+.hn-gaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:18px 0}
+.hn-card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:14px 16px}
+.hn-card .gap{display:inline-block;font:700 12px Figtree,sans-serif;letter-spacing:.02em;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:1px 9px;margin-bottom:6px}
+.hn-card h5{font:800 19px/1.2 Figtree,sans-serif;margin:2px 0 10px;color:var(--ink)}
+.hn-card dl{margin:0;display:grid;grid-template-columns:88px 1fr;gap:6px 10px;font-size:15px}
+.hn-card dt{font-weight:700;color:var(--mut)}.hn-card dd{margin:0}
+.hn-sub{--c:var(--teal,#0f766e)}.hn-unc{--c:var(--rose)}.hn-cen{--c:var(--amb,#b45309)}.hn-ton{--c:var(--bad,#b42318)}
+.hn-names{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin:12px 0}
+.hn-names div{border:1px dashed var(--line);border-radius:12px;padding:10px 14px}
+.hn-names b.k{display:block;font:800 17px Figtree,sans-serif;color:var(--rose)}
+.hn-look{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+.hn-look th,.hn-look td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.hn-look th{font:700 14px Figtree,sans-serif;color:var(--mut)}
+</style>
+<h4 id="herniation">Brain herniation</h4>
+<p><span class="t">Herniation</span> <span class="d">(brain pushed through a gap in the rigid dural partitions or the skull)</span>. It is the end point of raised ICP, and the usual way a mass lesion kills.</p>
+<div class="why"><b>Reason it out: a box with walls inside it.</b> The skull is rigid, and two stiff sheets of dura divide it into compartments. The <span class="t">falx cerebri</span> <span class="d">(vertical sheet between the left and right hemispheres)</span> and the <span class="t">tentorium cerebelli</span> <span class="d">(horizontal shelf between the cerebrum above and the cerebellum below)</span>. Each has a gap: the falx has a free lower edge, and the tentorium has a hole in the middle for the brainstem, the <span class="t">tentorial notch</span> <span class="d">(also called the tentorial incisura)</span>. The skull's only big exit is the <span class="t">foramen magnum</span> <span class="d">(the hole in the base of the skull where the brainstem becomes the spinal cord)</span>. A mass raises pressure in its own compartment, so brain flows towards lower pressure through the nearest gap. Two questions then predict everything: <b>which gap?</b> (that gives the name) and <b>what lies in that gap?</b> (that gives the signs).</div>
+<figure class="hn-fig">
+<svg viewBox="0 0 640 420" width="100%" role="img" aria-label="Coronal slice of the skull with a right-sided mass. Arrows show the cingulate gyrus pushed under the falx (subfalcine), the diencephalon pushed straight down through the tentorial notch (central), the uncus pushed down through the notch from the side (uncal), and the cerebellar tonsils pushed through the foramen magnum (tonsillar).">
+<defs><marker id="hnA1" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" class="hn-head"/></marker></defs>
+<path d="M205 352 C120 352 50 302 50 200 C50 90 140 40 230 40 C320 40 410 90 410 200 C410 302 340 352 255 352" class="hn-bone"/>
+<ellipse cx="148" cy="160" rx="76" ry="82" class="hn-brain"/>
+<ellipse cx="312" cy="160" rx="76" ry="82" class="hn-brain"/>
+<path d="M230 42 V112" class="hn-dura"/>
+<path d="M62 264 L198 248 M262 248 L398 264" class="hn-dura"/>
+<ellipse cx="165" cy="302" rx="45" ry="32" class="hn-brain"/>
+<ellipse cx="295" cy="302" rx="45" ry="32" class="hn-brain"/>
+<ellipse cx="200" cy="336" rx="12" ry="9" class="hn-brain"/>
+<ellipse cx="260" cy="336" rx="12" ry="9" class="hn-brain"/>
+<rect x="214" y="200" width="32" height="190" rx="11" class="hn-stem"/>
+<circle cx="340" cy="200" r="19" class="hn-mass"/>
+<path d="M262 128 H206" class="hn-arr" marker-end="url(#hnA1)"/>
+<path d="M230 146 V192" class="hn-arr" marker-end="url(#hnA1)"/>
+<path d="M290 224 Q272 248 254 262" class="hn-arr" marker-end="url(#hnA1)"/>
+<path d="M268 342 Q264 364 254 382" class="hn-arr" marker-end="url(#hnA1)"/>
+<path d="M232 58 L446 64" class="hn-lead"/><text x="452" y="68" class="s">Falx cerebri</text>
+<path d="M264 128 L446 120" class="hn-lead"/><text x="452" y="124" class="hr">1 Subfalcine</text>
+<path d="M236 165 L446 162" class="hn-lead"/><text x="452" y="166" class="hr">2 Central</text>
+<path d="M359 200 L446 206" class="hn-lead"/><text x="452" y="210" class="s">Mass (e.g. haematoma)</text>
+<path d="M290 224 L446 252" class="hn-lead"/><text x="452" y="256" class="hr">3 Uncal</text>
+<path d="M372 261 L446 292" class="hn-lead"/><text x="452" y="296" class="s">Tentorium cerebelli</text>
+<path d="M246 300 L446 318" class="hn-lead"/><text x="452" y="322" class="s">Brainstem</text>
+<path d="M274 342 L446 348" class="hn-lead"/><text x="452" y="352" class="hr">4 Tonsillar (coning)</text>
+<path d="M255 354 L446 382" class="hn-lead"/><text x="452" y="386" class="s">Foramen magnum</text>
+<text x="230" y="412" text-anchor="middle" class="s">Coronal slice, seen from the front</text>
+</svg>
+<figcaption>One right-sided mass, four escape routes. Each herniation is named after the gap the brain is pushed through. Its signs come from whatever gets squashed on the way.</figcaption>
+</figure><div class="hn-gaps">
+<div class="hn-card hn-sub"><span class="gap">Gap: under the falx</span><h5>1. Subfalcine</h5><dl>
+<dt>Moves</dt><dd>Cingulate gyrus (inner strip of the frontal lobe, just above the corpus callosum)</dd>
+<dt>Direction</dt><dd>Sideways, under the free lower edge of the falx, to the other hemisphere</dd>
+<dt>Squashes</dt><dd>Anterior cerebral artery (ACA)</dd>
+<dt>Sign</dt><dd>Opposite leg weakness (ACA supplies the leg area of motor cortex). Commonest type; often silent</dd></dl></div>
+<div class="hn-card hn-unc"><span class="gap">Gap: tentorial notch, from the side</span><h5>2. Uncal (transtentorial)</h5><dl>
+<dt>Moves</dt><dd>Uncus, the hook-shaped tip of the medial temporal lobe</dd>
+<dt>Direction</dt><dd>Down and in, over the tentorial edge</dd>
+<dt>Squashes</dt><dd>CN III, posterior cerebral artery, midbrain and cerebral peduncles</dd>
+<dt>Sign</dt><dd>Fixed dilated pupil on the same side, then falling GCS and hemiparesis</dd></dl></div>
+<div class="hn-card hn-cen"><span class="gap">Gap: tentorial notch, straight down</span><h5>3. Central (transtentorial)</h5><dl>
+<dt>Moves</dt><dd>Diencephalon (thalamus and hypothalamus) and the brainstem below it</dd>
+<dt>Direction</dt><dd>Straight down the midline</dd>
+<dt>Squashes</dt><dd>Stretches the small paramedian branches of the basilar artery</dd>
+<dt>Sign</dt><dd>Small then mid-position pupils, decorticate then decerebrate posturing, Duret haemorrhages</dd></dl></div>
+<div class="hn-card hn-ton"><span class="gap">Gap: foramen magnum</span><h5>4. Tonsillar (coning)</h5><dl>
+<dt>Moves</dt><dd>Cerebellar tonsils, the lowest lobules of the cerebellum</dd>
+<dt>Direction</dt><dd>Down, out of the skull into the top of the spinal canal</dd>
+<dt>Squashes</dt><dd>Medulla (breathing and cardiovascular centres)</dd>
+<dt>Sign</dt><dd>Cushing's triad, then apnoea and death</dd></dl></div>
 </div>
-<div class="warn"><b>Why a lumbar puncture can kill:</b> with raised ICP from a mass, removing CSF from below creates a pressure gradient that pulls the brain downwards, causing coning. Hence a CT first if there are signs of raised ICP, a focal deficit, reduced consciousness or seizures.</div>
+<h5>Uncal herniation, step by step</h5>
+<div class="steps">
+<div><b>1. Same-side pupil dilates</b>The parasympathetic fibres that constrict the pupil run on the <b>outside</b> of CN III, so pressure from the uncus hits them first. The pupil goes "blown" (fixed and dilated) before the eye movements fail</div>
+<div><b>2. Eye goes down and out, with ptosis</b>The rest of CN III fails: unopposed lateral rectus (CN VI) and superior oblique (CN IV) pull the eye down and out, and the eyelid droops</div>
+<div><b>3. Hemiparesis</b>Usually the same-side cerebral peduncle is squashed, causing weakness on the opposite side. Sometimes the midbrain is shoved across and the opposite peduncle is pinned on the far tentorial edge (Kernohan's notch), causing weakness on the same side as the mass</div>
+<div><b>4. Occipital infarct</b>The posterior cerebral artery is trapped against the tentorial edge, so the visual cortex can infarct (homonymous hemianopia in survivors)</div>
+<div><b>5. Brainstem failure</b>Midbrain compression drops the GCS; downward stretch tears brainstem vessels (Duret haemorrhages); coning follows if pressure keeps rising</div>
+</div>
+<figure class="hn-fig">
+<svg viewBox="0 0 640 330" width="100%" role="img" aria-label="View from above into the tentorial notch during right uncal herniation. The right uncus presses on the right oculomotor nerve and posterior cerebral artery and pushes the midbrain to the left, so the left cerebral peduncle is pinned against the left tentorial edge (Kernohan's notch).">
+<defs><marker id="hnA2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" class="hn-head"/></marker></defs>
+<text x="320" y="22" text-anchor="middle" class="s">Front (anterior)</text>
+<ellipse cx="320" cy="170" rx="92" ry="120" fill="none" class="hn-dura"/>
+<circle cx="282" cy="172" r="48" class="hn-stem"/>
+<ellipse cx="258" cy="140" rx="17" ry="13" class="hn-brain"/>
+<ellipse cx="304" cy="140" rx="17" ry="13" class="hn-brain"/>
+<ellipse cx="384" cy="122" rx="38" ry="24" class="hn-brain" style="stroke:var(--rose);stroke-width:2"/>
+<path d="M302 130 Q360 116 446 94" class="hn-nerve"/>
+<path d="M318 124 Q372 172 342 238" class="hn-art"/>
+<path d="M452 182 H344" class="hn-arr" marker-end="url(#hnA2)"/>
+<text x="282" y="190" text-anchor="middle" class="h">Midbrain</text>
+<path d="M240 140 L196 120" class="hn-lead"/>
+<text x="20" y="96" class="h">Left peduncle pinned</text>
+<text x="20" y="114" class="s">on the left tentorial edge:</text>
+<text x="20" y="130" class="s">Kernohan's notch, so the</text>
+<text x="20" y="146" class="s">RIGHT side goes weak</text>
+<path d="M232 236 L196 252" class="hn-lead"/>
+<text x="20" y="250" class="h">Tentorial edge</text>
+<text x="20" y="268" class="s">Rigid, sharp free border</text>
+<text x="20" y="284" class="s">of the tentorium</text>
+<path d="M420 116 L470 110" class="hn-lead"/>
+<text x="476" y="108" class="hr">Right uncus</text>
+<text x="476" y="124" class="s">medial temporal lobe</text>
+<path d="M446 94 L470 60" class="hn-lead"/>
+<text x="476" y="52" class="h">Right CN III</text>
+<text x="476" y="68" class="s">blown right pupil first</text>
+<path d="M350 222 L470 234" class="hn-lead"/>
+<text x="476" y="232" class="h">Right PCA</text>
+<text x="476" y="248" class="s">occipital infarct</text>
+<text x="476" y="186" class="s">Midbrain shoved left</text>
+<text x="320" y="318" text-anchor="middle" class="s">Looking down into the tentorial notch, right-sided mass</text>
+</svg>
+<figcaption>Why uncal herniation gives a "blown" pupil on the same side, and why the weakness can be on the wrong side.</figcaption>
+</figure>
+<div class="why"><b>Reason it out: why Kernohan's notch is a "false localising" sign.</b> We expect a lesion on the right to make the left side weak, because the motor tracts cross lower down in the medulla. In Kernohan's notch the damage is in the <b>left</b> peduncle, above the crossing, so the <b>right</b> side goes weak: the same side as the mass. The weakness points to the wrong side, but the blown pupil still points to the right one. In an exam, trust the pupil to lateralise the lesion.</div>
+<div class="why"><b>Reason it out: Duret haemorrhages.</b> The basilar artery is tethered to the circle of Willis above, but in central herniation the brainstem is pushed down. The small paramedian arteries that run from the basilar into the pons and midbrain get stretched like guy ropes and tear, causing <span class="t">Duret haemorrhages</span> <span class="d">(small midline bleeds in the pons and midbrain caused by downward brainstem displacement; usually fatal)</span>.</div>
+<h5>Untangling the names</h5>
+<div class="hn-names">
+<div><b class="k">Transtentorial</b>Names the gap only: through the tentorial notch. Uncal and central herniation are both transtentorial. A textbook line such as "the medial temporal lobe is forced down across the tentorium" is describing the uncal type, the classic one.</div>
+<div><b class="k">Transforaminal = tonsillar = coning</b>One process, three names. "Transforaminal" names the gap (foramen magnum), "tonsillar" names what goes through it (the tonsils), and "coning" describes the tonsils being squeezed into a cone shape.</div>
+<div><b class="k">Upward transtentorial</b>The same gap in reverse: a mass in the <span class="t">posterior fossa</span> <span class="d">(the compartment below the tentorium, holding the cerebellum and brainstem)</span> pushes the cerebellum <b>up</b> through the notch.</div>
+</div>
+<h5>Work backwards: from the sign to the gap</h5>
+<table class="hn-look"><thead><tr><th>You see</th><th>Think</th><th>Because</th></tr></thead><tbody>
+<tr><td>Fixed dilated pupil on one side, falling GCS</td><td>Uncal, same side as the pupil</td><td>CN III compressed on the tentorial edge</td></tr>
+<tr><td>Weakness on the same side as the mass</td><td>Kernohan's notch (uncal)</td><td>Opposite peduncle pinned on the far tentorial edge</td></tr>
+<tr><td>Opposite leg weaker than the arm</td><td>Subfalcine</td><td>ACA compressed under the falx</td></tr>
+<tr><td>Small pupils, posturing, midline pontine bleeds at post-mortem</td><td>Central</td><td>Brainstem pulled down, basilar perforators torn</td></tr>
+<tr><td>Rising BP, slowing pulse, irregular breathing, then apnoea</td><td>Tonsillar (coning)</td><td>Medulla compressed in the foramen magnum</td></tr>
+</tbody></table>
+<div class="warn"><b>Why a lumbar puncture can kill:</b> with raised ICP from a mass, removing CSF from below lowers the pressure under the foramen magnum. The pressure gradient then pulls the brain downwards, causing coning. Hence a CT first if there are signs of raised ICP, a focal deficit, reduced consciousness or seizures.</div>
+<div class="mcq" data-q="hn1"></div>
+<div class="mcq" data-q="hn2"></div>
+<div class="mcq" data-q="hn3"></div>
+<div class="mcq" data-q="hn4"></div>
+<div class="mcq" data-q="hn5"></div>
+
 <h3>Peripheral nerve sheath tumours</h3>
 <div class="two">
 <div class="box"><h4>Schwannoma</h4>Benign tumour of <b>Schwann cells</b> <span class="d">(cells that make myelin around peripheral nerves)</span>. Encapsulated and sits to one side of the nerve, so it can be removed while sparing the nerve. Histology: dense (Antoni A) and loose (Antoni B) areas, Verocay bodies; S100 positive. Commonest site in the head: the vestibular nerve at the <b>cerebellopontine angle</b> (<span class="t">vestibular schwannoma</span>, "acoustic neuroma"): one-sided hearing loss and tinnitus, later facial numbness. <b>Bilateral</b> vestibular schwannomas mean <b>neurofibromatosis type 2</b> (NF2 gene, chromosome 22; also meningiomas).</div>
@@ -301,6 +444,11 @@ th{background:var(--pink);font-family:Figtree,sans-serif}
 <script>
 {
 const Q={
+hn1:["A 34-year-old man is hit on the right side of the head. An hour later his GCS falls and his right pupil is fixed and dilated. CT shows a right temporal extradural haematoma. Which structure is being compressed to cause the pupil sign?", ["Left oculomotor nerve against the tentorial edge", "Right oculomotor nerve against the tentorial edge", "Right optic nerve", "Right abducens nerve on the petrous ridge", "Sympathetic chain in the right carotid sheath"], 1, "The right uncus herniates through the tentorial notch and presses CN III against the tentorial edge. The pupil-constricting parasympathetic fibres run on the outside of the nerve, so the pupil dilates first. Left CN III would give a left pupil sign. The optic nerve causes visual loss and an afferent defect, not a fixed dilated pupil. The abducens is a false localising sign of raised ICP that affects eye abduction, not the pupil. Sympathetic damage causes a small pupil (Horner's)."],
+hn2:["A woman with a large right-sided acute subdural haematoma has a dilated right pupil and new weakness of her right arm and leg. What best explains the side of the weakness?", ["Compression of the right cerebral peduncle by the uncus", "A second haematoma in the left hemisphere", "Compression of the left cerebral peduncle against the tentorial edge", "Compression of the right anterior cerebral artery", "Infarction in the territory of the right posterior cerebral artery"], 2, "This is Kernohan's notch. The midbrain is shoved to the left and the left peduncle is pinned on the left tentorial edge. The damage sits above the motor decussation in the medulla, so the right side goes weak. Right peduncle compression would cause left weakness. A second lesion is possible but does not best explain it. ACA compression gives opposite (left) leg weakness. A right PCA infarct gives a visual field defect, not hemiparesis."],
+hn3:["A large left frontal tumour pushes the left cingulate gyrus under the falx cerebri. Which deficit is most likely?", ["Weakness of the right leg more than the right arm", "Fixed dilated left pupil", "Right homonymous hemianopia", "Apnoea with bradycardia and hypertension", "Weakness of the left leg"], 0, "Subfalcine herniation compresses the anterior cerebral artery. The ACA supplies the medial motor cortex, where the leg is represented, and the motor tracts cross, so the right leg is affected more than the arm. A blown pupil points to uncal herniation, a hemianopia to PCA compression, and Cushing's triad with apnoea to tonsillar herniation. Left leg weakness would need a right-sided problem."],
+hn4:["A patient with an undiagnosed cerebellar tumour has a lumbar puncture for headache. Minutes later she stops breathing. Which process has most likely occurred?", ["Uncus herniating through the tentorial notch and compressing the midbrain", "Cingulate gyrus herniating under the falx", "Upward herniation of the cerebellum through the tentorial notch", "Cerebellar tonsils herniating through the foramen magnum and compressing the medulla", "Subarachnoid haemorrhage from a traumatic tap"], 3, "Removing CSF from below creates a pressure gradient across the foramen magnum, pulling the tonsils down (coning). The medulla holds the breathing and cardiovascular centres, so apnoea follows. Uncal and subfalcine herniation come from supratentorial masses and do not cause sudden apnoea first. Upward herniation is caused by a posterior fossa mass but is not triggered by lowering pressure below. A traumatic tap gives blood-stained CSF, not respiratory arrest."],
+hn5:["A post-mortem after a large supratentorial haemorrhage shows small midline haemorrhages in the pons and midbrain. What is the mechanism?", ["Hypertensive rupture of Charcot-Bouchard microaneurysms", "Downward brainstem displacement tearing paramedian branches of the basilar artery", "Septic emboli from infective endocarditis", "Shearing of axons at the grey-white junction", "Venous infarction from sagittal sinus thrombosis"], 1, "These are Duret haemorrhages. Central transtentorial herniation pushes the brainstem down while the basilar artery stays tethered above, so its paramedian perforators stretch and tear. Charcot-Bouchard aneurysms cause hypertensive bleeds in the basal ganglia, pons and cerebellum, not a herniation pattern. Septic emboli cause scattered infarcts or abscesses. Axonal shearing is diffuse axonal injury. Sinus thrombosis gives parasagittal venous infarcts."],
 q1:["A 22-year-old is hit on the side of the head, is briefly knocked out, recovers and talks normally for 2 hours, then becomes drowsy with a dilated right pupil. CT shows a lens-shaped collection that doesn't cross sutures. What vessel is most likely torn?",["Bridging veins","Middle meningeal artery","Berry aneurysm","Lenticulostriate artery","Superior sagittal sinus"],1,"Extradural haematoma: temporal bone fracture tears the middle meningeal artery. Arterial blood strips dura off the skull after a lucid interval. The dura is fixed at sutures, so the collection is biconvex and limited by them."],
 q2:["An 82-year-old on apixaban has 3 weeks of fluctuating confusion and headache after a minor fall. What is the most likely finding on CT?",["Biconvex collection limited by sutures","Crescent-shaped collection crossing sutures","Blood in the basal cisterns","Deep basal ganglia bleed","Ring-enhancing lesion"],1,"Chronic subdural haematoma: brain atrophy stretches bridging veins, which tear with minor trauma. Slow venous bleeding (worse on anticoagulants) causes fluctuating symptoms. Blood spreads along the brain surface, crossing sutures."],
 q3:["A woman has a thunderclap headache. CT 8 hours later is normal. When should lumbar puncture be done, and what is it looking for?",["Immediately; red cells","At least 12 hours after onset; xanthochromia measured by spectrophotometry","After 2 weeks; oligoclonal bands","At least 12 hours after onset; neutrophils","Never; CT has excluded SAH"],1,"Red cells must break down to bilirubin, which takes several hours. Bilirubin can only form in the body, so its presence separates true SAH from a traumatic tap."],
@@ -342,7 +490,7 @@ document.querySelectorAll('.mcq').forEach((el,ix)=>{
 });
 function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
 upd();
-const G=[["Albuminocytological dissociation","High CSF protein with a normal cell count, typical of Guillain-Barré"],["Berry aneurysm","Saccular artery bulge at a circle of Willis branch point"],["Contusion","Bruise of the brain with the surface intact"],["Diffuse axonal injury","Shearing of axons from rotational forces"],["Encephalitis","Inflammation of the brain tissue itself"],["Extra-axial","Outside the brain tissue, e.g. meningioma"],["False localising sign","Sign caused by raised pressure, not the lesion's site (e.g. sixth nerve palsy)"],["Herniation","Brain pushed through a dural or skull opening"],["Laceration","Tear through the brain surface"],["Lewy body","α-synuclein inclusion in neurons"],["Liquefactive necrosis","Dead tissue turning to fluid, typical of the brain"],["Neurofibrillary tangle","Clump of hyperphosphorylated tau inside neurons"],["Oligoclonal bands","Antibody bands showing antibody production within the CNS"],["Papilloedema","Swollen optic discs from raised ICP"],["Penumbra","Under-perfused but still salvageable brain around an infarct"],["Psammoma body","Laminated calcium sphere, e.g. in meningioma"],["Spongiform change","Tiny holes in the brain, typical of prion disease"],["Watershed area","Border zone between arterial territories"],["Xanthochromia","Yellow CSF from bilirubin after a subarachnoid bleed"]];
+const G=[["Uncus", "Hook-shaped tip of the medial temporal lobe; the part that herniates in uncal herniation"],["Tentorial notch (incisura)", "Gap in the middle of the tentorium cerebelli that the midbrain passes through"],["Falx cerebri", "Vertical sheet of dura between the two cerebral hemispheres"],["Tentorium cerebelli", "Horizontal shelf of dura separating the cerebrum from the cerebellum"],["Subfalcine herniation", "Cingulate gyrus pushed under the falx; can compress the anterior cerebral artery"],["Uncal herniation", "Uncus pushed down through the tentorial notch; compresses CN III, the PCA and the midbrain"],["Central herniation", "Diencephalon and brainstem pushed straight down through the tentorial notch"],["Tonsillar herniation (coning)", "Cerebellar tonsils pushed through the foramen magnum, compressing the medulla; also called transforaminal herniation"],["Kernohan's notch", "Indentation of the opposite cerebral peduncle against the tentorial edge, causing weakness on the same side as the mass"],["Duret haemorrhages", "Midline brainstem bleeds from tearing of basilar perforators as the brainstem is pushed down"],["Albuminocytological dissociation","High CSF protein with a normal cell count, typical of Guillain-Barré"],["Berry aneurysm","Saccular artery bulge at a circle of Willis branch point"],["Contusion","Bruise of the brain with the surface intact"],["Diffuse axonal injury","Shearing of axons from rotational forces"],["Encephalitis","Inflammation of the brain tissue itself"],["Extra-axial","Outside the brain tissue, e.g. meningioma"],["False localising sign","Sign caused by raised pressure, not the lesion's site (e.g. sixth nerve palsy)"],["Herniation","Brain pushed through a dural or skull opening"],["Laceration","Tear through the brain surface"],["Lewy body","α-synuclein inclusion in neurons"],["Liquefactive necrosis","Dead tissue turning to fluid, typical of the brain"],["Neurofibrillary tangle","Clump of hyperphosphorylated tau inside neurons"],["Oligoclonal bands","Antibody bands showing antibody production within the CNS"],["Papilloedema","Swollen optic discs from raised ICP"],["Penumbra","Under-perfused but still salvageable brain around an infarct"],["Psammoma body","Laminated calcium sphere, e.g. in meningioma"],["Spongiform change","Tiny holes in the brain, typical of prion disease"],["Watershed area","Border zone between arterial territories"],["Xanthochromia","Yellow CSF from bilirubin after a subarachnoid bleed"]];
 document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
 }
 </script>
