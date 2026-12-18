@@ -47,3 +47,13 @@ Each page links to its own deck (`/flashcards?deck=page-address`).
 ## Test locally (optional)
 
 `python3 build.py` builds the site into `dist/`. Needs Python 3 and Node.js.
+
+## Home page topic picker (USMLE)
+
+`topics.json` controls the USMLE picker on the home page:
+
+- `parents` makes a page a deep dive of another page (`"child-slug": "parent-slug"`). Deep dives show nested under their parent on the home page, get a "Main topic" link at the top, and the parent page lists them at the bottom.
+- `usmle.views` holds the two views ("By organ system", "By discipline"). Each group has a title, icon, colour, blurb, the page slugs it contains, and optional `soon` items shown as "Coming soon" cards.
+- A new USMLE page you forget to add to `topics.json` still appears, in an "Other topics" group, so nothing goes missing.
+
+Icons available: heart, lungs, kidney, gland, repro, stomach, brain, people, drop, bug, dna, chart, pill, book.

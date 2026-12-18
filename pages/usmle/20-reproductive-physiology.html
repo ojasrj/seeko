@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reproductive physiology revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to reproductive physiology: sexual differentiation, SRY, Müllerian inhibiting factor, testosterone and DHT, androgen insensitivity, 5α-reductase deficiency, Klinefelter and Turner syndromes, the hypothalamic-pituitary-gonadal axis, Sertoli and Leydig cells, spermatogenesis, the menstrual cycle, LH surge and ovulation, estrogen and progesterone actions, pregnancy hormones, hCG, human placental lactogen, physiologic changes of pregnancy, lactation, menopause, amenorrhea workup, polycystic ovary syndrome, and reproductive drugs (oral contraceptives, GnRH analogs, clomiphene, letrozole, finasteride). Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Reproductive physiology, reasoned from first principles</h1>
+<p>Page 11 of the USMLE Step 1 series. Reproduction runs on the same thermostat logic as every <a href="https://claude.ai/artifact/QW13dk33frw8bW1M2eaWDr" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">endocrine axis</a>: GnRH drives LH and FSH, which drive the gonads, whose hormones feed back. The two twists are that the female axis switches from negative to <b>positive</b> feedback once a month, and that the body's default plan is female unless specific male signals override it.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#differentiation">Sexual differentiation: the default is female</a><a href="#male">The male axis</a><a href="#cycle">The menstrual cycle</a><a href="#pregnancy">Pregnancy, lactation and menopause</a><a href="#disorders">Amenorrhea, PCOS and the drugs</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#differentiation">Sexual differentiation: the default is female</a><a href="#male">The male axis</a><a href="#cycle">The menstrual cycle</a><a href="#pregnancy">Pregnancy, lactation and menopause</a><a href="#disorders">Amenorrhea, PCOS and the drugs</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="differentiation">
+<h2>1. Sexual differentiation: the default is female</h2>
+<figure>
+<svg viewBox="0 0 700 300" width="100%" role="img" aria-label="Pathway of male and female sexual differentiation">
+<defs><marker id="sa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="250" y="10" width="200" height="36" rx="9" class="fc"/><text x="350" y="33" text-anchor="middle" class="hd">Bipotential gonad</text>
+<rect x="30" y="80" width="250" height="36" rx="9" class="fp"/><text x="155" y="103" text-anchor="middle" class="hd">SRY on Y → testis</text>
+<rect x="430" y="80" width="250" height="36" rx="9" class="ftb"/><text x="555" y="103" text-anchor="middle" class="hd">No SRY → ovary</text>
+<rect x="10" y="150" width="140" height="56" rx="9" class="fc"/><text x="80" y="172" text-anchor="middle" class="small" font-weight="700">Sertoli cells</text><text x="80" y="190" text-anchor="middle" class="small">MIF (AMH)</text>
+<rect x="160" y="150" width="140" height="56" rx="9" class="fc"/><text x="230" y="172" text-anchor="middle" class="small" font-weight="700">Leydig cells</text><text x="230" y="190" text-anchor="middle" class="small">testosterone</text>
+<rect x="10" y="236" width="140" height="56" rx="9" class="fc"/><text x="80" y="256" text-anchor="middle" class="small">Müllerian ducts</text><text x="80" y="272" text-anchor="middle" class="small">regress</text>
+<rect x="160" y="236" width="140" height="56" rx="9" class="fc"/><text x="230" y="254" text-anchor="middle" class="small">Wolffian ducts → epididymis,</text><text x="230" y="270" text-anchor="middle" class="small">vas, seminal vesicles</text>
+<rect x="320" y="236" width="140" height="56" rx="9" class="fr"/><text x="390" y="254" text-anchor="middle" class="small" style="fill:#fff">DHT (5α-reductase) →</text><text x="390" y="270" text-anchor="middle" class="small" style="fill:#fff">penis, scrotum, prostate</text>
+<rect x="480" y="150" width="200" height="70" rx="9" class="fc"/><text x="580" y="172" text-anchor="middle" class="small">No MIF: Müllerian ducts →</text><text x="580" y="188" text-anchor="middle" class="small">tubes, uterus, upper vagina</text><text x="580" y="208" text-anchor="middle" class="small">No testosterone: Wolffian regress</text>
+<rect x="480" y="236" width="200" height="56" rx="9" class="fc"/><text x="580" y="256" text-anchor="middle" class="small">No DHT: external</text><text x="580" y="272" text-anchor="middle" class="small">genitalia female</text>
+<g class="sk" stroke-width="2" marker-end="url(#sa)"><line x1="300" y1="46" x2="200" y2="77"/><line x1="400" y1="46" x2="500" y2="77"/><line x1="110" y1="116" x2="85" y2="147"/><line x1="200" y1="116" x2="225" y2="147"/><line x1="80" y1="206" x2="80" y2="233"/><line x1="230" y1="206" x2="230" y2="233"/><line x1="290" y1="200" x2="350" y2="233"/><line x1="580" y1="116" x2="580" y2="147"/><line x1="580" y1="220" x2="580" y2="233"/></g>
+</svg>
+<figcaption>Three separate male signals, three separate defects: no MIF (uterus persists), no testosterone action (no male internal ducts), no DHT (female-looking external genitalia).</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Condition</th><th>Karyotype</th><th>What's missing</th><th>Picture</th></tr></thead><tbody>
+<tr><td data-l="Condition"><b>Androgen insensitivity</b></td><td data-l="Karyotype">46,XY</td><td data-l="Missing">Androgen receptor (X-linked)</td><td data-l="Picture">Female external genitalia, <b>no uterus</b> (MIF works), short blind vagina, scant pubic and axillary hair, breasts (testosterone aromatized to estrogen), testes in labia or abdomen (remove after puberty: cancer risk). Testosterone, estrogen and LH all high</td></tr>
+<tr><td data-l="Condition"><b>5α-reductase deficiency</b></td><td data-l="Karyotype">46,XY</td><td data-l="Missing">DHT</td><td data-l="Picture">Ambiguous or female external genitalia at birth, normal internal male ducts; <b>virilizes at puberty</b> as testosterone surges. Testosterone normal, DHT low</td></tr>
+<tr><td data-l="Condition"><b>Klinefelter syndrome</b></td><td data-l="Karyotype">47,XXY</td><td data-l="Missing">Seminiferous tubule and Leydig function</td><td data-l="Picture">Tall, small firm testes, gynecomastia, infertility (azoospermia), female hair pattern, learning difficulty. Hypergonadotropic hypogonadism: ↓ testosterone and inhibin, ↑ LH, FSH, estrogen</td></tr>
+<tr><td data-l="Condition"><b>Turner syndrome</b></td><td data-l="Karyotype">45,X</td><td data-l="Missing">Ovarian follicles ("streak ovaries")</td><td data-l="Picture">Short stature, webbed neck, shield chest, lymphedema of hands and feet at birth, <b>bicuspid aortic valve</b> and coarctation, horseshoe kidney, primary amenorrhea. ↓ estrogen, ↑ LH and FSH. Commonest cause of primary amenorrhea</td></tr>
+<tr><td data-l="Condition"><b>Kallmann syndrome</b></td><td data-l="Karyotype">Either</td><td data-l="Missing">GnRH neurons failed to migrate from the olfactory placode</td><td data-l="Picture">Delayed puberty plus <b>anosmia</b>. Hypogonadotropic: ↓ GnRH, LH, FSH, sex steroids</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="male" class="band">
+<h2>2. The male axis</h2>
+<div class="two">
+<div class="box"><h4>LH → Leydig cells</h4>Make <b>testosterone</b> (outside the tubules). Testosterone feeds back on the hypothalamus and pituitary to lower LH. Locally, very high testosterone concentration inside the testis is what drives sperm production.</div>
+<div class="box"><h4>FSH → Sertoli cells</h4>Support spermatogenesis, make <b>androgen-binding protein</b> (keeps testosterone high in tubules), <b>inhibin B</b> (feeds back to lower FSH only), MIF in the fetus, and form the <b>blood-testis barrier</b> (tight junctions hiding developing sperm from the immune system). Sertoli cells are temperature sensitive: varicocele and cryptorchidism impair them.</div>
+</div>
+<p><b>Spermatogenesis</b> takes about 2.5 months: spermatogonium → primary spermatocyte (meiosis I) → secondary spermatocyte (meiosis II) → spermatid → spermatozoon (spermiogenesis). <b>DHT</b> drives prostate growth, male external genitalia, and male-pattern hair loss; testosterone itself drives muscle, libido, the growth spurt, deepening of the voice and spermatogenesis.</p>
+<div class="why"><b>Reason it out: anabolic steroids and testicular atrophy.</b> Exogenous testosterone feeds back and shuts off LH and FSH. Without LH, the man's own Leydig cells stop making testosterone, so intratesticular testosterone collapses; without FSH, Sertoli cells stop supporting sperm. Result: small testes and infertility despite high blood testosterone. Aromatization of the excess also causes gynecomastia.</div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="cycle" class="band">
+<h2>3. The menstrual cycle</h2>
+<figure>
+<svg viewBox="0 0 700 340" width="100%" role="img" aria-label="Hormone levels across a 28-day menstrual cycle">
+<line x1="60" y1="150" x2="680" y2="150" class="sk"/><line x1="60" y1="300" x2="680" y2="300" class="sk"/>
+<line x1="370" y1="20" x2="370" y2="310" class="sm" stroke-dasharray="4 4"/>
+<g class="small" text-anchor="middle"><text x="215" y="16">Follicular phase (variable length)</text><text x="525" y="16">Luteal phase (fixed 14 days)</text><text x="370" y="326">Day 14: ovulation</text><text x="60" y="326">Day 1</text><text x="672" y="326">28</text></g>
+<path d="M60 140 C150 138 300 135 340 120 C355 40 362 30 370 30 C378 30 385 40 400 125 C450 140 600 140 680 140" class="sr" stroke-width="3" fill="none"/>
+<path d="M60 125 C120 118 200 128 300 134 C340 120 355 80 370 82 C385 82 395 125 420 135 C500 140 600 138 680 130" class="st" stroke-width="3" fill="none"/>
+<text x="392" y="64" class="small" font-weight="700">LH surge</text><text x="200" y="114" class="small">FSH</text>
+<path d="M60 290 C150 285 260 270 335 205 C355 195 365 230 390 250 C450 215 520 205 590 230 C630 250 660 285 680 290" stroke-width="3" fill="none" style="stroke:var(--amb)"/>
+<path d="M60 296 L370 295 C420 240 480 175 540 175 C600 178 650 260 680 295" class="sk" stroke-width="3" fill="none" stroke-dasharray="7 4"/>
+<g class="small"><text x="250" y="244">estrogen</text><text x="548" y="168">progesterone</text></g>
+<text x="30" y="90" class="small" transform="rotate(-90 30 90)" text-anchor="middle">pituitary</text><text x="30" y="230" class="small" transform="rotate(-90 30 230)" text-anchor="middle">ovary</text>
+</svg>
+<figcaption>Blue = LH, green = FSH, amber = estrogen, black dashed = progesterone. Estrogen rising high for about 2 days flips the pituitary to positive feedback, triggering the LH surge; ovulation follows about 36 hours later.</figcaption>
+</figure>
+<div class="steps"><div><b>Menses and early follicular</b>Corpus luteum dies, progesterone falls, the endometrium sheds. Falling hormones let FSH rise and recruit follicles</div><div><b>Late follicular</b>A dominant follicle makes rising estrogen (two-cell model: theca cells make androgens under LH, granulosa cells aromatize them under FSH). Endometrium proliferates</div><div><b>Ovulation</b>Sustained high estrogen → LH surge → follicle ruptures. Mittelschmerz (mid-cycle pain), clear stretchy mucus, slight temperature rise after</div><div><b>Luteal</b>The corpus luteum makes progesterone (and estrogen): secretory endometrium, thick mucus, raised body temperature. Without hCG it dies after 14 days</div></div>
+<div class="two">
+<div class="box"><h4>Estrogen</h4>Proliferates endometrium, develops breast ducts, raises hepatic binding globulins (TBG, SHBG) and clotting factors, raises HDL and lowers LDL, closes growth plates, maintains bone, thin watery cervical mucus.</div>
+<div class="box"><h4>Progesterone</h4>Converts endometrium to secretory and keeps it ("pro-gestation"), thickens cervical mucus (blocks sperm), relaxes uterine smooth muscle, raises body temperature, develops breast lobules, and blocks estrogen's further proliferation.</div>
+</div>
+<div class="pearl"><b>Why cycle length varies.</b> The luteal phase is fixed at about 14 days because the corpus luteum has a fixed lifespan. Longer or irregular cycles mean a variable follicular phase, so ovulation day = cycle length − 14.</div>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="pregnancy" class="band">
+<h2>4. Pregnancy, lactation and menopause</h2>
+<p>Fertilization occurs in the ampulla of the tube; implantation happens about <b>day 6</b> after fertilization. The syncytiotrophoblast then makes <b>hCG</b>, which acts like LH to rescue the corpus luteum, keeping progesterone high until the placenta takes over at about 8 to 10 weeks. hCG is detectable in blood about 8 days after fertilization, doubles every 2 days early on, and peaks at about 10 weeks.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Hormone</th><th>Role</th></tr></thead><tbody>
+<tr><td data-l="Hormone"><b>hCG</b></td><td data-l="Role">Maintains the corpus luteum in the first trimester. Very high in molar pregnancy, choriocarcinoma, twins; can cause hyperemesis and hyperthyroidism</td></tr>
+<tr><td data-l="Hormone"><b>Human placental lactogen</b> (hPL)</td><td data-l="Role">Insulin resistance in the mother, freeing glucose for the fetus: the cause of gestational diabetes in susceptible women</td></tr>
+<tr><td data-l="Hormone"><b>Progesterone</b></td><td data-l="Role">Keeps the uterus quiet; raises ventilation (respiratory alkalosis is normal in pregnancy)</td></tr>
+<tr><td data-l="Hormone"><b>Estriol</b></td><td data-l="Role">Made by the placenta from fetal adrenal DHEA-S: a marker of fetal well-being (low in trisomy 21 and 18)</td></tr>
+<tr><td data-l="Hormone"><b>Oxytocin, prostaglandins</b></td><td data-l="Role">Labor contractions (positive feedback: stretch of the cervix → more oxytocin)</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>System</th><th>Normal changes in pregnancy</th></tr></thead><tbody>
+<tr><td data-l="System"><b>Cardiovascular</b></td><td data-l="Changes">↑ plasma volume (about 50%) more than red cell mass (dilutional anemia), ↑ cardiac output (about 40%), ↓ SVR and BP in the second trimester, flow murmurs, S3 can be normal. Supine hypotension (uterus compresses the IVC)</td></tr>
+<tr><td data-l="System"><b>Respiratory</b></td><td data-l="Changes">↑ tidal volume and minute ventilation (progesterone), ↓ PaCO2 (about 30 mmHg), ↓ FRC (diaphragm pushed up)</td></tr>
+<tr><td data-l="System"><b>Renal</b></td><td data-l="Changes">↑ GFR by about 50%: ↓ creatinine and BUN, glucosuria possible; dilated ureters (more UTIs, pyelonephritis)</td></tr>
+<tr><td data-l="System"><b>Blood</b></td><td data-l="Changes">Hypercoagulable (↑ fibrinogen and factors, ↓ protein S): venous thrombosis risk</td></tr>
+<tr><td data-l="System"><b>Endocrine</b></td><td data-l="Changes">↑ TBG (total T4 up, free normal), ↑ prolactin, insulin resistance</td></tr>
+</tbody></table></div>
+<div class="two">
+<div class="box"><h4>Lactation</h4>During pregnancy, high estrogen and progesterone prepare the breast but <b>block milk production</b>. After delivery they fall, so <b>prolactin</b> can act (milk production). Suckling triggers prolactin and <b>oxytocin</b> (milk ejection by myoepithelial cells; also contracts the uterus). Prolactin suppresses GnRH, giving lactational amenorrhea. Breast milk has IgA; vitamin D and vitamin K supplements are still needed for the baby.</div>
+<div class="box"><h4>Menopause</h4>Follicles run out (average age 51), so estrogen and inhibin fall and <b>FSH rises</b> (the best marker), with LH. Estrone (from fat via aromatase) becomes the main estrogen. Hot flashes, vaginal atrophy, osteoporosis, ↑ cardiovascular risk, ↑ LDL. Before age 40 = primary ovarian insufficiency.</div>
+</div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="disorders" class="band">
+<h2>5. Amenorrhea, PCOS and the drugs</h2>
+<div class="why"><b>Reason it out: working up amenorrhea.</b> First exclude pregnancy (hCG). Then ask which level of the axis failed, using FSH. <b>High FSH</b>: the ovary has failed and the pituitary is shouting at it (Turner, premature ovarian insufficiency, chemotherapy). <b>Low or normal FSH</b>: the drive is weak (functional hypothalamic amenorrhea from low weight, stress, excessive exercise; Kallmann; pituitary tumors; Sheehan) or the problem is elsewhere: check prolactin and TSH. Normal hormones with primary amenorrhea suggest an outflow problem (imperforate hymen, Müllerian agenesis with normal ovaries and breasts) or androgen insensitivity.</div>
+<p><b>Polycystic ovary syndrome</b>: insulin resistance and high LH:FSH ratio drive theca cells to make excess androgen; without enough FSH the androgen isn't aromatized and follicles arrest. Features: oligomenorrhea or amenorrhea, hirsutism, acne, obesity, infertility, enlarged ovaries with many small follicles. Unopposed estrogen (no ovulation, no progesterone) raises <b>endometrial cancer</b> risk. Treat with weight loss, combined oral contraceptive (regulates cycles, lowers androgens), metformin, spironolactone (hirsutism), letrozole or clomiphene (fertility).</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Uses and notes</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Combined oral contraceptive</b></td><td data-l="Mechanism">Estrogen and progestin give negative feedback: no LH surge, no ovulation; progestin thickens mucus</td><td data-l="Uses">Contraception, PCOS, endometriosis. Avoid in smokers over 35, prior thrombosis, migraine with aura, breast cancer, liver disease</td></tr>
+<tr><td data-l="Drug"><b>Leuprolide</b> (GnRH agonist)</td><td data-l="Mechanism"><b>Pulsatile</b> use stimulates; <b>continuous</b> use downregulates GnRH receptors (initial flare, then shutdown)</td><td data-l="Uses">Continuous: prostate cancer (add flutamide for the flare), endometriosis, fibroids, precocious puberty. Pulsatile: infertility</td></tr>
+<tr><td data-l="Drug"><b>Clomiphene</b></td><td data-l="Mechanism">Estrogen receptor blocker in the hypothalamus: removes feedback, so ↑ GnRH, LH, FSH</td><td data-l="Uses">Ovulation induction; multiple pregnancy, visual disturbance</td></tr>
+<tr><td data-l="Drug"><b>Letrozole, anastrozole</b></td><td data-l="Mechanism">Aromatase inhibitors</td><td data-l="Uses">ER-positive breast cancer after menopause; ovulation induction in PCOS</td></tr>
+<tr><td data-l="Drug"><b>Tamoxifen, raloxifene</b></td><td data-l="Mechanism">SERMs: block estrogen receptors in breast; tamoxifen activates them in endometrium, raloxifene doesn't</td><td data-l="Uses">Tamoxifen: breast cancer (endometrial cancer risk). Raloxifene: osteoporosis. Both raise thrombosis risk</td></tr>
+<tr><td data-l="Drug"><b>Mifepristone</b></td><td data-l="Mechanism">Progesterone receptor antagonist</td><td data-l="Uses">Medical abortion with misoprostol</td></tr>
+<tr><td data-l="Drug"><b>Finasteride</b></td><td data-l="Mechanism">5α-reductase inhibitor: ↓ DHT</td><td data-l="Uses">BPH, male-pattern baldness</td></tr>
+<tr><td data-l="Drug"><b>Flutamide, spironolactone</b></td><td data-l="Mechanism">Androgen receptor blockers</td><td data-l="Uses">Prostate cancer; hirsutism</td></tr>
+<tr><td data-l="Drug"><b>Sildenafil, tadalafil</b></td><td data-l="Mechanism">PDE-5 inhibitors: ↑ cGMP, prolonging NO-induced vasodilation</td><td data-l="Uses">Erectile dysfunction, pulmonary hypertension, BPH (tadalafil). Never with nitrates (severe hypotension); blue-tinted vision</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 16-year-old girl has primary amenorrhea. She has normal breast development but scant pubic and axillary hair. The vagina ends blindly and no uterus is seen on ultrasound. Karyotype is 46,XY. Which hormone profile is expected?",["Low testosterone, low LH","High testosterone, high LH, high estrogen","Low DHT, normal testosterone","High FSH, low estrogen","Low testosterone, high FSH"],1,"Androgen insensitivity: testes make testosterone and MIF (no uterus), but androgen receptors don't respond, so feedback fails (high LH and testosterone), and testosterone is aromatized to estrogen, producing breasts. 5α-reductase deficiency has low DHT and virilizes at puberty."],
+q2:["A tall 17-year-old boy has small firm testes, gynecomastia and infertility. Which lab pattern fits?",["Low LH, low FSH, low testosterone","High LH, high FSH, low testosterone","High testosterone, low LH","Normal LH, high DHT","Low FSH, high inhibin"],1,"Klinefelter (47,XXY): failing testes make little testosterone and inhibin, so feedback is lost and gonadotropins rise (hypergonadotropic hypogonadism); estrogen is relatively high, causing gynecomastia."],
+q3:["A 24-year-old bodybuilder injecting testosterone has small testes and a low sperm count. What is the mechanism?",["Direct toxicity to sperm","Suppression of LH and FSH by negative feedback","Increased inhibin","Testosterone conversion to DHT damaging tubules","Autoimmune orchitis"],1,"Exogenous androgens suppress GnRH, LH and FSH. Leydig cells stop making intratesticular testosterone and Sertoli support fails, so spermatogenesis falls and testes shrink."],
+q4:["A woman has regular 35-day cycles. On which day does she most likely ovulate?",["Day 14","Day 21","Day 28","Day 7","Day 17"],1,"The luteal phase is fixed at about 14 days, so ovulation occurs at cycle length − 14 = day 21. The follicular phase varies."],
+q5:["In a normal pregnancy at 7 weeks, which hormone keeps the corpus luteum producing progesterone?",["LH","hCG","Human placental lactogen","Prolactin","Estriol"],1,"hCG from the syncytiotrophoblast acts on LH receptors to maintain the corpus luteum until the placenta makes enough progesterone (about 8 to 10 weeks)."],
+q6:["Which finding is a normal physiologic change of pregnancy?",["Respiratory acidosis","Decreased serum creatinine","Increased systemic vascular resistance","Decreased plasma volume","Decreased tidal volume"],1,"GFR rises by about half, so creatinine falls. Progesterone drives hyperventilation (respiratory alkalosis), SVR falls, and plasma volume rises."],
+q7:["A 32-year-old woman with irregular periods, hirsutism, acne and obesity has an elevated LH:FSH ratio. Which complication is she at increased risk of?",["Ovarian torsion only","Endometrial hyperplasia and carcinoma","Osteoporosis","Breast fibroadenoma","Cervical cancer"],1,"In PCOS, anovulation means no corpus luteum and no progesterone, so the endometrium is exposed to unopposed estrogen, raising the risk of hyperplasia and carcinoma."],
+q8:["A 22-year-old runner has had no periods for 6 months. hCG is negative; FSH, LH and estradiol are low; prolactin and TSH are normal. What is the most likely cause?",["Premature ovarian insufficiency","Functional hypothalamic amenorrhea","Prolactinoma","Asherman syndrome","Turner syndrome"],1,"Low energy availability suppresses GnRH pulses, so LH, FSH and estrogen are all low. Ovarian insufficiency has high FSH; prolactinoma has high prolactin; Asherman syndrome has normal hormones."],
+q9:["A man with metastatic prostate cancer starts leuprolide and develops worsening bone pain in the first week. Why?",["Drug allergy","Initial agonist flare of LH and testosterone before receptor downregulation","Hypercalcemia","Estrogen excess","Adrenal insufficiency"],1,"Continuous GnRH agonists first stimulate LH release (flare), then downregulate receptors. An androgen receptor blocker (flutamide, bicalutamide) is given at the start to block the flare."],
+q10:["A woman with infertility from PCOS is given a drug that blocks estrogen receptors in the hypothalamus, increasing GnRH and FSH. Which drug is it?",["Tamoxifen","Clomiphene","Letrozole","Raloxifene","Leuprolide"],1,"Clomiphene is a SERM that blocks hypothalamic estrogen feedback, raising gonadotropins to induce ovulation. Letrozole achieves a similar effect by lowering estrogen production."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["5α-reductase","Enzyme converting testosterone to DHT"],["Androgen insensitivity","XY individual with nonfunctional androgen receptors"],["Corpus luteum","Ruptured follicle making progesterone after ovulation"],["DHT","Dihydrotestosterone: drives external male genitalia and prostate"],["hCG","Human chorionic gonadotropin: LH-like pregnancy hormone"],["hPL","Human placental lactogen: causes maternal insulin resistance"],["Inhibin","Sertoli or granulosa hormone suppressing FSH"],["Kallmann syndrome","GnRH deficiency with anosmia"],["Klinefelter syndrome","47,XXY: small testes, gynecomastia, infertility"],["Leydig cell","Testicular cell making testosterone under LH"],["LH surge","Mid-cycle LH spike triggering ovulation"],["MIF","Müllerian inhibiting factor (AMH) from Sertoli cells"],["PCOS","Polycystic ovary syndrome"],["Sertoli cell","Tubule cell supporting sperm under FSH"],["SERM","Selective estrogen receptor modulator"],["SRY","Y chromosome gene that makes the gonad a testis"],["Turner syndrome","45,X: short stature, streak ovaries"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

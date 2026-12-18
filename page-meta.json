@@ -223,5 +223,93 @@
    "ovarian cancer",
    "ectopic pregnancy"
   ]
+ },
+ "usmle/01-behavioral-health.html": {
+  "nav": "Behavioral health",
+  "description": "Psychiatric disorders, defense mechanisms, sleep, development, substance use and psychopharmacology for USMLE Step 1, reasoned from mechanism."
+ },
+ "usmle/02-biostatistics.html": {
+  "nav": "Biostatistics",
+  "description": "Sensitivity, specificity, predictive values, likelihood ratios, hypothesis testing, power and statistical tests, with an interactive PPV calculator."
+ },
+ "usmle/03-epidemiology.html": {
+  "nav": "Epidemiology",
+  "description": "Study designs, relative risk and odds ratios, bias and confounding, screening, incidence and prevalence, and rates for USMLE Step 1."
+ },
+ "usmle/04-ethics-communication-patient-safety.html": {
+  "nav": "Ethics, communication and patient safety",
+  "description": "Consent, capacity, confidentiality, minors, end-of-life care, breaking bad news, medical error and quality improvement in the US context."
+ },
+ "usmle/05-biochemistry-genetics-nutrition.html": {
+  "nav": "Biochemistry, genetics and nutrition",
+  "description": "The high-yield overview: inheritance patterns, metabolism, vitamins, lysosomal and glycogen storage diseases. Four deep dives sit underneath."
+ },
+ "usmle/06-metabolic-pathways.html": {
+  "nav": "Metabolic pathways",
+  "description": "Glycolysis, the TCA cycle, oxidative phosphorylation, gluconeogenesis, glycogen and the urea cycle, with the enzyme defects that break each one."
+ },
+ "usmle/07-lipids-lipoproteins.html": {
+  "nav": "Lipids and lipoproteins",
+  "description": "Fat digestion, chylomicrons, VLDL, LDL and HDL, cholesterol synthesis and lipid drugs, fatty acid metabolism and ketone bodies."
+ },
+ "usmle/08-heme-purines-pyrimidines.html": {
+  "nav": "Heme, purines and pyrimidines",
+  "description": "Heme synthesis and the porphyrias, purine and pyrimidine synthesis and salvage, gout, Lesch-Nyhan and the drugs that target these pathways."
+ },
+ "usmle/09-molecular-cell-biology.html": {
+  "nav": "Molecular and cell biology",
+  "description": "Chromatin, DNA replication and repair, transcription, translation, the cell cycle, collagen and cytoskeleton defects for USMLE Step 1."
+ },
+ "usmle/10-pharmacology-principles.html": {
+  "nav": "Pharmacology principles",
+  "description": "Pharmacokinetics, dose-response, agonists and antagonists, drug metabolism, interactions, toxicity and antidotes, from first principles."
+ },
+ "usmle/11-autonomic-pharmacology.html": {
+  "nav": "Autonomic pharmacology",
+  "description": "Cholinergic and adrenergic receptors, agonists and antagonists, poisoning syndromes and how to predict a drug's effect from its receptor."
+ },
+ "usmle/12-antimicrobials.html": {
+  "nav": "Antimicrobials",
+  "description": "Antibiotics, antifungals, antivirals and antiparasitics by mechanism, spectrum, resistance and toxicity for USMLE Step 1."
+ },
+ "usmle/13-cardiovascular-pharmacology.html": {
+  "nav": "Cardiovascular pharmacology",
+  "description": "Antihypertensives, diuretics, heart failure drugs, antiarrhythmics, lipid drugs and anticoagulants reasoned from physiology."
+ },
+ "usmle/14-cancer-drugs-immunosuppressants.html": {
+  "nav": "Cancer drugs and immunosuppressants",
+  "description": "Chemotherapy by cell cycle target, targeted therapies, monoclonal antibodies and transplant immunosuppressants with their toxicities."
+ },
+ "usmle/15-cns-pharmacology.html": {
+  "nav": "CNS pharmacology",
+  "description": "Antidepressants, antipsychotics, anxiolytics, antiepileptics, Parkinson and Alzheimer drugs, opioids and anesthetics."
+ },
+ "usmle/16-cardiovascular-physiology.html": {
+  "nav": "Cardiovascular physiology",
+  "description": "Cardiac output, Starling curves, the cardiac cycle, pressure-volume loops, heart sounds, murmurs and maneuvers, blood pressure control and shock."
+ },
+ "usmle/17-renal-physiology-acid-base.html": {
+  "nav": "Renal physiology and acid-base",
+  "description": "GFR and clearance, what each nephron segment does, DI vs SIADH, potassium, a stepwise acid-base method, anion gap and renal tubular acidosis."
+ },
+ "usmle/18-respiratory-physiology.html": {
+  "nav": "Respiratory physiology",
+  "description": "Lung volumes, obstructive vs restrictive, dead space, A-a gradient and causes of hypoxemia, V/Q, the O2 dissociation curve and poisonings."
+ },
+ "usmle/19-endocrine-physiology.html": {
+  "nav": "Endocrine physiology",
+  "description": "Hormone signaling, pituitary axes, CAH, Cushing and Addison, thyroid tests, calcium and PTH disorders, insulin and diabetes drugs."
+ },
+ "usmle/20-reproductive-physiology.html": {
+  "nav": "Reproductive physiology",
+  "description": "Sexual differentiation, the male axis, the menstrual cycle, pregnancy changes, lactation, menopause, amenorrhea, PCOS and reproductive drugs."
+ },
+ "usmle/21-gi-physiology.html": {
+  "nav": "GI physiology",
+  "description": "GI hormones, gastric acid secretion, pancreas and bile, bilirubin and jaundice, nutrient absorption sites, diarrhea types and motility."
+ },
+ "usmle/22-neuroanatomy.html": {
+  "nav": "Neuroanatomy",
+  "description": "Where tracts cross, spinal cord lesions, UMN vs LMN, cranial nerves, stroke syndromes, basal ganglia, cerebellum, CSF and herniation."
  }
 }

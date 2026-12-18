@@ -5,11 +5,19 @@
  "footer": "Revision material for medical students. Not medical advice: check drug choices and doses against current guidelines.",
  "favicon_text": "MR",
  "sections": [
-  {"folder": "lab-medicine", "title": "Laboratory Medicine", "suffix": "Lab Medicine",
+  {
+   "folder": "usmle",
+   "title": "USMLE Step 1",
+   "suffix": "USMLE Step 1",
+   "blurb": "Every USMLE Step 1 page explains the mechanism first, so you can reason to the answer. Pick a system or a discipline below; deep-dive pages sit underneath the main topic they expand.",
+   "footer": "Revision material for USMLE Step 1, following the USMLE Content Outline. Not medical advice: check drug choices and doses against current US guidelines and prescribing information."
+  },
+  {
+   "folder": "lab-medicine",
+   "title": "Laboratory Medicine (UK)",
+   "suffix": "Lab Medicine",
    "blurb": "The Laboratory Medicine syllabus for UK medical students: haematology, pathology, microbiology, immunology and clinical biochemistry, aligned to the Royal College of Pathologists curriculum and the UKMLA content map.",
-   "footer": "Revision material for medical students, aligned to the Royal College of Pathologists curriculum and the UK Medical Licensing Assessment content map. Not medical advice: check drug choices and doses against local guidelines and the BNF."},
-  {"folder": "usmle", "title": "USMLE Step 1", "suffix": "USMLE Step 1",
-   "blurb": "USMLE Step 1 topics in US terminology: behavioral health, biostatistics, epidemiology, ethics, biochemistry, genetics and pharmacology, with deep-dive pages for the hardest areas.",
-   "footer": "Revision material for USMLE Step 1, following the USMLE Content Outline. Not medical advice: check drug choices and doses against current US guidelines and prescribing information."}
+   "footer": "Revision material for medical students, aligned to the Royal College of Pathologists curriculum and the UK Medical Licensing Assessment content map. Not medical advice: check drug choices and doses against local guidelines and the BNF."
+  }
  ]
 }

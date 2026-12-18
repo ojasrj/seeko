@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GI physiology revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to gastrointestinal physiology: GI hormones (gastrin, CCK, secretin, somatostatin, GIP, motilin, VIP), gastric acid secretion by parietal cells, proton pump inhibitors and H2 blockers, Zollinger-Ellison syndrome, pancreatic secretion and enzymes, bile acids and the enterohepatic circulation, bilirubin metabolism and jaundice, Gilbert, Crigler-Najjar and Dubin-Johnson syndromes, digestion and absorption of carbohydrates, proteins, fats, iron, folate and vitamin B12, malabsorption, D-xylose test, osmotic vs secretory diarrhea, stool osmotic gap, swallowing, achalasia, migrating motor complex, salivary secretion. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>GI physiology, reasoned from first principles</h1>
+<p>Page 12 of the USMLE Step 1 series. The gut is a tube that has to break food into molecules small enough to cross a cell, without digesting itself. Hormones coordinate the sequence: the stomach acidifies, the duodenum senses what arrived and calls in bile and pancreatic enzymes, and each nutrient is absorbed at a specific place. Knowing <b>where</b> each step happens explains which disease causes which deficiency. The clinical diseases are on the <a href="https://claude.ai/artifact/AYTTd4nVtpaJHwUnvJvwAy" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">pharmacology</a> and Lab Medicine pages.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#hormones">GI hormones: who calls whom</a><a href="#acid">Making acid</a><a href="#pancbile">Pancreas, bile and bilirubin</a><a href="#absorption">Digestion and absorption: where everything goes in</a><a href="#motility">Motility and secretion</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#hormones">GI hormones: who calls whom</a><a href="#acid">Making acid</a><a href="#pancbile">Pancreas, bile and bilirubin</a><a href="#absorption">Digestion and absorption: where everything goes in</a><a href="#motility">Motility and secretion</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="hormones">
+<h2>1. GI hormones: who calls whom</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Hormone</th><th>Made by</th><th>Released by</th><th>Main actions</th></tr></thead><tbody>
+<tr><td data-l="Hormone"><b>Gastrin</b></td><td data-l="Source">G cells, gastric antrum (and duodenum)</td><td data-l="Trigger">Food in the stomach (peptides, amino acids), distension, vagus (via GRP); <b>inhibited by acid</b> (low pH)</td><td data-l="Actions">↑ acid secretion (directly and by releasing histamine from ECL cells), ↑ growth of gastric mucosa, ↑ motility</td></tr>
+<tr><td data-l="Hormone"><b>Somatostatin</b></td><td data-l="Source">D cells (stomach, pancreatic islets)</td><td data-l="Trigger">Acid; inhibited by the vagus</td><td data-l="Actions">The universal "off" switch: ↓ acid, gastrin, pepsinogen, pancreatic and gallbladder secretion, insulin and glucagon</td></tr>
+<tr><td data-l="Hormone"><b>CCK</b></td><td data-l="Source">I cells, duodenum and jejunum</td><td data-l="Trigger">Fatty acids and amino acids</td><td data-l="Actions">Gallbladder contraction, sphincter of Oddi relaxation, ↑ pancreatic enzyme secretion, slows gastric emptying, satiety</td></tr>
+<tr><td data-l="Hormone"><b>Secretin</b></td><td data-l="Source">S cells, duodenum</td><td data-l="Trigger"><b>Acid</b> and fatty acids in the duodenum</td><td data-l="Actions">↑ pancreatic <b>bicarbonate</b> (neutralizes acid so enzymes work), ↓ gastric acid, ↑ bile flow. Paradoxically <b>raises</b> gastrin in gastrinoma (diagnostic test)</td></tr>
+<tr><td data-l="Hormone"><b>GIP</b></td><td data-l="Source">K cells, duodenum and jejunum</td><td data-l="Trigger">Fat, protein, oral glucose</td><td data-l="Actions">↑ insulin release (an incretin, with GLP-1), ↓ acid</td></tr>
+<tr><td data-l="Hormone"><b>Motilin</b></td><td data-l="Source">Small intestine</td><td data-l="Trigger">Fasting</td><td data-l="Actions">Starts the <b>migrating motor complex</b> (housekeeping waves that sweep debris and bacteria). Erythromycin is a motilin agonist (used for gastroparesis)</td></tr>
+<tr><td data-l="Hormone"><b>VIP</b></td><td data-l="Source">Parasympathetic ganglia, sphincters</td><td data-l="Trigger">Distension, vagus</td><td data-l="Actions">Relaxes smooth muscle and sphincters, ↑ intestinal water and electrolyte secretion. VIPoma: watery diarrhea, hypokalemia, achlorhydria</td></tr>
+<tr><td data-l="Hormone"><b>Nitric oxide</b></td><td data-l="Source">Enteric neurons</td><td data-l="Trigger">Swallowing (relaxes the lower esophageal sphincter)</td><td data-l="Actions">Smooth muscle relaxation; lost in <b>achalasia</b></td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q1"></div>
+</section>
+
+<section id="acid" class="band">
+<h2>2. Making acid</h2>
+<figure>
+<svg viewBox="0 0 720 320" width="100%" role="img" aria-label="Parietal cell receptors and acid secretion">
+<defs><marker id="pa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="0" y="20" width="190" height="290" rx="12" class="fc" opacity=".6"/><text x="95" y="40" text-anchor="middle" class="small" font-weight="700">BLOOD SIDE</text>
+<rect x="560" y="20" width="160" height="290" rx="12" class="fa" opacity=".25"/><text x="640" y="40" text-anchor="middle" class="small" font-weight="700">STOMACH LUMEN</text>
+<rect x="220" y="50" width="310" height="240" rx="40" class="fp" stroke-width="3" style="stroke:var(--rose)"/>
+<text x="375" y="76" text-anchor="middle" class="hd">Parietal cell</text>
+<g class="small">
+<rect x="10" y="60" width="170" height="44" rx="8" class="ft"/><text x="20" y="78" style="fill:#fff" font-weight="700">Histamine (ECL cell)</text><text x="20" y="95" style="fill:#fff">via H2 → ↑ cAMP</text>
+<rect x="10" y="120" width="170" height="44" rx="8" class="ft"/><text x="20" y="138" style="fill:#fff" font-weight="700">ACh (vagus)</text><text x="20" y="155" style="fill:#fff">via M3 → ↑ Ca²⁺</text>
+<rect x="10" y="180" width="170" height="44" rx="8" class="ft"/><text x="20" y="198" style="fill:#fff" font-weight="700">Gastrin (G cell)</text><text x="20" y="215" style="fill:#fff">via CCK-B → ↑ Ca²⁺</text>
+<rect x="10" y="240" width="170" height="44" rx="8" class="fr"/><text x="20" y="258" style="fill:#fff" font-weight="700">Somatostatin, PGE2</text><text x="20" y="275" style="fill:#fff">via Gi → ↓ cAMP (brake)</text>
+</g>
+<g stroke-width="2.5" class="sk" marker-end="url(#pa)"><line x1="180" y1="82" x2="226" y2="120"/><line x1="180" y1="142" x2="224" y2="150"/><line x1="180" y1="202" x2="224" y2="180"/></g>
+<line x1="180" y1="262" x2="226" y2="212" stroke-width="2.5" class="sr" stroke-dasharray="5 4"/>
+<rect x="260" y="118" width="230" height="64" rx="12" class="fc"/><text x="375" y="140" text-anchor="middle" class="small" font-weight="700">Signals converge on the pump</text><text x="375" y="158" text-anchor="middle" class="small">CO2 + H2O → H⁺ + HCO3⁻</text><text x="375" y="174" text-anchor="middle" class="small">(carbonic anhydrase)</text>
+<rect x="505" y="125" width="50" height="50" rx="10" class="fr"/><text x="530" y="155" text-anchor="middle" class="small" style="fill:#fff" font-weight="700">pump</text>
+<line x1="555" y1="140" x2="610" y2="140" stroke-width="3" class="sr" marker-end="url(#pa)"/><text x="615" y="144" class="small" font-weight="700">H⁺ out</text>
+<line x1="610" y1="165" x2="557" y2="165" stroke-width="2" class="sk" marker-end="url(#pa)"/><text x="615" y="169" class="small">K⁺ in</text>
+<text x="570" y="205" class="small">H⁺/K⁺-ATPase:</text><text x="570" y="221" class="small">blocked by PPIs</text>
+<text x="570" y="260" class="small">+ intrinsic factor</text><text x="570" y="276" class="small">(for vitamin B12)</text>
+<line x1="300" y1="240" x2="196" y2="240" stroke-width="2" class="sk" marker-end="url(#pa)" opacity=".0"/>
+<text x="375" y="230" text-anchor="middle" class="small">HCO3⁻ exits to blood in exchange for Cl⁻</text><text x="375" y="246" text-anchor="middle" class="small">("alkaline tide" after meals)</text>
+<text x="375" y="272" text-anchor="middle" class="small">Cl⁻ follows H⁺ into the lumen → HCl</text>
+</svg>
+<figcaption>Three accelerators (histamine, acetylcholine, gastrin) and one shared final pump. Blocking the pump (PPI) stops acid whatever the stimulus; blocking one accelerator (H2 blocker) only partly works.</figcaption>
+</figure>
+<div class="two">
+<div class="box"><h4>Phases of acid secretion</h4><b>Cephalic</b> (sight, smell, taste: vagus, about 30%), <b>gastric</b> (food distends the stomach and buffers acid, releasing gastrin: about 60%), <b>intestinal</b> (small). Acid in the antrum turns gastrin off via somatostatin: negative feedback.</div>
+<div class="box"><h4>Other gastric cells</h4><b>Chief cells</b>: pepsinogen (activated by acid to pepsin) and gastric lipase. <b>Mucous cells</b>: mucus and bicarbonate that protect the lining (prostaglandins maintain them: NSAIDs remove this). <b>Parietal cells</b>: acid and intrinsic factor (needed for B12). <b>G cells</b>: gastrin.</div>
+</div>
+<div class="why"><b>Reason it out: gastrin when acid is missing.</b> Gastrin is switched off by acid. So anything that removes acid makes gastrin rise: <b>PPIs</b>, <b>atrophic gastritis</b> (autoimmune destruction of parietal cells, pernicious anemia), vagotomy. A <b>gastrinoma</b> (Zollinger-Ellison, pancreas or duodenum, MEN1) makes gastrin autonomously, so both gastrin and acid are high: multiple or jejunal ulcers, diarrhea (acid inactivates pancreatic lipase), and gastrin rises further with secretin.</div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="pancbile" class="band">
+<h2>3. Pancreas, bile and bilirubin</h2>
+<p>The exocrine pancreas makes about 1.5 L a day: <b>ductal cells</b> secrete bicarbonate (secretin, via CFTR chloride channels: thick secretions in cystic fibrosis), and <b>acinar cells</b> secrete enzymes (CCK, vagus). Proteases are made as inactive zymogens: <b>enterokinase</b> on the duodenal brush border activates trypsinogen to trypsin, which then activates the rest. Trypsin activated inside the pancreas causes <b>acute pancreatitis</b>. Amylase and lipase are released active.</p>
+<div class="two">
+<div class="box"><h4>Bile</h4>Bile acids (made from cholesterol by 7α-hydroxylase, the rate-limiting step), phospholipids, cholesterol, bilirubin, water. Bile acids are amphipathic: they wrap fats into <b>micelles</b> that can reach the brush border. About 95% are reabsorbed in the <b>terminal ileum</b> and returned to the liver (<b>enterohepatic circulation</b>).</div>
+<div class="box"><h4>Lose the ileum, lose bile</h4>Ileal resection or Crohn disease: bile acids are lost faster than the liver can replace them, causing fat malabsorption (steatorrhea), fat-soluble vitamin (A, D, E, K) deficiency, and <b>cholesterol gallstones</b> (less bile acid to dissolve cholesterol). Unabsorbed fat binds calcium, freeing oxalate to be absorbed: <b>oxalate kidney stones</b>. Bile acids reaching the colon cause watery diarrhea.</div>
+</div>
+<figure>
+<svg viewBox="0 0 700 250" width="100%" role="img" aria-label="Bilirubin metabolism from heme to urine and stool">
+<defs><marker id="ba" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<g text-anchor="middle">
+<rect x="10" y="20" width="140" height="56" rx="10" class="fc"/><text x="80" y="42" class="small" font-weight="700">Macrophage</text><text x="80" y="60" class="small">heme → biliverdin → bilirubin</text>
+<rect x="180" y="20" width="150" height="56" rx="10" class="fa"/><text x="255" y="42" class="small" font-weight="700" style="fill:#fff">Blood</text><text x="255" y="60" class="small" style="fill:#fff">unconjugated, on albumin</text>
+<rect x="360" y="20" width="160" height="56" rx="10" class="fp"/><text x="440" y="42" class="small" font-weight="700">Hepatocyte</text><text x="440" y="60" class="small">UDP-glucuronosyltransferase</text>
+<rect x="550" y="20" width="140" height="56" rx="10" class="ft"/><text x="620" y="42" class="small" font-weight="700" style="fill:#fff">Bile</text><text x="620" y="60" class="small" style="fill:#fff">conjugated (water-soluble)</text>
+<rect x="500" y="130" width="190" height="56" rx="10" class="fc"/><text x="595" y="152" class="small" font-weight="700">Gut bacteria</text><text x="595" y="170" class="small">→ urobilinogen</text>
+<rect x="500" y="200" width="190" height="44" rx="10" class="fc"/><text x="595" y="226" class="small">stercobilin: brown stool</text>
+<rect x="230" y="130" width="220" height="56" rx="10" class="fc"/><text x="340" y="152" class="small">About 20% reabsorbed: most back</text><text x="340" y="170" class="small">to liver, some → urine (urobilin, yellow)</text></g>
+<g class="sk" stroke-width="2" marker-end="url(#ba)"><line x1="150" y1="48" x2="177" y2="48"/><line x1="330" y1="48" x2="357" y2="48"/><line x1="520" y1="48" x2="547" y2="48"/><line x1="620" y1="76" x2="620" y2="127"/><line x1="595" y1="186" x2="595" y2="197"/><line x1="500" y1="158" x2="453" y2="158"/></g>
+</svg>
+<figcaption>Unconjugated bilirubin is fat-soluble, bound to albumin, and never appears in urine. Conjugated bilirubin is water-soluble and appears in urine (dark urine) when it backs up into blood.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Type of jaundice</th><th>Bilirubin</th><th>Urine</th><th>Causes</th></tr></thead><tbody>
+<tr><td data-l="Type"><b>Prehepatic</b> (too much made)</td><td data-l="Bilirubin">Unconjugated</td><td data-l="Urine">↑ urobilinogen, no bilirubin</td><td data-l="Causes">Hemolysis, ineffective erythropoiesis</td></tr>
+<tr><td data-l="Type"><b>Impaired conjugation</b></td><td data-l="Bilirubin">Unconjugated</td><td data-l="Urine">Normal</td><td data-l="Causes"><b>Gilbert</b> (mildly ↓ UGT; jaundice with fasting, stress, illness; benign), <b>Crigler-Najjar type 1</b> (absent UGT; kernicterus, fatal), type 2 (partial; responds to phenobarbital), physiologic neonatal jaundice (immature UGT)</td></tr>
+<tr><td data-l="Type"><b>Hepatocellular</b></td><td data-l="Bilirubin">Mixed</td><td data-l="Urine">Bilirubin present</td><td data-l="Causes">Hepatitis, cirrhosis; AST and ALT high</td></tr>
+<tr><td data-l="Type"><b>Impaired excretion</b></td><td data-l="Bilirubin">Conjugated</td><td data-l="Urine">Bilirubin present</td><td data-l="Causes"><b>Dubin-Johnson</b> (defective MRP2 export; <b>black liver</b>, benign), <b>Rotor</b> (similar, normal liver color)</td></tr>
+<tr><td data-l="Type"><b>Obstructive (cholestatic)</b></td><td data-l="Bilirubin">Conjugated</td><td data-l="Urine">Dark urine, ↓ urobilinogen</td><td data-l="Causes">Gallstones, pancreatic head cancer, primary biliary cholangitis, primary sclerosing cholangitis. <b>Pale stools</b>, itch (bile salts), high ALP and GGT</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="absorption" class="band">
+<h2>4. Digestion and absorption: where everything goes in</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Nutrient</th><th>How it's absorbed</th></tr></thead><tbody>
+<tr><td data-l="Nutrient"><b>Carbohydrates</b></td><td data-l="How">Salivary and pancreatic amylase → disaccharides; brush border enzymes (lactase, sucrase, maltase) → monosaccharides. Glucose and galactose via <b>SGLT1</b> (with Na⁺); fructose via <b>GLUT5</b> (facilitated). All leave to blood via GLUT2. Lactase deficiency: undigested lactose is fermented (gas, bloating) and draws water (osmotic diarrhea); positive hydrogen breath test, low stool pH</td></tr>
+<tr><td data-l="Nutrient"><b>Proteins</b></td><td data-l="How">Pepsin, then pancreatic proteases; absorbed as amino acids, dipeptides and tripeptides. Hartnup disease: defective neutral amino acid (tryptophan) transporter → pellagra-like rash</td></tr>
+<tr><td data-l="Nutrient"><b>Fats</b></td><td data-l="How">Emulsified by bile, digested by pancreatic lipase, carried in micelles, re-made into triglycerides in enterocytes and packed into <b>chylomicrons</b> (need apoB-48), which enter <b>lymph</b> (lacteals), bypassing the liver. Medium-chain fats go straight into portal blood</td></tr>
+<tr><td data-l="Nutrient"><b>Iron</b></td><td data-l="How"><b>Duodenum</b>, as Fe²⁺ (acid and vitamin C help reduce Fe³⁺). Regulated by hepcidin, which blocks ferroportin export</td></tr>
+<tr><td data-l="Nutrient"><b>Folate</b></td><td data-l="How"><b>Jejunum</b> (small bowel)</td></tr>
+<tr><td data-l="Nutrient"><b>Vitamin B12</b></td><td data-l="How">Freed by acid, bound to R-binders, transferred to <b>intrinsic factor</b> in the duodenum (needs pancreatic proteases), absorbed in the <b>terminal ileum</b>. Deficiency: pernicious anemia, gastrectomy, pancreatic insufficiency, Crohn or ileal resection, <i>Diphyllobothrium latum</i>, metformin, strict vegan diet</td></tr>
+<tr><td data-l="Nutrient"><b>Water, electrolytes</b></td><td data-l="How">About 9 L enters the gut a day (2 L diet, 7 L secretions); the small intestine absorbs most, the colon about 1.5 L. The colon absorbs Na⁺ (ENaC) and secretes K⁺: diarrhea causes hypokalemia</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Mucosal or pancreatic? The D-xylose test.</b> D-xylose is a sugar that needs no digestion, only a healthy mucosa to absorb it. Give it by mouth and measure blood or urine levels. <b>Low</b>: the mucosa is damaged (celiac disease, Whipple disease, bacterial overgrowth). <b>Normal</b> despite steatorrhea: the mucosa is fine and digestion is the problem (pancreatic insufficiency: chronic pancreatitis, cystic fibrosis). Fecal elastase is low in pancreatic insufficiency.</div>
+<div class="why"><b>Reason it out: osmotic vs secretory diarrhea.</b> Stool osmolality is about 290. Measured sodium and potassium account for it as 2 × (Na + K). The <b>stool osmotic gap</b> = 290 − 2 × (Na + K). A <b>large gap (over 100)</b> means something unmeasured is holding water in the gut: an unabsorbed solute (lactose intolerance, laxatives like magnesium or PEG, sorbitol). It <b>stops with fasting</b>. A <b>small gap (under 50)</b> means electrolytes are being actively pumped out: secretory diarrhea (cholera and <i>E. coli</i> toxins raise cAMP and open CFTR, VIPoma, carcinoid, bile acids). It <b>continues despite fasting</b>.</div>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="motility" class="band">
+<h2>5. Motility and secretion</h2>
+<ul>
+<li><b>Swallowing</b>: voluntary oral phase, then a reflex pharyngeal phase (soft palate seals the nose, epiglottis covers the larynx, upper esophageal sphincter relaxes), then <b>peristalsis</b> with relaxation of the lower esophageal sphincter (NO, VIP). The upper third of the esophagus is skeletal muscle, the lower third smooth muscle.</li>
+<li><b>Achalasia</b>: loss of inhibitory neurons (NO, VIP) in the myenteric (Auerbach) plexus: the LES fails to relax and peristalsis is absent. Dysphagia to <b>both solids and liquids</b> from the start, "bird's beak" on barium swallow, high LES pressure on manometry. Primary or Chagas disease (<i>Trypanosoma cruzi</i>). Increased risk of squamous cell carcinoma.</li>
+<li><b>Slow waves</b> are set by the <b>interstitial cells of Cajal</b> (pacemakers; c-KIT positive, the origin of GISTs). Frequency: stomach 3/min, duodenum 12/min, ileum 8 to 9/min. Spikes on top of slow waves cause contraction.</li>
+<li><b>Enteric nervous system</b>: the <b>myenteric</b> plexus (between muscle layers) controls motility; the <b>submucosal</b> (Meissner) plexus controls secretion and blood flow. Hirschsprung disease: neural crest cells fail to reach the distal colon, leaving an aganglionic segment that can't relax.</li>
+<li><b>Gastric emptying</b> is slowed by fat (CCK), acid (secretin), and hyperosmolar contents in the duodenum: liquids empty fastest, fats slowest. Diabetic autonomic neuropathy causes <b>gastroparesis</b>.</li>
+<li><b>Saliva</b>: parasympathetic (and sympathetic) stimulation; hypotonic, high in K⁺ and HCO3⁻; contains amylase, lingual lipase, IgA, lysozyme. Atropine and other anticholinergics cause a dry mouth.</li>
+</ul>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 40-year-old woman eats a fatty meal and develops right upper quadrant pain. Which hormone, released from the duodenum, triggered gallbladder contraction?",["Secretin","Cholecystokinin","Gastrin","Motilin","GIP"],1,"Fatty acids and amino acids in the duodenum release CCK from I cells, contracting the gallbladder and relaxing the sphincter of Oddi; a stone obstructing the cystic duct causes biliary colic."],
+q2:["A 45-year-old man has multiple duodenal and jejunal ulcers, diarrhea and a high fasting gastrin. Which test result confirms the diagnosis?",["Gastrin falls after secretin","Gastrin rises after secretin","Low gastric acid output","Positive urease breath test","Low serum calcium"],1,"Gastrinoma (Zollinger-Ellison): secretin normally suppresses gastrin, but stimulates release from gastrinoma cells. High gastrin with high acid distinguishes it from PPI use or atrophic gastritis (high gastrin, low acid). Check calcium for MEN1."],
+q3:["A drug irreversibly inhibits the parietal cell H⁺/K⁺-ATPase. Which long-term lab change is expected?",["Decreased gastrin","Increased gastrin","Increased acid output","Hypermagnesemia","Increased vitamin B12 absorption"],1,"PPIs remove acid, so the acid-somatostatin brake on G cells is released and gastrin rises. Long-term use is also associated with low magnesium, B12 deficiency and C. difficile infection."],
+q4:["A 23-year-old man develops mild jaundice after 2 days of fasting for a religious holiday. Bilirubin is 3 mg/dL, all unconjugated. Liver enzymes and blood count are normal. What is the cause?",["Crigler-Najjar type 1","Gilbert syndrome","Dubin-Johnson syndrome","Hemolytic anemia","Viral hepatitis"],1,"Gilbert syndrome: mildly reduced UGT activity causes unconjugated hyperbilirubinemia under stress, fasting or illness. Normal blood count excludes hemolysis; Dubin-Johnson is conjugated."],
+q5:["A 65-year-old man has painless jaundice, dark urine, pale stools, itching and a palpable gallbladder. Which urine finding is expected?",["Increased urobilinogen, no bilirubin","Bilirubin present, decreased urobilinogen","No bilirubin, normal urobilinogen","Hemoglobinuria","Increased unconjugated bilirubin"],1,"Obstruction (here pancreatic head cancer, Courvoisier sign) backs conjugated, water-soluble bilirubin into blood and urine, while little reaches the gut, so urobilinogen falls and stools are pale."],
+q6:["A 30-year-old woman with Crohn disease had 100 cm of terminal ileum resected. Which deficiency or complication is most likely?",["Iron deficiency","Vitamin B12 deficiency and calcium oxalate kidney stones","Folate deficiency","Lactose intolerance","Hyperkalemia"],1,"The terminal ileum absorbs B12-intrinsic factor and bile acids. Bile acid loss causes fat malabsorption, so fat binds calcium and free oxalate is absorbed, forming oxalate stones; gallstones are also more common. Iron is absorbed in the duodenum, folate in the jejunum."],
+q7:["A man with steatorrhea has a normal D-xylose absorption test and low fecal elastase. What is the most likely cause?",["Celiac disease","Chronic pancreatitis","Whipple disease","Small bowel bacterial overgrowth","Tropical sprue"],1,"Normal D-xylose means the mucosa absorbs normally; the problem is digestion, from pancreatic exocrine insufficiency (low elastase). The other options damage the mucosa and give low D-xylose."],
+q8:["A patient's watery diarrhea continues during a 48-hour fast. Stool Na is 100 and K is 40 mEq/L. Which cause fits?",["Lactase deficiency","VIPoma","Magnesium laxative abuse","Sorbitol intake","Celiac disease"],1,"Osmotic gap = 290 − 2 × (100 + 40) = 10: secretory diarrhea that persists with fasting. VIPoma (watery diarrhea, hypokalemia, achlorhydria) fits. The other options cause osmotic diarrhea with a large gap that stops with fasting."],
+q9:["A 45-year-old woman has progressive dysphagia to both solids and liquids, regurgitation of undigested food and weight loss. Barium swallow shows a dilated esophagus tapering to a 'bird's beak'. What is the underlying defect?",["Excess acetylcholine release","Loss of inhibitory nitric oxide neurons in the myenteric plexus","Fibrosis of the submucosa","Squamous cell carcinoma","Loss of smooth muscle"],1,"Achalasia: loss of NO and VIP-producing inhibitory neurons in Auerbach's plexus means the LES can't relax and peristalsis fails. Mechanical obstruction (cancer) typically starts with solids only."],
+q10:["A patient with diabetic gastroparesis is treated with a drug that stimulates migrating motor complexes by acting on motilin receptors. Which drug is it?",["Metoclopramide","Erythromycin","Ondansetron","Octreotide","Loperamide"],1,"Erythromycin is a motilin receptor agonist that increases gastric emptying. Metoclopramide is also prokinetic but works by D2 antagonism."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Achalasia","Failure of LES relaxation from loss of inhibitory neurons"],["CCK","Cholecystokinin: gallbladder contraction, pancreatic enzymes"],["Chief cell","Gastric cell secreting pepsinogen"],["Chylomicron","Lipoprotein carrying dietary fat into lymph"],["D-xylose test","Distinguishes mucosal from pancreatic malabsorption"],["ECL cell","Enterochromaffin-like cell releasing histamine"],["Enterohepatic circulation","Recycling of bile acids via the terminal ileum"],["Enterokinase","Brush border enzyme activating trypsinogen"],["Gastrinoma","Gastrin-secreting tumor (Zollinger-Ellison syndrome)"],["Gilbert syndrome","Mild benign UGT deficiency"],["Interstitial cells of Cajal","GI pacemaker cells setting slow waves"],["Intrinsic factor","Parietal cell protein required for B12 absorption"],["Micelle","Bile acid aggregate carrying fat to the brush border"],["Migrating motor complex","Fasting housekeeping contractions"],["Myenteric plexus","Auerbach plexus controlling gut motility"],["Parietal cell","Gastric cell secreting acid and intrinsic factor"],["Secretin","Duodenal hormone driving pancreatic bicarbonate"],["Stool osmotic gap","290 − 2(Na + K): separates osmotic from secretory diarrhea"],["UGT","UDP-glucuronosyltransferase: conjugates bilirubin"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

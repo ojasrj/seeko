@@ -150,6 +150,7 @@ document.addEventListener('keydown',e=>{if($('study').hidden)return;if(e.key==='
 load();
 fetch('/decks.json').then(r=>r.json()).then(d=>{decks=d;const q=new URLSearchParams(location.search);
   if(q.get('deck')&&decks[q.get('deck')])sel.add(q.get('deck'));
+  else if(q.get('decks'))q.get('decks').split(',').forEach(k=>{if(decks[k])sel.add(k)});
   else if(q.get('section')){const s=SECTIONS.find(s=>s.folder===q.get('section'));if(s)s.decks.forEach(k=>sel.add(k))}
   render()}).catch(()=>{$('decklist').innerHTML='<p class="meta">Could not load the cards. Refresh the page to try again.</p>'});
 })();

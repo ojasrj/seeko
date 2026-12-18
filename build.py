@@ -13,6 +13,7 @@ SITE = (os.environ.get('SITE_URL') or os.environ.get('URL') or 'https://example.
 CFG = json.load(open(os.path.join(ROOT, 'site.json')))
 META = json.load(open(os.path.join(ROOT, 'page-meta.json'))) if os.path.exists(os.path.join(ROOT, 'page-meta.json')) else {}
 LINKS = json.load(open(os.path.join(ROOT, 'artifact-links.json'))) if os.path.exists(os.path.join(ROOT, 'artifact-links.json')) else {}
+TOPICS = json.load(open(os.path.join(ROOT, 'topics.json'))) if os.path.exists(os.path.join(ROOT, 'topics.json')) else {}
 TODAY = datetime.date.today().isoformat()
 e = html.escape
 FAV = '<link rel="icon" href="/favicon.svg" type="image/svg+xml">'
@@ -135,6 +136,17 @@ slugs = [p['slug'] for p in pages]
 for sl in set(slugs):
     if slugs.count(sl) > 1:
         raise SystemExit(f'Two pages would have the same address /{sl}. Rename one of the files.')
+BYSLUG = {p['slug']: p for p in pages}
+for p in pages:
+    p['gl'] = []
+    p['children'] = []
+for p in pages:
+    par = TOPICS.get('parents', {}).get(p['slug'])
+    if par and par not in BYSLUG:
+        warn(f'topics.json: parent page {par} for {p["slug"]} does not exist')
+    p['parent'] = BYSLUG.get(par) if par else None
+    if p['parent']:
+        p['parent']['children'].append(p)
 
 # ---------- build each page ----------
 decks = {}
@@ -182,6 +194,7 @@ for sec, files in sections:
                     G = js_object(g)
                 except Exception as ex:
                     warn(f'{p["key"]}: could not read glossary ({ex})')
+            p['gl'] = [t for t, d in G]
             rows = ''.join(f'<tr><td><b>{e(t)}</b></td><td>{e(d)}</td></tr>' for t, d in G)
             s = s.replace('<tbody id="gl"></tbody>', f'<tbody id="gl">{rows}</tbody>')
             cards = [{"t": "g", "f": t, "b": d} for t, d in G] + cards
@@ -211,7 +224,8 @@ for sec, files in sections:
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                   {"@type": "ListItem", "position": 1, "name": CFG['name'], "item": SITE + "/"},
                   {"@type": "ListItem", "position": 2, "name": sec['title'], "item": f'{SITE}/#{sec["folder"]}'},
-                  {"@type": "ListItem", "position": 3, "name": p['nav'], "item": url}]}]
+                  ] + ([{"@type": "ListItem", "position": 3, "name": p['parent']['nav'], "item": f'{SITE}/{p["parent"]["slug"]}'}] if p['parent'] else [])
+                  + [{"@type": "ListItem", "position": 4 if p['parent'] else 3, "name": p['nav'], "item": url}]}]
         if quiz:
             jl.append({"@context": "https://schema.org", "@type": "Quiz", "name": f'{short} practice MCQs', "about": {"@type": "Thing", "name": short},
                        "educationalLevel": "Undergraduate medicine", "inLanguage": p['lang'], "hasPart": quiz})
@@ -229,7 +243,8 @@ for sec, files in sections:
         fc = f'<a href="/flashcards?deck={slug}"><b>Flashcards</b></a>' if cards else ''
         if '<nav class="top" aria-label="Sections"><div class="scroll">' in s:
             s = s.replace('<nav class="top" aria-label="Sections"><div class="scroll">',
-                          f'<nav class="top" aria-label="Sections"><div class="scroll"><a href="/"><b>All topics</b></a>{fc}', 1)
+                          f'<nav class="top" aria-label="Sections"><div class="scroll"><a href="/"><b>All topics</b></a>'
+                          + (f'<a href="/{p["parent"]["slug"]}"><b>Main topic: {e(p["parent"]["nav"])}</b></a>' if p['parent'] else '') + fc, 1)
         prev = group[n - 1] if n > 0 else None
         nxt = group[n + 1] if n < len(group) - 1 else None
         pn = ''.join([f'<a href="/{prev["slug"]}" rel="prev">Previous: {e(prev["nav"])}</a>' if prev else '<span></span>',
@@ -237,9 +252,22 @@ for sec, files in sections:
         fcbox = (f'<div style="max-width:1240px;margin:24px auto 0;padding:0 16px"><a href="/flashcards?deck={slug}" '
                  f'style="display:block;text-align:center;padding:16px;border-radius:14px;background:{p["color"]};color:#fff;font:700 18px Figtree,sans-serif;text-decoration:none">'
                  f'Revise this topic with {len(cards)} flashcards</a></div>') if cards else ''
-        foot = (fcbox + f'<nav aria-label="Topic navigation" style="max-width:1240px;margin:24px auto 0;padding:0 16px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font:600 16px Figtree,sans-serif">{pn}</nav>'
+        fam = ''
+        if p['parent']:
+            par = p['parent']
+            sibs = ''.join(f'<a href="/{c["slug"]}" style="display:inline-block;margin:4px 6px 0 0;padding:6px 12px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:600{";background:var(--line)" if c is p else ""}">{e(c["nav"])}</a>' for c in par['children'])
+            fam = (f'<div style="max-width:1240px;margin:24px auto 0;padding:0 16px"><div style="border:1px solid var(--line);border-left:6px solid {par["color"]};border-radius:14px;padding:16px 20px">'
+                   f'<p style="margin:0 0 4px;font:700 13px Figtree,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)">Deep dive</p>'
+                   f'<p style="margin:0 0 8px">This page expands one part of <a href="/{par["slug"]}"><b>{e(par["nav"])}</b></a>. Other deep dives for that topic:</p>{sibs}</div></div>')
+        elif p['children']:
+            kids = ''.join(f'<a href="/{c["slug"]}" style="display:block;padding:12px 16px;border-radius:12px;border:1px solid var(--line);text-decoration:none;color:inherit"><b style="color:{p["color"]}">{e(c["nav"])}</b><br><span style="color:var(--mut);font-size:15px">{e(clip(c["desc"], 110))}</span></a>' for c in p['children'])
+            fam = (f'<div style="max-width:1240px;margin:24px auto 0;padding:0 16px"><h2 style="font:800 24px Figtree,sans-serif;margin:0 0 10px">Deep dives for this topic</h2>'
+                   f'<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px">{kids}</div></div>')
+        visit = ('<script>try{const v=JSON.parse(localStorage.getItem("visited")||"{}");v[' + json.dumps(slug) + ']=Date.now();localStorage.setItem("visited",JSON.stringify(v));'
+                 'localStorage.setItem("lastPage",JSON.stringify({s:' + json.dumps(slug) + ',t:' + json.dumps(p['nav']) + '}))}catch(_){}</script>')
+        foot = (fam + fcbox + f'<nav aria-label="Topic navigation" style="max-width:1240px;margin:24px auto 0;padding:0 16px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font:600 16px Figtree,sans-serif">{pn}</nav>'
                 f'<footer style="max-width:1240px;margin:24px auto 0;padding:24px 16px 40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)">'
-                f'<p><a href="/">All revision topics</a> · <a href="/flashcards">All flashcards</a></p><p>{sec["footer"]}</p></footer>')
+                f'<p><a href="/">All revision topics</a> · <a href="/flashcards">All flashcards</a></p><p>{sec["footer"]}</p></footer>' + visit)
         s = s.replace('</main>', '</main>\n' + foot, 1) if '</main>' in s else s.replace('</body>', foot + '</body>', 1)
         if 'claude' in s.lower():
             warn(f'{p["key"]}: still mentions "claude" somewhere; check the page')
@@ -254,40 +282,191 @@ header.h a{color:#fff}header.h a.btn{color:#18222c}h1{font:800 clamp(32px,5vw,50
 main{max-width:1240px;margin:0 auto;padding:28px 16px}footer{max-width:1240px;margin:0 auto;padding:0 16px 40px;color:var(--mut);font-size:14px}
 .btn{display:inline-block;background:#fff;color:#18222c;font:700 16px Figtree,sans-serif;padding:10px 18px;border-radius:999px;text-decoration:none;margin-top:6px}
 '''
+ICONS = {
+    'heart': '<path d="M12 20s-7-4.4-9-8.8A4.8 4.8 0 0 1 12 7a4.8 4.8 0 0 1 9 4.2C19 15.6 12 20 12 20z"/>',
+    'lungs': '<path d="M12 3v9M12 12c-1.6 0-2.7.8-3.5 2M12 12c1.6 0 2.7.8 3.5 2"/><path d="M8.5 6.5C5 7.5 3 13 3 17c0 2 1.2 3 3 3s3-1.2 3-3V8c0-.9-.2-1.5-.5-1.5zM15.5 6.5C19 7.5 21 13 21 17c0 2-1.2 3-3 3s-3-1.2-3-3V8c0-.9.2-1.5.5-1.5z"/>',
+    'kidney': '<path d="M15 3.5c-4.4 0-7.5 3.8-7.5 8.5s3.1 8.5 7.5 8.5c2.7 0 4-1.8 4-3.8 0-1.6-1.6-2.6-1.6-4.7s1.6-3.1 1.6-4.7c0-2-1.4-3.8-4-3.8z"/><path d="M7.5 12H3"/>',
+    'gland': '<path d="M12 6v12"/><path d="M12 9c-1.5-4-8-4.5-8 1.5 0 4.5 4 8 8 4M12 9c1.5-4 8-4.5 8 1.5 0 4.5-4 8-8 4"/>',
+    'repro': '<circle cx="12" cy="9" r="5"/><path d="M12 14v7M9 18h6"/>',
+    'stomach': '<path d="M9 3v4c0 2.2-4 3.4-4 8.2C5 19 8 21 12.5 21S20 18.4 20 15.4c0-2.8-2.8-3.4-4.6-1.6-1.4 1.4-3.4.6-3.4-1.6V3"/>',
+    'brain': '<path d="M9.5 4A2.5 2.5 0 0 0 7 6.5 3 3 0 0 0 4.5 11a3 3 0 0 0 1 4.5A3 3 0 0 0 9.5 20 2.5 2.5 0 0 0 12 18V6.5A2.5 2.5 0 0 0 9.5 4zM14.5 4A2.5 2.5 0 0 1 17 6.5a3 3 0 0 1 2.5 4.5 3 3 0 0 1-1 4.5 3 3 0 0 1-4 4.5A2.5 2.5 0 0 1 12 18"/>',
+    'people': '<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.6c3 0 5 1.8 5 4.4"/>',
+    'drop': '<path d="M12 3s-6.5 7.2-6.5 11.5a6.5 6.5 0 0 0 13 0C18.5 10.2 12 3 12 3z"/>',
+    'bug': '<rect x="8" y="8" width="8" height="12" rx="4"/><path d="M9.5 8.5a2.5 2.5 0 0 1 5 0M4 12h4M16 12h4M4.5 18l3.5-1.6M19.5 18 16 16.4M5.5 6.5 8.5 9M18.5 6.5 15.5 9"/>',
+    'dna': '<path d="M7 3c0 5.5 10 6.5 10 9s-10 3.5-10 9M17 3c0 5.5-10 6.5-10 9s10 3.5 10 9M8.5 6.5h7M8.5 17.5h7"/>',
+    'chart': '<path d="M3 20h18M6 20v-7M11 20V5M16 20v-10"/>',
+    'pill': '<path d="M4.6 13.4 13.4 4.6a4.24 4.24 0 0 1 6 6l-8.8 8.8a4.24 4.24 0 0 1-6-6zM9 9l6 6"/>',
+    'book': '<path d="M4 5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2zM4 21V5"/>',
+}
+
+
+def icon(n, size=26):
+    return (f'<svg viewBox="0 0 24 24" width="{size}" height="{size}" fill="none" stroke="currentColor" stroke-width="1.8" '
+            f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS.get(n, ICONS["book"])}</svg>')
+
+
+def pcard(p, deep=False):
+    tag = '<span class="tag">Deep dive</span>' if deep else ''
+    return (f'<a class="pc{" deep" if deep else ""}" href="/{p["slug"]}" data-slug="{p["slug"]}" style="--c:{p["color"]}">{tag}<b>{e(p["nav"])}</b>'
+            f'<span class="d">{e(clip(p["desc"], 175))}</span><span class="m">{p["nq"]} MCQs, {p["ncards"]} flashcards<i class="ok">✓ read</i></span></a>')
+
+
+def group_html(vid, g):
+    shown = []
+    for sl in g['pages']:
+        if sl in BYSLUG:
+            shown.append(BYSLUG[sl])
+        else:
+            warn(f'topics.json: no page called {sl}')
+    items, allp = '', []
+    for p in shown:
+        allp.append(p)
+        inner = ''
+        if p['children']:
+            inner = '<div class="kids"><span class="kl">Deep dives</span>' + ''.join(pcard(c, True) for c in p['children']) + '</div>'
+            allp += p['children']
+        items += f'<li{" class=wide" if p["children"] else ""}>{pcard(p, bool(p["parent"]))}{inner}</li>'
+    items += ''.join(f'<li class="soon"><span>{e(x)}</span><small>Coming soon</small></li>' for x in g.get('soon', []))
+    nq = sum(p['nq'] for p in allp)
+    nc = sum(p['ncards'] for p in allp)
+    pid = f'{vid}-{g["id"]}'
+    deckq = ','.join(p['slug'] for p in allp if p['slug'] in decks)
+    n = len(allp)
+    tn = f'{n} page{"s" if n != 1 else ""}, {nq} MCQs' if n else 'Coming soon'
+    tile = (f'<a class="tile{" empty" if not n else ""}" href="#{pid}" data-p="{pid}" data-slugs="{" ".join(p["slug"] for p in allp)}" style="--c:{g["color"]}">'
+            f'<span class="ic">{icon(g.get("icon"))}</span><span class="tt">{e(g["title"])}</span>'
+            f'<span class="tn">{tn}</span><span class="bar"><span></span></span></a>')
+    fcb = f'<a class="fcb" href="/flashcards?decks={deckq}">{nc} flashcards for this set</a>' if deckq else ''
+    panel = (f'<div class="panel" id="{pid}" style="--c:{g["color"]}"><div class="ph"><span class="ic big">{icon(g.get("icon"), 32)}</span>'
+             f'<div><h3>{e(g["title"])}</h3><p>{e(g.get("blurb", ""))}</p></div>{fcb}</div><ul class="plist">{items}</ul></div>')
+    return tile, panel, allp
+
+
+HUBCSS = '''
+[hidden]{display:none!important}
+.hs{position:relative;max-width:660px;margin:20px 0 8px}.hs svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:#4f5d6a}
+#q{width:100%;font:600 18px "Source Sans 3",system-ui,sans-serif;padding:15px 18px 15px 48px;border-radius:14px;border:0;background:#fff;color:#18222c;box-shadow:0 8px 30px rgba(0,0,0,.18)}
+#q:focus{outline:3px solid #ffd479}
+#res{position:absolute;top:100%;left:0;right:0;background:var(--bg);color:var(--ink);border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.28);margin-top:8px;overflow:hidden;z-index:9}
+#res a{display:block;padding:11px 16px;text-decoration:none;color:var(--ink);border-top:1px solid var(--line)}#res a:first-child{border-top:0}
+#res a b{color:var(--c)}#res a small{display:block;color:var(--mut);font-size:14px}#res a.on,#res a:hover{background:var(--card)}
+.hb{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.ghost{display:inline-block;margin-top:6px;padding:10px 18px;border-radius:999px;border:2px solid rgba(255,255,255,.7);color:#fff;text-decoration:none;font:700 16px Figtree,sans-serif}
+.sh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px}.sh h2{font:800 34px Figtree,sans-serif;margin:0}.blurb{color:var(--mut);max-width:80ch;margin:4px 0 0}
+.tabs{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px}
+.tabs button{font:700 15px Figtree,sans-serif;border:0;background:none;color:var(--mut);padding:9px 18px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--acc);color:#fff}@media (prefers-color-scheme:dark){.tabs button[aria-selected=true]{color:#10161c}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,156px),1fr));gap:12px;margin-top:18px}
+.tile{display:flex;flex-direction:column;gap:3px;padding:14px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s,background .15s}
+.tile:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.1);border-color:var(--c)}
+.tile .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 15%,transparent);color:var(--c);margin-bottom:6px}
+.tt{font:700 16px/1.2 Figtree,sans-serif}.tn{font:600 13px Figtree,sans-serif;color:var(--mut)}
+.bar{height:5px;border-radius:9px;background:var(--line);margin-top:8px;overflow:hidden}.bar span{display:block;height:100%;width:0;background:var(--c);transition:width .4s}
+.tile.empty{opacity:.7;border-style:dashed}.tile.on{background:var(--c);border-color:var(--c);color:#fff;box-shadow:0 10px 26px color-mix(in srgb,var(--c) 40%,transparent)}
+.tile.on .ic{background:rgba(255,255,255,.22);color:#fff}.tile.on .tn{color:rgba(255,255,255,.88)}.tile.on .bar{background:rgba(255,255,255,.3)}.tile.on .bar span{background:#fff}
+@media (prefers-color-scheme:dark){.tile .ic,.pc b,.tag{filter:brightness(1.55)}.tile.on .ic{filter:none}}
+.panel{margin-top:18px;border:1px solid var(--line);border-top:6px solid var(--c);border-radius:20px;padding:20px;scroll-margin-top:16px}
+.ph{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.ph>div{flex:1 1 260px}.ph h3{font:800 28px/1.1 Figtree,sans-serif;margin:0}.ph p{margin:4px 0 0;color:var(--mut)}
+.ic.big{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;background:var(--c);color:#fff;flex:none}
+.fcb{background:var(--c);color:#fff;text-decoration:none;font:700 15px Figtree,sans-serif;padding:10px 18px;border-radius:999px}
+.plist{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.plist li.wide{grid-column:1/-1}
+.pc{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:14px;padding:14px 16px;transition:border-color .15s}
+.pc:hover{border-color:var(--c)}.pc b{display:block;font:700 19px/1.25 Figtree,sans-serif;color:var(--c)}
+.pc .d{display:block;color:var(--mut);font-size:15px;margin:4px 0 6px}.pc .m{font:700 13px Figtree,sans-serif;color:var(--mut)}
+.pc .ok{display:none;font-style:normal;margin-left:10px;color:#18794e}.pc.done .ok{display:inline}
+.kids{margin:10px 0 0 22px;padding:4px 0 0 18px;border-left:3px dashed color-mix(in srgb,var(--c) 50%,transparent);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px;position:relative}
+.kl{grid-column:1/-1;font:700 12px Figtree,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.pc.deep{background:var(--bg);border-left-width:4px;padding:10px 14px}.pc.deep b{font-size:16px}.pc.deep .d{font-size:14px}
+.tag{display:inline-block;font:700 11px Figtree,sans-serif;letter-spacing:.07em;text-transform:uppercase;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c);padding:2px 9px;border-radius:999px;margin-bottom:5px}
+.soon{border:2px dashed var(--line);border-radius:14px;padding:14px 16px;color:var(--mut);display:flex;flex-direction:column;justify-content:center;min-height:90px}.soon span{font:700 17px Figtree,sans-serif}.soon small{font-weight:600}
+.lab{margin-top:56px;padding-top:28px;border-top:1px solid var(--line)}.lab h2{font:800 26px Figtree,sans-serif;margin:0}
+.lgrid{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
+.lgrid a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.lgrid a b{display:block;color:var(--c);font:700 16px/1.25 Figtree,sans-serif}.lgrid a span{font:600 13px Figtree,sans-serif;color:var(--mut)}
+@media (prefers-color-scheme:dark){.lgrid a b{filter:brightness(1.6)}}
+'''
+
+HUBJS = '''<script>
+(()=>{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let vis={};try{vis=JSON.parse(localStorage.getItem('visited')||'{}')}catch(_){}
+$$('.pc').forEach(a=>{if(vis[a.dataset.slug])a.classList.add('done')});
+$$('.tile').forEach(t=>{const sl=t.dataset.slugs.split(' ').filter(Boolean);if(!sl.length)return;const n=sl.filter(s=>vis[s]).length;t.querySelector('.bar span').style.width=(100*n/sl.length)+'%';if(n)t.querySelector('.tn').textContent+=', '+n+' read'});
+try{const lp=JSON.parse(localStorage.getItem('lastPage')||'null');if(lp){const c=$('#cont');c.href='/'+lp.s;c.textContent='Continue: '+lp.t;c.hidden=false}}catch(_){}
+const views=$$('.view');
+function show(pid,scroll){const v=pid.split('-')[0],view=views.find(x=>x.dataset.v===v);if(!view)return;
+ $$('.tabs button').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.v===v)));views.forEach(x=>x.hidden=x!==view);
+ view.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!==pid);view.querySelectorAll('.tile').forEach(t=>t.classList.toggle('on',t.dataset.p===pid));
+ if(scroll){const p=document.getElementById(pid),r=p.getBoundingClientRect();if(r.top>innerHeight*.7||r.top<0)p.scrollIntoView({behavior:'smooth',block:'start'})}}
+$$('.tile').forEach(t=>t.addEventListener('click',ev=>{ev.preventDefault();show(t.dataset.p,true);history.replaceState(null,'','#'+t.dataset.p)}));
+$$('.tabs button').forEach(b=>b.addEventListener('click',()=>{const f=views.find(x=>x.dataset.v===b.dataset.v).querySelector('.tile');show(f.dataset.p);history.replaceState(null,'','#'+f.dataset.p)}));
+if($('.tile')){const h=decodeURIComponent(location.hash.slice(1)),el=h&&document.getElementById(h);show(el&&el.classList.contains('panel')?h:$('.tile').dataset.p)}
+const IDX=JSON.parse($('#idx').textContent),q=$('#q'),res=$('#res');let sel=0,hits=[];
+function run(){const raw=q.value.trim().toLowerCase(),tk=raw.split(/\\s+/).filter(Boolean);if(raw.length<2){res.hidden=true;return}
+ hits=[];IDX.forEach(p=>{const t=p.t.toLowerCase(),all=[p.t,...p.g,...p.k].join(' | ').toLowerCase();if(!tk.every(w=>all.includes(w)))return;
+  let sc=tk.every(w=>t.includes(w))?100:0,why='';const g=p.g.find(x=>x.toLowerCase().includes(raw))||p.g.find(x=>x.toLowerCase().includes(tk[0]));const k=p.k.find(x=>x.toLowerCase().includes(raw))||p.k.find(x=>x.toLowerCase().includes(tk[0]));
+  if(g){sc=Math.max(sc,g.toLowerCase().includes(raw)?70:50);why=g}else if(k){sc=Math.max(sc,k.toLowerCase().includes(raw)?45:30);why=k}else sc=Math.max(sc,20);hits.push({p,sc,why})});
+ hits.sort((a,b)=>b.sc-a.sc);hits=hits.slice(0,8);sel=0;
+ res.innerHTML=hits.length?hits.map((h,i)=>'<a href="/'+h.p.s+'" style="--c:'+h.p.c+'" class="'+(i?'':'on')+'"><b>'+esc(h.p.t)+'</b><small>'+esc(h.p.x)+(h.why?': '+esc(h.why):'')+'</small></a>').join(''):'<p style="padding:12px 16px;margin:0;color:var(--mut)">Nothing matches yet. Try a broader word.</p>';res.hidden=false}
+q.addEventListener('input',run);q.addEventListener('focus',run);
+q.addEventListener('keydown',ev=>{const as=[...res.querySelectorAll('a')];if(!as.length)return;
+ if(ev.key==='ArrowDown'||ev.key==='ArrowUp'){ev.preventDefault();sel=(sel+(ev.key==='ArrowDown'?1:as.length-1))%as.length;as.forEach((a,i)=>a.classList.toggle('on',i===sel))}
+ else if(ev.key==='Enter'){ev.preventDefault();location.href=as[sel].href}else if(ev.key==='Escape'){res.hidden=true}});
+document.addEventListener('click',ev=>{if(!ev.target.closest('.hs'))res.hidden=true});
+})();
+</script>'''
+
 hubsec = ''
 items = []
 for sec, files in sections:
     group = [p for p in pages if p['sec'] is sec]
     if not group:
         continue
-    cards_html = ''.join(
-        f'<li><a class="card" href="/{p["slug"]}" style="--c:{p["color"]}"><h3>{e(p["nav"])}</h3><p>{e(p["desc"])}</p>'
-        f'<span>{p["nq"]} MCQs · {p["ncards"]} flashcards</span></a></li>' for p in group)
-    hubsec += (f'<section id="{sec["folder"]}"><h2>{e(sec["title"])}</h2><p class="blurb">{sec.get("blurb", "")}</p>'
-               f'<p><a href="/flashcards?section={e(sec["folder"])}">Flashcards for all {e(sec["title"])} topics</a></p><ul class="grid">{cards_html}</ul></section>')
+    tcfg = TOPICS.get(sec['folder'])
+    if tcfg:
+        tabs, viewsh = '', ''
+        for vi, v in enumerate(tcfg['views']):
+            tiles, panels, listed = '', '', set()
+            for g in v['groups']:
+                t, pn, allp = group_html(v['id'], g)
+                tiles += t
+                panels += pn
+                listed |= {p['slug'] for p in allp}
+            rest = [p for p in group if p['slug'] not in listed and not (p['parent'] and p['parent']['slug'] in listed)]
+            if rest:
+                t, pn, _ = group_html(v['id'], {"id": "other", "title": "Other topics", "icon": "book", "color": "#4f5d6a",
+                                               "blurb": "Pages not yet placed in a group.", "pages": [p['slug'] for p in rest if not p['parent']] + [p['slug'] for p in rest if p['parent']]})
+                tiles += t
+                panels += pn
+            tabs += f'<button type="button" role="tab" data-v="{v["id"]}" aria-selected="{"true" if vi == 0 else "false"}">{e(v["label"])}</button>'
+            viewsh += f'<div class="view" data-v="{v["id"]}"{" hidden" if vi else ""}><div class="tiles">{tiles}</div>{panels}</div>'
+        hubsec += (f'<section id="{sec["folder"]}"><div class="sh"><div><h2>{e(sec["title"])}</h2><p class="blurb">{sec.get("blurb", "")}</p></div>'
+                   f'<div class="tabs" role="tablist" aria-label="Browse by">{tabs}</div></div>{viewsh}</section>')
+    else:
+        lis = ''.join(f'<li><a href="/{p["slug"]}" style="--c:{p["color"]}"><b>{e(p["nav"])}</b><span>{p["nq"]} MCQs, {p["ncards"]} flashcards</span></a></li>' for p in group)
+        hubsec += (f'<section id="{sec["folder"]}" class="lab"><h2>{e(sec["title"])}</h2><p class="blurb">{sec.get("blurb", "")}</p>'
+                   f'<p><a href="/flashcards?section={e(sec["folder"])}">Flashcards for all {e(sec["title"])} topics</a></p><ul class="lgrid">{lis}</ul></section>')
     items += group
 ncards = sum(p['ncards'] for p in pages)
+idx = [{"s": p['slug'], "t": p['nav'], "x": p['sec']['title'] + (' deep dive' if p['parent'] else ''), "c": p['color'], "k": p['kw'], "g": p['gl']} for p in items]
 hubdesc = clip(f'{CFG["description"]} {len(pages)} topics, {total} MCQs and {ncards} flashcards.', 160)
 jl = [{"@context": "https://schema.org", "@type": "WebSite", "name": CFG['name'], "url": SITE + "/", "description": hubdesc},
       {"@context": "https://schema.org", "@type": "ItemList", "name": CFG['name'] + " topics",
        "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'{SITE}/{p["slug"]}', "name": p['short']} for i, p in enumerate(items)]}]
+SEARCHICON = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>'
 hub = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(CFG["name"])}: {len(pages)} Topics, {total} MCQs and Flashcards</title>
 <meta name="description" content="{e(hubdesc)}"><link rel="canonical" href="{SITE}/"><meta name="robots" content="index, follow, max-snippet:-1">{FAV}
 <meta property="og:type" content="website"><meta property="og:site_name" content="{e(CFG["name"])}"><meta property="og:title" content="{e(CFG["name"])}"><meta property="og:description" content="{e(hubdesc)}"><meta property="og:url" content="{SITE}/">
 <meta name="twitter:card" content="summary">{''.join(ld(x) for x in jl)}{FONTS}
-<style>{BASECSS}
-section{{margin-bottom:44px}}section h2{{font:800 30px Figtree,sans-serif;margin:0 0 4px}}.blurb{{color:var(--mut);max-width:80ch;margin:0 0 6px}}
-.grid{{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}}
-.card{{display:block;height:100%;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:16px;padding:16px 20px}}
-.card:hover,.card:focus-visible{{border-color:var(--c);outline:none}}.card h3{{font:700 20px/1.2 Figtree,sans-serif;color:var(--c);margin:0 0 6px}}
-@media (prefers-color-scheme:dark){{.card h3{{filter:brightness(1.6)}}}}
-.card p{{margin:0 0 10px;color:var(--mut);font-size:15px}}.card span{{font:700 13px Figtree,sans-serif;color:var(--mut)}}
-</style></head><body>
-<header class="h"><div><h1>{e(CFG["name"])}</h1><p>{CFG["intro"]}</p><p>{len(pages)} topics · {total} practice MCQs with explanations · {ncards} flashcards</p>
-<a class="btn" href="/flashcards">Start flashcards</a></div></header>
-<main>{hubsec}</main><footer>{CFG["footer"]}</footer></body></html>'''
+<style>{BASECSS}{HUBCSS}</style></head><body>
+<header class="h"><div><h1>{e(CFG["name"])}</h1><p>{CFG["intro"]}</p><p>{len(pages)} topics, {total} practice MCQs with explanations, {ncards} flashcards</p>
+<div class="hs" role="search">{SEARCHICON}<input id="q" type="search" autocomplete="off" placeholder="Search a topic or term: anion gap, murmurs, warfarin..." aria-label="Search topics and terms"><div id="res" hidden></div></div>
+<div class="hb"><a class="btn" href="/flashcards">Start flashcards</a><a class="ghost" id="cont" hidden href="/"></a></div></div></header>
+<main>{hubsec}</main><footer>{CFG["footer"]}</footer>
+<script type="application/json" id="idx">{json.dumps(idx, ensure_ascii=False).replace("</", "<\\/")}</script>
+{HUBJS}</body></html>'''
+
 open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(hub)
 
 # ---------- flashcards ----------

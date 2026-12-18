@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neuroanatomy revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to neuroanatomy: where the dorsal column, spinothalamic and corticospinal tracts cross, spinal cord cross-section, spinal cord lesions (Brown-Séquard, syringomyelia, subacute combined degeneration, tabes dorsalis, ALS, anterior spinal artery), upper vs lower motor neuron signs, brainstem rule of 4, cranial nerves and their lesions, stroke syndromes (ACA, MCA, PCA, lacunar, PICA lateral medullary, AICA, medial medullary, basilar), cortical lesions (Broca, Wernicke, neglect), basal ganglia direct and indirect pathways, cerebellum, thalamus and hypothalamus nuclei, CSF and hydrocephalus, brain herniation. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Neuroanatomy, reasoned from first principles</h1>
+<p>Page 13 of the USMLE Step 1 series. Neuroanatomy questions are localization puzzles: a patient has a set of deficits, and you find the single place a lesion could cause all of them. Two facts do most of the work: <b>where each pathway crosses the midline</b>, and <b>which structures sit side by side</b> at each level. Drugs for neurological disease are on the <a href="https://claude.ai/artifact/JxeC7DUmpFronfzwQ2EAPE" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">CNS pharmacology</a> page.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#tracts">The three big tracts and where they cross</a><a href="#brainstem">Brainstem and cranial nerves</a><a href="#stroke">Blood supply and stroke syndromes</a><a href="#deep">Basal ganglia, cerebellum, thalamus and hypothalamus</a><a href="#csf">CSF, hydrocephalus and herniation</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#tracts">The three big tracts and where they cross</a><a href="#brainstem">Brainstem and cranial nerves</a><a href="#stroke">Blood supply and stroke syndromes</a><a href="#deep">Basal ganglia, cerebellum, thalamus and hypothalamus</a><a href="#csf">CSF, hydrocephalus and herniation</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="tracts">
+<h2>1. The three big tracts and where they cross</h2>
+<figure>
+<svg viewBox="0 0 720 360" width="100%" role="img" aria-label="Where the corticospinal, dorsal column and spinothalamic tracts cross the midline">
+<defs>
+<marker id="na" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker>
+</defs>
+<g class="small" font-weight="700"><text x="6" y="64">Cortex</text><text x="6" y="164">Medulla</text><text x="6" y="244">Spinal</text><text x="6" y="258">cord</text><text x="6" y="314">Body</text></g>
+<g class="sm" stroke-dasharray="3 5"><line x1="70" y1="60" x2="715" y2="60"/><line x1="70" y1="160" x2="715" y2="160"/><line x1="70" y1="248" x2="715" y2="248"/><line x1="70" y1="310" x2="715" y2="310"/></g>
+<g class="small" text-anchor="middle" font-weight="700"><text x="185" y="24">Corticospinal (motor)</text><text x="400" y="24">Dorsal columns (touch, position)</text><text x="615" y="24">Spinothalamic (pain, heat)</text></g>
+<g class="sm" stroke-width="1.5"><line x1="185" y1="34" x2="185" y2="340"/><line x1="400" y1="34" x2="400" y2="340"/><line x1="615" y1="34" x2="615" y2="340"/></g>
+<g class="small" text-anchor="middle"><text x="185" y="354">midline</text><text x="400" y="354">midline</text><text x="615" y="354">midline</text></g>
+<path d="M140 60 L140 150 L230 178 L230 285 L262 310" stroke-width="5" fill="none" class="sr" marker-end="url(#na)"/>
+<circle cx="140" cy="60" r="7" class="fr"/><text x="130" y="84" text-anchor="end" class="small">motor cortex</text>
+<text x="238" y="168" class="small" font-weight="700">crosses in the</text><text x="238" y="182" class="small" font-weight="700">pyramids</text>
+<text x="236" y="230" class="small">anterior horn</text><text x="236" y="244" class="small">(LMN)</text>
+<path d="M480 310 L445 280 L445 170 L355 148 L355 66" stroke-width="5" fill="none" class="st" marker-end="url(#na)"/>
+<text x="452" y="230" class="small">ascends on the</text><text x="452" y="244" class="small">same side</text>
+<text x="452" y="186" class="small" font-weight="700">crosses in the</text><text x="452" y="200" class="small" font-weight="700">lower medulla</text>
+<text x="345" y="104" text-anchor="end" class="small">medial lemniscus</text><text x="345" y="118" text-anchor="end" class="small">→ thalamus (VPL)</text>
+<path d="M700 310 L665 272 L568 258 L568 66" stroke-width="5" fill="none" marker-end="url(#na)" style="stroke:var(--amb)"/>
+<text x="572" y="292" class="small" font-weight="700">crosses within</text><text x="572" y="306" class="small" font-weight="700">1 to 2 segments</text>
+<text x="558" y="110" text-anchor="end" class="small">→ thalamus (VPL)</text>
+</svg>
+<figcaption>Blue = motor, descending; green = fine touch, ascending; amber = pain and temperature, ascending. A cord lesion is ipsilateral for the first two and contralateral for pain and temperature. Above the medulla, everything is contralateral.</figcaption>
+</figure>
+<figure>
+<svg viewBox="0 0 700 320" width="100%" role="img" aria-label="Spinal cord cross-section showing tract positions">
+<g transform="translate(170,0)">
+<ellipse cx="180" cy="160" rx="160" ry="125" class="fc" stroke-width="2" style="stroke:var(--rose)"/>
+<path d="M180 128 C165 126 150 110 135 70 C130 58 115 58 118 72 C124 100 128 125 118 145 C98 165 88 195 100 220 C112 240 145 238 160 212 C168 198 174 192 180 192 C186 192 192 198 200 212 C215 238 248 240 260 220 C272 195 262 165 242 145 C232 125 236 100 242 72 C245 58 230 58 225 70 C210 110 195 126 180 128 Z" class="ftb" stroke-width="1.5" style="stroke:var(--rose)"/>
+<circle cx="180" cy="160" r="5" class="fi"/>
+<g class="st" stroke-width="0"><ellipse cx="170" cy="82" rx="8" ry="30" class="ft"/><ellipse cx="190" cy="82" rx="8" ry="30" class="ft"/></g>
+<ellipse cx="152" cy="88" rx="9" ry="24" class="ft" opacity=".6"/><ellipse cx="208" cy="88" rx="9" ry="24" class="ft" opacity=".6"/>
+<ellipse cx="62" cy="140" rx="22" ry="30" class="fr"/><ellipse cx="298" cy="140" rx="22" ry="30" class="fr"/>
+<ellipse cx="70" cy="215" rx="22" ry="24" class="fa"/><ellipse cx="290" cy="215" rx="22" ry="24" class="fa"/>
+<ellipse cx="168" cy="262" rx="8" ry="16" class="fr" opacity=".6"/><ellipse cx="192" cy="262" rx="8" ry="16" class="fr" opacity=".6"/>
+<text x="180" y="20" text-anchor="middle" class="small">posterior (dorsal)</text><text x="180" y="306" text-anchor="middle" class="small">anterior (ventral)</text>
+
+</g>
+<g class="small">
+<text x="0" y="110" font-weight="700">Lateral corticospinal</text><text x="0" y="126">(motor, already crossed)</text>
+<text x="0" y="200" font-weight="700">Spinothalamic</text><text x="0" y="216">(pain, temperature;</text><text x="0" y="232">crossed)</text>
+<text x="0" y="290" font-weight="700">Anterior corticospinal</text>
+<text x="530" y="60" font-weight="700">Dorsal columns</text><text x="530" y="76">gracilis (medial, legs)</text><text x="530" y="92">cuneatus (lateral, arms;</text><text x="530" y="108">above T6 only)</text>
+<text x="530" y="160">Central canal:</text><text x="530" y="176">syrinx expands here,</text><text x="530" y="192">hitting the crossing</text><text x="530" y="208">spinothalamic fibers first</text></g>
+<g class="sm" stroke-width="1"><line x1="150" y1="120" x2="210" y2="138"/><line x1="110" y1="214" x2="218" y2="214"/><line x1="160" y1="286" x2="330" y2="268"/><line x1="528" y1="70" x2="370" y2="82"/><line x1="528" y1="170" x2="356" y2="160"/></g>
+</svg>
+<figcaption>Gray matter (the butterfly) holds cell bodies: dorsal horns (sensory) at the top, anterior horns (motor neurons) at the bottom; white matter around it holds the tracts. Lateral structures in the dorsal columns and corticospinal tract carry the arms, medial ones the legs ("arms out, legs in" for dorsal columns, cervical lateral in corticospinal).</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Sign</th><th>Upper motor neuron lesion</th><th>Lower motor neuron lesion</th></tr></thead><tbody>
+<tr><td data-l="Sign"><b>Where</b></td><td data-l="UMN">Cortex, internal capsule, brainstem, corticospinal tract</td><td data-l="LMN">Anterior horn cell, root, nerve</td></tr>
+<tr><td data-l="Sign"><b>Weakness</b></td><td data-l="UMN">Yes</td><td data-l="LMN">Yes</td></tr>
+<tr><td data-l="Sign"><b>Tone, reflexes</b></td><td data-l="UMN"><b>↑</b> (spasticity, clonus), lost descending inhibition</td><td data-l="LMN"><b>↓</b> (flaccid)</td></tr>
+<tr><td data-l="Sign"><b>Babinski</b></td><td data-l="UMN">Present (up-going toe)</td><td data-l="LMN">Absent</td></tr>
+<tr><td data-l="Sign"><b>Atrophy, fasciculations</b></td><td data-l="UMN">No (mild disuse only)</td><td data-l="LMN"><b>Yes</b></td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Cord lesion</th><th>What's damaged</th><th>Picture</th></tr></thead><tbody>
+<tr><td data-l="Lesion"><b>Brown-Séquard</b> (hemisection)</td><td data-l="Damaged">One half of the cord</td><td data-l="Picture">Ipsilateral UMN weakness and loss of vibration/position below; <b>contralateral</b> loss of pain and temperature below (starting 1 to 2 levels down); ipsilateral LMN signs and total sensory loss at the level. Above T1: ipsilateral Horner</td></tr>
+<tr><td data-l="Lesion"><b>Syringomyelia</b></td><td data-l="Damaged">Central cavity hitting the anterior white commissure, then anterior horns</td><td data-l="Picture"><b>Bilateral cape-like loss of pain and temperature</b> in arms and shoulders, touch preserved; later hand wasting. Associated with Chiari I malformation</td></tr>
+<tr><td data-l="Lesion"><b>Subacute combined degeneration</b></td><td data-l="Damaged">Dorsal columns, lateral corticospinal, spinocerebellar</td><td data-l="Picture">Vitamin B12 (or copper, nitrous oxide) deficiency: lost vibration and position, ataxia, spastic weakness, Babinski</td></tr>
+<tr><td data-l="Lesion"><b>Tabes dorsalis</b></td><td data-l="Damaged">Dorsal columns and dorsal roots</td><td data-l="Picture">Tertiary syphilis: sensory ataxia, positive Romberg, lightning pains, Charcot joints, Argyll Robertson pupils, absent reflexes</td></tr>
+<tr><td data-l="Lesion"><b>ALS</b></td><td data-l="Damaged">Both UMN (corticospinal) and LMN (anterior horn)</td><td data-l="Picture">Mixed UMN and LMN signs, <b>sensation spared</b>, no bladder or eye involvement. SOD1 mutation in some familial cases. Riluzole</td></tr>
+<tr><td data-l="Lesion"><b>Anterior spinal artery occlusion</b></td><td data-l="Damaged">Anterior two-thirds of cord</td><td data-l="Picture">Bilateral weakness and pain/temperature loss below, <b>dorsal columns spared</b>. After aortic surgery or dissection (artery of Adamkiewicz)</td></tr>
+<tr><td data-l="Lesion"><b>Polio, spinal muscular atrophy</b></td><td data-l="Damaged">Anterior horn cells only</td><td data-l="Picture">Pure LMN weakness. SMA type 1 (Werdnig-Hoffmann, SMN1): floppy baby, tongue fasciculations</td></tr>
+<tr><td data-l="Lesion"><b>Cauda equina</b></td><td data-l="Damaged">Lumbosacral roots below L1/L2</td><td data-l="Picture">Saddle anesthesia, bladder and bowel dysfunction, LMN leg weakness, absent ankle reflexes: surgical emergency</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="brainstem" class="band">
+<h2>2. Brainstem and cranial nerves</h2>
+<div class="why"><b>Reason it out: the rule of 4.</b> Four cranial nerves sit at each brainstem level: midbrain has <b>CN III and IV</b> (I and II are above), pons <b>V to VIII</b>, medulla <b>IX to XII</b>. Motor nuclei that divide evenly into 12 (III, IV, VI, XII) lie near the <b>midline</b>; the others lie laterally. So a <b>medial</b> brainstem lesion hits the corticospinal tract, medial lemniscus and a midline nerve; a <b>lateral</b> lesion hits the spinothalamic tract, sympathetic fibers (Horner), the spinal trigeminal nucleus and the lateral nerves. The level is the cranial nerve involved.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Nerve</th><th>Key functions</th><th>Lesion</th></tr></thead><tbody>
+<tr><td data-l="Nerve"><b>III</b> oculomotor</td><td data-l="Function">Most eye muscles, lid elevation, pupil constriction (parasympathetic fibers run on the outside)</td><td data-l="Lesion">Eye "down and out", ptosis. <b>Compressive</b> (posterior communicating aneurysm, uncal herniation): dilated pupil first. <b>Ischemic</b> (diabetes): pupil spared</td></tr>
+<tr><td data-l="Nerve"><b>IV</b> trochlear</td><td data-l="Function">Superior oblique: looks down and in</td><td data-l="Lesion">Vertical double vision on going downstairs; head tilts away from the lesion</td></tr>
+<tr><td data-l="Nerve"><b>V</b> trigeminal</td><td data-l="Function">Facial sensation, muscles of mastication</td><td data-l="Lesion">Jaw deviates <b>toward</b> the lesion; lost corneal sensation</td></tr>
+<tr><td data-l="Nerve"><b>VI</b> abducens</td><td data-l="Function">Lateral rectus</td><td data-l="Lesion">Eye can't abduct; first to suffer from raised intracranial pressure (long course)</td></tr>
+<tr><td data-l="Nerve"><b>VII</b> facial</td><td data-l="Function">Facial expression, taste anterior two-thirds, lacrimation, salivation, stapedius</td><td data-l="Lesion"><b>LMN</b> (Bell palsy, nerve): whole half of the face. <b>UMN</b> (stroke): lower face only, forehead spared (bilateral cortical supply)</td></tr>
+<tr><td data-l="Nerve"><b>VIII</b> vestibulocochlear</td><td data-l="Function">Hearing, balance</td><td data-l="Lesion">Sensorineural hearing loss, vertigo (vestibular schwannoma at the cerebellopontine angle)</td></tr>
+<tr><td data-l="Nerve"><b>IX</b> glossopharyngeal</td><td data-l="Function">Taste and sensation posterior third of the tongue, gag (sensory), carotid sinus, parotid</td><td data-l="Lesion">Lost gag reflex (sensory limb)</td></tr>
+<tr><td data-l="Nerve"><b>X</b> vagus</td><td data-l="Function">Palate, pharynx, larynx, parasympathetic to viscera</td><td data-l="Lesion"><b>Uvula deviates away</b> from the lesion, hoarseness, dysphagia</td></tr>
+<tr><td data-l="Nerve"><b>XI</b> accessory</td><td data-l="Function">Sternocleidomastoid, trapezius</td><td data-l="Lesion">Weak head turn <b>away</b> from the lesion, shoulder droop on the same side</td></tr>
+<tr><td data-l="Nerve"><b>XII</b> hypoglossal</td><td data-l="Function">Tongue muscles</td><td data-l="Lesion">Tongue deviates <b>toward</b> the lesion (the strong side pushes it over)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="stroke" class="band">
+<h2>3. Blood supply and stroke syndromes</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Artery</th><th>Territory</th><th>Deficits</th></tr></thead><tbody>
+<tr><td data-l="Artery"><b>Anterior cerebral</b></td><td data-l="Territory">Medial frontal and parietal (leg and foot area of the homunculus)</td><td data-l="Deficits">Contralateral <b>leg</b> weakness and sensory loss, urinary incontinence, abulia</td></tr>
+<tr><td data-l="Artery"><b>Middle cerebral</b></td><td data-l="Territory">Lateral convexity (face and arm areas), language areas</td><td data-l="Deficits">Contralateral <b>face and arm</b> more than leg weakness and sensory loss, gaze toward the lesion; <b>aphasia</b> (dominant, usually left) or <b>hemineglect</b> (nondominant, usually right)</td></tr>
+<tr><td data-l="Artery"><b>Posterior cerebral</b></td><td data-l="Territory">Occipital lobe, thalamus</td><td data-l="Deficits">Contralateral homonymous hemianopia with <b>macular sparing</b> (dual supply from MCA)</td></tr>
+<tr><td data-l="Artery"><b>Lenticulostriate</b> (lacunar)</td><td data-l="Territory">Internal capsule, basal ganglia, thalamus</td><td data-l="Deficits">Pure motor (posterior limb of internal capsule) or pure sensory (thalamus). Hypertension causes hyaline arteriolosclerosis; also Charcot-Bouchard microaneurysms (hemorrhage)</td></tr>
+<tr><td data-l="Artery"><b>PICA</b>: lateral medullary (Wallenberg)</td><td data-l="Territory">Lateral medulla</td><td data-l="Deficits"><b>Dysphagia and hoarseness</b> (nucleus ambiguus: IX, X), ipsilateral face and contralateral body pain/temperature loss, ipsilateral Horner, ataxia, vertigo, nystagmus</td></tr>
+<tr><td data-l="Artery"><b>AICA</b>: lateral pons</td><td data-l="Territory">Lateral pons, inner ear</td><td data-l="Deficits"><b>Ipsilateral facial paralysis</b> (VII nucleus), hearing loss (labyrinthine artery), plus the lateral brainstem picture</td></tr>
+<tr><td data-l="Artery"><b>Anterior spinal</b>: medial medullary</td><td data-l="Territory">Medial medulla</td><td data-l="Deficits">Contralateral weakness and loss of vibration/position; <b>ipsilateral tongue deviation</b> (XII)</td></tr>
+<tr><td data-l="Artery"><b>Basilar</b></td><td data-l="Territory">Pons</td><td data-l="Deficits"><b>Locked-in syndrome</b>: quadriplegia, can't speak, consciousness and vertical eye movements preserved</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Cortical lesion</th><th>Result</th></tr></thead><tbody>
+<tr><td data-l="Lesion"><b>Broca area</b> (inferior frontal gyrus)</td><td data-l="Result">Nonfluent, effortful speech; comprehension intact; aware and frustrated; repetition poor</td></tr>
+<tr><td data-l="Lesion"><b>Wernicke area</b> (superior temporal gyrus)</td><td data-l="Result">Fluent nonsense speech, poor comprehension and repetition, unaware</td></tr>
+<tr><td data-l="Lesion"><b>Arcuate fasciculus</b></td><td data-l="Result">Conduction aphasia: fluent, comprehends, but <b>can't repeat</b></td></tr>
+<tr><td data-l="Lesion"><b>Frontal lobe</b> (prefrontal)</td><td data-l="Result">Disinhibition, poor judgment, personality change, primitive reflexes</td></tr>
+<tr><td data-l="Lesion"><b>Nondominant parietal</b></td><td data-l="Result">Hemispatial neglect of the opposite side</td></tr>
+<tr><td data-l="Lesion"><b>Dominant parietal</b> (angular gyrus)</td><td data-l="Result">Gerstmann syndrome: agraphia, acalculia, finger agnosia, left-right confusion</td></tr>
+<tr><td data-l="Lesion"><b>Bilateral amygdala</b></td><td data-l="Result">Klüver-Bucy: hyperorality, hypersexuality, disinhibition (HSV encephalitis)</td></tr>
+<tr><td data-l="Lesion"><b>Mammillary bodies</b></td><td data-l="Result">Wernicke-Korsakoff (thiamine): confusion, ophthalmoplegia, ataxia, then amnesia and confabulation</td></tr>
+<tr><td data-l="Lesion"><b>Paramedian pontine reticular formation</b>, <b>MLF</b></td><td data-l="Result">PPRF: can't look toward the lesion. MLF: internuclear ophthalmoplegia (affected eye can't adduct, other eye nystagmus; MS)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="deep" class="band">
+<h2>4. Basal ganglia, cerebellum, thalamus and hypothalamus</h2>
+<figure>
+<svg viewBox="0 0 700 350" width="100%" role="img" aria-label="Basal ganglia direct and indirect pathways">
+<defs><marker id="bg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:#18794e"/></marker>
+<marker id="bi" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5 0L5 10" stroke-width="3" style="stroke:#c0392b"/></marker></defs>
+<g text-anchor="middle">
+<rect x="270" y="10" width="160" height="40" rx="10" class="fc"/><text x="350" y="35" class="hd">Cortex</text>
+<rect x="250" y="90" width="200" height="40" rx="10" class="fp"/><text x="350" y="115" class="hd">Striatum</text>
+<rect x="20" y="90" width="150" height="50" rx="10" class="fa"/><text x="95" y="112" class="small" font-weight="700" style="fill:#fff">Substantia nigra</text><text x="95" y="128" class="small" style="fill:#fff">pars compacta: dopamine</text>
+<rect x="80" y="180" width="160" height="40" rx="10" class="fc"/><text x="160" y="205" class="small" font-weight="700">GPi / SNr (output)</text>
+<rect x="460" y="170" width="120" height="40" rx="10" class="fc"/><text x="520" y="195" class="small" font-weight="700">GPe</text>
+<rect x="460" y="250" width="120" height="40" rx="10" class="fc"/><text x="520" y="275" class="small" font-weight="700">Subthalamic n.</text>
+<rect x="80" y="270" width="160" height="40" rx="10" class="ft"/><text x="160" y="295" class="small" font-weight="700" style="fill:#fff">Thalamus (VA/VL)</text></g>
+<g stroke-width="3" fill="none">
+<path d="M350 50 L350 87" style="stroke:#18794e" marker-end="url(#bg)"/>
+<path d="M170 115 L247 108" style="stroke:#18794e" marker-end="url(#bg)"/><text x="190" y="100" class="small" font-weight="700">D1 +</text>
+<path d="M170 128 L247 122" style="stroke:#c0392b" marker-end="url(#bi)" stroke-dasharray="6 3"/><text x="190" y="148" class="small" font-weight="700">D2 −</text>
+<path d="M290 130 L215 177" style="stroke:#c0392b" marker-end="url(#bi)"/><text x="258" y="170" class="small" font-weight="700">direct</text>
+<path d="M420 130 L490 167" style="stroke:#c0392b" marker-end="url(#bi)"/><text x="462" y="146" class="small" font-weight="700">indirect</text>
+<path d="M520 210 L520 247" style="stroke:#c0392b" marker-end="url(#bi)"/>
+<path d="M460 270 L245 205" style="stroke:#18794e" marker-end="url(#bg)"/>
+<path d="M160 220 L160 267" style="stroke:#c0392b" marker-end="url(#bi)"/>
+<path d="M240 295 C640 360 700 40 433 30" style="stroke:#18794e" marker-end="url(#bg)"/></g>
+<text x="350" y="342" text-anchor="middle" class="small">green arrow = excites, red bar = inhibits</text>
+</svg>
+<figcaption>GPi constantly brakes the thalamus. The <b>direct</b> pathway removes the brake (more movement); the <b>indirect</b> pathway strengthens it (less movement). Dopamine helps movement both ways: it excites the direct pathway (D1) and inhibits the indirect one (D2).</figcaption>
+</figure>
+<div class="two">
+<div class="box"><h4>Parkinson disease</h4>Loss of nigral dopamine neurons (Lewy bodies, α-synuclein): direct pathway weakens and indirect strengthens, so the thalamus stays braked: <b>bradykinesia</b>, rigidity, resting tremor, shuffling gait, postural instability.</div>
+<div class="box"><h4>Huntington disease and hemiballismus</h4><b>Huntington</b> (CAG repeat, autosomal dominant, anticipation): loss of striatal GABA neurons of the indirect pathway (caudate atrophy) releases the brake: <b>chorea</b>, depression, dementia. <b>Hemiballismus</b>: contralateral subthalamic nucleus lesion (lacunar stroke) causes wild flinging of the opposite limbs.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Structure</th><th>Key facts</th></tr></thead><tbody>
+<tr><td data-l="Structure"><b>Cerebellum</b></td><td data-l="Facts">Coordinates movement on the <b>same side</b> (double crossing). <b>Vermis</b> (midline): truncal ataxia, wide-based gait (alcohol). <b>Hemispheres</b> (lateral): limb ataxia, intention tremor, dysmetria, dysdiadochokinesia; patients fall toward the lesion. Output via deep nuclei (dentate); Purkinje cells are inhibitory</td></tr>
+<tr><td data-l="Structure"><b>Thalamus</b></td><td data-l="Facts">Relay for all senses except smell. <b>VPL</b>: body sensation. <b>VPM</b>: face and taste (face to VPM, "M for mouth"). <b>LGN</b>: vision ("L for light"). <b>MGN</b>: hearing ("M for music"). <b>VL</b>: motor (basal ganglia, cerebellum). Thalamic stroke can cause contralateral pain (Dejerine-Roussy)</td></tr>
+<tr><td data-l="Structure"><b>Hypothalamus</b></td><td data-l="Facts"><b>Lateral</b> nucleus: hunger (lesion → anorexia). <b>Ventromedial</b>: satiety (lesion → obesity; craniopharyngioma). <b>Supraoptic and paraventricular</b>: ADH and oxytocin. <b>Suprachiasmatic</b>: circadian rhythm. <b>Anterior</b>: cooling, parasympathetic (lesion → hyperthermia). <b>Posterior</b>: heating, sympathetic (lesion → poikilothermia). <b>Arcuate</b>: dopamine, GnRH</td></tr>
+<tr><td data-l="Structure"><b>Limbic system</b></td><td data-l="Facts">Hippocampus (memory; first hit in Alzheimer disease and by hypoxia), amygdala (fear), cingulate gyrus, mammillary bodies, fornix: the "5 Fs" of feeding, fleeing, fighting, feeling and sex</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+
+<section id="csf" class="band">
+<h2>5. CSF, hydrocephalus and herniation</h2>
+<p>CSF is made by the <b>choroid plexus</b> (about 500 mL a day), flows lateral ventricles → foramen of Monro → third ventricle → cerebral aqueduct → fourth ventricle → foramina of Luschka (lateral) and Magendie (medial) → subarachnoid space, and is absorbed by <b>arachnoid granulations</b> into the dural venous sinuses.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Mechanism</th><th>Examples</th></tr></thead><tbody>
+<tr><td data-l="Type"><b>Noncommunicating (obstructive)</b></td><td data-l="Mechanism">Blocked flow within the ventricles</td><td data-l="Examples">Aqueductal stenosis, colloid cyst of the third ventricle, posterior fossa tumors, Dandy-Walker</td></tr>
+<tr><td data-l="Type"><b>Communicating</b></td><td data-l="Mechanism">Poor absorption at arachnoid granulations</td><td data-l="Examples">After meningitis or subarachnoid hemorrhage</td></tr>
+<tr><td data-l="Type"><b>Normal pressure hydrocephalus</b></td><td data-l="Mechanism">Communicating, pressure normal on lumbar puncture</td><td data-l="Examples">Older adults: <b>"wet, wobbly and wacky"</b> (urinary incontinence, magnetic gait, dementia); improves after removing CSF</td></tr>
+<tr><td data-l="Type"><b>Ex vacuo</b></td><td data-l="Mechanism">Ventricles enlarge because brain shrinks; not true hydrocephalus</td><td data-l="Examples">Alzheimer disease, HIV, Huntington (caudate)</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Herniation</th><th>Compresses</th><th>Signs</th></tr></thead><tbody>
+<tr><td data-l="Herniation"><b>Subfalcine</b> (cingulate)</td><td data-l="Compresses">Anterior cerebral artery</td><td data-l="Signs">Contralateral leg weakness</td></tr>
+<tr><td data-l="Herniation"><b>Uncal</b> (transtentorial)</td><td data-l="Compresses">Ipsilateral CN III, PCA, contralateral cerebral peduncle (Kernohan notch), brainstem</td><td data-l="Signs"><b>Blown pupil</b> on the same side, "down and out" eye, contralateral homonymous hemianopia; ipsilateral hemiparesis (false localizing); Duret hemorrhages in the pons</td></tr>
+<tr><td data-l="Herniation"><b>Tonsillar</b></td><td data-l="Compresses">Medulla</td><td data-l="Signs">Respiratory arrest, cardiovascular collapse, death</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["After a stab wound to the back, a man has weakness and loss of vibration sense in the right leg and loss of pain and temperature in the left leg. Where is the lesion?",["Left hemisection of the cord","Right hemisection of the cord","Central cord","Anterior cord","Dorsal columns bilaterally"],1,"Brown-Séquard: the corticospinal tract and dorsal columns have already crossed (or will cross higher), so deficits are ipsilateral (right); the spinothalamic tract crossed at entry, so pain and temperature loss is contralateral (left). The lesion is on the right."],
+q2:["A 35-year-old man with a Chiari I malformation has lost pain and temperature sensation over both shoulders and arms, with touch preserved. What is the cause?",["Anterior spinal artery infarct","Syringomyelia damaging the anterior white commissure","Vitamin B12 deficiency","Tabes dorsalis","ALS"],1,"A syrinx expanding the central canal first destroys spinothalamic fibers crossing in the anterior white commissure, giving bilateral cape-like pain and temperature loss with preserved dorsal column sensation."],
+q3:["A 60-year-old man has progressive weakness with tongue fasciculations, hand muscle wasting, hyperreflexia and up-going plantar responses. Sensation is normal. What is the diagnosis?",["Multiple sclerosis","Amyotrophic lateral sclerosis","Syringomyelia","Guillain-Barré syndrome","Subacute combined degeneration"],1,"Combined UMN (hyperreflexia, Babinski) and LMN (wasting, fasciculations) signs with no sensory loss is ALS. Guillain-Barré is LMN only; subacute combined degeneration involves sensation."],
+q4:["A 55-year-old woman has sudden severe headache, ptosis and a dilated right pupil with the eye looking down and out. Which lesion is most likely?",["Diabetic third nerve palsy","Posterior communicating artery aneurysm","Horner syndrome","Sixth nerve palsy from raised ICP","Myasthenia gravis"],1,"Compression of CN III from outside affects the superficial parasympathetic fibers first, so the pupil dilates. Diabetic (ischemic) palsy damages the center of the nerve and spares the pupil."],
+q5:["A patient asked to stick out his tongue shows deviation to the left. Which nerve is damaged?",["Right hypoglossal","Left hypoglossal","Left glossopharyngeal","Right vagus","Left facial"],1,"Each genioglossus pushes the tongue forward and to the opposite side. With the left weak, the right pushes the tongue toward the left: the tongue deviates toward the lesion."],
+q6:["A 68-year-old man has right face and arm weakness, worse than the leg, with nonfluent speech but intact comprehension. Which artery is occluded?",["Left anterior cerebral","Left middle cerebral","Right middle cerebral","Left posterior cerebral","Basilar"],1,"Face and arm more than leg means MCA territory; Broca (expressive) aphasia means the dominant (left) hemisphere."],
+q7:["A 62-year-old woman has vertigo, hoarseness, difficulty swallowing, left facial numbness, right body loss of pain and temperature, and a left Horner syndrome. Which artery is occluded?",["Left anterior inferior cerebellar","Left posterior inferior cerebellar","Basilar","Left anterior spinal","Right middle cerebral"],1,"Lateral medullary (Wallenberg) syndrome: nucleus ambiguus damage (dysphagia, hoarseness) is the localizing medullary sign; crossed sensory loss and ipsilateral Horner reflect the lateral brainstem. AICA would cause facial paralysis and deafness (pons)."],
+q8:["A 28-year-old woman with multiple sclerosis can't adduct her right eye on looking left, and the left eye shows nystagmus. Convergence is normal. Where is the lesion?",["Right abducens nucleus","Right medial longitudinal fasciculus","Left PPRF","Right oculomotor nerve","Left MLF"],1,"Internuclear ophthalmoplegia: the MLF links the abducens nucleus to the opposite oculomotor nucleus. A right MLF lesion stops the right eye adducting on left gaze; convergence uses a different pathway, so it's spared."],
+q9:["A 70-year-old man has a resting tremor, rigidity and slow movements. Which change in the basal ganglia explains his bradykinesia?",["Overactive direct pathway","Loss of dopamine leading to excess inhibition of the thalamus","Loss of the subthalamic nucleus","Degeneration of the caudate","Cerebellar vermis atrophy"],1,"Nigral dopamine loss weakens the direct pathway (D1) and disinhibits the indirect pathway (D2), so GPi inhibits the thalamus more and movement is reduced."],
+q10:["A child with a craniopharyngioma compressing the hypothalamus develops hyperphagia and obesity. Which nucleus is damaged?",["Lateral","Ventromedial","Suprachiasmatic","Supraoptic","Anterior"],1,"The ventromedial nucleus signals satiety (responding to leptin); its destruction causes overeating. Lateral nucleus damage causes anorexia."],
+q11:["A 75-year-old man has urinary incontinence, a wide-based magnetic gait and memory decline. CT shows enlarged ventricles without sulcal widening. What is the diagnosis?",["Alzheimer disease","Normal pressure hydrocephalus","Hydrocephalus ex vacuo","Aqueductal stenosis","Huntington disease"],1,"Normal pressure hydrocephalus causes the triad of incontinence, gait apraxia and dementia, with ventricles enlarged out of proportion to atrophy. Removing CSF can improve symptoms."],
+q12:["A patient with an expanding right temporal hematoma develops a dilated right pupil and right-sided hemiparesis. Why is the hemiparesis on the same side as the lesion?",["Right corticospinal tract compression above the decussation","Compression of the left cerebral peduncle against the tentorium","Right PCA infarction","Duret hemorrhage","Tonsillar herniation"],1,"Kernohan notch phenomenon: uncal herniation pushes the midbrain so that the opposite (left) cerebral peduncle is pressed against the tentorial edge, damaging fibers for the right body, a false localizing sign."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["ALS","Motor neuron disease with both UMN and LMN signs"],["Anterior white commissure","Where spinothalamic fibers cross in the cord"],["Babinski sign","Up-going big toe: UMN lesion"],["Brown-Séquard syndrome","Spinal cord hemisection"],["Cerebellar vermis","Midline cerebellum: trunk and gait"],["Choroid plexus","Ventricular tissue that makes CSF"],["Corticospinal tract","Main voluntary motor pathway; crosses in the pyramids"],["Dorsal columns","Tracts for vibration, proprioception, fine touch"],["Globus pallidus internus","Main basal ganglia output, inhibits thalamus"],["Internuclear ophthalmoplegia","MLF lesion: failed adduction with opposite-eye nystagmus"],["Kernohan notch","Ipsilateral hemiparesis from contralateral peduncle compression"],["LMN","Lower motor neuron: anterior horn cell and its axon"],["Medial lemniscus","Brainstem continuation of the dorsal column pathway"],["Spinothalamic tract","Pain and temperature pathway; crosses at entry"],["Syringomyelia","Fluid cavity in the central cord"],["UMN","Upper motor neuron: cortex to anterior horn"],["Uncal herniation","Medial temporal lobe pushed past the tentorium"],["VPL","Thalamic nucleus for body sensation"],["Wallenberg syndrome","Lateral medullary infarction (PICA)"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>
