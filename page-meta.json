@@ -383,5 +383,9 @@
  "usmle/40-neuropathology.html": {
   "nav": "Neuropathology",
   "description": "Stroke territories, intracranial bleeds, aneurysms, headaches, seizures, Parkinson, Huntington, dementias, hydrocephalus, demyelinating and motor neuron disease, neurocutaneous syndromes and brain tumors."
+ },
+ "usmle/41-musculoskeletal-rheumatology.html": {
+  "nav": "Bones, joints and rheumatology",
+  "description": "Bone remodeling and metabolic bone disease, childhood conditions, bone tumors, OA, RA, gout, spondyloarthropathies, lupus and connective tissue disease, myasthenia, dystrophies, and NSAIDs, bone, gout and DMARD drugs."
  }
 }

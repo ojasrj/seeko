@@ -175,7 +175,8 @@
       "color": "#7f6a4f",
       "blurb": "Brachial plexus, nerve injuries, the rotator cuff and knee, dermatomes.",
       "pages": [
-       "limb-anatomy"
+       "limb-anatomy",
+       "musculoskeletal-rheumatology"
       ]
      }
     ]
@@ -217,7 +218,8 @@
        "liver-biliary-pancreas-gi-drugs",
        "red-cells-anemia-hemostasis",
        "hematologic-malignancies-cancer-drugs",
-       "neuropathology"
+       "neuropathology",
+       "musculoskeletal-rheumatology"
       ],
       "soon": [
        "Organ system pathology pages"
@@ -240,7 +242,8 @@
        "endocrine-pathology-pharmacology",
        "liver-biliary-pancreas-gi-drugs",
        "red-cells-anemia-hemostasis",
-       "hematologic-malignancies-cancer-drugs"
+       "hematologic-malignancies-cancer-drugs",
+       "musculoskeletal-rheumatology"
       ]
      },
      {
