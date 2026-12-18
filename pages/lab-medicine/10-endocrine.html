@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Endocrine revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to endocrine pathology: hypothalamus and pituitary, feedback loops, Cushing's, Addison's, Conn's, thyroid over- and underactivity, acromegaly, hypopituitarism, dynamic testing, phaeochromocytoma, adrenal and pituitary tumours, MEN syndromes, goitre and thyroid cancers, thyroid nodules, diabetes types, MODY, gestational diabetes, hypoglycaemia and insulinoma. Reasoning boxes and clickable MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Endocrinology, reasoned from first principles</h1>
+<p>Section 11 of the Lab Med syllabus. Almost every endocrine question is answered by one idea: <b>hormone axes run on negative feedback</b>. Measure the hormone <i>and</i> the hormone that controls it, and the pattern tells you where the fault is.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#axes">Hypothalamus, pituitary and feedback</a><a href="#adrenal">Adrenal: Cushing's, Addison's and Conn's</a><a href="#thyroid-function">Hyperthyroidism and hypothyroidism</a><a href="#pituitary">Acromegaly, hypopituitarism, dynamic tests and endocrine tumours</a><a href="#thyroid-neoplasia">Thyroid disease and neoplasia</a><a href="#glucose">Glucose homeostasis</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#axes">Hypothalamus, pituitary and feedback</a><a href="#adrenal">Adrenal: Cushing's, Addison's and Conn's</a><a href="#thyroid-function">Hyperthyroidism and hypothyroidism</a><a href="#pituitary">Acromegaly, hypopituitarism, dynamic tests and endocrine tumours</a><a href="#thyroid-neoplasia">Thyroid disease and neoplasia</a><a href="#glucose">Glucose homeostasis</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="axes">
+<h2>1. Hypothalamus, pituitary and feedback</h2>
+<p>The pituitary sits in the <span class="t">sella turcica</span> <span class="d">(a bony saddle in the skull base)</span>, hanging from the hypothalamus by a stalk. Directly above it is the <b>optic chiasm</b> (where the nerve fibres from the inner half of each retina cross); on each side is the <b>cavernous sinus</b>, containing cranial nerves III, IV, V1, V2 and VI. These neighbours explain the symptoms of pituitary tumours.</p>
+<div class="two">
+<div class="box"><h4>Anterior pituitary (glandular)</h4><p>Controlled by hypothalamic hormones carried down a tiny <span class="t">portal blood system</span> in the stalk:</p><ul><li>TRH → <b>TSH</b> → thyroid</li><li>CRH → <b>ACTH</b> → adrenal cortex (cortisol)</li><li>GnRH → <b>LH, FSH</b> → gonads</li><li>GHRH → <b>GH</b> → liver (IGF-1); somatostatin inhibits</li><li><b>Prolactin</b>: the only one held under <b>constant inhibition</b>, by dopamine from the hypothalamus</li></ul></div>
+<div class="box"><h4>Posterior pituitary (nerve endings)</h4><p>Axons from hypothalamic neurons release <b>ADH</b> (vasopressin: water retention) and <b>oxytocin</b> straight into the blood. It's an outpost of the brain, not a gland of its own.</p></div>
+</div>
+<div class="why"><b>Reason it out: reading any axis.</b> The end hormone (e.g. cortisol) switches off its trophic hormone (ACTH). So:
+<ul><li><b>Primary failure</b> (the end gland fails): low hormone, <b>high</b> trophic hormone (the pituitary shouts louder).</li>
+<li><b>Secondary failure</b> (pituitary fails): low hormone, <b>low or inappropriately normal</b> trophic hormone.</li>
+<li><b>Primary excess</b> (end gland autonomous): high hormone, <b>suppressed</b> trophic hormone.</li>
+<li><b>Secondary excess</b> (pituitary tumour or ectopic source): high hormone, <b>high or inappropriately normal</b> trophic hormone.</li></ul>
+And because the stalk carries dopamine down, <b>anything that compresses the stalk raises prolactin</b> (stalk effect), while all other anterior hormones fall.</div>
+<h3>Mechanisms of hormone excess and deficiency</h3>
+<div class="two">
+<div class="box"><h4>Excess</h4><ul><li>Hormone-secreting tumour (pituitary, adrenal, insulinoma)</li><li>Stimulating autoantibody (Graves')</li><li>Ectopic production by a tumour elsewhere (ACTH from small cell lung cancer; PTHrP)</li><li>Exogenous (steroids, thyroxine, insulin)</li><li>Hyperplasia</li></ul></div>
+<div class="box"><h4>Deficiency</h4><ul><li>Autoimmune destruction (Hashimoto's, Addison's, type 1 diabetes)</li><li>Infection (TB adrenalitis), infarction (Sheehan's), haemorrhage</li><li>Tumour compression; surgery or radiotherapy</li><li>Inherited enzyme defects (congenital adrenal hyperplasia)</li><li><b>Hormone resistance</b>: normal or high hormone that doesn't work (type 2 diabetes, AVP resistance)</li></ul></div>
+</div>
+</section>
+
+<section id="adrenal" class="band">
+<h2>2. Adrenal: Cushing's, Addison's and Conn's</h2>
+<p>The adrenal cortex has three layers: outer <b>zona glomerulosa</b> (aldosterone, controlled by renin-angiotensin and potassium, not ACTH), middle <b>fasciculata</b> (cortisol, controlled by ACTH), inner <b>reticularis</b> (adrenal androgens). The <b>medulla</b> makes adrenaline and noradrenaline.</p>
+<h3>Cushing's syndrome: too much cortisol</h3>
+<p><b>Cushing's syndrome</b> means the clinical picture of cortisol excess from any cause; <b>Cushing's disease</b> means specifically a pituitary ACTH-secreting adenoma.</p>
+<div class="why"><b>Reason it out: features follow cortisol's jobs.</b> Cortisol is a stress hormone that raises glucose by breaking down protein and redistributing fat. So: <b>protein breakdown</b> gives thin skin, easy bruising, <span class="t">purple striae</span> <span class="d">(wide purple stretch marks where thin skin tears)</span>, <span class="t">proximal myopathy</span> <span class="d">(weak thigh and shoulder muscles: hard to get out of a chair)</span> and osteoporosis. <b>Fat redistribution</b> gives central obesity, a round "moon" face, and a fat pad on the upper back. <b>Raised glucose</b> gives diabetes. At high levels cortisol acts on aldosterone receptors, causing <b>hypertension and hypokalaemia</b>. Immune suppression means infections; mood change and insomnia are common.</div>
+<table class="stack"><thead><tr><th>Cause</th><th>ACTH</th><th>Notes</th></tr></thead><tbody>
+<tr><td><b>Exogenous steroids</b> (commonest overall)</td><td>Low</td><td>Prednisolone, inhaled or topical steroids in high doses</td></tr>
+<tr><td><b>Pituitary adenoma (Cushing's disease)</b></td><td>High or inappropriately normal</td><td>About 70% of endogenous cases; usually a small microadenoma; the tumour still partly responds to feedback</td></tr>
+<tr><td><b>Ectopic ACTH</b></td><td>Very high</td><td>Small cell lung cancer, neuroendocrine (carcinoid) tumours. Rapid onset, severe hypokalaemia, weight <i>loss</i>, <b>pigmentation</b> (ACTH comes from the same precursor as melanocyte-stimulating hormone)</td></tr>
+<tr><td><b>Adrenal adenoma or carcinoma</b></td><td>Suppressed</td><td>Autonomous cortisol production; carcinoma often also makes androgens (virilisation)</td></tr>
+</tbody></table>
+<div class="steps">
+<div><b>1. Confirm excess</b>(Stop exogenous steroids first.) <b>Overnight 1 mg dexamethasone suppression test</b>: normally a 9am cortisol under 50 nmol/L. Or late-night salivary cortisol (loss of the normal night-time low), or 24-hour urinary free cortisol</div>
+<div><b>2. Measure ACTH</b>Low: adrenal cause, so CT adrenals. High or normal: ACTH-dependent</div>
+<div><b>3. Pituitary or ectopic?</b>Pituitary MRI; high-dose dexamethasone or CRH tests; <b>inferior petrosal sinus sampling</b> (ACTH in the veins draining the pituitary vs peripheral blood) is the definitive test; CT chest for ectopic sources</div>
+</div>
+<p><span class="t">Pseudo-Cushing's</span> <span class="d">(cortisol mildly raised by alcohol excess, depression, severe obesity or illness, which resolves when the cause goes)</span> can give false positives.</p>
+<h3>Addison's disease: primary adrenal insufficiency</h3>
+<p>Destruction of the adrenal cortex, losing <b>both cortisol and aldosterone</b>. Causes: <b>autoimmune</b> (commonest in the UK; 21-hydroxylase antibodies; with other autoimmune disease), <b>TB</b> (commonest worldwide), metastases, haemorrhage (anticoagulants; meningococcal sepsis), HIV, adrenalectomy.</p>
+<div class="why"><b>Reason it out:</b> <b>no cortisol</b>: fatigue, weight loss, nausea, abdominal pain, hypoglycaemia, low blood pressure (cortisol helps vessels respond to adrenaline). <b>No aldosterone</b>: sodium lost and potassium retained, so <b>hyponatraemia, hyperkalaemia</b>, dehydration, postural hypotension and salt craving. <b>Very high ACTH</b> (no feedback) from the precursor POMC, which also makes MSH: <b>hyperpigmentation</b> of palmar creases, scars and inside of the mouth. In <b>secondary</b> insufficiency (pituitary failure or stopping long-term steroids), ACTH is low, so there's no pigmentation, and aldosterone is preserved (controlled by renin), so potassium stays normal.</div>
+<p><b>Tests:</b> low 9am cortisol, <b>high ACTH</b>, high renin; <b>short Synacthen test</b> <span class="d">(synthetic ACTH injected; cortisol should rise above a set level at 30 minutes; a failed rise confirms adrenal insufficiency)</span>; adrenal autoantibodies.</p>
+<div class="warn"><b>Adrenal crisis</b> (shock, vomiting, confusion, often triggered by illness or missed steroids) is fatal without <b>immediate IV hydrocortisone</b> and fluids. Don't wait for results. Patients double their steroid dose when ill ("sick day rules") and carry an emergency card.</div>
+<h3>Conn's syndrome: primary hyperaldosteronism</h3>
+<p>Autonomous aldosterone production by an adrenal adenoma (Conn's) or, more commonly, bilateral adrenal hyperplasia. The commonest secondary cause of hypertension (perhaps 5 to 10% of hypertensive patients).</p>
+<div class="why"><b>Reason it out:</b> aldosterone makes the distal tubule swap sodium in for potassium and H<sup>+</sup> out. So: <b>hypertension</b> (sodium and water retained), <b>hypokalaemia</b> (in only about a third, so a normal potassium doesn't exclude it), <b>metabolic alkalosis</b>, sodium high-normal. Raised volume switches off renin, so: <b>high aldosterone with suppressed renin</b>. There's little oedema because the kidneys "escape" by a pressure diuresis.</div>
+<p><b>Who to test:</b> resistant hypertension, hypertension with low potassium, young-onset hypertension, adrenal incidentaloma. <b>Screen:</b> <b>aldosterone:renin ratio</b> (ARR). Correct potassium first and consider drugs: β-blockers lower renin (false positive); ACE inhibitors, ARBs and diuretics raise renin (false negative); spironolactone must be stopped. <b>Confirm</b> with a saline suppression test (aldosterone fails to fall). <b>Localise</b> with CT and <b>adrenal vein sampling</b>. Adenoma: surgery; bilateral hyperplasia: spironolactone or eplerenone.</p>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="thyroid-function" class="band">
+<h2>3. Hyperthyroidism and hypothyroidism</h2>
+<p>The thyroid makes T4 (mostly) and T3 (the active form, also made from T4 in tissues), using iodine. Thyroid hormone sets the body's metabolic rate and boosts sensitivity to adrenaline. Measure <b>TSH first</b>: because of feedback it's the most sensitive marker of primary thyroid disease.</p>
+<table class="stack"><thead><tr><th>TSH</th><th>Free T4</th><th>Interpretation</th></tr></thead><tbody>
+<tr><td>Low</td><td>High</td><td>Primary hyperthyroidism</td></tr>
+<tr><td>High</td><td>Low</td><td>Primary hypothyroidism</td></tr>
+<tr><td>High</td><td>Normal</td><td><span class="t">Subclinical hypothyroidism</span> <span class="d">(the pituitary is working harder to keep T4 normal)</span></td></tr>
+<tr><td>Low</td><td>Normal</td><td>Subclinical hyperthyroidism, or recovering from illness, or T3 toxicosis (check T3)</td></tr>
+<tr><td>Low or normal</td><td>Low</td><td>Secondary (pituitary) hypothyroidism, or non-thyroidal illness ("sick euthyroid")</td></tr>
+<tr><td>Normal or high</td><td>High</td><td>Rare: TSH-secreting adenoma, thyroid hormone resistance, or assay interference (e.g. biotin supplements), or poor adherence to thyroxine then a catch-up</td></tr>
+</tbody></table>
+<h3>Hyperthyroidism</h3>
+<p><b>Features</b> (too much metabolism and adrenaline sensitivity): weight loss despite good appetite, heat intolerance, sweating, tremor, palpitations, <b>atrial fibrillation</b>, anxiety, diarrhoea, light periods, lid lag, proximal myopathy, osteoporosis.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Cause</th><th>Mechanism</th><th>Clues and tests</th></tr></thead><tbody>
+<tr><td><b>Graves' disease</b> (commonest)</td><td><b>TSH receptor-stimulating antibodies (TRAb)</b> act like TSH, driving the whole gland</td><td>Diffuse smooth goitre with a bruit; <b>eye disease</b> (proptosis, lid retraction, double vision) and <span class="t">pretibial myxoedema</span> <span class="d">(thick waxy skin on the shins)</span>, because orbital fibroblasts and skin also carry TSH receptors. <b>Only Graves' causes these.</b> TRAb positive; uptake scan diffusely high. Smoking worsens the eye disease</td></tr>
+<tr><td><b>Toxic multinodular goitre</b></td><td>Several nodules become autonomous</td><td>Older patients; lumpy goitre; patchy "hot" nodules on scan</td></tr>
+<tr><td><b>Toxic adenoma</b></td><td>One autonomous nodule (often a TSH receptor mutation)</td><td>Single hot nodule with the rest of the gland suppressed</td></tr>
+<tr><td><b>Thyroiditis</b></td><td>Inflammation destroys follicles, <b>leaking</b> stored hormone (not making more)</td><td><b>Low uptake</b> on scan. <span class="t">Subacute (de Quervain's)</span> <span class="d">(after a viral infection: painful tender thyroid, high ESR)</span>; silent and postpartum thyroiditis (painless); amiodarone. Often followed by a hypothyroid phase, then recovery. Treat symptoms with β-blockers; antithyroid drugs don't help</td></tr>
+<tr><td>Exogenous, hCG-driven</td><td>Too much thyroxine; hCG resembles TSH</td><td>Low thyroglobulin with exogenous T4; hyperemesis gravidarum, molar pregnancy</td></tr>
+</tbody></table></div>
+<p><b>Treatment:</b> β-blockers for symptoms; <b>carbimazole</b> (blocks thyroid peroxidase; warn about <b>agranulocytosis</b>: sore throat or fever means an urgent FBC); propylthiouracil in the first trimester; radioiodine (not in pregnancy, can worsen eye disease); surgery.</p>
+<h3>Hypothyroidism</h3>
+<p><b>Features</b> (everything slows down): tiredness, weight gain, cold intolerance, constipation, dry skin, hair loss, slow pulse, slow-relaxing reflexes, heavy periods, low mood, carpal tunnel syndrome, hoarse voice; severe: <span class="t">myxoedema coma</span> <span class="d">(hypothermia, confusion, hypoventilation: an emergency)</span>. Labs may also show high cholesterol, high CK, hyponatraemia and macrocytosis.</p>
+<ul><li><b>Hashimoto's thyroiditis</b> (commonest in the UK): see section 5. <b>Iodine deficiency</b> is the commonest worldwide.</li><li>After radioiodine or thyroidectomy; drugs (amiodarone, lithium, checkpoint inhibitors).</li><li><b>Secondary</b> (pituitary disease): low T4 with low or normal TSH.</li><li><b>Congenital:</b> detected by the newborn heel-prick screen (high TSH); treating early prevents intellectual disability.</li></ul>
+<p><b>Treatment:</b> levothyroxine, adjusted to TSH (wait 6 to 8 weeks between dose changes, because T4 takes about 5 half-lives of 7 days to reach a new steady state).</p>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="pituitary" class="band">
+<h2>4. Acromegaly, hypopituitarism, dynamic tests and endocrine tumours</h2>
+<h3>Acromegaly</h3>
+<p>Too much <b>growth hormone</b> from a pituitary adenoma, after the growth plates have fused (before fusion it causes gigantism). GH acts mainly by making the liver release <b>IGF-1</b>, which drives growth of bone and soft tissue.</p>
+<ul><li><b>Features:</b> coarse facial features, large hands and feet (rings and shoes no longer fit), <span class="t">prognathism</span> <span class="d">(jutting lower jaw)</span>, widely spaced teeth, large tongue, sweating, oily skin, headaches, carpal tunnel syndrome, sleep apnoea, arthritis; bitemporal hemianopia if large.</li><li><b>Complications:</b> diabetes (GH opposes insulin), hypertension, cardiomyopathy, colonic polyps and cancer.</li><li><b>Tests:</b> <b>IGF-1</b> (raised, stable through the day, so the screening test). Random GH is useless because it's released in pulses. <b>Confirm</b> with an OGTT: glucose normally suppresses GH; in acromegaly it fails to. Then pituitary MRI and visual fields.</li></ul>
+<h3>Hypopituitarism</h3>
+<p>Loss of one or more anterior pituitary hormones. <b>Causes:</b> pituitary macroadenoma (commonest), surgery or radiotherapy, <span class="t">pituitary apoplexy</span> <span class="d">(sudden bleeding into an adenoma: thunderclap headache, visual loss, eye movement palsies, collapse)</span>, <span class="t">Sheehan's syndrome</span> <span class="d">(infarction of the pituitary, which enlarges in pregnancy, after a massive postpartum haemorrhage: failure to breastfeed, no return of periods)</span>, head injury, sarcoidosis, haemochromatosis, hypophysitis (including from cancer immunotherapy).</p>
+<p>When compressed, hormones are usually lost in the order <b>GH, then LH/FSH, then TSH, then ACTH</b>, while prolactin rises (stalk effect). Features follow each loss: tiredness, low libido, amenorrhoea, infertility, loss of body hair, hypothyroid features, and dangerously, secondary adrenal insufficiency.</p>
+<div class="warn"><b>Replace cortisol before thyroxine.</b> Thyroxine speeds up cortisol breakdown and metabolism, which can tip someone with unreplaced ACTH deficiency into adrenal crisis.</div>
+<h3>Dynamic testing of endocrine axes</h3>
+<div class="why"><b>Reason it out:</b> single hormone levels fluctuate (pulses, stress, time of day), so we <b>challenge the axis</b>. <b>Suspect excess? Try to suppress it</b> (a normal gland switches off; an autonomous tumour doesn't). <b>Suspect deficiency? Try to stimulate it</b> (a normal gland responds; a failed one doesn't).</div>
+<table class="stack"><thead><tr><th>Suspected</th><th>Test</th><th>Normal</th><th>Abnormal</th></tr></thead><tbody>
+<tr><td>Cushing's</td><td>Dexamethasone suppression</td><td>Cortisol falls</td><td>Cortisol stays high</td></tr>
+<tr><td>Acromegaly</td><td>Oral glucose tolerance test with GH</td><td>GH suppressed</td><td>GH not suppressed</td></tr>
+<tr><td>Primary aldosteronism</td><td>Saline suppression</td><td>Aldosterone falls</td><td>Aldosterone stays high</td></tr>
+<tr><td>Adrenal insufficiency</td><td>Short Synacthen (ACTH) stimulation</td><td>Cortisol rises</td><td>Cortisol fails to rise</td></tr>
+<tr><td>GH or ACTH deficiency</td><td>Insulin tolerance test (hypoglycaemia as a stress), glucagon test</td><td>GH and cortisol rise</td><td>Poor rise</td></tr>
+<tr><td>AVP deficiency (diabetes insipidus)</td><td>Water deprivation, then desmopressin</td><td>Urine concentrates</td><td>Dilute urine; corrects with desmopressin if AVP deficiency, not if resistance</td></tr>
+<tr><td>Insulinoma</td><td>Supervised 72-hour fast</td><td>Insulin switches off as glucose falls</td><td>Hypoglycaemia with inappropriately high insulin</td></tr>
+</tbody></table>
+<h3>Adrenal neoplasia</h3>
+<div class="two">
+<div class="box"><h4>Phaeochromocytoma</h4><p>A tumour of <span class="t">chromaffin cells</span> <span class="d">(adrenaline-making cells)</span> in the adrenal medulla; outside the adrenal it's called a <span class="t">paraganglioma</span>. Releases catecholamines in bursts: <b>episodes</b> of headache, sweating, palpitations, pallor, anxiety, with paroxysmal or sustained <b>hypertension</b>. About a third are <b>hereditary</b>: MEN2 (RET), VHL, NF1, SDH genes, so offer genetic testing to all.</p><p><b>Test:</b> <b>plasma free metanephrines</b> (or 24-hour urine metanephrines). Metanephrines are made continuously inside the tumour from catecholamines, so they're raised even between episodes, unlike catecholamines themselves. Then CT or MRI, and functional imaging.</p><p><b>Treatment:</b> <b>α-blockade first</b> (phenoxybenzamine), then β-blockade, then surgery. Giving a β-blocker alone removes β2-mediated vasodilation, leaving α-mediated constriction unopposed: hypertensive crisis.</p></div>
+<div class="box"><h4>Adrenal cortical adenoma and carcinoma</h4><p><b>Adenomas</b> are very common, usually found by chance on CT (<span class="t">adrenal incidentaloma</span>). Most make no hormone, but every one is checked for <b>function</b> (dexamethasone suppression for cortisol; aldosterone:renin ratio if hypertensive; metanephrines) and <b>malignant features</b> (over 4 cm, high density on CT, growth). Functioning adenomas cause Cushing's or Conn's.</p><p><b>Adrenocortical carcinoma</b> is rare, usually large at diagnosis, and often makes several hormones (rapid Cushing's plus androgens causing <span class="t">virilisation</span> <span class="d">(male features in women: hair growth, deep voice, clitoromegaly)</span>). Poor prognosis.</p></div>
+</div>
+<h3>Pituitary adenoma</h3>
+<p><b>Microadenoma</b> under 1 cm; <b>macroadenoma</b> 1 cm or more. Harm comes from (1) hormone excess, (2) mass effect: headache, <b>bitemporal hemianopia</b> <span class="d">(loss of both outer visual fields, because the tumour presses up on the crossing nasal retinal fibres in the chiasm)</span>, cranial nerve palsies, and (3) hypopituitarism.</p>
+<table class="stack"><thead><tr><th>Type</th><th>Effect</th><th>Lab and treatment</th></tr></thead><tbody>
+<tr><td><b>Prolactinoma</b> (commonest functioning)</td><td>Women: galactorrhoea, amenorrhoea, infertility (prolactin suppresses GnRH). Men: low libido, erectile dysfunction; often present later with mass effect</td><td>Prolactin very high (macroprolactinomas often over 5,000 mU/L). <b>Treated with dopamine agonists</b> (cabergoline), which shrink the tumour. Exclude drugs (antipsychotics, metoclopramide), pregnancy, hypothyroidism and <span class="t">macroprolactin</span> <span class="d">(harmless prolactin-antibody complexes that read high in assays)</span></td></tr>
+<tr><td>Somatotroph</td><td>Acromegaly</td><td>IGF-1, OGTT</td></tr>
+<tr><td>Corticotroph</td><td>Cushing's disease</td><td>Cortisol tests, ACTH</td></tr>
+<tr><td><b>Non-functioning</b> (commonest macroadenoma)</td><td>Mass effect and hypopituitarism; prolactin mildly raised (usually under about 2,000 mU/L) from stalk compression</td><td>Transsphenoidal surgery</td></tr>
+</tbody></table>
+<div class="warn"><b>Exam point:</b> a huge pituitary mass with only mildly raised prolactin is usually a non-functioning adenoma compressing the stalk, not a prolactinoma. Dopamine agonists won't shrink it. (Very rarely, an extremely high prolactin saturates the assay and reads falsely low: the <b>hook effect</b>, checked by diluting the sample.)</div>
+<h3>Multiple endocrine neoplasia (MEN)</h3>
+<p>Autosomal dominant syndromes causing tumours in several endocrine glands.</p>
+<div class="two">
+<div class="box"><h4>MEN1 (MEN1 gene, menin)</h4><p>A <b>tumour suppressor</b> gene: tumours appear when the second copy is lost. "3 Ps":</p><ul><li><b>Parathyroid</b> hyperplasia (about 95%; hypercalcaemia, often first)</li><li><b>Pancreatic</b> and duodenal neuroendocrine tumours (gastrinoma, insulinoma)</li><li><b>Pituitary</b> adenoma (prolactinoma)</li></ul></div>
+<div class="box"><h4>MEN2 (RET proto-oncogene)</h4><p>A gain-of-function <b>oncogene</b>: one mutated copy is enough.</p><ul><li><b>MEN2A:</b> medullary thyroid carcinoma (nearly 100%), phaeochromocytoma, parathyroid hyperplasia</li><li><b>MEN2B:</b> medullary thyroid carcinoma (aggressive, young), phaeochromocytoma, <b>mucosal neuromas</b> (bumpy lips and tongue), marfanoid body shape; no parathyroid disease</li></ul><p>RET carriers have a <b>prophylactic thyroidectomy</b> in childhood.</p></div>
+</div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+</section>
+
+<section id="thyroid-neoplasia" class="band">
+<h2>5. Thyroid disease and neoplasia</h2>
+<h3>Hashimoto's and Graves', reasoned</h3>
+<div class="two">
+<div class="box"><h4>Hashimoto's thyroiditis</h4><p>T cells and antibodies destroy thyroid follicles. <b>Anti-TPO antibodies</b> <span class="d">(against thyroid peroxidase, the enzyme that makes thyroid hormone)</span> in about 90%, plus anti-thyroglobulin. Commoner in women, with other autoimmune disease.</p><p><b>Histology:</b> dense lymphocytes forming <b>germinal centres</b> inside the thyroid, and <span class="t">Hürthle cells</span> <span class="d">(follicular cells turned pink and granular, packed with mitochondria)</span>, then fibrosis.</p><p><b>Course:</b> firm painless goitre, then atrophy and hypothyroidism; sometimes a brief early hyperthyroid phase as follicles break. Raised risk of thyroid <b>MALT lymphoma</b> (chronic lymphocyte stimulation): a rapidly enlarging goitre in a patient with Hashimoto's needs urgent assessment.</p></div>
+<div class="box"><h4>Graves' disease</h4><p>B cells make <b>TRAb</b> that switch on the TSH receptor permanently, so the gland grows and overproduces.</p><p><b>Histology:</b> diffuse hyperplasia, tall cells, scalloped colloid (being used up fast).</p><p><b>Presentation:</b> hyperthyroidism, diffuse goitre, eye disease, pretibial myxoedema, finger clubbing (<span class="t">thyroid acropachy</span>). TRAb crosses the placenta, so babies of mothers with high TRAb can be born thyrotoxic.</p><p><b>Investigation:</b> TFTs, TRAb, uptake scan if unclear.</p></div>
+</div>
+<h3>Multinodular goitre and follicular adenoma</h3>
+<p><span class="t">Goitre</span> <span class="d">(any enlargement of the thyroid)</span>. <b>Multinodular goitre</b> develops after years of cycles of stimulation and involution (e.g. low iodine intake), leaving nodules of varying size, some filled with colloid, some scarred or bled into. Usually euthyroid; may become toxic; a large or retrosternal one compresses the trachea (stridor) or oesophagus (dysphagia).</p>
+<p><b>Follicular adenoma:</b> a benign, encapsulated nodule of follicular cells. On FNA it looks identical to a follicular carcinoma, because what separates them is <b>invasion through the capsule or into blood vessels</b>, which can only be seen on the whole removed nodule. So a "follicular neoplasm" on cytology needs a diagnostic lobectomy.</p>
+<h3>Thyroid cancer</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Origin and share</th><th>Pathology and genetics</th><th>Behaviour</th></tr></thead><tbody>
+<tr><td><b>Papillary</b></td><td>Follicular cells; about 80%; young women; radiation exposure in childhood</td><td>Diagnosed on <b>nuclear features</b>: clear "ground-glass" (Orphan Annie eye) nuclei, nuclear grooves, pseudo-inclusions; papillae; psammoma bodies. BRAF V600E, RET/PTC</td><td>Spreads by <b>lymphatics</b> to neck nodes; excellent prognosis</td></tr>
+<tr><td><b>Follicular</b></td><td>Follicular cells; about 10%; iodine-deficient areas</td><td>Capsular and/or vascular invasion; RAS mutations</td><td>Spreads by <b>blood</b> to bone and lung; good prognosis</td></tr>
+<tr><td><b>Medullary</b></td><td><b>Parafollicular C cells</b> (make calcitonin); about 5%</td><td>Sheets of cells with <b>amyloid</b> stroma (made from calcitonin); about a quarter hereditary (<b>RET, MEN2</b>), so test all patients</td><td>Marker: <b>calcitonin</b> (and CEA). Doesn't take up iodine; can cause diarrhoea and flushing</td></tr>
+<tr><td><b>Anaplastic</b></td><td>Follicular cells, dedifferentiated; elderly</td><td>Bizarre, giant and spindle cells; TP53</td><td>Rapidly growing hard neck mass, stridor, hoarseness; death within months</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why radioiodine and thyroglobulin work only for papillary and follicular cancer.</b> These come from follicular cells, which take up iodine and make thyroglobulin. After total thyroidectomy, radioactive iodine seeks out and destroys any remaining follicular-derived tissue, and serum <b>thyroglobulin</b> becomes a tumour marker (it should be undetectable; anti-thyroglobulin antibodies interfere with the test). Medullary cancer comes from C cells, so iodine and thyroglobulin are irrelevant; calcitonin is its marker.</div>
+<h3>Investigating a thyroid nodule</h3>
+<div class="steps">
+<div><b>1. History and examination</b>Red flags: rapid growth, hoarseness (recurrent laryngeal nerve), stridor, hard fixed nodule, neck nodes, childhood neck radiation, family history of thyroid cancer or MEN2, age under 20 or over 60</div>
+<div><b>2. TSH</b>If <b>low</b>: isotope scan; a "hot" (functioning) nodule is almost never malignant. If normal: ultrasound</div>
+<div><b>3. Ultrasound grading (U1 to U5)</b>Suspicious: solid, very hypoechoic (dark), <b>microcalcifications</b>, irregular margins, taller than wide, abnormal nodes</div>
+<div><b>4. FNA if U3 or above</b>Cytology graded <b>Thy1 to Thy5</b> (Thy1 not diagnostic, Thy2 benign, Thy3 indeterminate, Thy4 suspicious, Thy5 malignant)</div>
+<div><b>5. Surgery</b>Diagnostic lobectomy for Thy3f (follicular neoplasm); total thyroidectomy for confirmed cancer</div>
+</div>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+</section>
+
+<section id="glucose" class="band">
+<h2>6. Glucose homeostasis</h2>
+<p>Insulin from pancreatic β cells is the only hormone that lowers glucose. It pushes glucose into muscle and fat (via GLUT4), stores it as glycogen, and <b>switches off</b> glucose production by the liver, fat breakdown (lipolysis) and ketone production. Glucagon, adrenaline, cortisol and GH all oppose it.</p>
+<div class="why"><b>Reason it out: type 1 vs type 2 comes down to how much insulin is left.</b> Ketone production is switched off by tiny amounts of insulin, far less than is needed to control glucose. So with <b>no insulin</b> (type 1), fat breaks down unchecked and ketones pour out: <b>DKA</b>. With <b>some insulin</b> (type 2), ketones stay suppressed, but glucose can climb very high over days with massive dehydration: <b>HHS</b> (hyperosmolar hyperglycaemic state).</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Mechanism</th><th>Features and lab</th></tr></thead><tbody>
+<tr><td><b>Type 1</b></td><td>Autoimmune T cell destruction of β cells; HLA-DR3/DR4; <b>absolute</b> insulin deficiency</td><td>Usually young; weeks of thirst, polyuria (glucose drags water into urine: <span class="t">osmotic diuresis</span>), weight loss (fat and muscle broken down), then DKA. <b>Autoantibodies</b>: GAD, IA-2, ZnT8, insulin. <b>C-peptide low</b> (C-peptide is cut from proinsulin and released with the patient's own insulin, so it measures their own production). Needs insulin</td></tr>
+<tr><td><b>Type 2</b></td><td><b>Insulin resistance</b> plus progressive β-cell failure</td><td>Older, overweight (visceral fat), family history, South Asian, African or Caribbean heritage. Often silent for years, so complications may be present at diagnosis. C-peptide normal or high early</td></tr>
+<tr><td><b>Insulin resistance</b></td><td>Cells respond poorly to insulin (fatty acids and inflammation from visceral fat interfere with insulin signalling), so the pancreas compensates with very high insulin until β cells tire</td><td><span class="t">Metabolic syndrome</span> <span class="d">(central obesity, hypertension, high triglycerides, low HDL, high glucose)</span>; <span class="t">acanthosis nigricans</span> <span class="d">(velvety dark skin in neck folds and armpits, from insulin stimulating skin growth)</span>; PCOS; fatty liver (MASLD)</td></tr>
+<tr><td><b>MODY</b> (maturity onset diabetes of the young)</td><td><b>Monogenic</b> (single gene), autosomal dominant defects in β-cell function</td><td>Diagnosed under about 25, diabetes in each generation, not obese, <b>antibody negative</b>, <b>C-peptide preserved</b>, no ketosis. <b>HNF1A</b> (commonest): very sensitive to <b>sulfonylureas</b> (can come off insulin); low renal threshold so glycosuria. <b>GCK</b> (glucokinase, the β cell's glucose sensor, set slightly high): mild stable fasting hyperglycaemia from birth, needs no treatment, no complications. Diagnosis changes treatment and allows family testing</td></tr>
+<tr><td><b>Gestational diabetes</b></td><td>Placental hormones (human placental lactogen, progesterone, cortisol) cause insulin resistance in the 2nd and 3rd trimesters; diabetes appears if β cells can't compensate</td><td>Screened with an OGTT at 24 to 28 weeks in women at risk (BMI over 30, previous GDM or big baby, family history, high-risk ethnicity). UK (NICE) diagnosis: fasting 5.6 mmol/L or more, or 2-hour 7.8 or more. Mother's glucose crosses the placenta, the baby makes extra insulin (a growth factor): <b>macrosomia</b> <span class="d">(large baby)</span>, shoulder dystocia, polyhydramnios, and <b>neonatal hypoglycaemia</b> after birth (the baby's insulin is still high when maternal glucose supply stops). High later risk of type 2 diabetes</td></tr>
+</tbody></table></div>
+<h3>Diagnosis of diabetes</h3>
+<ul><li><b>HbA1c</b> 48 mmol/mol or more; <b>fasting glucose</b> 7.0 mmol/L or more; <b>random or 2-hour OGTT glucose</b> 11.1 or more. With symptoms, one result is enough; without symptoms, repeat to confirm.</li><li><b>Pre-diabetes:</b> HbA1c 42 to 47; impaired fasting glucose 6.1 to 6.9; impaired glucose tolerance (2-hour) 7.8 to 11.0.</li><li><span class="t">HbA1c</span> <span class="d">(the share of haemoglobin with glucose attached; reflects average glucose over the red cells' 2 to 3 month lifespan)</span>. It's wrong when red cell lifespan changes: <b>falsely low</b> with haemolysis, blood loss, recent transfusion, pregnancy; <b>falsely high</b> with iron deficiency (older cells); unreliable with haemoglobin variants and in CKD. Not used for children, suspected type 1 diabetes, rapid onset, or pregnancy.</li></ul>
+<h3>Hypoglycaemia</h3>
+<p>True hypoglycaemia is proven by <span class="t">Whipple's triad</span> <span class="d">(symptoms, a documented low glucose, and relief when glucose is raised)</span>.</p>
+<div class="two">
+<div class="box"><h4>Symptoms</h4><p><b>Autonomic</b> (adrenaline released as glucose falls): sweating, tremor, palpitations, hunger, anxiety. <b>Neuroglycopenic</b> (the brain runs out of fuel): confusion, odd behaviour, slurred speech, seizures, coma. Repeated episodes blunt the autonomic warning (hypoglycaemia unawareness).</p></div>
+<div class="box"><h4>Causes</h4><ul><li><b>Diabetes treatment</b> (insulin, sulfonylureas): by far the commonest</li><li><b>Alcohol</b> (blocks the liver making new glucose)</li><li>Liver failure, sepsis, starvation</li><li>No counter-regulation: adrenal insufficiency, hypopituitarism</li><li><b>Insulinoma</b></li><li><b>Factitious</b>: secret insulin or sulfonylurea use</li><li>Large tumours making IGF-2; after gastric bypass; kidney failure (insulin clearance falls)</li></ul></div>
+</div>
+<div class="why"><b>Reason it out: telling causes apart during an episode.</b> Take blood <i>while</i> glucose is low for insulin, C-peptide, β-hydroxybutyrate (ketones) and a sulfonylurea screen. <b>Injected insulin</b>: high insulin, <b>low C-peptide</b> (injected insulin has none, and it suppresses the patient's own). <b>Sulfonylurea or insulinoma</b>: high insulin and <b>high C-peptide</b> (the patient's own β cells are firing); the drug screen separates them. Insulin also suppresses ketones, so ketones are low in all insulin-driven causes but high in starvation or adrenal insufficiency.</div>
+<h3>Insulinoma</h3>
+<p>A tumour of pancreatic β cells; usually small, single and benign (about 10% malignant, and multiple in MEN1). It keeps releasing insulin even when glucose falls. <b>Fasting</b> or exercise-induced hypoglycaemia; patients often gain weight from eating to prevent symptoms. <b>Diagnosis:</b> a <b>supervised 72-hour fast</b> provokes hypoglycaemia with inappropriately high insulin, C-peptide and proinsulin, low ketones and a negative sulfonylurea screen. Localise with CT, MRI or endoscopic ultrasound; surgery cures; diazoxide reduces insulin release meanwhile.</p>
+<div class="mcq" data-q="q15"></div>
+<div class="mcq" data-q="q16"></div>
+<div class="mcq" data-q="q17"></div>
+<div class="mcq" data-q="q18"></div>
+<div class="mcq" data-q="q19"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 40-year-old woman has central obesity, purple striae and proximal weakness. Overnight 1 mg dexamethasone fails to suppress cortisol. ACTH is undetectable. Where is the lesion?",["Pituitary","Adrenal gland","Lung (ectopic ACTH)","Hypothalamus","Exogenous ACTH"],1,"Cortisol excess with suppressed ACTH means the cortisol is coming from an autonomous adrenal source (or steroid tablets). Image the adrenals. ACTH-dependent causes have high or normal ACTH."],
+q2:["A 55-year-old smoker develops rapid-onset hypertension, oedema, severe hypokalaemia, pigmentation and weight loss over 2 months. ACTH is very high. What is the most likely cause?",["Pituitary microadenoma","Ectopic ACTH from small cell lung cancer","Adrenal adenoma","Exogenous steroids","Pseudo-Cushing's"],1,"Ectopic ACTH causes very high ACTH (hence pigmentation from MSH co-production), rapid severe disease and marked hypokalaemia, often with weight loss from the underlying cancer."],
+q3:["A woman with vitiligo has fatigue, postural dizziness, Na 128, K 5.8, and pigmented palmar creases. Which result confirms the diagnosis?",["Low ACTH","Failure of cortisol to rise after Synacthen, with high ACTH","High aldosterone","Low renin","High 9am cortisol"],1,"Primary adrenal insufficiency (autoimmune Addison's) loses both cortisol and aldosterone, so sodium falls and potassium rises. High ACTH drives pigmentation. A failed short Synacthen test confirms it."],
+q4:["A 38-year-old has resistant hypertension and K 3.1 mmol/L. Aldosterone is high and renin is suppressed. What is the next step after correcting potassium?",["Start a β-blocker and recheck","Confirmatory test (saline suppression), then CT and adrenal vein sampling","Dexamethasone suppression test","Plasma metanephrines only","Pituitary MRI"],1,"High aldosterone with suppressed renin suggests primary aldosteronism. Confirm autonomy with saline suppression, then distinguish a unilateral adenoma (surgery) from bilateral hyperplasia (medical) with adrenal vein sampling."],
+q5:["A 35-year-old woman has weight loss, tremor, a diffuse goitre with a bruit and proptosis. TSH is suppressed and free T4 high. Which test best confirms the cause?",["Anti-TPO antibodies","TSH receptor antibodies (TRAb)","Thyroglobulin","Calcitonin","ESR"],1,"Eye disease and a diffuse goitre point to Graves'. TRAb stimulates the TSH receptor in the thyroid and in orbital tissue. Anti-TPO is typical of Hashimoto's."],
+q6:["Three weeks after a viral illness, a woman has a painful tender thyroid, high ESR, low TSH and high free T4. An uptake scan shows very low uptake. What is the diagnosis and treatment?",["Graves': carbimazole","Subacute (de Quervain's) thyroiditis: β-blocker and anti-inflammatories","Toxic adenoma: radioiodine","Hashimoto's: levothyroxine","Thyroid lymphoma: chemotherapy"],1,"Inflammation releases stored hormone rather than making more, so uptake is low and antithyroid drugs don't help. Treat symptoms; a hypothyroid phase may follow before recovery."],
+q7:["A 45-year-old man's ring no longer fits and his jaw protrudes. Which is the best screening test?",["Random growth hormone","Serum IGF-1","Prolactin","Short Synacthen test","24-hour urinary cortisol"],1,"GH is released in pulses, so a random level is unreliable. IGF-1 reflects average GH activity and is stable. Confirm with an OGTT showing failure of GH suppression."],
+q8:["A woman who had a massive postpartum haemorrhage cannot breastfeed and has no periods months later. She is tired and her free T4 is low with a normal TSH. What should be started first?",["Levothyroxine","Hydrocortisone","Oestrogen","Growth hormone","Cabergoline"],1,"Sheehan's syndrome (pituitary infarction) causes hypopituitarism. ACTH deficiency must be treated first, because thyroxine speeds cortisol metabolism and can precipitate adrenal crisis."],
+q9:["A man with paroxysmal headaches, sweating and palpitations has very high plasma metanephrines and an adrenal mass. Which drug should be started first before surgery?",["Propranolol","Phenoxybenzamine (α-blocker)","Furosemide","Amlodipine alone","Hydrocortisone"],1,"Phaeochromocytoma: α-blockade comes first. A β-blocker alone removes β2-mediated vasodilation and leaves α-mediated vasoconstriction unopposed, risking a hypertensive crisis."],
+q10:["A man has a 3 cm pituitary mass, bitemporal hemianopia and prolactin 1,400 mU/L (mildly raised). What is the most likely explanation?",["Macroprolactinoma: start cabergoline","Non-functioning adenoma compressing the stalk, reducing dopamine inhibition","Primary hypothyroidism","Drug-induced hyperprolactinaemia","Acromegaly"],1,"A macroprolactinoma this size would usually make prolactin in the thousands. Mild elevation with a big mass suggests stalk compression by a non-functioning adenoma, which needs surgery, not a dopamine agonist. Check for the hook effect."],
+q11:["A 30-year-old has medullary thyroid carcinoma and a phaeochromocytoma; his father had the same. Which gene and which other feature fits MEN2A?",["MEN1; pancreatic neuroendocrine tumour","RET; parathyroid hyperplasia","VHL; renal cell carcinoma","NF1; neurofibromas","RET; pituitary adenoma"],1,"MEN2A (RET gain-of-function) causes medullary thyroid carcinoma, phaeochromocytoma and parathyroid hyperplasia. MEN2B adds mucosal neuromas instead of parathyroid disease."],
+q12:["Thyroid FNA shows a cellular 'follicular neoplasm' (Thy3f). Why can't cytology say whether it's benign or malignant?",["Follicular carcinoma has distinctive nuclear features","Malignancy depends on capsular or vascular invasion, which only the excised nodule shows","FNA can't sample follicular cells","Calcitonin is needed","It is always benign"],1,"Follicular adenoma and carcinoma have the same cells; only invasion through the capsule or into vessels proves carcinoma. A diagnostic lobectomy is needed."],
+q13:["After total thyroidectomy and radioiodine for papillary carcinoma, which marker is used to detect recurrence?",["Calcitonin","Thyroglobulin (with anti-thyroglobulin antibodies)","CEA","AFP","TSH receptor antibody"],1,"Papillary carcinoma comes from follicular cells, which make thyroglobulin. With the thyroid removed, any detectable thyroglobulin suggests residual or recurrent disease. Antibodies can interfere, so they're measured alongside."],
+q14:["A patient has a thyroid nodule and a low TSH. What is the next investigation?",["FNA immediately","Isotope uptake scan","CT neck","Calcitonin","Surgery"],1,"A low TSH suggests an autonomous 'hot' nodule, which is almost never malignant. An uptake scan confirms it and may avoid FNA. With a normal TSH, ultrasound comes next."],
+q15:["A 22-year-old, BMI 23, was diagnosed with 'type 1 diabetes' at 19. GAD antibodies are negative, C-peptide is preserved, and her mother and grandmother had diabetes diagnosed young. Which treatment change is most likely to help?",["Increase insulin","Switch to a low-dose sulfonylurea after genetic testing for HNF1A MODY","Start metformin only","Pancreas transplant","No change possible"],1,"Antibody-negative, C-peptide-positive diabetes with autosomal dominant inheritance suggests MODY. HNF1A MODY is very sensitive to sulfonylureas, often allowing insulin to be stopped."],
+q16:["Why does type 2 diabetes usually cause HHS rather than DKA?",["Glucose levels are lower in type 2","Residual insulin is enough to switch off ketone production but not to control glucose","Type 2 patients don't make glucagon","Ketones are cleared faster in type 2","Insulin resistance prevents ketosis"],1,"Ketogenesis is suppressed by very small amounts of insulin. In type 2, enough insulin remains to prevent ketosis, so glucose rises gradually with severe dehydration instead."],
+q17:["A man with type 2 diabetes and haemolytic anaemia has HbA1c 38 mmol/mol but home glucose readings of 12 to 15 mmol/L. Why?",["The meter is faulty","Shortened red cell lifespan gives less time for glycation, so HbA1c is falsely low","Iron deficiency","HbA1c measures only fasting glucose","He has MODY"],1,"HbA1c depends on how long red cells circulate. Haemolysis, bleeding or recent transfusion leave younger cells, giving a falsely low result. Use glucose monitoring or fructosamine instead."],
+q18:["A nurse has recurrent hypoglycaemia. During an episode: glucose 1.9 mmol/L, insulin very high, C-peptide undetectable. What is the cause?",["Insulinoma","Sulfonylurea ingestion","Exogenous insulin injection","Adrenal insufficiency","Alcohol"],2,"Injected insulin contains no C-peptide and suppresses the patient's own insulin release, so high insulin with low C-peptide means exogenous insulin. Insulinoma and sulfonylureas both raise C-peptide."],
+q19:["During a supervised fast, a patient develops glucose 2.2 mmol/L with high insulin, high C-peptide and proinsulin, low β-hydroxybutyrate and a negative sulfonylurea screen. What is the diagnosis?",["Factitious insulin","Insulinoma","Starvation","Addison's disease","Non-islet cell tumour hypoglycaemia"],1,"Endogenous hyperinsulinism (high insulin and C-peptide) with no sulfonylurea present means insulinoma. Insulin suppresses ketones, so β-hydroxybutyrate is low."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Acanthosis nigricans","Velvety dark skin in folds, a sign of insulin resistance"],["ACTH","Pituitary hormone driving cortisol"],["Bitemporal hemianopia","Loss of both outer visual fields from chiasm compression"],["C-peptide","Fragment released with the body's own insulin"],["Dynamic test","Suppressing or stimulating an axis to test it"],["GCK MODY","Mild stable hyperglycaemia from a glucose sensor variant"],["Goitre","Enlarged thyroid"],["HbA1c","Glycated haemoglobin; average glucose over 2 to 3 months"],["Hook effect","Extremely high analyte falsely reading low in an immunoassay"],["Hürthle cell","Pink, mitochondria-rich thyroid follicular cell"],["IGF-1","Liver hormone made in response to GH"],["Macroprolactin","Harmless prolactin-antibody complex that reads high"],["Metanephrines","Catecholamine metabolites made continuously by phaeochromocytomas"],["Pituitary apoplexy","Sudden haemorrhage into a pituitary adenoma"],["Sheehan's syndrome","Pituitary infarction after postpartum haemorrhage"],["Stalk effect","Raised prolactin when stalk compression blocks dopamine"],["Synacthen test","ACTH stimulation test of adrenal reserve"],["TRAb","TSH receptor antibody, stimulating in Graves'"],["Whipple's triad","Symptoms, low glucose, relief with glucose"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

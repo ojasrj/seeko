@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biostatistics revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to biostatistics, epidemiology and research ethics: incidence and prevalence, mortality rates, study designs, relative risk, odds ratio, attributable risk, number needed to treat, sensitivity, specificity, predictive values, likelihood ratios, ROC curves, screening biases, bias and confounding, normal distribution, standard error, confidence intervals, p-values, type I and II errors, power, statistical tests, correlation, causation, herd immunity, vaccine efficacy, prevention, clinical trial phases, IRB and HIPAA. Interactive calculator, diagrams, a glossary and clickable vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Biostatistics, reasoned from first principles</h1>
+<p>The biostatistics, study design, interpretation of the medical literature and research ethics parts of the USMLE Step 1 outline (population epidemiology has its own page). Almost every formula here is the same idea in different clothes: <b>put people in a 2×2 table and compare two fractions</b>. Learn to draw the table and you can rebuild any formula in the exam rather than memorizing it.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#designs">Study designs</a><a href="#association">Measures of association: the 2×2 table</a><a href="#testing">Diagnostic and screening tests</a><a href="#bias">Bias and confounding</a><a href="#data">Describing data</a><a href="#hypothesis">Hypothesis testing</a><a href="#interpret">Interpreting trials and causation</a><a href="#ethics">Research ethics and drug development</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#designs">Study designs</a><a href="#association">Measures of association: the 2×2 table</a><a href="#testing">Diagnostic and screening tests</a><a href="#bias">Bias and confounding</a><a href="#data">Describing data</a><a href="#hypothesis">Hypothesis testing</a><a href="#interpret">Interpreting trials and causation</a><a href="#ethics">Research ethics and drug development</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<style>
+.calc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:22px 0}
+.calc label{display:grid;grid-template-columns:minmax(120px,170px) 1fr 56px;gap:10px;align-items:center;margin:6px 0;font-weight:600}
+.calc input[type=range]{width:100%;accent-color:var(--rose)}
+.calc output{font:700 16px Figtree,sans-serif;color:var(--rose);text-align:right}
+.calc .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0}
+.calc .res div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.calc .res b{display:block;font:800 26px/1.1 Figtree,sans-serif;color:var(--rose)}
+.calc .res small{color:var(--mut)}
+.g-tp{fill:var(--rose)}.g-fn{fill:var(--rose);fill-opacity:.28}.g-fp{fill:var(--amb)}.g-tn{fill:var(--mut);fill-opacity:.25}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;margin-top:6px}.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c);opacity:var(--o,1)}
+.t22 td,.t22 th{text-align:center}
+.box svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}.box svg .small{font-size:12px;fill:var(--mut)}.t22 td.c{font-weight:700;font-size:18px}
+</style>
+
+<section id="designs">
+<h2>1. Study designs</h2>
+<p>Every study design answers two questions: <b>did the investigator assign the exposure?</b> and <b>which end did they start from?</b></p>
+<figure>
+<svg viewBox="0 0 700 330" width="100%" role="img" aria-label="Decision tree for choosing the study design">
+<defs><marker id="sd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="210" y="10" width="280" height="44" rx="12" class="fc"/><text x="350" y="37" text-anchor="middle" class="hd">Investigator assigned the exposure?</text>
+<rect x="20" y="90" width="230" height="60" rx="12" class="ftb"/><text x="135" y="115" text-anchor="middle" class="hd">Yes: experimental</text><text x="135" y="137" text-anchor="middle" class="small">Randomized controlled trial</text>
+<rect x="400" y="90" width="280" height="44" rx="12" class="fc"/><text x="540" y="117" text-anchor="middle" class="hd">No: observational. Starting point?</text>
+<rect x="250" y="190" width="140" height="110" rx="12" class="fp"/><text x="320" y="214" text-anchor="middle" class="hd">Outcome</text><text x="320" y="236" text-anchor="middle" class="small">look back for</text><text x="320" y="252" text-anchor="middle" class="small">exposure</text><text x="320" y="280" text-anchor="middle" class="hd">Case-control</text>
+<rect x="400" y="190" width="140" height="110" rx="12" class="fp"/><text x="470" y="214" text-anchor="middle" class="hd">Exposure</text><text x="470" y="236" text-anchor="middle" class="small">follow forward</text><text x="470" y="252" text-anchor="middle" class="small">for outcome</text><text x="470" y="280" text-anchor="middle" class="hd">Cohort</text>
+<rect x="550" y="190" width="140" height="110" rx="12" class="fp"/><text x="620" y="214" text-anchor="middle" class="hd">One moment</text><text x="620" y="236" text-anchor="middle" class="small">both measured</text><text x="620" y="252" text-anchor="middle" class="small">at once</text><text x="620" y="280" text-anchor="middle" class="hd">Cross-sectional</text>
+<g class="sk" stroke-width="2" fill="none" marker-end="url(#sd)"><path d="M300 54 L160 88"/><path d="M400 54 L520 88"/><path d="M470 134 L330 187"/><path d="M515 134 L475 187"/><path d="M590 134 L615 187"/></g>
+</svg>
+<figcaption>If the unit studied is a whole population rather than individuals, it's an ecological study.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Design</th><th>How it works</th><th>Measures</th><th>Strengths and weaknesses</th></tr></thead><tbody>
+<tr><td data-l="Design"><b>Case report / case series</b></td><td data-l="How">Description of one or several patients</td><td data-l="Measures">None (no comparison group)</td><td data-l="Strengths">First signal of new diseases and drug reactions; can't test hypotheses</td></tr>
+<tr><td data-l="Design"><b>Cross-sectional</b></td><td data-l="How">Exposure and disease measured at the <b>same time</b> in a sample (a survey)</td><td data-l="Measures"><b>Prevalence</b></td><td data-l="Strengths">Quick, cheap; can't tell which came first (no temporality)</td></tr>
+<tr><td data-l="Design"><b>Ecological</b></td><td data-l="How">Compares <b>populations</b> (countries' fat intake vs heart disease)</td><td data-l="Measures">Population correlations</td><td data-l="Strengths">Hypothesis generating; <span class="t">ecological fallacy</span> <span class="d">(assuming a population trend applies to each individual)</span></td></tr>
+<tr><td data-l="Design"><b>Case-control</b></td><td data-l="How">Start with people <b>with the disease</b> (cases) and without (controls); look back for exposures</td><td data-l="Measures"><b>Odds ratio</b></td><td data-l="Strengths">Best for <b>rare diseases</b> and diseases with long latency; quick. Prone to <b>recall bias</b> and poor control selection</td></tr>
+<tr><td data-l="Design"><b>Cohort</b> (prospective or retrospective)</td><td data-l="How">Start with people <b>exposed</b> and unexposed; compare who develops the disease. Retrospective uses past records but still starts from exposure</td><td data-l="Measures"><b>Relative risk</b>, incidence</td><td data-l="Strengths">Best for <b>rare exposures</b>; shows temporality; can study several outcomes. Slow, costly, loss to follow-up</td></tr>
+<tr><td data-l="Design"><b>Randomized controlled trial</b></td><td data-l="How">Participants randomly assigned to treatment or control; ideally <b>double-blind</b> (neither patient nor assessor knows the group)</td><td data-l="Measures">RR, ARR, NNT, hazard ratio</td><td data-l="Strengths">Highest quality single study: randomization balances <b>known and unknown confounders</b>. Expensive, may not generalize</td></tr>
+<tr><td data-l="Design"><b>Crossover trial</b></td><td data-l="How">Each person gets both treatments in sequence, with a <b>washout</b> period between</td><td data-l="Measures">Within-person comparison</td><td data-l="Strengths">Each subject is their own control (fewer participants); needs stable chronic conditions and no carryover effects</td></tr>
+<tr><td data-l="Design"><b>Noninferiority trial</b></td><td data-l="How">Tests whether a new treatment is <b>not worse</b> than standard by more than a pre-set margin</td><td data-l="Measures">Difference vs margin</td><td data-l="Strengths">Used when the new drug may be cheaper, safer or easier</td></tr>
+<tr><td data-l="Design"><b>Systematic review / meta-analysis</b></td><td data-l="How">Finds all studies on a question; meta-analysis pools their results statistically</td><td data-l="Measures">Pooled effect size</td><td data-l="Strengths">Top of the evidence pyramid; only as good as the studies included; <span class="t">heterogeneity</span> <span class="d">(studies differ too much to combine)</span>; publication bias</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Picking the design in a vignette:</b> rare <b>disease</b> → case-control. Rare <b>exposure</b> → cohort. "How common is it now?" → cross-sectional. "Does the drug work?" → RCT. Mnemonic: case-<b>c</b>ontrol starts from <b>c</b>ases (outcome); <b>co</b>hort starts from <b>co</b>mmon exposure.</div>
+
+<h3>Reading a forest plot</h3>
+<figure>
+<svg viewBox="0 0 660 250" width="100%" role="img" aria-label="Forest plot of four studies and a pooled result">
+<line x1="330" y1="20" x2="330" y2="215" class="sk" stroke-width="1.5"/>
+<text x="330" y="235" text-anchor="middle" class="small">1.0 (no effect)</text><text x="180" y="235" text-anchor="middle" class="small">0.5</text><text x="480" y="235" text-anchor="middle" class="small">2.0</text>
+<text x="20" y="45">Study A</text><line x1="180" y1="40" x2="326" y2="40" class="sk" stroke-width="2"/><rect x="246" y="33" width="14" height="14" class="fr"/>
+<text x="20" y="85">Study B</text><line x1="219" y1="80" x2="369" y2="80" class="sk" stroke-width="2"/><rect x="290" y="75" width="10" height="10" class="fr"/>
+<text x="20" y="125">Study C</text><line x1="103" y1="120" x2="340" y2="120" class="sk" stroke-width="2"/><rect x="215" y="116" width="8" height="8" class="fr"/>
+<text x="20" y="165">Study D (largest)</text><line x1="226" y1="160" x2="307" y2="160" class="sk" stroke-width="2"/><rect x="259" y="151" width="18" height="18" class="fr"/>
+<text x="20" y="205" class="hd">Pooled</text><path d="M237 200 L265 190 L292 200 L265 210 Z" class="ft"/>
+<text x="40" y="20" class="small">← favors treatment</text><text x="520" y="20" class="small">favors control →</text>
+</svg>
+<figcaption>Square = each study's estimate (bigger square = bigger study, more weight); line = its 95% confidence interval; diamond = pooled result. A line crossing 1 means that study alone wasn't statistically significant (B and C), but pooled, the diamond sits clear of 1.</figcaption>
+</figure>
+<p>A <b>funnel plot</b> plots each study's effect against its size. Small studies scatter widely, big ones cluster, forming a symmetrical funnel. If small studies showing no effect are <b>missing</b> on one side, the funnel is asymmetric: a sign of <b>publication bias</b> <span class="d">(negative results less likely to be published)</span>.</p>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="association" class="band">
+<h2>2. Measures of association: the 2×2 table</h2>
+<p>Draw this table every time, with <b>exposure down the side</b> and <b>outcome across the top</b>. Every measure below is a comparison of its rows.</p>
+<div class="scroll"><table class="t22"><thead><tr><th></th><th>Disease +</th><th>Disease −</th></tr></thead><tbody>
+<tr><th>Exposed</th><td class="c">a</td><td class="c">b</td></tr>
+<tr><th>Unexposed</th><td class="c">c</td><td class="c">d</td></tr>
+</tbody></table></div>
+<p>Risk in exposed = a ÷ (a + b). Risk in unexposed = c ÷ (c + d).</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Measure</th><th>Formula</th><th>Plain meaning</th></tr></thead><tbody>
+<tr><td data-l="Measure"><b>Relative risk (RR)</b></td><td data-l="Formula">[a/(a+b)] ÷ [c/(c+d)]</td><td data-l="Meaning">How many <b>times</b> more likely the exposed are to get the disease. Cohort studies and trials. RR = 1 no association; over 1 harmful; under 1 protective</td></tr>
+<tr><td data-l="Measure"><b>Odds ratio (OR)</b></td><td data-l="Formula">(a/c) ÷ (b/d) = <b>ad/bc</b></td><td data-l="Meaning">Odds of exposure among cases vs controls. Case-control studies (where you can't calculate risk, because you chose how many cases to recruit). Approximates RR when the disease is <b>rare</b></td></tr>
+<tr><td data-l="Measure"><b>Attributable risk (AR)</b></td><td data-l="Formula">a/(a+b) − c/(c+d)</td><td data-l="Meaning">The <b>extra</b> risk caused by the exposure (an absolute difference)</td></tr>
+<tr><td data-l="Measure"><b>Attributable risk percent</b></td><td data-l="Formula">AR ÷ risk in exposed = (RR − 1)/RR</td><td data-l="Meaning">Fraction of disease in the <b>exposed</b> due to the exposure</td></tr>
+<tr><td data-l="Measure"><b>Population attributable risk (PAR)</b></td><td data-l="Formula">Risk in total population − risk in unexposed (PAR% = PAR ÷ total risk)</td><td data-l="Meaning">How much disease in the <b>whole population</b> would disappear if the exposure were removed. Depends on how common the exposure is</td></tr>
+<tr><td data-l="Measure"><b>Absolute risk reduction (ARR)</b></td><td data-l="Formula">Control event rate − treatment event rate</td><td data-l="Meaning">The <b>absolute</b> benefit of treatment</td></tr>
+<tr><td data-l="Measure"><b>Relative risk reduction (RRR)</b></td><td data-l="Formula">ARR ÷ control event rate = 1 − RR</td><td data-l="Meaning">Proportional benefit; sounds bigger than ARR (popular in drug advertising)</td></tr>
+<tr><td data-l="Measure"><b>Number needed to treat (NNT)</b></td><td data-l="Formula">1 ÷ ARR</td><td data-l="Meaning">How many people must be treated for <b>one</b> to benefit. Number needed to harm (NNH) = 1 ÷ attributable risk of the side effect</td></tr>
+<tr><td data-l="Measure"><b>Hazard ratio (HR)</b></td><td data-l="Formula">From survival analysis (Cox regression)</td><td data-l="Meaning">Like RR but across time: the relative rate of an event at any moment. HR 0.7 = 30% lower event rate in the treatment arm</td></tr>
+</tbody></table></div>
+<div class="why"><b>Worked example.</b> 1,000 smokers: 100 get lung disease. 1,000 non-smokers: 20 get it. Risk in smokers = 0.10, non-smokers = 0.02. <b>RR</b> = 0.10/0.02 = <b>5</b>. <b>AR</b> = 0.10 − 0.02 = 0.08 (8 extra cases per 100 smokers). <b>AR%</b> = 0.08/0.10 = 80% of smokers' disease is due to smoking. <b>OR</b> = (100 × 980)/(900 × 20) = 5.4, close to the RR because the disease is fairly uncommon.</div>
+<div class="why"><b>Worked example: why NNT is 1 ÷ ARR.</b> A drug cuts stroke risk from 20% to 15%. ARR = 5% = 5 strokes prevented per 100 treated, so you treat 100 ÷ 5 = <b>20</b> people to prevent one stroke. RRR = 5/20 = 25%. "Cuts strokes by a quarter" and "1 in 20 benefits" describe the same result.</div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="testing" class="band">
+<h2>3. Diagnostic and screening tests</h2>
+<p>Same table, different labels: now the rows are the <b>test result</b> and the columns are the <b>truth</b>.</p>
+<div class="scroll"><table class="t22"><thead><tr><th></th><th>Disease +</th><th>Disease −</th><th></th></tr></thead><tbody>
+<tr><th>Test +</th><td class="c">TP</td><td class="c">FP</td><td>PPV = TP/(TP+FP)</td></tr>
+<tr><th>Test −</th><td class="c">FN</td><td class="c">TN</td><td>NPV = TN/(TN+FN)</td></tr>
+<tr><th></th><td>Sensitivity = TP/(TP+FN)</td><td>Specificity = TN/(TN+FP)</td><td></td></tr>
+</tbody></table></div>
+<div class="two">
+<div class="box"><h4>Read down the columns (properties of the test)</h4><b>Sensitivity</b>: of people who have the disease, the fraction the test catches. <b>Specificity</b>: of people without it, the fraction the test correctly clears. These don't change with prevalence.</div>
+<div class="box"><h4>Read across the rows (what a result means for your patient)</h4><b>PPV</b>: if the test is positive, the chance the patient really has it. <b>NPV</b>: if negative, the chance they really don't. These <b>change with prevalence</b>.</div>
+</div>
+<div class="pearl"><b>SnNOut and SpPIn.</b> A highly <b>S</b>e<b>n</b>sitive test, when <b>N</b>egative, rules <b>Out</b> (it rarely misses disease, so a negative is reassuring): use it for screening. A highly <b>S</b><b>p</b>ecific test, when <b>P</b>ositive, rules <b>In</b> (it rarely calls healthy people positive): use it to confirm. HIV: sensitive screening immunoassay, then specific confirmatory test.</div>
+
+<h3>Try it: why prevalence changes everything</h3>
+<div class="calc" id="calc">
+<label>Sensitivity <input type="range" id="cs" min="50" max="99" value="90"><output id="os">90%</output></label>
+<label>Specificity <input type="range" id="cp" min="50" max="99" value="90"><output id="op">90%</output></label>
+<label>Prevalence <input type="range" id="cv" min="1" max="50" value="10"><output id="ov">10%</output></label>
+<svg id="grid" viewBox="0 0 600 240" width="100%" role="img" aria-label="1,000 people colored by test result"></svg>
+<div class="key"><span style="--c:var(--rose)">True positive</span><span style="--c:var(--rose);--o:.3">False negative</span><span style="--c:var(--amb)">False positive</span><span style="--c:var(--mut);--o:.3">True negative</span></div>
+<div class="res"><div><small>True positives</small><b id="rtp"></b></div><div><small>False positives</small><b id="rfp"></b></div><div><small>PPV</small><b id="rppv"></b></div><div><small>NPV</small><b id="rnpv"></b></div></div>
+<p class="d" id="rtxt" style="margin:0"></p>
+</div>
+<script>(()=>{const g=document.getElementById('grid');let h='';for(let i=0;i<1000;i++){const x=(i%50)*12+1,y=Math.floor(i/50)*12+1;h+='<rect x="'+x+'" y="'+y+'" width="10" height="10" rx="2"/>';}g.innerHTML=h;const R=g.querySelectorAll('rect');const $=id=>document.getElementById(id);
+function up(){const se=$('cs').value/100,sp=$('cp').value/100,pv=$('cv').value/100;$('os').value=$('cs').value+'%';$('op').value=$('cp').value+'%';$('ov').value=$('cv').value+'%';const D=Math.round(1000*pv),TP=Math.round(D*se),FN=D-TP,H=1000-D,TN=Math.round(H*sp),FP=H-TN;R.forEach((r,i)=>{r.setAttribute('class',i<TP?'g-tp':i<D?'g-fn':i<D+FP?'g-fp':'g-tn')});const ppv=TP/(TP+FP||1),npv=TN/(TN+FN||1);$('rtp').textContent=TP;$('rfp').textContent=FP;$('rppv').textContent=Math.round(ppv*100)+'%';$('rnpv').textContent=(npv*100).toFixed(1)+'%';$('rtxt').textContent='Of '+(TP+FP)+' positive results, only '+TP+' are real: a positive result means disease '+Math.round(ppv*100)+'% of the time. Lower the prevalence and watch the orange false positives swamp the true positives.';}
+['cs','cp','cv'].forEach(id=>$(id).addEventListener('input',up));up();})();</script>
+<div class="why"><b>Reason it out:</b> with prevalence 1%, a 90%-specific test applied to 1,000 people finds about 9 of the 10 true cases, but also wrongly flags 10% of the 990 healthy people: 99 false positives. So only 9 of 108 positives are real (PPV about 8%). The test hasn't changed; the <b>population</b> has. That's why screening low-risk populations produces many false alarms, and why a positive result in a high-risk patient means much more.</div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+
+<h3>Moving the cut-off</h3>
+<figure>
+<svg viewBox="0 0 660 260" width="100%" role="img" aria-label="Overlapping distributions of healthy and diseased people with a test cut-off">
+<defs><clipPath id="rightc"><rect x="320" y="0" width="400" height="260"/></clipPath><clipPath id="leftc"><rect x="0" y="0" width="320" height="260"/></clipPath></defs>
+<path id="hc" d="M65 210 C147 210 175 60 230 60 C285 60 312 210 395 210 Z" class="ft" opacity=".25"/>
+<path d="M235 210 C317 210 345 100 400 100 C455 100 482 210 565 210 Z" class="fr" opacity=".2"/>
+<path d="M65 210 C147 210 175 60 230 60 C285 60 312 210 395 210 Z" class="fa" opacity=".8" clip-path="url(#rightc)"/>
+<path d="M235 210 C317 210 345 100 400 100 C455 100 482 210 565 210 Z" class="fr" opacity=".75" clip-path="url(#leftc)"/>
+<path d="M65 210 C147 210 175 60 230 60 C285 60 312 210 395 210" class="st" stroke-width="2.5" fill="none"/>
+<path d="M235 210 C317 210 345 100 400 100 C455 100 482 210 565 210" class="sr" stroke-width="2.5" fill="none"/>
+<line x1="40" y1="210" x2="620" y2="210" class="sk"/>
+<line x1="320" y1="30" x2="320" y2="225" class="sk" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="326" y="40" class="hd">Cut-off</text>
+<text x="170" y="50" class="hd">No disease</text><text x="420" y="90" class="hd">Disease</text>
+<text x="60" y="245" class="small">← test negative</text><text x="520" y="245" class="small">test positive →</text>
+<text x="326" y="228" class="hd">FP</text><text x="290" y="228" class="hd">FN</text>
+<text x="245" y="245" class="small">measured value (e.g. glucose) →</text>
+</svg>
+<figcaption>Orange = healthy people called positive (false positives). Dark blue = sick people called negative (false negatives). The two curves overlap, so no cut-off removes both.</figcaption>
+</figure>
+<p>Move the cut-off <b>left</b> (lower threshold, e.g. diagnose diabetes at a lower glucose): more people test positive, so <b>sensitivity ↑, false negatives ↓, NPV ↑</b>, but <b>specificity ↓, false positives ↑, PPV ↓</b>. Move it right and everything reverses. There is always a trade-off.</p>
+<div class="two">
+<div class="box"><h4>ROC curve</h4><svg viewBox="0 0 320 290" width="100%" role="img" aria-label="ROC curves"><line x1="50" y1="250" x2="300" y2="250" class="sk"/><line x1="50" y1="250" x2="50" y2="10" class="sk"/><line x1="50" y1="250" x2="300" y2="10" class="sm" stroke-dasharray="5 4"/><path d="M50 250 C60 80 140 25 300 10" class="sr" stroke-width="3" fill="none"/><path d="M50 250 V10 H300" class="st" stroke-width="2" fill="none" stroke-dasharray="2 3"/><text x="110" y="280" class="small">1 − specificity (false positive rate)</text><text x="20" y="190" class="small" transform="rotate(-90 20 190)">Sensitivity</text><text x="190" y="170" class="small">useless (AUC 0.5)</text><text x="80" y="60" class="small">good test</text><text x="60" y="26" class="small">perfect (AUC 1)</text></svg>Plots sensitivity against false positive rate at every cut-off. The closer the curve hugs the top-left, the better; <b>area under the curve (AUC)</b> summarizes accuracy.</div>
+<div class="box"><h4>Likelihood ratios</h4><b>LR+</b> = sensitivity ÷ (1 − specificity): how much a positive result <b>raises</b> the odds of disease. <b>LR−</b> = (1 − sensitivity) ÷ specificity: how much a negative result lowers them. Use with Bayes theorem: <br><b>post-test odds = pre-test odds × LR</b>, where odds = p ÷ (1 − p). LR+ over 10 or LR− under 0.1 changes probability a lot; LR of 1 does nothing. Unlike PPV, LRs don't depend on prevalence.</div>
+</div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+
+<h3>Screening: when it helps, and how it fools you</h3>
+<p>A good screening program targets a <b>common, serious</b> disease with a <b>detectable early phase</b> where <b>treatment works better early</b>, using a cheap, safe, acceptable, sensitive test. The real test of a screening program is whether it reduces <b>mortality</b>, not whether it lengthens survival after diagnosis, because two biases inflate survival:</p>
+<figure>
+<svg viewBox="0 0 660 200" width="100%" role="img" aria-label="Lead-time bias: earlier diagnosis lengthens apparent survival without delaying death">
+<text x="20" y="50" class="hd">No screening</text>
+<line x1="160" y1="45" x2="600" y2="45" class="sm" stroke-width="2"/>
+<circle cx="200" cy="45" r="7" class="fm"/><circle cx="400" cy="45" r="8" class="fr"/><circle cx="560" cy="45" r="8" class="fi"/>
+<rect x="400" y="58" width="160" height="10" rx="4" class="fr" opacity=".6"/><text x="420" y="88" class="small">survival 3 years</text>
+<text x="20" y="140" class="hd">Screened</text>
+<line x1="160" y1="135" x2="600" y2="135" class="sm" stroke-width="2"/>
+<circle cx="200" cy="135" r="7" class="fm"/><circle cx="280" cy="135" r="8" class="ft"/><circle cx="560" cy="135" r="8" class="fi"/>
+<rect x="280" y="148" width="280" height="10" rx="4" class="ft" opacity=".6"/><text x="350" y="178" class="small">survival "5 years", same date of death</text>
+<rect x="280" y="108" width="120" height="8" rx="3" class="fa"/><text x="290" y="100" class="small">lead time</text>
+<text x="180" y="25" class="small">disease starts</text><text x="370" y="25" class="small">symptoms</text><text x="545" y="25" class="small">death</text>
+</svg>
+<figcaption>Lead-time bias: diagnosing earlier starts the survival clock earlier, even if death comes at exactly the same time.</figcaption>
+</figure>
+<ul>
+<li><b>Lead-time bias</b>: survival seems longer only because diagnosis was earlier. Fix: compare <b>mortality rates</b>, or adjust for lead time.</li>
+<li><b>Length-time bias</b>: periodic screening preferentially picks up <b>slow-growing</b>, less aggressive disease (it sits in the detectable phase longer), while fast cancers appear between screens. So screen-detected cases look as if they do better. Fix: randomize to screening vs no screening and compare everyone.</li>
+<li><b>Overdiagnosis</b>: detecting disease that would never have caused harm (some prostate and thyroid cancers), leading to unnecessary treatment.</li>
+</ul>
+<div class="mcq" data-q="q12"></div>
+</section>
+
+<section id="bias" class="band">
+<h2>4. Bias and confounding</h2>
+<p><span class="t">Bias</span> <span class="d">(a systematic error that pushes results in one direction)</span> can't be fixed by a bigger sample, unlike random error. Ask: <b>where in the study did it creep in?</b> Choosing people, measuring them, or analyzing them.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Bias</th><th>What goes wrong</th><th>Classic example</th><th>Reduce it by</th></tr></thead><tbody>
+<tr><td data-l="Bias"><b>Selection bias</b></td><td data-l="Wrong">The people studied aren't representative, or groups differ from the start</td><td data-l="Example"><b>Berkson bias</b>: hospital controls are sicker than the public. <b>Healthy worker effect</b>: workers are healthier than the general population. <b>Volunteer/non-response bias</b>: those who take part differ from those who don't</td><td data-l="Reduce">Randomization, random sampling, population-based controls</td></tr>
+<tr><td data-l="Bias"><b>Attrition bias</b> (loss to follow-up)</td><td data-l="Wrong">People who drop out differ from those who stay</td><td data-l="Example">Patients with side effects leave the drug arm</td><td data-l="Reduce">Intention-to-treat analysis, maximize follow-up</td></tr>
+<tr><td data-l="Bias"><b>Recall bias</b></td><td data-l="Wrong">Cases remember past exposures differently from controls</td><td data-l="Example">Mothers of children with birth defects recall medications in pregnancy more thoroughly</td><td data-l="Reduce">Use records rather than memory; prospective data</td></tr>
+<tr><td data-l="Bias"><b>Measurement bias</b></td><td data-l="Wrong">Data collected inaccurately or differently between groups</td><td data-l="Example">A miscalibrated BP machine in one clinic</td><td data-l="Reduce">Standardized, calibrated methods</td></tr>
+<tr><td data-l="Bias"><b>Observer (ascertainment) bias</b></td><td data-l="Wrong">Assessor's knowledge of the group affects how the outcome is judged or looked for</td><td data-l="Example">Radiologist who knows a patient smokes reads more nodules on the X-ray</td><td data-l="Reduce"><b>Blinding</b></td></tr>
+<tr><td data-l="Bias"><b>Hawthorne effect</b></td><td data-l="Wrong">People change behavior because they know they're being studied</td><td data-l="Example">Doctors wash hands more during an audit week</td><td data-l="Reduce">Longer observation, unobtrusive measures</td></tr>
+<tr><td data-l="Bias"><b>Pygmalion effect</b></td><td data-l="Wrong">Researcher's belief in a treatment improves the outcome</td><td data-l="Example">Enthusiastic investigator's patients do better</td><td data-l="Reduce">Blinding</td></tr>
+<tr><td data-l="Bias"><b>Lead-time, length-time</b></td><td data-l="Wrong">Screening makes survival look longer</td><td data-l="Example">See section 3</td><td data-l="Reduce">Measure mortality; randomize screening</td></tr>
+</tbody></table></div>
+
+<h3>Confounding</h3>
+<figure>
+<svg viewBox="0 0 620 220" width="100%" role="img" aria-label="Smoking confounds the link between coffee and lung cancer">
+<defs><marker id="cf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="230" y="15" width="160" height="50" rx="12" class="fp"/><text x="310" y="46" text-anchor="middle" class="hd">Smoking</text>
+<rect x="40" y="150" width="160" height="50" rx="12" class="ftb"/><text x="120" y="181" text-anchor="middle" class="hd">Coffee</text>
+<rect x="420" y="150" width="160" height="50" rx="12" class="ftb"/><text x="500" y="181" text-anchor="middle" class="hd">Lung cancer</text>
+<g class="sk" stroke-width="2.5" marker-end="url(#cf)"><line x1="270" y1="65" x2="160" y2="146"/><line x1="350" y1="65" x2="460" y2="146"/></g>
+<line x1="200" y1="175" x2="415" y2="175" class="sm" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#cf)"/>
+<text x="235" y="165" class="small">apparent link, not causal</text>
+<text x="140" y="100" class="small">smokers drink more coffee</text><text x="400" y="100" class="small">smoking causes cancer</text>
+</svg>
+<figcaption>A confounder is linked to the exposure <b>and</b> independently causes the outcome, and isn't on the causal path between them.</figcaption>
+</figure>
+<p>Control confounding in the <b>design</b> with <b>randomization</b> (the only method that also balances unknown confounders), <b>matching</b> (pair each case with a control of the same age, sex, smoking status) or <b>restriction</b> (only study non-smokers). In the <b>analysis</b>, use <b>stratification</b> (analyze smokers and non-smokers separately) or multivariable regression. <span class="t">Confounding by indication</span> <span class="d">(sicker patients are more likely to get a drug, so the drug looks harmful)</span> is a common trap in observational drug studies.</p>
+<div class="two">
+<div class="box"><h4>Confounding</h4>Stratify by the third variable and the association <b>disappears or shrinks</b> in every stratum, and the strata agree with each other. It's a distortion to remove.</div>
+<div class="box"><h4>Effect modification</h4>Stratify and the association is <b>different in each stratum</b> (e.g. a drug works in women but not men). It's a real biological finding to report, not a bias.</div>
+</div>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+<div class="mcq" data-q="q15"></div>
+</section>
+
+<section id="data" class="band">
+<h2>5. Describing data</h2>
+<p><b>Types of data</b>: <b>nominal</b> (categories with no order: blood group), <b>ordinal</b> (ordered categories: cancer stage, pain mild/moderate/severe), <b>interval</b> (equal steps, no true zero: °C) and <b>ratio</b> (true zero: weight, heart rate). The type decides which statistical test you can use.</p>
+<div class="two">
+<div class="box"><h4>The normal distribution</h4>
+<svg viewBox="0 0 320 180" width="100%" role="img" aria-label="Normal curve with 68, 95 and 99.7 percent bands"><path d="M10 150 C80 150 110 20 160 20 C210 20 240 150 310 150" class="sr" stroke-width="2.5" fill="none"/><line x1="10" y1="150" x2="310" y2="150" class="sk"/><g class="sm" stroke-dasharray="3 3"><line x1="128" y1="40" x2="128" y2="150"/><line x1="192" y1="40" x2="192" y2="150"/><line x1="96" y1="80" x2="96" y2="150"/><line x1="224" y1="80" x2="224" y2="150"/><line x1="64" y1="120" x2="64" y2="150"/><line x1="256" y1="120" x2="256" y2="150"/></g><text x="160" y="172" text-anchor="middle" class="small">mean = median = mode</text><text x="160" y="110" text-anchor="middle" class="small">68%</text><text x="112" y="142" text-anchor="middle" class="small">95%</text><text x="60" y="112" text-anchor="end" class="small">99.7%</text></svg>
+68% of values lie within 1 SD of the mean, 95% within 2 SD (1.96 exactly), 99.7% within 3 SD. So 2.5% lie above +2 SD and 2.5% below −2 SD. This is why "normal ranges" for lab tests label 5% of healthy people abnormal.</div>
+<div class="box"><h4>Skewed distributions</h4>
+<svg viewBox="0 0 320 180" width="100%" role="img" aria-label="Positively skewed curve with mode, median and mean marked"><path d="M10 150 C40 150 60 20 90 20 C130 20 170 120 310 148" class="sr" stroke-width="2.5" fill="none"/><line x1="10" y1="150" x2="310" y2="150" class="sk"/><line x1="90" y1="20" x2="90" y2="150" class="sm" stroke-dasharray="3 3"/><line x1="130" y1="38" x2="130" y2="150" class="sm" stroke-dasharray="3 3"/><line x1="175" y1="65" x2="175" y2="150" class="sm" stroke-dasharray="3 3"/><text x="90" y="170" text-anchor="middle" class="small">mode</text><text x="130" y="170" text-anchor="middle" class="small">median</text><text x="175" y="170" text-anchor="middle" class="small">mean</text><text x="200" y="100" class="small">tail to the right</text></svg>
+<b>Positive (right) skew</b>: a long tail of high values (income, hospital length of stay). The mean is dragged toward the tail: <b>mean &gt; median &gt; mode</b>. Negative skew reverses it. For skewed data, report the median.</div>
+</div>
+<div class="pearl"><b>Remember skew by the tail:</b> the tail is where the name points (positive = tail toward higher values), and the mean follows the tail because extreme values pull it. The mode stays at the peak.</div>
+<h3>Spread, and how sure we are of the mean</h3>
+<ul>
+<li><b>Standard deviation (SD)</b>: how spread out individual values are.</li>
+<li><b>Standard error of the mean (SEM)</b> = SD ÷ √n: how precisely the sample mean estimates the true population mean. Bigger samples give smaller SEM.</li>
+<li><b>95% confidence interval for a mean</b> ≈ mean ± 1.96 × SEM: the range that, if the study were repeated many times, would contain the true mean 95% of the time.</li>
+</ul>
+<h3>Precision vs accuracy</h3>
+<figure>
+<svg viewBox="0 0 660 180" width="100%" role="img" aria-label="Four targets showing combinations of precision and accuracy">
+<g class="sm" fill="none" stroke-width="1.5">
+<circle cx="90" cy="80" r="60"/><circle cx="90" cy="80" r="35"/><circle cx="90" cy="80" r="10"/>
+<circle cx="250" cy="80" r="60"/><circle cx="250" cy="80" r="35"/><circle cx="250" cy="80" r="10"/>
+<circle cx="410" cy="80" r="60"/><circle cx="410" cy="80" r="35"/><circle cx="410" cy="80" r="10"/>
+<circle cx="570" cy="80" r="60"/><circle cx="570" cy="80" r="35"/><circle cx="570" cy="80" r="10"/></g>
+<g class="fr"><circle cx="88" cy="78" r="4"/><circle cx="93" cy="82" r="4"/><circle cx="86" cy="84" r="4"/><circle cx="94" cy="76" r="4"/>
+<circle cx="275" cy="50" r="4"/><circle cx="280" cy="55" r="4"/><circle cx="273" cy="57" r="4"/><circle cx="282" cy="48" r="4"/>
+<circle cx="380" cy="60" r="4"/><circle cx="440" cy="95" r="4"/><circle cx="400" cy="115" r="4"/><circle cx="425" cy="50" r="4"/>
+<circle cx="545" cy="40" r="4"/><circle cx="600" cy="60" r="4"/><circle cx="560" cy="120" r="4"/><circle cx="530" cy="85" r="4"/></g>
+<g text-anchor="middle" class="small"><text x="90" y="160">accurate + precise</text><text x="250" y="160">precise, not accurate</text><text x="410" y="160">accurate on average,</text><text x="410" y="175">not precise</text><text x="570" y="160">neither</text></g>
+</svg>
+<figcaption><b>Precision</b> (reliability) = consistency of repeated measures; reduced by <b>random</b> error. <b>Accuracy</b> (validity) = closeness to the truth; reduced by <b>systematic</b> error (bias). A scale that always reads 2 kg heavy is precise but not accurate.</figcaption>
+</figure>
+<div class="mcq" data-q="q16"></div>
+<div class="mcq" data-q="q17"></div>
+<div class="mcq" data-q="q18"></div>
+</section>
+
+<section id="hypothesis" class="band">
+<h2>6. Hypothesis testing</h2>
+<p>A study starts by assuming the <b>null hypothesis (H0)</b>: no difference or no association. The data then decide whether that assumption looks untenable. Two kinds of mistake are possible:</p>
+<div class="scroll"><table class="t22"><thead><tr><th></th><th>Truth: real effect</th><th>Truth: no effect (H0 true)</th></tr></thead><tbody>
+<tr><th>Study finds an effect</th><td>Correct: <b>power</b> (1 − β)</td><td><b>Type I error (α)</b><br>false positive</td></tr>
+<tr><th>Study finds no effect</th><td><b>Type II error (β)</b><br>false negative</td><td>Correct</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Type I = "seeing" something that isn't there</b> (convicting an innocent person). <b>Type II = missing something that is</b> (letting a guilty person go, "blind"). α is usually set at 0.05; β usually at 0.2, giving 80% power.</div>
+<ul>
+<li><b>p-value</b>: the probability of getting a result at least this extreme <b>if the null hypothesis were true</b>. If p &lt; α (0.05), reject H0: "statistically significant". It is <b>not</b> the probability that the null hypothesis is true, and it says nothing about how big or important the effect is.</li>
+<li><b>Power</b> = probability of detecting a real effect. It increases with a <b>larger sample size</b> (the main lever), a <b>bigger true effect</b>, <b>less variability</b> and a higher α. An underpowered study that finds "no difference" hasn't shown there isn't one.</li>
+<li><b>Multiple comparisons</b>: test 20 outcomes at α = 0.05 and you expect about one false positive by chance. Correct with methods such as Bonferroni (divide α by the number of tests). Subgroup analyses decided after seeing the data (<b>post hoc</b>) are hypothesis-generating only.</li>
+</ul>
+<h3>Confidence intervals: the quick read</h3>
+<div class="two">
+<div class="box"><h4>Ratios (RR, OR, HR)</h4>No effect = <b>1</b>. If the 95% CI <b>includes 1</b>, the result is not significant at p = 0.05. E.g. RR 1.4 (0.9 to 2.1): not significant.</div>
+<div class="box"><h4>Differences (in means or risks)</h4>No effect = <b>0</b>. If the 95% CI <b>includes 0</b>, not significant. Narrower interval = more precise estimate (bigger sample).</div>
+</div>
+<p>When comparing two groups' own CIs: if they <b>don't overlap</b>, the difference is significant; if they overlap, it may or may not be.</p>
+<h3>Choosing the test</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Comparing</th><th>Test</th></tr></thead><tbody>
+<tr><td data-l="Comparing"><b>Means</b> of 2 groups (continuous data)</td><td data-l="Test"><b>t-test</b> (paired if the same people before and after)</td></tr>
+<tr><td data-l="Comparing"><b>Means</b> of 3 or more groups</td><td data-l="Test"><b>ANOVA</b> (analysis of variance)</td></tr>
+<tr><td data-l="Comparing"><b>Proportions</b> or categories (yes/no, nominal)</td><td data-l="Test"><b>Chi-square (χ²)</b>; <b>Fisher exact test</b> if numbers are small</td></tr>
+<tr><td data-l="Comparing">Relationship between two continuous variables</td><td data-l="Test"><b>Correlation</b> (Pearson r) and <b>regression</b></td></tr>
+</tbody></table></div>
+<p>Mnemonic: <b>t</b>-test for <b>t</b>wo means, <b>ANOVA</b> for <b>A</b>ny <b>N</b>umber <b>O</b>f <b>V</b>ariables (means), <b>chi</b>-square for <b>c</b>ategories.</p>
+<p><b>Correlation coefficient r</b> runs from −1 (perfect negative) through 0 (none) to +1 (perfect positive); it measures how tightly points lie on a line, not the slope. <b>r²</b> (coefficient of determination) is the fraction of variation in one variable explained by the other: r = 0.6 means 36% explained. Correlation never proves causation. <b>Multiple regression</b> estimates the effect of one variable while holding others constant (a way to adjust for confounders).</p>
+<div class="mcq" data-q="q19"></div>
+<div class="mcq" data-q="q20"></div>
+<div class="mcq" data-q="q21"></div>
+<div class="mcq" data-q="q22"></div>
+</section>
+
+<section id="interpret" class="band">
+<h2>7. Interpreting trials and causation</h2>
+<div class="two">
+<div class="box"><h4>Intention-to-treat (ITT)</h4>Analyze everyone in the group they were <b>randomized</b> to, whether or not they took the treatment. Preserves randomization (so confounders stay balanced) and reflects real-world use; it tends to underestimate the effect (bias toward the null). The preferred primary analysis.</div>
+<div class="box"><h4>Per-protocol / as-treated</h4>Analyze only those who followed the protocol, or by what they actually took. Shows the effect under ideal adherence but breaks randomization, so it can overestimate benefit.</div>
+</div>
+<ul>
+<li><b>Internal validity</b>: did the study measure what it meant to, free of bias, in its own participants? <b>External validity (generalizability)</b>: do the results apply to other people? A trial in young men may not generalize to older women.</li>
+<li><b>Efficacy</b> (works under ideal trial conditions) vs <b>effectiveness</b> (works in everyday practice).</li>
+<li><b>Statistical vs clinical significance</b>: a huge trial can find a statistically significant 1 mmHg drop in blood pressure that helps no one.</li>
+<li><b>Surrogate end points</b> (a lab value or marker, like LDL or HbA1c) are quicker to measure than clinical outcomes (heart attacks, deaths) but don't always predict them.</li>
+<li><b>Kaplan-Meier curve</b>: step graph of the proportion still event-free over time; drops at each event. Separation of curves suggests different survival; a log-rank test compares them; a hazard ratio summarizes the difference.</li>
+</ul>
+<h3>Does the exposure cause the disease? (Bradford Hill criteria)</h3>
+<div class="steps"><div><b>Temporality</b>Cause comes before effect: the only <b>essential</b> criterion</div><div><b>Strength</b>Large RR is harder to explain away</div><div><b>Dose-response</b>More exposure, more disease</div><div><b>Consistency</b>Repeated in different studies and settings</div><div><b>Plausibility</b>A biological mechanism makes sense</div><div><b>Experiment</b>Removing the exposure reduces disease</div></div>
+<p><b>Reverse causality</b>: the "outcome" actually causes the "exposure" (people stop drinking alcohol because they're ill, making non-drinkers look less healthy). Cross-sectional studies are most vulnerable because they can't establish temporality.</p>
+<div class="mcq" data-q="q23"></div>
+<div class="mcq" data-q="q24"></div>
+</section>
+
+<section id="ethics" class="band">
+<h2>8. Research ethics and drug development</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Phase</th><th>Who</th><th>Main question</th></tr></thead><tbody>
+<tr><td data-l="Phase"><b>Preclinical</b></td><td data-l="Who">Cells and animals</td><td data-l="Question">Is it plausibly safe and active?</td></tr>
+<tr><td data-l="Phase"><b>Phase 0</b> (optional)</td><td data-l="Who">Very few people, tiny doses</td><td data-l="Question">Pharmacokinetics: how is it handled in humans?</td></tr>
+<tr><td data-l="Phase"><b>Phase I</b></td><td data-l="Who">Small number of <b>healthy volunteers</b> (patients for toxic drugs such as chemotherapy)</td><td data-l="Question"><b>Safety</b>, toxicity, dose range, pharmacokinetics</td></tr>
+<tr><td data-l="Phase"><b>Phase II</b></td><td data-l="Who">Small number of <b>patients</b> with the disease</td><td data-l="Question">Does it <b>work</b>? Optimal dose, short-term side effects</td></tr>
+<tr><td data-l="Phase"><b>Phase III</b></td><td data-l="Who">Large numbers of patients, randomized against standard care or placebo</td><td data-l="Question">Is it better than or as good as current treatment? Leads to <b>FDA approval</b></td></tr>
+<tr><td data-l="Phase"><b>Phase IV</b></td><td data-l="Who">The general population after approval</td><td data-l="Question"><b>Postmarketing surveillance</b>: rare and long-term adverse effects</td></tr>
+</tbody></table></div>
+<p>Mnemonic: Phase I "Is it safe?", II "Does it work?", III "Is it better?", IV "Can it stay?"</p>
+<div class="why"><b>Reason it out: why rare side effects show up only in phase IV.</b> To have a good chance of seeing an adverse effect that occurs in 1 in 10,000 people, you need tens of thousands of exposed patients. Phase III trials rarely enrol that many, so very rare effects (like drug-induced liver failure) only appear once millions take the drug.</div>
+<ul>
+<li><b>Informed consent for research</b>: purpose, procedures, risks, benefits, alternatives, confidentiality, and that participation is <b>voluntary</b> and the participant can <b>withdraw at any time without affecting their medical care</b>. Children give assent; parents give permission.</li>
+<li><b>Institutional review board (IRB)</b>: an independent committee that must approve and oversee research on humans, weighing risks against benefits and checking consent.</li>
+<li><b>HIPAA</b> <span class="d">(Health Insurance Portability and Accountability Act: US law protecting identifiable health information)</span>: research uses de-identified data, or needs patient authorization or an IRB waiver.</li>
+<li><b>Data and safety monitoring board</b>: an independent group that runs <b>interim analyses</b> and can stop a trial early for clear <b>benefit</b>, clear <b>harm</b>, or <b>futility</b>.</li>
+<li><b>Placebo</b> is appropriate only when no proven effective treatment exists, or when added on top of standard care, or when withholding treatment causes no serious harm. <span class="t">Equipoise</span> <span class="d">(genuine uncertainty about which arm is better)</span> is needed to randomize ethically.</li>
+<li><b>Off-label use</b>: prescribing an FDA-approved drug for an unapproved indication, dose or population is legal and common when supported by evidence, but drug companies can't promote it.</li>
+</ul>
+<div class="mcq" data-q="q25"></div>
+<div class="mcq" data-q="q26"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q4:["Researchers identify 150 patients with amyotrophic lateral sclerosis and 300 people without it, matched for age and sex, and ask all of them about past pesticide exposure. Which measure of association should they report?",["Relative risk","Odds ratio","Incidence rate","Hazard ratio","Prevalence ratio"],1,"Starting from the outcome (cases and controls) and looking back for exposure is a case-control study, which gives an odds ratio. Relative risk and incidence need a cohort followed from exposure; a hazard ratio comes from survival analysis; prevalence ratios come from cross-sectional studies."],
+q5:["In a cohort study, 40 of 400 people with high cholesterol and 30 of 600 with normal cholesterol have a myocardial infarction over 10 years. What is the relative risk?",["0.05","2.0","2.1","0.5","20"],1,"Risk in exposed = 40/400 = 0.10; unexposed = 30/600 = 0.05; RR = 0.10/0.05 = 2.0. 2.1 is the odds ratio (40×570)/(360×30); 0.05 is the attributable risk (and unexposed risk); 0.5 is the inverse."],
+q6:["In a trial, 10% of patients on placebo and 6% on a new anticoagulant have a stroke within 2 years. How many patients must be treated for 2 years to prevent one stroke?",["4","25","40","10","2.5"],1,"ARR = 10% − 6% = 4% = 0.04; NNT = 1/0.04 = 25. 40% is the relative risk reduction (4/10); 4 is the ARR as a percentage; the others don't follow from the formula."],
+q7:["A case-control study finds that 80 of 200 patients with bladder cancer and 40 of 200 controls worked with aniline dyes. What is the odds ratio?",["2.0","2.67","0.38","1.5","4.0"],1,"OR = ad/bc = (80 × 160)/(120 × 40) = 12,800/4,800 = 2.67. 2.0 is the ratio of exposure proportions (0.4/0.2), which isn't an odds ratio; 0.38 is the inverse."],
+q8:["A new test is given to 200 people with a disease (180 test positive) and 800 without (80 test positive). What is the positive predictive value?",["90%","69%","97%","20%","31%"],1,"PPV = TP/(TP + FP) = 180/(180 + 80) = 69%. 90% is both the sensitivity (180/200) and specificity (720/800); 97% is the NPV (720/740); 20% is the prevalence."],
+q9:["A screening test validated in a specialist clinic (disease prevalence 30%) is introduced for the general population (prevalence 2%). Which change is expected?",["Sensitivity falls","PPV falls and NPV rises","Specificity rises","PPV rises and NPV falls","No change in any value"],1,"Sensitivity and specificity are properties of the test and don't change with prevalence. With fewer true cases, false positives make up more of the positives (PPV falls) and negatives are even more likely to be truly negative (NPV rises)."],
+q10:["The cut-off for diagnosing diabetes on fasting glucose is lowered from 126 to 110 mg/dL. Which of the following will increase?",["Specificity","Sensitivity","Positive predictive value","Number of true negatives","Number of false negatives"],1,"A lower cut-off labels more people positive, catching more true cases (sensitivity up, false negatives down, NPV up) at the cost of more false positives (specificity down, PPV down, fewer true negatives)."],
+q11:["A patient has a 20% pre-test probability of pulmonary embolism. A test with a positive likelihood ratio of 8 is positive. What is the post-test probability?",["20%","67%","89%","40%","96%"],1,"Pre-test odds = 0.2/0.8 = 0.25. Post-test odds = 0.25 × 8 = 2. Probability = 2/(1 + 2) = 67%. Multiplying probability directly by the LR (160%) is the classic error; 89% would need odds of 8."],
+q12:["A new lung cancer screening program finds that 5-year survival after diagnosis rose from 15% to 30%, but lung cancer death rates in the population are unchanged. Which best explains this?",["Length-time bias only","Lead-time bias","Recall bias","Hawthorne effect","Confounding by indication"],1,"Earlier diagnosis starts the survival clock earlier without delaying death, so survival lengthens while mortality stays the same: lead-time bias. Length-time bias also inflates survival but is about detecting slow tumors, and the unchanged mortality with earlier diagnosis is the lead-time signature. The others aren't related to screening timing."],
+q13:["A hospital measures hand hygiene compliance using staff observers who stand visibly on the wards. Compliance is 95% during the audit week but 60% on hidden camera review. Which bias explains the difference?",["Recall bias","Hawthorne effect","Berkson bias","Pygmalion effect","Lead-time bias"],1,"People change behavior when they know they're being watched: the Hawthorne effect. Pygmalion is the researcher's belief affecting outcomes; recall bias is about memory; Berkson bias about hospital-based controls."],
+q14:["An observational study finds that coffee drinkers have higher rates of lung cancer. After stratifying by smoking status, there is no association in either smokers or non-smokers. What does this show?",["Effect modification by smoking","Confounding by smoking","Coffee causes lung cancer only in smokers","Recall bias","Reverse causality"],1,"The association vanishes in every stratum, so smoking (linked to coffee drinking and causing cancer) was a confounder. Effect modification would show different associations in each stratum."],
+q15:["A case-control study asks mothers of infants with cleft palate and mothers of healthy infants about medications taken in early pregnancy. Mothers of affected infants report more drug use. Which bias is most likely?",["Selection bias","Recall bias","Lead-time bias","Observer bias","Attrition bias"],1,"Mothers of affected children search their memories harder for possible causes, so exposure is reported unequally: recall bias, typical of case-control studies. Using prescription records reduces it."],
+q16:["Serum levels of a hormone are normally distributed with a mean of 100 and standard deviation of 10. What percentage of healthy people have levels above 120?",["5%","2.5%","16%","0.15%","32%"],1,"120 is 2 SD above the mean. 95% lie within ±2 SD, leaving 5% outside, split equally: 2.5% above. 16% is above +1 SD; 0.15% above +3 SD."],
+q17:["Annual household incomes in a city are strongly positively skewed. Which relationship is expected?",["Mean = median = mode","Mean > median > mode","Mode > median > mean","Median > mean > mode","Mean < mode < median"],1,"A positive (right) skew has a long tail of high values that pulls the mean up: mean > median > mode. Equality applies only to a symmetrical normal distribution; mode > median > mean is negative skew."],
+q18:["A clinic's scale gives readings within 0.1 kg of each other on repeated weighing, but every reading is 2 kg above the true weight. How should the scale be described?",["Accurate but not precise","Precise but not accurate","Accurate and precise","Neither accurate nor precise","Valid and reliable"],1,"Consistent readings mean precision (reliability); a constant offset from the truth is systematic error, so it isn't accurate (valid)."],
+q19:["A trial of 40 patients finds no significant difference between a new analgesic and placebo (p = 0.30). Later trials show the drug works. Which error occurred, and what would have best prevented it?",["Type I error; lower alpha","Type II error; larger sample size","Type I error; blinding","Type II error; per-protocol analysis","Type I error; larger sample size"],1,"Missing a real effect is a type II error, from low power. Power rises mainly with larger sample size. Type I errors are false positives; blinding and per-protocol analysis don't address power."],
+q20:["A cohort study reports that a medication is associated with hip fracture: relative risk 1.4 (95% CI 0.9 to 2.1). What is the correct interpretation?",["The drug significantly increases fracture risk by 40%","The result is not statistically significant at p = 0.05","The drug is protective","The p-value is below 0.05","The study proves no association exists"],1,"For a ratio, no effect is 1; the 95% CI includes 1, so the result isn't significant at the 5% level. It doesn't prove no association (the study may be underpowered), and a CI above 1 throughout would be needed to call it significant harm."],
+q21:["Researchers compare mean LDL cholesterol among patients on four different diets. Which statistical test is most appropriate?",["t-test","ANOVA","Chi-square test","Fisher exact test","Pearson correlation"],1,"Comparing means of 3 or more groups uses ANOVA. A t-test compares two means; chi-square and Fisher exact compare proportions; correlation relates two continuous variables."],
+q22:["A study reports a correlation coefficient of r = 0.6 between BMI and systolic blood pressure. What proportion of the variation in systolic blood pressure is explained by BMI?",["60%","36%","6%","0.6%","Cannot be determined"],1,"The coefficient of determination r² = 0.6² = 0.36, so 36% of the variation is explained. r itself (0.6) describes strength and direction, not variance explained."],
+q23:["In a randomized trial, 20% of patients assigned to a new drug stop taking it because of side effects. The investigators analyze these patients in the drug group anyway. What is this approach called, and what does it preserve?",["Per-protocol analysis; adherence","Intention-to-treat analysis; the balance created by randomization","As-treated analysis; statistical power","Crossover analysis; within-person comparison","Subgroup analysis; external validity"],1,"Analyzing by assigned group is intention-to-treat, which keeps the groups comparable as randomized and reflects real-world use. Per-protocol excludes non-adherent patients, breaking randomization."],
+q24:["A survey finds that people who currently exercise have less depression than those who don't. Which limitation most prevents concluding that exercise prevents depression?",["Low statistical power","The study can't establish temporality","Lead-time bias","Effect modification","Small confidence intervals"],1,"A cross-sectional study measures exposure and outcome at the same time, so it can't show which came first (depression could reduce exercise: reverse causality). Temporality is the one essential causal criterion."],
+q25:["Two years after approval of a new diabetes drug taken by millions of patients, several cases of fatal pancreatitis are reported. In which phase of drug development is this typically detected?",["Phase I","Phase IV","Phase II","Phase III","Preclinical"],1,"Rare adverse effects need very large numbers of exposed people, so they appear in postmarketing surveillance (phase IV). Phase I tests safety in a few volunteers; phase II efficacy and dosing; phase III efficacy against standard care before approval."],
+q26:["A participant in a clinical trial tells her physician she wants to leave the study because of the time commitment. What is the most appropriate response?",["Ask her to complete the trial because her data are needed","Accept her withdrawal and assure her that her usual care won't be affected","Require her to obtain IRB approval to withdraw","Withdraw her from the practice","Tell her she must repay study expenses"],1,"Participation in research is voluntary and can be withdrawn at any time without penalty or any effect on medical care. Pressuring her, requiring permission or penalizing her would violate informed consent."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Absolute risk reduction (ARR)","Control event rate minus treatment event rate"],["Accuracy","Closeness of a measurement to the true value (validity)"],["Alpha (α)","Accepted probability of a type I error, usually 0.05"],["ANOVA","Test comparing means of three or more groups"],["Attributable risk","Extra risk caused by an exposure: risk in exposed minus unexposed"],["Berkson bias","Selection bias from using hospital patients as controls"],["Beta (β)","Probability of a type II error"],["Blinding","Keeping participants or assessors unaware of group allocation"],["Case-control study","Starts from people with and without the outcome, looks back for exposure"],["Chi-square test","Compares proportions or categories between groups"],["Cohort study","Follows exposed and unexposed people to see who develops the outcome"],["Confidence interval","Range likely to contain the true value (95% of the time for a 95% CI)"],["Confounder","Third factor linked to exposure and causing the outcome"],["Cross-sectional study","Measures exposure and outcome at one point in time"],["Ecological fallacy","Assuming a population-level association applies to individuals"],["Effect modification","Exposure's effect differs across levels of a third variable"],["Equipoise","Genuine uncertainty about which trial arm is better"],["Hawthorne effect","Behavior changes because people know they're being studied"],["Hazard ratio","Relative event rate over time from survival analysis"],["Heterogeneity","Differences between studies that make pooling questionable"],["Intention-to-treat","Analyzing participants in the group they were randomized to"],["IRB","Institutional review board: approves and oversees human research"],["Kaplan-Meier curve","Step graph of event-free survival over time"],["Lead-time bias","Earlier diagnosis makes survival look longer without delaying death"],["Length-time bias","Screening preferentially detects slow-growing disease"],["Likelihood ratio","How much a test result changes the odds of disease"],["NNT","Number needed to treat for one person to benefit: 1/ARR"],["Null hypothesis","Assumption of no difference or no association"],["Odds ratio","Odds of exposure in cases ÷ odds in controls (ad/bc)"],["p-value","Chance of a result this extreme if the null hypothesis were true"],["Power","Probability of detecting a real effect (1 − β)"],["Precision","Consistency of repeated measurements (reliability)"],["Publication bias","Negative studies less likely to be published"],["Recall bias","Cases remember exposures differently from controls"],["Relative risk","Risk in exposed ÷ risk in unexposed"],["ROC curve","Plot of sensitivity against false positive rate across cut-offs"],["Sensitivity","Proportion of diseased people who test positive"],["Specificity","Proportion of healthy people who test negative"],["Standard error of the mean","SD ÷ √n; precision of a sample mean"],["Surrogate end point","Marker used in place of a clinical outcome (e.g. LDL)"],["Type I error","False positive: finding an effect that isn't real"],["Type II error","False negative: missing a real effect"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

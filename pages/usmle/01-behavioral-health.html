@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Behavioral health revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to behavioral health and psychiatry: neurotransmitters, duration criteria, psychotic disorders, antipsychotics and extrapyramidal effects, depression, bipolar disorder, antidepressants, lithium, serotonin syndrome, neuroleptic malignant syndrome, anxiety, OCD, PTSD, somatic symptom and factitious disorders, malingering, eating disorders, childhood disorders, personality disorders, defense mechanisms, conditioning, substance intoxication and withdrawal, delirium, grief and suicide. Reasoning boxes, diagrams, a glossary and clickable vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Behavioral health, reasoned from first principles</h1>
+<p>The Behavioral Health section of the USMLE Step 1 outline, plus the psychopharmacology Step 1 tests with it. Psychiatry looks like lists, but most of it follows from three ideas: diagnoses are defined by <b>symptom clusters and how long they last</b>, you <b>rule out medical and drug causes first</b>, and drug effects and side effects are predictable from <b>which receptors a drug hits</b>.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#foundations">Foundations: transmitters, time and exclusion</a><a href="#psychosis">Psychotic disorders</a><a href="#antipsychotics">Antipsychotics: predict every side effect</a><a href="#mood">Mood disorders</a><a href="#antidepressants">Antidepressants and mood stabilizers</a><a href="#anxiety">Anxiety, OCD and trauma-related disorders</a><a href="#somatic">Somatic symptom, factitious disorders and malingering</a><a href="#eating">Eating disorders</a><a href="#childhood">Disorders starting in childhood</a><a href="#personality">Personality disorders, defenses and learning</a><a href="#substances">Substance use: intoxication and withdrawal</a><a href="#other">Delirium, dissociation and other topics</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#foundations">Foundations: transmitters, time and exclusion</a><a href="#psychosis">Psychotic disorders</a><a href="#antipsychotics">Antipsychotics: predict every side effect</a><a href="#mood">Mood disorders</a><a href="#antidepressants">Antidepressants and mood stabilizers</a><a href="#anxiety">Anxiety, OCD and trauma-related disorders</a><a href="#somatic">Somatic symptom, factitious disorders and malingering</a><a href="#eating">Eating disorders</a><a href="#childhood">Disorders starting in childhood</a><a href="#personality">Personality disorders, defenses and learning</a><a href="#substances">Substance use: intoxication and withdrawal</a><a href="#other">Delirium, dissociation and other topics</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="foundations">
+<h2>1. Foundations: transmitters, time and exclusion</h2>
+<p>Unlike most of medicine, psychiatry has almost no diagnostic blood test or scan. So the diagnostic manual (the <span class="t">DSM-5-TR</span> <span class="d">(Diagnostic and Statistical Manual of Mental Disorders, 5th edition, text revision: the US rulebook for psychiatric diagnosis)</span>) defines each disorder by <b>which symptoms</b> are present, <b>how long</b> they last, and whether they cause <b>distress or impaired function</b>. Step 1 loves to test the time cut-offs, so learn them as a picture, not a list.</p>
+
+<h3>The clock: minimum durations</h3>
+<figure>
+<svg viewBox="0 0 700 400" width="100%" role="img" aria-label="Timeline on a logarithmic scale showing minimum durations for psychiatric diagnoses">
+<g class="sm" stroke-width="1">
+<line x1="200" y1="30" x2="200" y2="360"/><line x1="280" y1="30" x2="280" y2="360" stroke-dasharray="3 4"/><line x1="342" y1="30" x2="342" y2="360" stroke-dasharray="3 4"/><line x1="392" y1="30" x2="392" y2="360" stroke-dasharray="3 4"/><line x1="448" y1="30" x2="448" y2="360" stroke-dasharray="3 4"/><line x1="528" y1="30" x2="528" y2="360" stroke-dasharray="3 4"/><line x1="579" y1="30" x2="579" y2="360" stroke-dasharray="3 4"/><line x1="630" y1="30" x2="630" y2="360" stroke-dasharray="3 4"/><line x1="680" y1="30" x2="680" y2="360" stroke-dasharray="3 4"/>
+</g>
+<g class="small" text-anchor="middle"><text x="200" y="380">1 day</text><text x="280" y="380">3 d</text><text x="342" y="380">1 wk</text><text x="392" y="380">2 wk</text><text x="448" y="380">1 mo</text><text x="528" y="380">3 mo</text><text x="579" y="380">6 mo</text><text x="630" y="380">1 yr</text><text x="680" y="380">2 yr</text></g>
+<g text-anchor="end">
+<text x="190" y="49">Brief psychotic disorder</text>
+<text x="190" y="79">Schizophreniform disorder</text>
+<text x="190" y="109">Schizophrenia</text>
+<text x="190" y="139">Acute stress disorder</text>
+<text x="190" y="169">PTSD</text>
+<text x="190" y="199">Hypomanic episode</text>
+<text x="190" y="229">Manic episode</text>
+<text x="190" y="259">Major depressive episode</text>
+<text x="190" y="289">GAD, phobias, social anxiety</text>
+<text x="190" y="319">Prolonged grief (adults)</text>
+<text x="190" y="349">Persistent depressive, cyclothymia</text>
+</g>
+<rect x="200" y="38" width="248" height="16" rx="5" class="fr" opacity=".55"/>
+<rect x="448" y="68" width="131" height="16" rx="5" class="fr" opacity=".8"/>
+<rect x="579" y="98" width="101" height="16" rx="5" class="fr"/>
+<rect x="280" y="128" width="168" height="16" rx="5" class="ft" opacity=".6"/>
+<rect x="448" y="158" width="232" height="16" rx="5" class="ft"/>
+<g class="fa"><circle cx="301" cy="194" r="7"/><circle cx="342" cy="224" r="7"/></g>
+<line x1="301" y1="194" x2="680" y2="194" class="sk" stroke-width="2" stroke-dasharray="2 4"/>
+<line x1="342" y1="224" x2="680" y2="224" class="sk" stroke-width="2" stroke-dasharray="2 4"/>
+<circle cx="392" cy="254" r="7" class="fr"/><line x1="392" y1="254" x2="680" y2="254" class="sk" stroke-width="2" stroke-dasharray="2 4"/>
+<circle cx="579" cy="284" r="7" class="ft"/><line x1="579" y1="284" x2="680" y2="284" class="sk" stroke-width="2" stroke-dasharray="2 4"/>
+<circle cx="630" cy="314" r="7" class="fm"/><line x1="630" y1="314" x2="680" y2="314" class="sk" stroke-width="2" stroke-dasharray="2 4"/>
+<circle cx="680" cy="344" r="7" class="fr"/>
+<text x="306" y="216" class="small">4 days</text><text x="347" y="246" class="small">1 week (or any length if hospitalized)</text><text x="397" y="276" class="small">2 weeks</text><text x="530" y="306" class="small">6 months</text><text x="585" y="336" class="small">12 months</text><text x="600" y="370" class="small"></text>
+<text x="210" y="24" class="small">Bars = the window a diagnosis covers. Dots = minimum duration, "at least this long".</text>
+</svg>
+<figcaption>Log time scale. Psychosis: under 1 month is brief, 1 to 6 months schizophreniform, over 6 months schizophrenia. Trauma: 3 days to 1 month is acute stress disorder, over 1 month is PTSD. Chronic low-grade mood (persistent depressive disorder, cyclothymia) needs 2 years.</figcaption>
+</figure>
+<div class="why"><b>Reason it out:</b> the durations are not random. Short, intense reactions to stress are common and often resolve, so the manual waits before attaching a chronic label. That's why the same symptoms get a "brief" name first and a lifelong one only once they've persisted. If you remember the <b>logic</b> (short = reactive and likely to pass, long = established disorder), the cut-offs are easier to hang on to.</div>
+
+<h3>Always exclude the body and drugs first</h3>
+<p>Almost every psychiatric diagnosis has the rule "not better explained by a substance or another medical condition". Hyperthyroidism looks like anxiety; hypothyroidism, Cushing syndrome and pancreatic cancer look like depression; stimulants, steroids and anticholinergic drugs cause psychosis; alcohol and benzodiazepine withdrawal cause anxiety and hallucinations. On Step 1, a vignette with a new psychiatric symptom plus a clue (weight loss, tremor, new drug, older age, abnormal vital signs) is usually testing a <b>medical or substance cause</b>.</p>
+
+<h3>The transmitter map</h3>
+<p>Psychiatric drugs work by raising or lowering the signal at particular <span class="t">neurotransmitters</span> <span class="d">(chemicals that carry a signal across the gap between neurons)</span>. Knowing where each is made and what happens when it's too high or low lets you predict both disease and drug effects.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Transmitter</th><th>Made mainly in</th><th>Too little linked to</th><th>Too much linked to</th></tr></thead><tbody>
+<tr><td data-l="Transmitter"><b>Dopamine</b></td><td data-l="Made in"><span class="t">Ventral tegmental area</span> <span class="d">(VTA, midbrain)</span> and <span class="t">substantia nigra</span> <span class="d">(midbrain nucleus that feeds the movement circuits)</span></td><td data-l="Too little">Parkinson disease, depression, negative symptoms</td><td data-l="Too much">Psychosis, Huntington disease</td></tr>
+<tr><td data-l="Transmitter"><b>Norepinephrine</b></td><td data-l="Made in"><span class="t">Locus coeruleus</span> <span class="d">(pons; the brain's alarm center)</span></td><td data-l="Too little">Depression</td><td data-l="Too much">Anxiety, panic</td></tr>
+<tr><td data-l="Transmitter"><b>Serotonin (5-HT)</b></td><td data-l="Made in"><span class="t">Raphe nuclei</span> <span class="d">(brainstem midline)</span></td><td data-l="Too little">Depression, anxiety</td><td data-l="Too much">Serotonin syndrome (drug toxicity)</td></tr>
+<tr><td data-l="Transmitter"><b>Acetylcholine</b></td><td data-l="Made in"><span class="t">Basal nucleus of Meynert</span> <span class="d">(forebrain, projects to cortex)</span></td><td data-l="Too little">Alzheimer disease, delirium (anticholinergic drugs)</td><td data-l="Too much">Contributes to Parkinson tremor (relative excess when dopamine falls)</td></tr>
+<tr><td data-l="Transmitter"><b>GABA</b></td><td data-l="Made in"><span class="t">Nucleus accumbens</span> <span class="d">and throughout the brain; the main brake</span></td><td data-l="Too little">Anxiety, seizures, Huntington disease</td><td data-l="Too much">Sedation (drugs: alcohol, benzodiazepines)</td></tr>
+<tr><td data-l="Transmitter"><b>Glutamate</b></td><td data-l="Made in">Throughout the cortex; the main accelerator, acting on <span class="t">NMDA receptors</span> <span class="d">(a glutamate receptor; blocked by PCP and ketamine)</span></td><td data-l="Too little">Blocking NMDA receptors causes psychosis (PCP)</td><td data-l="Too much">Excitotoxicity (seizures, stroke damage)</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Pattern to spot:</b> depression = low norepinephrine, serotonin and dopamine; anxiety = high norepinephrine, low GABA and serotonin; schizophrenia = high dopamine (in one pathway). Every drug class below is just an attempt to reverse one of these.</div>
+<div class="mcq" data-q="q1"></div>
+</section>
+
+<section id="psychosis" class="band">
+<h2>2. Psychotic disorders</h2>
+<p><span class="t">Psychosis</span> <span class="d">(loss of contact with reality)</span> is a <b>symptom</b>, not a diagnosis. Its parts:</p>
+<ul>
+<li><span class="t">Delusion</span> <span class="d">(a fixed false belief held despite clear evidence against it, not explained by the person's culture)</span>, e.g. persecutory ("the FBI is watching me"), grandiose, <span class="t">ideas of reference</span> <span class="d">(believing neutral events, like a TV show, carry a special message for you)</span>.</li>
+<li><span class="t">Hallucination</span> <span class="d">(a perception with no external stimulus)</span>. Auditory is typical of schizophrenia. Visual suggests a medical or drug cause (delirium, alcohol withdrawal, Lewy body dementia). Olfactory suggests a temporal lobe seizure. Tactile ("bugs crawling under my skin", <span class="t">formication</span>) suggests cocaine, amphetamines or alcohol withdrawal.</li>
+<li><span class="t">Illusion</span> <span class="d">(a misperception of a real stimulus, e.g. a coat on a chair seen as a person)</span>: common in delirium, not psychosis by itself.</li>
+<li><b>Disorganized thinking</b>, seen in speech: <span class="t">loose associations</span> <span class="d">(jumping between unrelated ideas)</span>, <span class="t">tangentiality</span> <span class="d">(drifting off topic and never returning)</span>, <span class="t">word salad</span> <span class="d">(random words)</span>, <span class="t">neologisms</span> <span class="d">(made-up words)</span>.</li>
+</ul>
+
+<h3>Schizophrenia</h3>
+<div class="two">
+<div class="box"><h4>Positive symptoms (something added)</h4>Delusions, hallucinations, disorganized speech and behavior, <span class="t">catatonia</span> <span class="d">(abnormal movement: immobility, odd posturing, mutism)</span>. Driven by <b>excess dopamine</b> in the mesolimbic pathway; respond well to antipsychotics.</div>
+<div class="box"><h4>Negative symptoms (something taken away)</h4>Flat <span class="t">affect</span> <span class="d">(little visible emotion)</span>, <span class="t">avolition</span> <span class="d">(no motivation)</span>, <span class="t">alogia</span> <span class="d">(poverty of speech)</span>, <span class="t">anhedonia</span> <span class="d">(no pleasure)</span>, social withdrawal. Linked to <b>too little dopamine</b> in the frontal cortex; respond poorly to most antipsychotics and drive long-term disability.</div>
+</div>
+<p><b>Diagnosis:</b> at least 2 of (delusions, hallucinations, disorganized speech, disorganized or catatonic behavior, negative symptoms), with at least one from the first three, and signs lasting <b>over 6 months</b>. Onset is typically late teens to mid 20s in men and late 20s to early 30s in women. Risk: genetics (strongest), cannabis use in adolescence, winter birth, urban upbringing, obstetric complications. The brain shows enlarged lateral ventricles and reduced cortical volume.</p>
+<div class="why"><b>Reason it out: the dopamine hypothesis.</b> Drugs that <b>raise</b> dopamine (amphetamines, cocaine, levodopa) can cause hallucinations and paranoia. Drugs that <b>block</b> dopamine D2 receptors relieve them. So excess dopamine signaling in the limbic system is the best explanation for positive symptoms. But dopamine in the brain runs along four separate pathways, and a drug can't choose which ones it blocks. That single fact explains almost every antipsychotic side effect (next section).</div>
+
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Key feature</th><th>Duration</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Brief psychotic disorder</b></td><td data-l="Key feature">Psychosis, often after a big stressor; full return to normal</td><td data-l="Duration">1 day to under 1 month</td></tr>
+<tr><td data-l="Disorder"><b>Schizophreniform disorder</b></td><td data-l="Key feature">Same symptoms as schizophrenia, not yet long enough</td><td data-l="Duration">1 to 6 months</td></tr>
+<tr><td data-l="Disorder"><b>Schizophrenia</b></td><td data-l="Key feature">As above, with decline in function</td><td data-l="Duration">Over 6 months</td></tr>
+<tr><td data-l="Disorder"><b>Schizoaffective disorder</b></td><td data-l="Key feature">Schizophrenia plus major mood episodes, <b>and</b> at least 2 weeks of psychosis <b>without</b> mood symptoms</td><td data-l="Duration">Mood episodes present for most of the illness</td></tr>
+<tr><td data-l="Disorder"><b>Delusional disorder</b></td><td data-l="Key feature">One or more <b>non-bizarre</b> delusions (could happen in real life, e.g. a spouse's infidelity); otherwise functions normally. Includes <span class="t">folie à deux</span> <span class="d">(a delusion shared by two close people)</span></td><td data-l="Duration">At least 1 month</td></tr>
+<tr><td data-l="Disorder"><b>Mood disorder with psychotic features</b></td><td data-l="Key feature">Psychosis <b>only</b> during a depressive or manic episode</td><td data-l="Duration">Tied to the mood episode</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>The schizoaffective vs mood-with-psychosis test:</b> ask "has there ever been psychosis while the mood was normal?" If yes (for 2 weeks or more), it's schizoaffective. If psychosis only ever appears inside mood episodes, it's a mood disorder with psychotic features.</div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="antipsychotics" class="band">
+<h2>3. Antipsychotics: predict every side effect</h2>
+<p>All antipsychotics block <b>dopamine D2 receptors</b>. Draw the four dopamine pathways and you can predict what blocking each one does.</p>
+<figure>
+<svg viewBox="0 0 700 380" width="100%" role="img" aria-label="Four dopamine pathways and what D2 blockade does in each">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<text x="20" y="22" class="hd">Starts in</text><text x="235" y="22" class="hd">Goes to</text><text x="455" y="22" class="hd">Blocking D2 here causes</text>
+<rect x="20" y="40" width="170" height="60" rx="10" class="fp"/><text x="32" y="66" class="hd">VTA</text><text x="32" y="86" class="small">mesolimbic</text>
+<rect x="235" y="40" width="190" height="60" rx="10" class="fc"/><text x="247" y="66">Limbic system</text><text x="247" y="86" class="small">(nucleus accumbens)</text>
+<rect x="455" y="40" width="225" height="60" rx="10" class="ftb"/><text x="467" y="64" class="hd">Fewer positive symptoms</text><text x="467" y="84" class="small">the therapeutic effect</text>
+<rect x="20" y="120" width="170" height="60" rx="10" class="fp"/><text x="32" y="146" class="hd">VTA</text><text x="32" y="166" class="small">mesocortical</text>
+<rect x="235" y="120" width="190" height="60" rx="10" class="fc"/><text x="247" y="146">Prefrontal cortex</text><text x="247" y="166" class="small">(already low in schizophrenia)</text>
+<rect x="455" y="120" width="225" height="60" rx="10" class="fp"/><text x="467" y="144" class="hd">Negative symptoms no better</text><text x="467" y="164" class="small">or worse (flat, slowed)</text>
+<rect x="20" y="200" width="170" height="60" rx="10" class="fp"/><text x="32" y="226" class="hd">Substantia nigra</text><text x="32" y="246" class="small">nigrostriatal</text>
+<rect x="235" y="200" width="190" height="60" rx="10" class="fc"/><text x="247" y="226">Striatum</text><text x="247" y="246" class="small">(movement control)</text>
+<rect x="455" y="200" width="225" height="60" rx="10" class="fp"/><text x="467" y="224" class="hd">Extrapyramidal symptoms</text><text x="467" y="244" class="small">dystonia, akathisia, parkinsonism, TD</text>
+<rect x="20" y="280" width="170" height="60" rx="10" class="fp"/><text x="32" y="306" class="hd">Hypothalamus</text><text x="32" y="326" class="small">tuberoinfundibular</text>
+<rect x="235" y="280" width="190" height="60" rx="10" class="fc"/><text x="247" y="306">Anterior pituitary</text><text x="247" y="326" class="small">(dopamine = prolactin brake)</text>
+<rect x="455" y="280" width="225" height="60" rx="10" class="fp"/><text x="467" y="304" class="hd">High prolactin</text><text x="467" y="324" class="small">galactorrhea, amenorrhea, gynecomastia</text>
+<g class="sk" stroke-width="2" marker-end="url(#ar)"><line x1="190" y1="70" x2="232" y2="70"/><line x1="425" y1="70" x2="452" y2="70"/><line x1="190" y1="150" x2="232" y2="150"/><line x1="425" y1="150" x2="452" y2="150"/><line x1="190" y1="230" x2="232" y2="230"/><line x1="425" y1="230" x2="452" y2="230"/><line x1="190" y1="310" x2="232" y2="310"/><line x1="425" y1="310" x2="452" y2="310"/></g>
+<text x="20" y="368" class="small">Only the top pathway is the one you want to block. The other three are "collateral damage".</text>
+</svg>
+<figcaption>One drug action (D2 blockade), four pathways, four predictable results.</figcaption>
+</figure>
+
+<h3>The other receptors they hit</h3>
+<p>Many psychiatric drugs (low-potency antipsychotics, tricyclic antidepressants) are "dirty": they also block three other receptors. Each blockade gives a predictable side effect, and this one table covers several drug classes.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Receptor blocked</th><th>Normally does</th><th>So blocking it causes</th></tr></thead><tbody>
+<tr><td data-l="Blocked"><b>Muscarinic (M1)</b>, acetylcholine</td><td data-l="Normally">"Rest and digest": saliva, gut movement, bladder emptying, pupil constriction, memory</td><td data-l="Causes"><b>Anticholinergic</b> effects: dry mouth, constipation, urinary retention, blurred vision, tachycardia, confusion (especially in older adults)</td></tr>
+<tr><td data-l="Blocked"><b>Histamine (H1)</b></td><td data-l="Normally">Wakefulness and appetite signals in the brain</td><td data-l="Causes">Sedation, weight gain</td></tr>
+<tr><td data-l="Blocked"><b>Alpha-1 adrenergic</b></td><td data-l="Normally">Constricts blood vessels, especially when you stand up</td><td data-l="Causes"><span class="t">Orthostatic hypotension</span> <span class="d">(blood pressure drop on standing: dizziness, falls)</span></td></tr>
+</tbody></table></div>
+
+<h3>Typical vs atypical</h3>
+<div class="two">
+<div class="box"><h4>Typical (first generation)</h4>Mainly D2 blockers. <b>High potency</b> (<span class="t">haloperidol</span>, fluphenazine): strong D2 block at low doses, so <b>more extrapyramidal symptoms</b> and NMS, fewer anticholinergic effects. <b>Low potency</b> (<span class="t">chlorpromazine</span>, thioridazine): need big doses, so more H1, M1 and alpha-1 blockade (sedation, anticholinergic, hypotension), fewer extrapyramidal symptoms. Chlorpromazine causes corneal deposits; thioridazine retinal deposits.</div>
+<div class="box"><h4>Atypical (second generation)</h4>Block D2 <b>and</b> serotonin 5-HT2A. Blocking 5-HT2A releases some dopamine in the striatum and cortex, so <b>fewer extrapyramidal symptoms</b> and a little help for negative symptoms. The trade-off is <b>metabolic syndrome</b> (weight gain, high glucose and lipids), worst with olanzapine and clozapine.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Atypical</th><th>Signature thing to know</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Clozapine</b></td><td data-l="Know">Best for <b>treatment-resistant</b> schizophrenia (after 2 failed antipsychotics) and lowers suicide risk. Causes <span class="t">agranulocytosis</span> <span class="d">(near-absent neutrophils)</span>, so the absolute neutrophil count is checked regularly. Also seizures, myocarditis, weight gain, drooling</td></tr>
+<tr><td data-l="Drug"><b>Olanzapine</b></td><td data-l="Know">Most weight gain and metabolic syndrome</td></tr>
+<tr><td data-l="Drug"><b>Risperidone</b></td><td data-l="Know">Behaves most like a typical: <b>hyperprolactinemia</b> and more extrapyramidal symptoms at higher doses</td></tr>
+<tr><td data-l="Drug"><b>Quetiapine</b></td><td data-l="Know">Very sedating (strong H1 block)</td></tr>
+<tr><td data-l="Drug"><b>Ziprasidone</b></td><td data-l="Know">QT prolongation</td></tr>
+<tr><td data-l="Drug"><b>Aripiprazole</b></td><td data-l="Know"><b>Partial</b> D2 agonist (stimulates the receptor a little while blocking full stimulation), so less prolactin rise and less metabolic harm; akathisia is common</td></tr>
+</tbody></table></div>
+
+<h3>Extrapyramidal symptoms: a timeline</h3>
+<p><span class="t">Extrapyramidal symptoms (EPS)</span> <span class="d">(movement problems from blocking dopamine in the nigrostriatal pathway, which helps fine-tune movement)</span> appear in a predictable order. Learn the order and you can name the problem from "how long has she been on the drug?".</p>
+<div class="tl">
+<div></div><div class="h">Hours</div><div class="h">Days</div><div class="h">Weeks</div><div class="h">Months</div><div class="h">Years</div>
+<div class="n" style="grid-column:1">Acute dystonia</div><div class="b inf" style="grid-column:2/4">Muscle spasm</div>
+<div class="n" style="grid-column:1">Akathisia</div><div class="b tox" style="grid-column:3/5">Restlessness</div>
+<div class="n" style="grid-column:1">Parkinsonism</div><div class="b non" style="grid-column:4/6">Rigidity, tremor</div>
+<div class="n" style="grid-column:1">Tardive dyskinesia</div><div class="b inf" style="grid-column:5/7">Involuntary mouth movements</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Problem</th><th>Looks like</th><th>Why</th><th>Treat</th></tr></thead><tbody>
+<tr><td data-l="Problem"><b>Acute dystonia</b></td><td data-l="Looks like">Sudden sustained muscle spasm: twisted neck (<span class="t">torticollis</span>), eyes rolled up (<span class="t">oculogyric crisis</span>), jaw or tongue spasm. Young men, high-potency drugs</td><td data-l="Why">Sudden dopamine block leaves acetylcholine unopposed in the striatum</td><td data-l="Treat">Anticholinergic: <b>benztropine</b> or diphenhydramine</td></tr>
+<tr><td data-l="Problem"><b>Akathisia</b></td><td data-l="Looks like">Inner restlessness, can't sit still, pacing. Often mistaken for worsening agitation</td><td data-l="Why">Dopamine block in motor circuits</td><td data-l="Treat">Lower the dose; <b>propranolol</b>, benzodiazepine</td></tr>
+<tr><td data-l="Problem"><b>Drug-induced parkinsonism</b></td><td data-l="Looks like">Rigidity, slowness, shuffling, tremor</td><td data-l="Why">Same as Parkinson disease: too little dopamine signal in the striatum</td><td data-l="Treat">Benztropine (not levodopa, which would worsen psychosis)</td></tr>
+<tr><td data-l="Problem"><b>Tardive dyskinesia</b></td><td data-l="Looks like">Repetitive involuntary lip-smacking, tongue thrusting, grimacing, choreiform limb movements. Often permanent</td><td data-l="Why">Months of blockade make striatal D2 receptors <b>multiply and become supersensitive</b> (upregulation), so the dopamine that does arrive overstimulates them</td><td data-l="Treat">Stop or switch the drug (clozapine); <span class="t">VMAT2 inhibitors</span> <span class="d">(valbenazine, deutetrabenazine: reduce dopamine packaged for release)</span>. Anticholinergics make it worse</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why tardive dyskinesia is the odd one out.</b> The first three are caused by <b>too little</b> dopamine signal, so they appear early and anticholinergics help (rebalancing dopamine against acetylcholine). Tardive dyskinesia is caused by the brain's adaptation, <b>too much</b> sensitivity, so it appears late, persists after stopping, and anticholinergics worsen it.</div>
+<div class="mcq" data-q="q4"></div>
+
+<h3>Hot, rigid and confused: telling the toxic syndromes apart</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Syndrome</th><th>Cause</th><th>Onset</th><th>Muscles and reflexes</th><th>Other clues</th><th>Treat</th></tr></thead><tbody>
+<tr><td data-l="Syndrome"><b>Neuroleptic malignant syndrome (NMS)</b></td><td data-l="Cause">Dopamine blockade (antipsychotics) or stopping dopamine drugs suddenly</td><td data-l="Onset">Days (usually first 2 weeks)</td><td data-l="Muscles"><b>Lead-pipe rigidity</b>, slow reflexes</td><td data-l="Clues">Fever, confusion, unstable blood pressure, very high <b>creatine kinase</b> (muscle breakdown), myoglobinuria</td><td data-l="Treat">Stop the drug, cool, fluids; <b>dantrolene</b> (relaxes muscle), <b>bromocriptine</b> (dopamine agonist)</td></tr>
+<tr><td data-l="Syndrome"><b>Serotonin syndrome</b></td><td data-l="Cause">Too much serotonin: two serotonergic drugs together (SSRI plus MAOI, linezolid, tramadol, triptans, MDMA, St John's wort)</td><td data-l="Onset">Hours</td><td data-l="Muscles"><b>Clonus</b> <span class="d">(rhythmic jerking when a muscle is stretched)</span>, <b>hyperreflexia</b>, tremor</td><td data-l="Clues">Fever, agitation, dilated pupils, diarrhea, sweating</td><td data-l="Treat">Stop drugs, benzodiazepines; <b>cyproheptadine</b> (5-HT2A antagonist)</td></tr>
+<tr><td data-l="Syndrome"><b>Malignant hyperthermia</b></td><td data-l="Cause">Inhaled anesthetics or succinylcholine in people with a <b>RYR1</b> mutation <span class="d">(the calcium release channel in muscle)</span></td><td data-l="Onset">Minutes, in the operating room</td><td data-l="Muscles">Rigidity (jaw first)</td><td data-l="Clues">Rising end-tidal CO2, fever, high potassium</td><td data-l="Treat"><b>Dantrolene</b> (blocks RYR1)</td></tr>
+<tr><td data-l="Syndrome"><b>Anticholinergic toxicity</b></td><td data-l="Cause">TCA overdose, antihistamines, atropine, jimsonweed</td><td data-l="Onset">Hours</td><td data-l="Muscles">Normal</td><td data-l="Clues">"Hot as a hare, dry as a bone, red as a beet, blind as a bat, mad as a hatter": <b>dry</b> skin, flushed, dilated pupils, retention</td><td data-l="Treat">Supportive; physostigmine in selected cases</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Fastest discriminator:</b> NMS is <b>slow and rigid</b> (dopamine block, days). Serotonin syndrome is <b>fast and twitchy</b> (clonus, hours). Anticholinergic toxicity is the one with <b>dry</b> skin.</div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="mood" class="band">
+<h2>4. Mood disorders</h2>
+<h3>Major depressive disorder (MDD)</h3>
+<p>At least <b>5 of 9</b> symptoms for at least <b>2 weeks</b>, one of which must be depressed mood or <span class="t">anhedonia</span> <span class="d">(loss of interest or pleasure)</span>. The mnemonic <b>SIG E CAPS</b> lists the other eight: <b>S</b>leep change, loss of <b>I</b>nterest, <b>G</b>uilt or worthlessness, low <b>E</b>nergy, poor <b>C</b>oncentration, <b>A</b>ppetite or weight change, <b>P</b>sychomotor slowing or agitation, <b>S</b>uicidal thoughts.</p>
+<p>Sleep in depression shows characteristic changes: <b>shorter time to REM sleep</b>, more REM early in the night, less deep (slow-wave) sleep, and early-morning waking.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Variant</th><th>What makes it different</th></tr></thead><tbody>
+<tr><td data-l="Variant"><b>Persistent depressive disorder</b> (dysthymia)</td><td data-l="Different">Milder depressed mood on most days for <b>at least 2 years</b> (1 year in children), never symptom-free for more than 2 months</td></tr>
+<tr><td data-l="Variant"><b>With seasonal pattern</b></td><td data-l="Different">Recurs in fall and winter, lifts in spring; light therapy helps (less light raises melatonin and shifts the body clock)</td></tr>
+<tr><td data-l="Variant"><b>With atypical features</b></td><td data-l="Different">Mood brightens with good news (<b>mood reactivity</b>), oversleeping, overeating, heavy limbs (<span class="t">leaden paralysis</span>), sensitivity to rejection. Classically responds to MAOIs</td></tr>
+<tr><td data-l="Variant"><b>With psychotic features</b></td><td data-l="Different">Mood-congruent delusions (guilt, poverty, illness). Needs an antidepressant <b>plus</b> antipsychotic, or ECT</td></tr>
+<tr><td data-l="Variant"><b>Premenstrual dysphoric disorder</b></td><td data-l="Different">Mood symptoms in the <b>luteal phase</b> (after ovulation) that resolve within days of menstruation. SSRIs or combined oral contraceptives</td></tr>
+</tbody></table></div>
+
+<h3>Postpartum mood: a spectrum by severity</h3>
+<div class="steps"><div><b>Postpartum blues</b>Up to 85% of mothers. Tearful, labile mood starting 2 to 3 days after birth, gone within <b>2 weeks</b>. Function preserved. Reassure</div><div><b>Postpartum depression</b>About 10 to 15%. Full MDD starting in pregnancy or within weeks of delivery. Screen, then therapy and SSRIs (or zuranolone, an oral GABA-A modulator)</div><div><b>Postpartum psychosis</b>About 1 in 1,000. Delusions or hallucinations within 2 to 4 weeks, often about the baby. Strongly linked to <b>bipolar disorder</b>. Emergency: risk of harm to self and infant; admit</div></div>
+<div class="why"><b>Reason it out:</b> estrogen and progesterone fall abruptly after delivery, and sleep deprivation is severe. That's a big biological shock in everyone (blues), a trigger for depression in those vulnerable, and a trigger for mania or psychosis in those with bipolar disorder. Ask about a personal or family history of bipolar disorder in any postpartum psychosis vignette.</div>
+
+<h3>Grief vs depression</h3>
+<div class="two">
+<div class="box"><h4>Normal grief</h4>Waves of sadness triggered by reminders of the person, preserved self-esteem, may briefly hear or see the dead person. Gradually eases. Usually improves over 6 to 12 months.</div>
+<div class="box"><h4>Points toward depression or prolonged grief</h4>Pervasive low mood, <b>worthlessness</b> and self-blame beyond the loss, suicidal thoughts unrelated to joining the dead person, psychomotor slowing. <span class="t">Prolonged grief disorder</span> <span class="d">(intense yearning or preoccupation with the dead person causing impairment)</span> lasts at least <b>12 months</b> in adults (6 in children).</div>
+</div>
+
+<h3>Bipolar disorder</h3>
+<p><span class="t">Mania</span> <span class="d">(abnormally elevated or irritable mood with high energy)</span> for at least <b>1 week</b> (or any duration if hospitalized), with 3 or more of <b>DIG FAST</b>: <b>D</b>istractibility, <b>I</b>mpulsivity (spending, sex, risky ventures), <b>G</b>randiosity, <b>F</b>light of ideas <span class="d">(racing thoughts)</span>, increased goal-directed <b>A</b>ctivity, decreased need for <b>S</b>leep, <b>T</b>alkativeness or pressured speech. Mania causes marked impairment and may include psychosis.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Needs</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Bipolar I</b></td><td data-l="Needs">At least <b>one manic episode</b>. Depression is common but not required</td></tr>
+<tr><td data-l="Disorder"><b>Bipolar II</b></td><td data-l="Needs">At least one <span class="t">hypomanic episode</span> <span class="d">(milder mania lasting at least 4 days: no psychosis, no hospitalization, no marked impairment)</span> <b>and</b> at least one major depressive episode. Never a full manic episode</td></tr>
+<tr><td data-l="Disorder"><b>Cyclothymic disorder</b></td><td data-l="Needs">At least <b>2 years</b> of fluctuating hypomanic and depressive symptoms that never meet full criteria</td></tr>
+</tbody></table></div>
+<div class="warn"><b>Antidepressant alone can flip bipolar depression into mania.</b> Before starting an SSRI in a depressed patient, ask about past episodes of decreased sleep need with high energy. A patient who becomes manic on an SSRI has bipolar disorder until proven otherwise.</div>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+
+<h3>Suicide risk</h3>
+<p>The strongest single predictor is a <b>previous attempt</b>. Women attempt more often; men complete more often, largely because they use more lethal methods. In the US, <b>firearms</b> are the most common method of completed suicide, so asking about access to guns is a core part of risk assessment. Other risk factors: older age (especially older white men), adolescence, depression, substance use, psychosis, hopelessness, chronic pain or illness, recent loss, living alone, a specific plan with access to the means.</p>
+<div class="pearl"><b>Step 1 pattern:</b> asking directly about suicidal thoughts does <b>not</b> increase risk. A patient with depression who suddenly seems calmer and more energetic after starting treatment may be at <b>higher</b> risk: energy returns before mood lifts, giving them the means to act on a plan.</div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="antidepressants" class="band">
+<h2>5. Antidepressants and mood stabilizers</h2>
+<p>Depression is modeled as too little serotonin and norepinephrine signaling. Every antidepressant raises one or both, by blocking <b>reuptake</b> <span class="d">(the pump that recycles transmitter back into the neuron)</span>, blocking <b>breakdown</b>, or blocking <b>receptors that brake release</b>.</p>
+<figure>
+<svg viewBox="0 0 700 270" width="100%" role="img" aria-label="Synapse showing where each antidepressant class acts">
+<defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<path d="M60 20 H300 Q330 20 330 50 V120 Q330 150 300 150 H60 Z" class="fp"/>
+<text x="80" y="45" class="hd">Presynaptic neuron</text>
+<circle cx="250" cy="100" r="20" class="fc"/><text x="236" y="104" class="small">MAO</text>
+<text x="80" y="80" class="small">Monoamine oxidase (MAO)</text><text x="80" y="96" class="small">breaks down transmitter</text><text x="80" y="112" class="small">inside the neuron</text>
+<rect x="300" y="60" width="26" height="40" rx="6" class="ft"/><text x="268" y="176" class="small">reuptake pump</text>
+<rect x="60" y="215" width="560" height="40" rx="10" class="ftb"/><text x="80" y="241" class="hd">Postsynaptic neuron (receptors)</text>
+<g class="fr"><circle cx="380" cy="120" r="5"/><circle cx="410" cy="150" r="5"/><circle cx="440" cy="110" r="5"/><circle cx="470" cy="170" r="5"/><circle cx="395" cy="185" r="5"/><circle cx="430" cy="195" r="5"/></g>
+<text x="350" y="95" class="small">transmitter in the gap</text>
+<line x1="370" y1="120" x2="330" y2="85" class="sk" stroke-width="2" marker-end="url(#ar2)"/>
+<rect x="505" y="20" width="185" height="150" rx="10" class="fc"/>
+<text x="515" y="42" class="hd">Where drugs act</text>
+<text x="515" y="64" class="small">SSRI: block serotonin pump</text>
+<text x="515" y="84" class="small">SNRI, TCA: block both pumps</text>
+<text x="515" y="104" class="small">MAOI: block MAO breakdown</text>
+<text x="515" y="124" class="small">Mirtazapine: block alpha-2</text>
+<text x="515" y="140" class="small">brake on release</text>
+<text x="515" y="160" class="small">Bupropion: NE + DA pumps</text>
+</svg>
+<figcaption>All routes lead to more transmitter in the gap. Mood improves only after 4 to 6 weeks, because the real benefit comes from slower changes in receptor numbers and gene expression, not from the immediate rise.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Class</th><th>Examples</th><th>Mechanism</th><th>Key side effects and facts</th></tr></thead><tbody>
+<tr><td data-l="Class"><b>SSRIs</b></td><td data-l="Examples">Fluoxetine, sertraline, citalopram, escitalopram, paroxetine</td><td data-l="Mechanism">Block serotonin reuptake</td><td data-l="Key facts">First line for depression and most anxiety disorders. <b>Sexual dysfunction</b>, GI upset, <span class="t">SIADH</span> <span class="d">(too much antidiuretic hormone, so low sodium; older adults)</span>, citalopram prolongs QT. Discontinuation syndrome if stopped abruptly (flu-like, "brain zaps"), least with long half-life fluoxetine</td></tr>
+<tr><td data-l="Class"><b>SNRIs</b></td><td data-l="Examples">Venlafaxine, duloxetine</td><td data-l="Mechanism">Block serotonin and norepinephrine reuptake</td><td data-l="Key facts">Also for <b>neuropathic pain</b>, fibromyalgia (duloxetine). Venlafaxine raises blood pressure (norepinephrine)</td></tr>
+<tr><td data-l="Class"><b>TCAs</b></td><td data-l="Examples">Amitriptyline, nortriptyline, imipramine, clomipramine</td><td data-l="Mechanism">Block serotonin and norepinephrine reuptake, plus M1, H1, alpha-1 and <b>cardiac sodium channels</b></td><td data-l="Key facts">Anticholinergic, sedation, orthostasis. <b>Overdose is lethal</b>: the "3 Cs", <b>C</b>onvulsions, <b>C</b>oma, <b>C</b>ardiotoxicity (wide QRS, arrhythmia). Treat with <b>sodium bicarbonate</b>. Clomipramine for OCD; also neuropathic pain, migraine prevention, enuresis</td></tr>
+<tr><td data-l="Class"><b>MAOIs</b></td><td data-l="Examples">Phenelzine, tranylcypromine, selegiline</td><td data-l="Mechanism">Block monoamine oxidase, so transmitters aren't broken down</td><td data-l="Key facts"><b>Hypertensive crisis</b> with <span class="t">tyramine</span> <span class="d">(found in aged cheese, cured meats, red wine, which releases norepinephrine)</span>. Serotonin syndrome with SSRIs: wait 2 weeks between them (5 weeks after fluoxetine)</td></tr>
+<tr><td data-l="Class"><b>Bupropion</b></td><td data-l="Examples"></td><td data-l="Mechanism">Blocks norepinephrine and dopamine reuptake</td><td data-l="Key facts"><b>No sexual side effects</b>, no weight gain; helps <b>smoking cessation</b>. Lowers seizure threshold, so <b>contraindicated in seizure disorders and eating disorders</b> (electrolyte disturbance)</td></tr>
+<tr><td data-l="Class"><b>Mirtazapine</b></td><td data-l="Examples"></td><td data-l="Mechanism">Blocks alpha-2 receptors (which normally brake norepinephrine and serotonin release); also H1</td><td data-l="Key facts"><b>Increases appetite and sleep</b>: useful in older adults with weight loss and insomnia. Few sexual side effects</td></tr>
+<tr><td data-l="Class"><b>Trazodone</b></td><td data-l="Examples"></td><td data-l="Mechanism">Weak reuptake block; blocks 5-HT2A, H1, alpha-1</td><td data-l="Key facts">Used mainly for <b>insomnia</b>. <b>Priapism</b> <span class="d">(painful erection lasting over 4 hours, from alpha-1 block)</span></td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: TCA overdose.</b> TCAs block fast sodium channels in the heart, like class I antiarrhythmics, so ventricular depolarization slows and the <b>QRS widens</b>. Giving <b>sodium bicarbonate</b> helps in two ways: the extra sodium outcompetes the block, and making the blood more alkaline means more of the drug is uncharged, so less binds the channel. Add the anticholinergic toxidrome (dry, hot, dilated pupils) and seizures, and you have the classic vignette.</div>
+<p><b>Electroconvulsive therapy (ECT)</b> deliberately triggers a brief generalized seizure under anesthesia. It is the fastest and most effective treatment for severe or psychotic depression, catatonia, and depression with high suicide risk, and is <b>safe in pregnancy</b>. Main side effects: temporary <b>retrograde amnesia</b> <span class="d">(loss of memories from before the treatment)</span>, headache, confusion.</p>
+
+<h3>Mood stabilizers</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Key facts</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Lithium</b></td><td data-l="Key facts">First line for bipolar maintenance; lowers suicide risk. Narrow therapeutic range (about 0.6 to 1.2 mEq/L), so levels are monitored. Side effects: tremor, <b>nephrogenic diabetes insipidus</b> (kidneys stop responding to ADH: thirst, dilute urine), <b>hypothyroidism</b>, weight gain, <b>Ebstein anomaly</b> in the fetus <span class="d">(downward displacement of the tricuspid valve)</span>. Toxicity: coarse tremor, ataxia, confusion, vomiting, seizures</td></tr>
+<tr><td data-l="Drug"><b>Valproate</b></td><td data-l="Key facts">Good for mania and rapid cycling. Hepatotoxicity, pancreatitis, weight gain, tremor. <b>Neural tube defects</b> (avoid in pregnancy)</td></tr>
+<tr><td data-l="Drug"><b>Carbamazepine</b></td><td data-l="Key facts">Agranulocytosis and aplastic anemia, SIADH, induces liver enzymes (CYP450), so lowers levels of other drugs and itself; Stevens-Johnson syndrome (higher risk with HLA-B*1502, more common in people of Asian descent); teratogenic</td></tr>
+<tr><td data-l="Drug"><b>Lamotrigine</b></td><td data-l="Key facts">Best for <b>bipolar depression</b>. Risk of <b>Stevens-Johnson syndrome</b> <span class="d">(severe skin and mucosal blistering)</span>, so the dose is increased slowly</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why thiazides, NSAIDs and ACE inhibitors raise lithium levels.</b> The kidney handles lithium like sodium. Thiazides cause mild sodium and volume loss, so the proximal tubule reabsorbs sodium more avidly and takes lithium back with it. NSAIDs and ACE inhibitors reduce kidney blood flow and filtration, so less lithium is cleared. Dehydration (vomiting, heat) does the same. Any of these can tip a stable patient into toxicity.</div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+
+<section id="anxiety" class="band">
+<h2>6. Anxiety, OCD and trauma-related disorders</h2>
+<p>Anxiety is the <b>fight-or-flight</b> system firing without a real threat, or out of proportion to it. Norepinephrine from the locus coeruleus drives the racing heart, sweating and tremor. That explains why the body symptoms are identical across anxiety disorders: what differs is the <b>trigger</b> and the <b>pattern</b>.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Trigger and pattern</th><th>Duration</th><th>Treatment</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Generalized anxiety disorder</b></td><td data-l="Pattern">Excessive worry about <b>many everyday things</b> (work, health, money), hard to control, with tension, poor sleep, fatigue, irritability</td><td data-l="Duration">At least 6 months</td><td data-l="Treatment">CBT, SSRI or SNRI; <span class="t">buspirone</span> <span class="d">(5-HT1A partial agonist, not sedating or addictive, takes weeks)</span></td></tr>
+<tr><td data-l="Disorder"><b>Panic disorder</b></td><td data-l="Pattern">Recurrent <b>unexpected</b> panic attacks (peak within minutes: palpitations, chest pain, choking, fear of dying) plus at least a month of worry about further attacks or avoidance</td><td data-l="Duration">At least 1 month of worry</td><td data-l="Treatment">CBT, SSRI; benzodiazepine only short term</td></tr>
+<tr><td data-l="Disorder"><b>Agoraphobia</b></td><td data-l="Pattern">Fear of places where escape would be hard (crowds, public transport, leaving home)</td><td data-l="Duration">At least 6 months</td><td data-l="Treatment">CBT, SSRI</td></tr>
+<tr><td data-l="Disorder"><b>Specific phobia</b></td><td data-l="Pattern">Fear of a specific object or situation (spiders, heights, needles)</td><td data-l="Duration">At least 6 months</td><td data-l="Treatment"><span class="t">Systematic desensitization</span> <span class="d">(gradual exposure while relaxed)</span></td></tr>
+<tr><td data-l="Disorder"><b>Social anxiety disorder</b></td><td data-l="Pattern">Fear of being judged or embarrassed in social situations. <b>Performance-only</b> type (public speaking)</td><td data-l="Duration">At least 6 months</td><td data-l="Treatment">CBT, SSRI; <b>propranolol</b> before a performance (blocks the tremor and racing heart)</td></tr>
+<tr><td data-l="Disorder"><b>Separation anxiety disorder</b></td><td data-l="Pattern">Excessive fear of separation from attachment figures (refusing school, nightmares). Normal from about 7 to 18 months of age; a disorder when beyond developmental stage</td><td data-l="Duration">4 weeks in children</td><td data-l="Treatment">CBT, family work</td></tr>
+<tr><td data-l="Disorder"><b>Selective mutism</b></td><td data-l="Pattern">Child speaks normally at home but not in specific settings (school)</td><td data-l="Duration">At least 1 month</td><td data-l="Treatment">Behavioral therapy</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: hyperventilation syndrome.</b> Overbreathing blows off CO2, causing <b>respiratory alkalosis</b>. With fewer hydrogen ions around, albumin releases its bound H+ and binds more calcium instead, so <b>ionized (free) calcium falls</b> even though total calcium is normal. Low free calcium makes nerves fire too easily: tingling around the lips and fingers, and <span class="t">carpopedal spasm</span> <span class="d">(cramping of hands and feet)</span>. Rebreathing slows CO2 loss.</div>
+
+<h3>Obsessive-compulsive and related disorders</h3>
+<p><span class="t">Obsessions</span> <span class="d">(intrusive, unwanted thoughts or urges, e.g. contamination, harm, symmetry)</span> cause anxiety; <span class="t">compulsions</span> <span class="d">(repetitive acts like washing, checking, counting)</span> briefly relieve it, which reinforces them. The person recognizes the thoughts as their own and unwanted: OCD is <span class="t">ego-dystonic</span> <span class="d">(felt to be at odds with the self)</span>. Linked to Tourette syndrome and, in children, to <b>PANDAS</b> (sudden-onset OCD after group A streptococcal infection). Treat with <b>exposure and response prevention</b> (a form of CBT), high-dose SSRIs, clomipramine.</p>
+<p>Related: <b>body dysmorphic disorder</b> (preoccupation with a perceived flaw others can't see; repeated checking, seeking cosmetic surgery), <b>trichotillomania</b> (hair pulling), excoriation (skin picking), hoarding.</p>
+
+<h3>Trauma and stressor-related disorders</h3>
+<div class="steps"><div><b>Adjustment disorder</b>Emotional or behavioral symptoms within <b>3 months</b> of an identifiable stressor (divorce, job loss), not severe enough for another diagnosis; resolves within 6 months of the stressor ending</div><div><b>Acute stress disorder</b>After a life-threatening trauma: intrusive memories, avoidance, hyperarousal, dissociation, lasting <b>3 days to 1 month</b></div><div><b>PTSD</b>The same pattern lasting <b>over 1 month</b>: re-experiencing (flashbacks, nightmares), avoidance, negative mood and thinking, <b>hyperarousal</b> (startle, poor sleep)</div></div>
+<p><b>PTSD treatment:</b> trauma-focused CBT, SSRIs or venlafaxine; <b>prazosin</b> (alpha-1 blocker) for nightmares. Avoid benzodiazepines, which can worsen outcomes. The outline highlights PTSD in <b>military veterans</b>, often with co-existing traumatic brain injury, substance use and suicide risk.</p>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+
+<section id="somatic" class="band">
+<h2>7. Somatic symptom, factitious disorders and malingering</h2>
+<p>These all involve physical symptoms with no adequate medical explanation. Two questions sort them every time: <b>Is the patient producing the symptoms on purpose?</b> And if so, <b>why?</b></p>
+<figure>
+<svg viewBox="0 0 700 300" width="100%" role="img" aria-label="Decision tree separating somatic symptom disorders, factitious disorder and malingering">
+<defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="210" y="10" width="280" height="50" rx="12" class="fc"/><text x="350" y="40" text-anchor="middle" class="hd">Are the symptoms produced deliberately?</text>
+<rect x="20" y="110" width="250" height="50" rx="12" class="ftb"/><text x="145" y="140" text-anchor="middle" class="hd">No: unconscious</text>
+<rect x="430" y="110" width="250" height="50" rx="12" class="fp"/><text x="555" y="140" text-anchor="middle" class="hd">Yes: conscious</text>
+<rect x="20" y="210" width="250" height="80" rx="12" class="ftb"/><text x="30" y="234" class="hd">Somatic symptom disorders</text><text x="30" y="254" class="small">Somatic symptom, illness anxiety,</text><text x="30" y="272" class="small">conversion (functional neurologic)</text>
+<rect x="300" y="210" width="180" height="80" rx="12" class="fp"/><text x="310" y="234" class="hd">Factitious</text><text x="310" y="254" class="small">Motive: <tspan font-weight="700">internal</tspan>,</text><text x="310" y="272" class="small">to be a patient</text>
+<rect x="500" y="210" width="180" height="80" rx="12" class="fp"/><text x="510" y="234" class="hd">Malingering</text><text x="510" y="254" class="small">Motive: <tspan font-weight="700">external</tspan> gain</text><text x="510" y="272" class="small">(money, drugs, time off)</text>
+<g class="sk" stroke-width="2" fill="none" marker-end="url(#ar3)"><path d="M300 60 L170 107"/><path d="M400 60 L530 107"/><path d="M145 160 V207"/><path d="M520 160 L400 207"/><path d="M580 160 L590 207"/></g>
+<text x="505" y="190" class="small">Why?</text>
+</svg>
+<figcaption>Malingering is not a psychiatric disorder: it's a behavior with a rational external motive.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Core feature</th><th>Clue in the vignette</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Somatic symptom disorder</b></td><td data-l="Core">One or more real, distressing symptoms with <b>excessive</b> thoughts, anxiety or time spent on them; at least 6 months</td><td data-l="Clue">Many visits, normal tests, symptom focus. Manage with regular scheduled visits with one doctor, avoid unnecessary tests</td></tr>
+<tr><td data-l="Disorder"><b>Illness anxiety disorder</b></td><td data-l="Core">Preoccupation with <b>having or getting</b> a serious illness, with few or no symptoms; at least 6 months</td><td data-l="Clue">"I'm sure I have cancer" despite reassurance</td></tr>
+<tr><td data-l="Disorder"><b>Conversion disorder</b> (functional neurologic symptom disorder)</td><td data-l="Core">Neurological symptom (paralysis, blindness, non-epileptic seizures) <b>inconsistent with anatomy</b>, often after stress</td><td data-l="Clue">Normal reflexes in a "paralyzed" limb, positive Hoover sign; sometimes <span class="t">la belle indifférence</span> <span class="d">(surprising lack of concern)</span>. Psychogenic seizures: eyes closed, side-to-side head movements, no rise in prolactin</td></tr>
+<tr><td data-l="Disorder"><b>Factitious disorder imposed on self</b> (Munchausen syndrome)</td><td data-l="Core">Faking or inducing illness to <b>take on the sick role</b></td><td data-l="Clue">Healthcare worker, many hospitals, eager for invasive tests, injecting insulin (high insulin, <b>low C-peptide</b>) or taking laxatives</td></tr>
+<tr><td data-l="Disorder"><b>Factitious disorder imposed on another</b> (by proxy)</td><td data-l="Core">Caregiver fakes or causes illness in a child or dependent</td><td data-l="Clue">Symptoms only when the caregiver is present. This is <b>child abuse</b>: report it</td></tr>
+<tr><td data-l="Disorder"><b>Malingering</b></td><td data-l="Core">Conscious faking for <b>external reward</b></td><td data-l="Clue">Lawsuit, disability claim, avoiding jail or work, seeking opioids; symptoms stop once the goal is reached</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: insulin and C-peptide.</b> The pancreas makes proinsulin, which is cut into insulin plus <b>C-peptide</b> in equal amounts. Injected insulin has no C-peptide. So low glucose with high insulin and <b>low</b> C-peptide means someone is injecting insulin; high insulin with <b>high</b> C-peptide means the pancreas is overproducing (insulinoma or a sulfonylurea, which a drug screen distinguishes).</div>
+<div class="mcq" data-q="q13"></div>
+</section>
+
+<section id="eating" class="band">
+<h2>8. Eating disorders</h2>
+<div class="two">
+<div class="box"><h4>Anorexia nervosa</h4>Restriction leading to <b>significantly low body weight</b>, intense fear of weight gain, distorted body image. Two types: restricting, and binge-purge. Severity is graded by BMI (under 17 moderate, under 15 extreme). Highest death rate of any psychiatric disorder (cardiac arrhythmia, suicide).</div>
+<div class="box"><h4>Bulimia nervosa</h4>Recurrent binge eating with <b>compensatory behavior</b> (vomiting, laxatives, diuretics, fasting, exercise) at least weekly for 3 months, with self-worth tied to body shape. Weight is usually <b>normal or high</b>, which separates it from binge-purge anorexia.</div>
+</div>
+<div class="why"><b>Reason it out: the body in starvation (anorexia).</b> With too little energy, the hypothalamus switches off reproduction: <b>GnRH falls</b>, so LH, FSH and estrogen fall, giving <b>amenorrhea</b> and, without estrogen's protection, <b>osteoporosis</b>. Metabolism is turned down: <b>low T3</b> (the body converts less T4 to active T3), bradycardia, hypotension, cold intolerance. <span class="t">Lanugo</span> <span class="d">(fine downy body hair)</span> grows as insulation. Cortisol rises (stress). Anemia and low white cells follow from bone marrow fat loss.</div>
+<div class="why"><b>Reason it out: the body after purging (bulimia).</b> Vomiting loses stomach <b>HCl</b>, so bicarbonate is left behind: <b>metabolic alkalosis</b>. Lost fluid triggers aldosterone, which saves sodium by excreting <b>potassium</b> (and H+): <b>hypokalemia</b>, which risks arrhythmia. Repeated vomiting also causes dental enamel erosion, enlarged <b>parotid glands</b>, and <span class="t">Russell sign</span> <span class="d">(calluses on the knuckles from inducing vomiting)</span>. Laxative abuse, in contrast, loses bicarbonate in stool, giving <b>metabolic acidosis</b>.</div>
+<h3>Refeeding syndrome</h3>
+<div class="steps"><div><b>Starved state</b>Total body phosphate, potassium and magnesium depleted, though blood levels may look normal</div><div><b>Food arrives</b>Carbohydrate triggers <b>insulin</b></div><div><b>Insulin shifts</b>Phosphate, potassium and magnesium move into cells to make ATP and process glucose; thiamine is used up</div><div><b>Blood levels crash</b><b>Hypophosphatemia</b> (the hallmark): weakness, heart failure, arrhythmia, rhabdomyolysis, respiratory failure</div></div>
+<p>So refeed slowly, monitor phosphate, potassium and magnesium, and give thiamine. Treatment overall: nutritional rehabilitation, family-based therapy for adolescents, CBT; olanzapine may help weight gain in anorexia. <b>Bupropion is contraindicated</b> (seizures with electrolyte disturbance). <b>Binge-eating disorder</b> (binges without compensation, often with obesity) is treated with CBT and <span class="t">lisdexamfetamine</span> <span class="d">(a stimulant prodrug that reduces binge frequency)</span>.</p>
+<div class="mcq" data-q="q14"></div>
+<div class="mcq" data-q="q15"></div>
+</section>
+
+<section id="childhood" class="band">
+<h2>9. Disorders starting in childhood</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Key features</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>ADHD</b></td><td data-l="Features">Inattention and/or hyperactivity-impulsivity, present <b>before age 12</b>, in <b>at least 2 settings</b> (home and school), for 6 months. Often persists into adulthood</td><td data-l="Know">Stimulants (<b>methylphenidate</b>, amphetamines) raise dopamine and norepinephrine in the prefrontal cortex, improving attention. Side effects: poor appetite, weight loss, insomnia, growth slowing. Non-stimulants: atomoxetine (norepinephrine reuptake inhibitor), guanfacine and clonidine (alpha-2 agonists)</td></tr>
+<tr><td data-l="Disorder"><b>Oppositional defiant disorder</b></td><td data-l="Features">Angry, argumentative, defiant toward <b>authority figures</b>; no serious violation of others' rights</td><td data-l="Know">Parent management training</td></tr>
+<tr><td data-l="Disorder"><b>Conduct disorder</b></td><td data-l="Features">Repeated violation of others' rights and social rules: aggression to people or animals, destroying property, theft, lying. Under 18</td><td data-l="Know">If it continues after 18, the diagnosis becomes <b>antisocial personality disorder</b> (which requires conduct disorder before 15)</td></tr>
+<tr><td data-l="Disorder"><b>Autism spectrum disorder</b></td><td data-l="Features">Persistent deficits in <b>social communication</b> plus <b>restricted, repetitive behaviors</b> (routines, special interests, sensory sensitivity), present in early development</td><td data-l="Know">More common in boys; may have intellectual disability; associated with fragile X syndrome and tuberous sclerosis. Vaccines do not cause autism</td></tr>
+<tr><td data-l="Disorder"><b>Rett syndrome</b></td><td data-l="Features">Almost only <b>girls</b>. Normal development, then <b>regression</b> from about 1 to 4 years: loss of speech and purposeful hand use, <b>hand-wringing</b>, slowed head growth, seizures, breathing irregularities</td><td data-l="Know"><b>MECP2</b> mutation, X-linked dominant (usually lethal in boys)</td></tr>
+<tr><td data-l="Disorder"><b>Tourette disorder</b></td><td data-l="Features">Multiple motor tics <b>and</b> at least one vocal tic, lasting <b>over 1 year</b>, onset before 18. Coprolalia (swearing) is uncommon</td><td data-l="Know">Associated with OCD and ADHD. Behavioral therapy; alpha-2 agonists; antipsychotics for severe cases</td></tr>
+<tr><td data-l="Disorder"><b>Intellectual developmental disorder</b></td><td data-l="Features">Deficits in intellectual and adaptive function from childhood. IQ under 70 classically</td><td data-l="Know">Most common genetic cause: <b>Down syndrome</b>. Most common inherited: <b>fragile X</b>. Most common preventable: <b>fetal alcohol syndrome</b></td></tr>
+<tr><td data-l="Disorder"><b>Fetal alcohol syndrome</b></td><td data-l="Features">Smooth <span class="t">philtrum</span> <span class="d">(the groove above the upper lip)</span>, thin upper lip, small eye openings, small head, growth restriction, intellectual disability, heart defects</td><td data-l="Know">Alcohol disrupts neural crest cell migration and causes neuronal death in early pregnancy</td></tr>
+<tr><td data-l="Disorder"><b>Reactive attachment disorder</b></td><td data-l="Features">Withdrawn, rarely seeks comfort, after severe neglect or frequently changing caregivers</td><td data-l="Know">Stable caregiving</td></tr>
+<tr><td data-l="Disorder"><b>Elimination disorders</b></td><td data-l="Features"><b>Enuresis</b>: wetting after age 5. <b>Encopresis</b>: soiling after age 4, often from chronic constipation with overflow</td><td data-l="Know">Enuresis: bed alarm first line; desmopressin (ADH analog) for sleepovers. Secondary enuresis (after being dry) suggests stress, UTI or diabetes</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why stimulants calm hyperactive children.</b> In ADHD the prefrontal cortex, which inhibits impulses and sustains attention, is under-driven by dopamine and norepinephrine. Stimulants block their reuptake, strengthening the "brake" circuits, so behavior becomes more controlled, not more excited.</div>
+<div class="mcq" data-q="q16"></div>
+</section>
+
+<section id="personality" class="band">
+<h2>10. Personality disorders, defenses and learning</h2>
+<p>A <span class="t">personality disorder</span> <span class="d">(an inflexible, lifelong pattern of thinking and behaving that causes distress or impairment)</span> starts by early adulthood and is typically <span class="t">ego-syntonic</span> <span class="d">(the person sees the pattern as "just who I am", not a problem)</span>, so they rarely seek help for it. Diagnosis generally needs age 18 or over. Three clusters:</p>
+<div class="rule2"><div><b>A</b>"Weird": odd, eccentric. Linked to schizophrenia in relatives</div><div><b>B</b>"Wild": dramatic, emotional, erratic. Linked to mood and substance disorders</div><div><b>C</b>"Worried": anxious, fearful. Linked to anxiety disorders</div></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Cluster</th><th>Disorder</th><th>Picture</th></tr></thead><tbody>
+<tr><td data-l="Cluster">A</td><td data-l="Disorder"><b>Paranoid</b></td><td data-l="Picture">Pervasive distrust and suspicion; bears grudges; uses projection</td></tr>
+<tr><td data-l="Cluster">A</td><td data-l="Disorder"><b>Schizoid</b></td><td data-l="Picture">Detached, prefers to be alone, emotionally cold; <b>content</b> with isolation</td></tr>
+<tr><td data-l="Cluster">A</td><td data-l="Disorder"><b>Schizotypal</b></td><td data-l="Picture">Odd beliefs (magical thinking, telepathy), eccentric appearance, social anxiety; no sustained psychosis</td></tr>
+<tr><td data-l="Cluster">B</td><td data-l="Disorder"><b>Antisocial</b></td><td data-l="Picture">Disregard for others' rights, deceit, lack of remorse; conduct disorder before 15; more common in men</td></tr>
+<tr><td data-l="Cluster">B</td><td data-l="Disorder"><b>Borderline</b></td><td data-l="Picture">Unstable relationships and self-image, fear of abandonment, impulsivity, <b>self-harm</b>, chronic emptiness, <b>splitting</b> (people are all good or all bad). Treat with <b>dialectical behavior therapy (DBT)</b>. More common in women</td></tr>
+<tr><td data-l="Cluster">B</td><td data-l="Disorder"><b>Histrionic</b></td><td data-l="Picture">Attention-seeking, dramatic, sexually provocative, shallow emotions, uses appearance to draw attention</td></tr>
+<tr><td data-l="Cluster">B</td><td data-l="Disorder"><b>Narcissistic</b></td><td data-l="Picture">Grandiosity, entitlement, need for admiration, lack of empathy; fragile self-esteem, reacts to criticism with rage</td></tr>
+<tr><td data-l="Cluster">C</td><td data-l="Disorder"><b>Avoidant</b></td><td data-l="Picture">Wants relationships but avoids them for fear of rejection; feels inadequate (contrast: schizoid doesn't want them)</td></tr>
+<tr><td data-l="Cluster">C</td><td data-l="Disorder"><b>Dependent</b></td><td data-l="Picture">Needs others to make decisions, can't be alone, stays in abusive relationships</td></tr>
+<tr><td data-l="Cluster">C</td><td data-l="Disorder"><b>Obsessive-compulsive (OCPD)</b></td><td data-l="Picture">Perfectionism, rules, orderliness and control that get in the way of finishing tasks; <b>ego-syntonic</b>, no true obsessions or compulsions (contrast OCD, which is ego-dystonic)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q17"></div>
+
+<h3>Defense mechanisms</h3>
+<p>Unconscious mental strategies that protect against anxiety. <b>Immature</b> ones distort reality; <b>mature</b> ones channel feelings usefully.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Mechanism</th><th>What happens</th><th>Example</th></tr></thead><tbody>
+<tr><td data-l="Mechanism"><b>Denial</b></td><td data-l="What">Refusing to accept reality</td><td data-l="Example">A patient with a new cancer diagnosis plans a holiday as if nothing is wrong</td></tr>
+<tr><td data-l="Mechanism"><b>Displacement</b></td><td data-l="What">Redirecting feelings to a safer target</td><td data-l="Example">Shouted at by the boss, comes home and yells at the dog</td></tr>
+<tr><td data-l="Mechanism"><b>Projection</b></td><td data-l="What">Attributing your own unacceptable feelings to others</td><td data-l="Example">A man who wants to cheat accuses his wife of cheating</td></tr>
+<tr><td data-l="Mechanism"><b>Reaction formation</b></td><td data-l="What">Behaving the opposite of an unacceptable impulse</td><td data-l="Example">Being excessively nice to a rival you resent</td></tr>
+<tr><td data-l="Mechanism"><b>Rationalization</b></td><td data-l="What">Logical-sounding excuses for something painful</td><td data-l="Example">"I didn't want that job anyway"</td></tr>
+<tr><td data-l="Mechanism"><b>Regression</b></td><td data-l="What">Returning to earlier developmental behavior under stress</td><td data-l="Example">A toilet-trained child bedwetting after a sibling is born</td></tr>
+<tr><td data-l="Mechanism"><b>Repression</b></td><td data-l="What"><b>Unconscious</b> blocking of a thought from awareness</td><td data-l="Example">No memory of a painful event</td></tr>
+<tr><td data-l="Mechanism"><b>Isolation of affect</b></td><td data-l="What">Describing events without the emotion</td><td data-l="Example">Calmly describing a violent assault in detail</td></tr>
+<tr><td data-l="Mechanism"><b>Intellectualization</b></td><td data-l="What">Using facts and reasoning to avoid feelings</td><td data-l="Example">Reading research papers about one's own illness instead of feeling scared</td></tr>
+<tr><td data-l="Mechanism"><b>Splitting</b></td><td data-l="What">Seeing people as all good or all bad</td><td data-l="Example">Borderline personality: "you're the best doctor; the others are useless"</td></tr>
+<tr><td data-l="Mechanism"><b>Acting out</b></td><td data-l="What">Expressing feelings through actions rather than words</td><td data-l="Example">Tantrums, self-harm</td></tr>
+<tr><td data-l="Mechanism"><b>Identification</b></td><td data-l="What">Adopting the traits of someone more powerful</td><td data-l="Example">An abused child who becomes an abuser</td></tr>
+<tr><td data-l="Mechanism"><b>Sublimation</b> (mature)</td><td data-l="What">Channeling an unacceptable impulse into a positive activity</td><td data-l="Example">Aggressive urges channeled into boxing</td></tr>
+<tr><td data-l="Mechanism"><b>Suppression</b> (mature)</td><td data-l="What"><b>Conscious</b>, deliberate postponing of a worry</td><td data-l="Example">"I'll think about the biopsy result after my exam"</td></tr>
+<tr><td data-l="Mechanism"><b>Altruism, humor</b> (mature)</td><td data-l="What">Helping others or finding comedy to manage distress</td><td data-l="Example">A cancer survivor volunteering at a cancer charity</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Repression vs suppression:</b> both push a thought away, but repression is <b>unconscious</b> (immature) and suppression is <b>conscious</b> (mature). <b>Transference</b> is a patient projecting feelings about someone important (e.g. a parent) onto the doctor; <b>countertransference</b> is the doctor doing the same toward the patient.</div>
+<div class="mcq" data-q="q18"></div>
+
+<h3>Learning: conditioning</h3>
+<p><b>Classical conditioning</b> pairs a neutral stimulus with one that naturally causes a response, until the neutral stimulus alone causes it (Pavlov's bell). Example: a chemotherapy patient who vomits on entering the waiting room. <b>Operant conditioning</b> changes how often a <b>voluntary</b> behavior happens using its consequences. "Positive" means <b>adding</b> something, "negative" means <b>removing</b> something; "reinforcement" <b>increases</b> the behavior, "punishment" <b>decreases</b> it.</p>
+<figure>
+<svg viewBox="0 0 640 250" width="100%" role="img" aria-label="Two by two grid of reinforcement and punishment">
+<text x="300" y="22" text-anchor="middle" class="hd">Add a stimulus</text><text x="520" y="22" text-anchor="middle" class="hd">Remove a stimulus</text>
+<text x="20" y="100" class="hd">Behavior</text><text x="20" y="118" class="hd">increases</text>
+<text x="20" y="200" class="hd">Behavior</text><text x="20" y="218" class="hd">decreases</text>
+<rect x="190" y="40" width="220" height="95" rx="12" class="ftb"/><text x="202" y="66" class="hd">Positive reinforcement</text><text x="202" y="90" class="small">Give a sticker for brushing teeth</text>
+<rect x="420" y="40" width="210" height="95" rx="12" class="ftb"/><text x="432" y="66" class="hd">Negative reinforcement</text><text x="432" y="90" class="small">Seatbelt alarm stops once</text><text x="432" y="106" class="small">you buckle up</text>
+<rect x="190" y="145" width="220" height="95" rx="12" class="fp"/><text x="202" y="171" class="hd">Positive punishment</text><text x="202" y="195" class="small">Extra chores for lying</text>
+<rect x="420" y="145" width="210" height="95" rx="12" class="fp"/><text x="432" y="171" class="hd">Negative punishment</text><text x="432" y="195" class="small">Take away phone for</text><text x="432" y="211" class="small">breaking curfew</text>
+</svg>
+<figcaption>Negative reinforcement is not punishment: removing something unpleasant makes the behavior <b>more</b> likely.</figcaption>
+</figure>
+<p><b>Extinction</b> is the behavior fading when reinforcement stops. A <b>variable ratio</b> schedule (reward after an unpredictable number of responses, like a slot machine) is the <b>hardest to extinguish</b>; continuous reinforcement is learned fastest but extinguished fastest.</p>
+<div class="mcq" data-q="q19"></div>
+</section>
+
+<section id="substances" class="band">
+<h2>11. Substance use: intoxication and withdrawal</h2>
+<div class="why"><b>Reason it out: withdrawal is the mirror image of intoxication.</b> With repeated use the brain adapts to cancel the drug's effect (<span class="t">tolerance</span> <span class="d">(needing more drug for the same effect)</span>): receptors are reduced or the opposing system is turned up. Remove the drug and that adaptation is left unopposed. So a <b>depressant</b> (alcohol, benzodiazepines) withdrawn leaves an overexcited brain (tremor, anxiety, seizures); an <b>opioid</b> withdrawn gives the opposite of opioid effects (dilated pupils, diarrhea, pain); a <b>stimulant</b> withdrawn gives a crash (sleepy, hungry, depressed). If you know intoxication, you can work out withdrawal.</div>
+<figure>
+<svg viewBox="0 0 640 230" width="100%" role="img" aria-label="Graph of brain excitability during intoxication, tolerance and withdrawal from a depressant">
+<line x1="60" y1="115" x2="620" y2="115" class="sm" stroke-dasharray="4 4"/>
+<text x="62" y="108" class="small">normal excitability</text>
+<line x1="60" y1="20" x2="60" y2="210" class="sk"/><line x1="60" y1="210" x2="620" y2="210" class="sk"/>
+<text x="20" y="40" class="small" transform="rotate(-90 20 40)" text-anchor="end">brain excitability</text>
+<path d="M60 115 L150 115 Q170 190 200 185 Q300 170 380 125 L400 120" class="st" stroke-width="4" fill="none"/>
+<path d="M400 120 Q420 30 470 35 Q540 45 620 112" class="sr" stroke-width="4" fill="none"/>
+<text x="170" y="203" class="small">drinking: sedated</text>
+<text x="230" y="100" class="small">tolerance builds back</text>
+<text x="420" y="25" class="small">drug stopped: rebound overexcitement</text>
+<text x="430" y="140" class="small">tremor, anxiety, seizures, DTs</text>
+</svg>
+<figcaption>For depressants: the brain compensates for the drug, so removing it overshoots in the opposite direction.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Intoxication</th><th>Withdrawal</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Alcohol</b></td><td data-l="Intoxication">Disinhibition, slurred speech, ataxia, coma, respiratory depression</td><td data-l="Withdrawal">Tremor, anxiety, sweating, tachycardia, hallucinations, seizures, <b>delirium tremens</b>. <b>Can be fatal</b></td><td data-l="Know">Labs: raised <b>GGT</b>, AST:ALT over 2, high MCV. Withdrawal treated with long-acting benzodiazepines (chlordiazepoxide, diazepam)</td></tr>
+<tr><td data-l="Drug"><b>Benzodiazepines, barbiturates</b></td><td data-l="Intoxication">Sedation, ataxia, slurred speech; respiratory depression mainly when combined with alcohol or opioids (barbiturates alone can kill)</td><td data-l="Withdrawal">Like alcohol: anxiety, tremor, <b>seizures</b>. <b>Can be fatal</b></td><td data-l="Know">Benzodiazepines increase <b>frequency</b> of GABA-A chloride channel opening; barbiturates increase <b>duration</b>. Overdose antidote <b>flumazenil</b>, but it can trigger seizures in long-term users</td></tr>
+<tr><td data-l="Drug"><b>Opioids</b> (heroin, fentanyl, oxycodone)</td><td data-l="Intoxication">Euphoria, sedation, <b>pinpoint pupils</b>, respiratory depression, constipation</td><td data-l="Withdrawal">Dilated pupils, yawning, tearing, runny nose, <b>piloerection</b> ("cold turkey"), cramps, diarrhea, muscle aches. Miserable but <b>rarely fatal</b> in adults</td><td data-l="Know">Overdose: <b>naloxone</b>. Treatment: methadone, buprenorphine, naltrexone. Fentanyl drives most US overdose deaths</td></tr>
+<tr><td data-l="Drug"><b>Cocaine</b></td><td data-l="Intoxication">Euphoria, agitation, paranoia, tactile hallucinations, <b>dilated pupils</b>, hypertension, tachycardia, <b>chest pain</b> (coronary vasospasm), seizures</td><td data-l="Withdrawal">"Crash": depression, fatigue, hunger, hypersomnia, cravings</td><td data-l="Know">Blocks reuptake of dopamine, norepinephrine and serotonin. Chest pain: benzodiazepines first; nonselective <b>beta-blockers are classically avoided</b> (unopposed alpha stimulation worsens vasoconstriction)</td></tr>
+<tr><td data-l="Drug"><b>Amphetamines, methamphetamine</b></td><td data-l="Intoxication">As cocaine, longer acting; severe weight loss, "meth mouth" dental decay, psychosis</td><td data-l="Withdrawal">Crash, as cocaine</td><td data-l="Know">Release dopamine and norepinephrine from nerve endings</td></tr>
+<tr><td data-l="Drug"><b>PCP</b></td><td data-l="Intoxication"><b>Violence</b>, agitation, psychosis, <b>vertical and horizontal nystagmus</b>, numbness to pain, hyperthermia, rhabdomyolysis</td><td data-l="Withdrawal">Little; may recur unpredictably</td><td data-l="Know">Blocks <b>NMDA</b> glutamate receptors (ketamine is related)</td></tr>
+<tr><td data-l="Drug"><b>LSD, psilocybin</b></td><td data-l="Intoxication">Visual distortions, heightened perception, anxiety ("bad trip"), dilated pupils</td><td data-l="Withdrawal">None</td><td data-l="Know">5-HT2A agonists. Flashbacks can occur later</td></tr>
+<tr><td data-l="Drug"><b>MDMA (ecstasy)</b></td><td data-l="Intoxication">Euphoria, empathy, jaw clenching (bruxism), <b>hyperthermia</b>, <b>hyponatremia</b>, serotonin syndrome</td><td data-l="Withdrawal">Low mood, fatigue</td><td data-l="Know">Hyponatremia from heavy water drinking plus ADH release</td></tr>
+<tr><td data-l="Drug"><b>Cannabis</b></td><td data-l="Intoxication">Euphoria, slowed time, <b>red conjunctivae</b>, dry mouth, increased appetite, anxiety or paranoia, impaired coordination</td><td data-l="Withdrawal">Irritability, poor sleep, low appetite</td><td data-l="Know">THC acts on CB1 receptors. <b>Cannabinoid hyperemesis syndrome</b>: cyclic vomiting relieved by <b>hot showers</b></td></tr>
+<tr><td data-l="Drug"><b>Nicotine</b></td><td data-l="Intoxication">Alertness, restlessness</td><td data-l="Withdrawal">Irritability, anxiety, <b>increased appetite</b>, craving</td><td data-l="Know">Treat with nicotine replacement, <b>varenicline</b> (partial agonist at alpha4beta2 nicotinic receptors: reduces craving and blunts the reward of smoking), bupropion</td></tr>
+<tr><td data-l="Drug"><b>Inhalants</b> (glue, solvents)</td><td data-l="Intoxication">Euphoria, dizziness, slurred speech, nystagmus, perioral rash; adolescents</td><td data-l="Withdrawal">Mild</td><td data-l="Know">Sudden death from arrhythmia ("sudden sniffing death")</td></tr>
+<tr><td data-l="Drug"><b>Caffeine</b></td><td data-l="Intoxication">Restlessness, insomnia, tachycardia, diuresis</td><td data-l="Withdrawal">Headache, fatigue, poor concentration</td><td data-l="Know">Adenosine receptor antagonist</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Pupils as a shortcut:</b> pinpoint pupils = opioid intoxication. Dilated = stimulants, hallucinogens, anticholinergics, <b>and</b> opioid withdrawal. Nystagmus = PCP, alcohol, inhalants.</div>
+<div class="mcq" data-q="q20"></div>
+<div class="mcq" data-q="q21"></div>
+
+<h3>Alcohol withdrawal: the timeline</h3>
+<div class="tl">
+<div></div><div class="h">6 h</div><div class="h">12 h</div><div class="h">24 h</div><div class="h">48 h</div><div class="h">72 to 96 h</div>
+<div class="n" style="grid-column:1">Tremor, anxiety</div><div class="b non" style="grid-column:2/4">Minor withdrawal</div>
+<div class="n" style="grid-column:1">Hallucinosis</div><div class="b tox" style="grid-column:3/6">Clear mind, hallucinations</div>
+<div class="n" style="grid-column:1">Seizures</div><div class="b inf" style="grid-column:3/6">Generalized seizures</div>
+<div class="n" style="grid-column:1">Delirium tremens</div><div class="b inf" style="grid-column:5/7">Confusion, fever, autonomic storm</div>
+</div>
+<p><span class="t">Alcoholic hallucinosis</span> <span class="d">(usually visual hallucinations with normal vital signs and a clear mind)</span> is different from <span class="t">delirium tremens</span> <span class="d">(DTs: confusion, hallucinations, fever, tachycardia, hypertension; a medical emergency with significant mortality)</span>. In liver disease, use benzodiazepines that skip liver oxidation: <b>lorazepam, oxazepam, temazepam</b> ("LOT"), which are cleared by glucuronidation alone.</p>
+<div class="why"><b>Reason it out: Wernicke encephalopathy.</b> <span class="t">Thiamine</span> <span class="d">(vitamin B1)</span> is a cofactor for the enzymes that feed glucose into energy production (pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase) and for transketolase. Heavy drinkers are often thiamine deficient. Brain areas with high energy demand fail first: the <b>mammillary bodies</b> and around the third ventricle. Result: <b>confusion, ophthalmoplegia (eye movement paralysis, nystagmus), ataxia</b>. Giving glucose first drives more glucose metabolism and uses up the last thiamine, so <b>give thiamine before glucose</b>. Untreated, it becomes <b>Korsakoff syndrome</b>: permanent memory loss (anterograde more than retrograde) with <span class="t">confabulation</span> <span class="d">(filling memory gaps with invented stories, not deliberate lying)</span>.</div>
+
+<h3>Treating substance use disorders</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>How it works</th><th>Use</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Methadone</b></td><td data-l="How">Long-acting <b>full</b> opioid agonist: prevents withdrawal and cravings without highs and crashes</td><td data-l="Use">Opioid use disorder; only from licensed programs; prolongs QT</td></tr>
+<tr><td data-l="Drug"><b>Buprenorphine</b></td><td data-l="How"><b>Partial</b> agonist with very high receptor affinity: ceiling effect on breathing depression</td><td data-l="Use">Opioid use disorder; often combined with naloxone to deter injection</td></tr>
+<tr><td data-l="Drug"><b>Naltrexone</b></td><td data-l="How">Opioid <b>antagonist</b>; blunts the reward from alcohol and opioids</td><td data-l="Use">Alcohol and opioid use disorder (only once opioid-free); avoid in liver failure</td></tr>
+<tr><td data-l="Drug"><b>Acamprosate</b></td><td data-l="How">Modulates NMDA (glutamate) signaling to reduce cravings</td><td data-l="Use">Alcohol; cleared by kidneys, so safe in liver disease, avoid in renal failure</td></tr>
+<tr><td data-l="Drug"><b>Disulfiram</b></td><td data-l="How">Blocks <b>aldehyde dehydrogenase</b>, so acetaldehyde builds up after drinking: flushing, nausea, palpitations</td><td data-l="Use">Alcohol, in motivated patients (the deterrent only works if taken)</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why buprenorphine can cause withdrawal.</b> It binds the opioid receptor more tightly than heroin or methadone but activates it less. Give it to someone with a full agonist still on board and it kicks that drug off the receptor and replaces it with a weaker signal: sudden <b>precipitated withdrawal</b>. So it's started only once mild withdrawal has begun.</div>
+<p><b>Stages of change</b> (motivational interviewing matches the stage): <b>precontemplation</b> (not considering change) → <b>contemplation</b> (ambivalent) → <b>preparation</b> (planning) → <b>action</b> → <b>maintenance</b> → relapse is common and can happen at any point.</p>
+<div class="mcq" data-q="q22"></div>
+<div class="mcq" data-q="q23"></div>
+</section>
+
+<section id="other" class="band">
+<h2>12. Delirium, dissociation and other topics</h2>
+<h3>Delirium vs dementia vs depression</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Feature</th><th>Delirium</th><th>Dementia</th><th>Depression (pseudodementia)</th></tr></thead><tbody>
+<tr><td data-l="Feature"><b>Onset</b></td><td data-l="Delirium">Hours to days</td><td data-l="Dementia">Months to years</td><td data-l="Depression">Weeks to months</td></tr>
+<tr><td data-l="Feature"><b>Core problem</b></td><td data-l="Delirium"><b>Attention</b> and level of consciousness, <b>fluctuating</b>, worse at night</td><td data-l="Dementia">Memory and other thinking, alert</td><td data-l="Depression">Low mood; "I don't know" answers, aware of deficits</td></tr>
+<tr><td data-l="Feature"><b>Cause</b></td><td data-l="Delirium">A medical problem: infection (UTI, pneumonia), drugs (anticholinergics, benzodiazepines, opioids), withdrawal, metabolic, hypoxia</td><td data-l="Dementia">Neurodegeneration (Alzheimer, vascular, Lewy body)</td><td data-l="Depression">Depression</td></tr>
+<tr><td data-l="Feature"><b>Reversible?</b></td><td data-l="Delirium">Usually, by treating the cause</td><td data-l="Dementia">No</td><td data-l="Depression">Yes, with treatment</td></tr>
+<tr><td data-l="Feature"><b>EEG</b></td><td data-l="Delirium">Diffuse slowing</td><td data-l="Dementia">Usually normal early</td><td data-l="Depression">Normal</td></tr>
+</tbody></table></div>
+<p>Delirium management: find and treat the cause, reorientation, sleep, glasses and hearing aids, avoid restraints. Low-dose haloperidol only for dangerous agitation; avoid benzodiazepines (they worsen delirium) <b>except</b> in alcohol or benzodiazepine withdrawal.</p>
+
+<h3>Dissociative disorders</h3>
+<p><span class="t">Dissociation</span> <span class="d">(a disconnection between memory, identity, emotion and perception)</span> is usually a response to severe trauma. <b>Depersonalization/derealization disorder</b>: feeling detached from oneself or that the world is unreal, with intact <b>reality testing</b> <span class="d">(knowing the feeling isn't true)</span>. <b>Dissociative amnesia</b>: inability to recall important personal information, sometimes with <span class="t">dissociative fugue</span> <span class="d">(unplanned travel with loss of identity)</span>. <b>Dissociative identity disorder</b>: two or more distinct identities; strong link to childhood abuse; more common in women.</p>
+
+<h3>Sexual dysfunction and gender dysphoria</h3>
+<p>Sexual dysfunction: check <b>drugs first</b> (SSRIs, antipsychotics, beta-blockers, thiazides, alcohol), then vascular disease, diabetes, neurological and hormonal causes, then psychological ones. Erectile function preserved during sleep (normal nocturnal erections) points to a psychological cause. <b>Gender dysphoria</b>: marked incongruence between experienced gender and assigned sex, for at least 6 months, causing distress. Being transgender or nonbinary is not itself a disorder; the diagnosis describes the distress, which gender-affirming care treats.</p>
+<div class="mcq" data-q="q24"></div>
+<div class="mcq" data-q="q25"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 70-year-old man has 3 years of progressive memory loss. Autopsy shows loss of neurons in the basal nucleus of Meynert. Which neurotransmitter is most depleted in his cortex?",["Dopamine","Acetylcholine","Serotonin","Norepinephrine","GABA"],1,"The basal nucleus of Meynert makes acetylcholine for the cortex, and its loss is central to Alzheimer disease (hence cholinesterase inhibitors). Dopamine comes from the VTA and substantia nigra, serotonin from the raphe nuclei, norepinephrine from the locus coeruleus, and GABA is made widely."],
+q2:["A 24-year-old man has heard voices commenting on his actions and believed his neighbors are poisoning his food for 4 months. He has stopped attending college. Drug screen and TSH are normal. Which diagnosis fits best?",["Brief psychotic disorder","Schizophreniform disorder","Schizophrenia","Delusional disorder","Schizoaffective disorder"],1,"Schizophrenia-type symptoms for 1 to 6 months is schizophreniform disorder. Brief psychotic disorder is under 1 month; schizophrenia needs over 6 months; delusional disorder has non-bizarre delusions without prominent hallucinations or functional decline; schizoaffective needs major mood episodes."],
+q3:["A 35-year-old woman with a history of psychosis has had several major depressive episodes. Over the past year she also had 3 weeks of auditory hallucinations while her mood was normal. What is the most likely diagnosis?",["Major depressive disorder with psychotic features","Schizoaffective disorder","Bipolar I disorder","Schizophrenia","Delusional disorder"],1,"Psychosis for at least 2 weeks without mood symptoms, plus major mood episodes for most of the illness, defines schizoaffective disorder. MDD with psychotic features has psychosis only during depression; bipolar I needs mania; schizophrenia lacks prominent mood episodes; delusional disorder has no hallucinations of this kind."],
+q4:["A 58-year-old man has taken haloperidol for 12 years. He now has repetitive lip-smacking and tongue thrusting he can't control. What is the mechanism of this side effect?",["Acute blockade of D2 receptors leaving acetylcholine unopposed","Upregulation and supersensitivity of striatal D2 receptors","Blockade of muscarinic receptors","Excess serotonin at 5-HT2A receptors","Blockade of tuberoinfundibular dopamine"],1,"Tardive dyskinesia appears after months to years as striatal D2 receptors multiply and become supersensitive. Acute unopposed acetylcholine explains early acute dystonia and parkinsonism; muscarinic block causes dry mouth and constipation; serotonin excess causes serotonin syndrome; tuberoinfundibular block raises prolactin."],
+q5:["A 29-year-old man started fluphenazine 5 days ago. He now has a temperature of 40.1°C (104.2°F), severe generalized rigidity, fluctuating blood pressure and confusion. Creatine kinase is 18,000 U/L. Which drug is most appropriate after stopping fluphenazine?",["Cyproheptadine","Dantrolene","Physostigmine","Benztropine","Haloperidol"],1,"Rigidity, fever, autonomic instability and very high CK after starting an antipsychotic is neuroleptic malignant syndrome; dantrolene relaxes muscle (bromocriptine is an alternative). Cyproheptadine is for serotonin syndrome (clonus, hours). Physostigmine is for anticholinergic toxicity. Benztropine treats acute dystonia, not NMS. Haloperidol would worsen it."],
+q6:["A 27-year-old woman is treated with sertraline for depression. Two weeks later she sleeps 3 hours a night, feels full of energy, has spent $8,000 on a business idea and speaks rapidly. This has lasted 9 days. What is the most likely diagnosis?",["Serotonin syndrome","Bipolar I disorder","Bipolar II disorder","Cyclothymic disorder","Substance-induced psychosis"],1,"A full manic episode (over 1 week, with marked impairment) defines bipolar I, and an SSRI can unmask it. Serotonin syndrome is a toxic state with clonus and fever over hours. Bipolar II has only hypomania; cyclothymia needs 2 years of subthreshold symptoms; there's no psychosis described."],
+q7:["A 31-year-old woman gave birth 3 days ago. She is tearful and anxious but caring well for her baby, sleeping when she can, and has no thoughts of harm. What is the best next step?",["Start sertraline","Reassurance and follow-up","Admit to a psychiatric unit","Start lithium","Start haloperidol"],1,"Postpartum blues starts within 2 to 3 days, resolves within 2 weeks and preserves function, so reassurance and follow-up are appropriate. Sertraline is for postpartum depression (full MDD criteria). Admission and antipsychotics or lithium are for postpartum psychosis."],
+q8:["Which of the following is the strongest single predictor of completed suicide?",["Female sex","Previous suicide attempt","Young adult age","Being married","Asking the patient about suicidal thoughts"],1,"A previous attempt is the strongest predictor. Women attempt more but men complete more; older men are highest risk; marriage is protective; asking about suicide does not increase risk."],
+q9:["A 45-year-old man with bipolar disorder well controlled on lithium is started on hydrochlorothiazide for hypertension. Two weeks later he has a coarse tremor, vomiting, unsteady gait and confusion. What best explains this?",["Thiazides inhibit lithium metabolism in the liver","Sodium depletion increases proximal tubular reabsorption of lithium","Thiazides displace lithium from albumin","Thiazides cause nephrogenic diabetes insipidus","Thiazides block lithium entry into cells"],1,"The kidney handles lithium like sodium. Thiazide-induced volume and sodium depletion makes the proximal tubule reabsorb more sodium, and lithium with it, so levels rise. Lithium isn't metabolized by the liver or protein bound; thiazides are actually used to treat lithium-induced diabetes insipidus."],
+q10:["A 19-year-old woman is brought to the emergency department after an overdose of her mother's amitriptyline. She is drowsy with dilated pupils, dry flushed skin and a heart rate of 128/min. ECG shows QRS duration of 140 ms. What is the most appropriate treatment?",["Flumazenil","Sodium bicarbonate","Naloxone","Physostigmine","Cyproheptadine"],1,"TCA overdose blocks cardiac sodium channels, widening QRS; sodium bicarbonate overcomes the block and reduces drug binding. Flumazenil is for benzodiazepines and may cause seizures; naloxone is for opioids; physostigmine is risky in TCA overdose (bradycardia, asystole); cyproheptadine is for serotonin syndrome."],
+q11:["A 30-year-old woman develops numbness around her mouth, tingling fingers and cramping of her hands during a panic attack. Which change is most responsible?",["Raised serum potassium","Decreased ionized calcium","Decreased total calcium","Metabolic acidosis","Raised PaCO2"],1,"Hyperventilation causes respiratory alkalosis (low PaCO2). Albumin releases H+ and binds more calcium, so ionized calcium falls while total calcium is unchanged. Potassium tends to fall in alkalosis; the acid-base change is respiratory alkalosis, not metabolic acidosis."],
+q12:["A 32-year-old army veteran returned from deployment 5 months ago. He has nightmares, flashbacks, avoids crowds, startles easily and sleeps poorly. Which drug specifically targets his nightmares?",["Lorazepam","Prazosin","Haloperidol","Methylphenidate","Buspirone"],1,"Prazosin (alpha-1 blocker) reduces the noradrenergic drive behind PTSD nightmares. Benzodiazepines are avoided in PTSD; haloperidol isn't indicated; methylphenidate would worsen arousal; buspirone is for GAD."],
+q13:["A 28-year-old nurse has recurrent episodes of hypoglycemia. During an episode, serum insulin is high and C-peptide is low. A sulfonylurea screen is negative. What is the most likely diagnosis?",["Insulinoma","Factitious disorder","Malingering","Somatic symptom disorder","Illness anxiety disorder"],1,"High insulin with low C-peptide means injected insulin. A nurse with no external gain is seeking the sick role: factitious disorder. Insulinoma would raise C-peptide. Malingering needs external gain; somatic symptom and illness anxiety disorders involve no deliberate production of symptoms."],
+q14:["A 21-year-old woman with a BMI of 23 kg/m2 has enlarged parotid glands, calluses on her knuckles and dental erosion. Which set of lab findings is most likely?",["Hyperkalemia and metabolic acidosis","Hypokalemia and metabolic alkalosis","Hyponatremia and respiratory alkalosis","Hypercalcemia and metabolic alkalosis","Normal potassium and metabolic acidosis"],1,"Bulimia with self-induced vomiting loses stomach acid (metabolic alkalosis); volume loss raises aldosterone, which excretes potassium (hypokalemia). Metabolic acidosis would suggest laxative abuse; the others don't follow from vomiting."],
+q15:["A 17-year-old girl with anorexia nervosa is admitted and started on full nutrition. On day 3 she develops weakness, shortness of breath and confusion. Which electrolyte abnormality is the hallmark of this complication?",["Hypernatremia","Hypophosphatemia","Hypercalcemia","Hyperkalemia","Hypermagnesemia"],1,"Refeeding syndrome: insulin released by carbohydrate drives phosphate (and potassium, magnesium) into cells, so serum phosphate crashes, causing muscle, heart and respiratory failure. Potassium and magnesium fall, not rise; sodium and calcium aren't the hallmark."],
+q16:["A 3-year-old girl developed normally until 18 months. Since then she has lost her few words, stopped using her hands purposefully and makes repetitive hand-wringing movements. Her head growth has slowed. Mutation in which gene is most likely?",["FMR1","MECP2","Dystrophin","Huntingtin","NF1"],1,"Rett syndrome: girls, normal early development, then regression with hand-wringing and slowing head growth; MECP2 mutation (X-linked dominant). FMR1 is fragile X (no regression); dystrophin is Duchenne; huntingtin is Huntington disease; NF1 is neurofibromatosis."],
+q17:["A 34-year-old man lives alone, works night shifts as a security guard, and says he has no interest in friends or a partner. He seems indifferent to praise or criticism and has no odd beliefs. Which personality disorder is most likely?",["Avoidant","Schizoid","Schizotypal","Paranoid","Antisocial"],1,"Schizoid: detached and content to be alone, emotionally cold. Avoidant people want relationships but fear rejection; schizotypal adds odd beliefs and eccentricity; paranoid involves suspicion; antisocial involves violating others' rights."],
+q18:["A medical student about to sit a big exam receives a worrying biopsy result. She deliberately decides not to think about it until the exam is over. Which defense mechanism is this?",["Repression","Suppression","Denial","Isolation of affect","Displacement"],1,"Suppression is the conscious, deliberate postponing of a worry: a mature defense. Repression is unconscious; denial refuses to accept the result; isolation of affect removes emotion from the description; displacement redirects feelings to another target."],
+q19:["A boy stops hitting his sister after his parents begin taking away his video game time whenever he hits her. Which principle is being used?",["Positive reinforcement","Negative punishment","Negative reinforcement","Positive punishment","Classical conditioning"],1,"Removing something he values (negative) to reduce a behavior (punishment) is negative punishment. Negative reinforcement removes something unpleasant to increase a behavior; positive punishment adds something unpleasant; classical conditioning involves involuntary responses, not consequences."],
+q20:["A 22-year-old man is brought to the emergency department agitated and combative after a party. He has vertical and horizontal nystagmus, a temperature of 38.9°C (102°F) and seems not to feel pain from a hand laceration. Which receptor is the drug most likely acting on?",["Mu opioid receptor antagonism","NMDA receptor antagonism","5-HT2A receptor agonism","Dopamine reuptake blockade","GABA-A receptor modulation"],1,"PCP blocks NMDA receptors: violence, analgesia, hyperthermia and especially vertical nystagmus. LSD (5-HT2A agonist) causes visual distortions without nystagmus or violence; cocaine (reuptake block) causes dilated pupils and chest pain; GABA-A modulators sedate."],
+q21:["A 40-year-old woman on a surgical ward develops yawning, rhinorrhea, dilated pupils, goosebumps, abdominal cramps and diarrhea 2 days after admission. Vital signs are near normal. Withdrawal from which substance is most likely?",["Alcohol","Heroin","Cocaine","Diazepam","Cannabis"],1,"Opioid withdrawal is the opposite of intoxication: dilated pupils, lacrimation, rhinorrhea, yawning, piloerection, diarrhea, with stable vital signs. Alcohol and diazepam withdrawal cause tremor, autonomic instability and seizures; cocaine withdrawal causes a crash; cannabis withdrawal is mild irritability and poor sleep."],
+q22:["A 52-year-old man with heavy alcohol use is brought in confused, with nystagmus and a wide-based unsteady gait. His glucose is 58 mg/dL. What should be given first?",["50% dextrose","Thiamine","Naloxone","Lorazepam","Haloperidol"],1,"Wernicke encephalopathy (confusion, ophthalmoplegia/nystagmus, ataxia): give thiamine before glucose, because glucose metabolism uses up remaining thiamine and can precipitate or worsen it. Glucose follows immediately. Naloxone, lorazepam and haloperidol don't treat the cause."],
+q23:["A 34-year-old man using heroin daily is given his first dose of buprenorphine 2 hours after his last injection. Within 30 minutes he has severe sweating, vomiting, dilated pupils and agitation. What explains this?",["Buprenorphine is a full agonist causing toxicity","Buprenorphine has high affinity but low intrinsic activity, displacing heroin","Buprenorphine blocks the serotonin transporter","Buprenorphine inhibits CYP3A4 and raises heroin levels","Buprenorphine is an NMDA antagonist"],1,"Buprenorphine is a high-affinity partial agonist: it displaces the full agonist heroin but activates the receptor less, causing precipitated withdrawal. It's not a full agonist, and the other mechanisms are not how it works."],
+q24:["An 84-year-old woman admitted with pneumonia becomes acutely confused overnight: she is inattentive, picks at the sheets and is drowsy one moment and agitated the next. Last month she was living independently. What is the most likely diagnosis?",["Alzheimer disease","Delirium","Major depressive disorder","Lewy body dementia","Schizophrenia"],1,"Acute onset, fluctuating attention and consciousness, and a clear medical trigger (pneumonia) define delirium. Alzheimer disease and Lewy body dementia develop over months to years; depression doesn't cause fluctuating consciousness; new schizophrenia at 84 is very unlikely."],
+q25:["A 30-year-old man has a 'paralyzed' right leg after his wife asked for a divorce. When he lies supine and lifts his left leg against resistance, the examiner feels his right heel press down. Reflexes and tone are normal. What is the most likely diagnosis?",["Malingering","Conversion disorder (functional neurologic symptom disorder)","Factitious disorder","Illness anxiety disorder","Multiple sclerosis"],1,"A neurological deficit inconsistent with anatomy (positive Hoover sign, normal reflexes) after stress, without deliberate production, is conversion disorder. Malingering and factitious disorder are conscious; illness anxiety is fear of disease with few symptoms; multiple sclerosis would give upper motor neuron signs."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Acute stress disorder","Trauma symptoms lasting 3 days to 1 month"],["Affect","The emotion others can see in someone's face and behavior"],["Agranulocytosis","Near-absent neutrophils; risk with clozapine and carbamazepine"],["Akathisia","Inner restlessness and inability to sit still, from antipsychotics"],["Alogia","Poverty of speech, a negative symptom"],["Anhedonia","Loss of interest or pleasure"],["Avolition","Lack of motivation"],["Buspirone","5-HT1A partial agonist for anxiety; non-sedating, slow onset"],["Carpopedal spasm","Cramping of the hands and feet from low ionized calcium"],["Catatonia","Abnormal movement: immobility, posturing, mutism"],["Compulsion","Repetitive act done to relieve the anxiety of an obsession"],["Confabulation","Filling memory gaps with invented stories, without intent to deceive"],["Countertransference","The doctor projecting feelings onto a patient"],["C-peptide","Fragment made with insulin by the pancreas; absent from injected insulin"],["Delirium tremens","Severe alcohol withdrawal: confusion, fever, autonomic instability, 2 to 4 days after stopping"],["Delusion","Fixed false belief held despite evidence"],["Dissociation","Disconnection of memory, identity, emotion or perception"],["DSM-5-TR","US diagnostic manual for psychiatric disorders"],["Ego-dystonic","Felt as unwanted and alien to the self (e.g. OCD)"],["Ego-syntonic","Felt as part of who one is (e.g. personality disorders)"],["Extrapyramidal symptoms","Movement side effects of dopamine blockade"],["Factitious disorder","Deliberately faking illness to be a patient"],["Flight of ideas","Racing thoughts jumping rapidly between topics"],["Formication","Feeling of insects crawling on the skin"],["Hallucination","Perception without an external stimulus"],["Hypomania","Milder mania for at least 4 days, without psychosis or marked impairment"],["Ideas of reference","Belief that neutral events carry a personal message"],["Illusion","Misperception of a real stimulus"],["La belle indifférence","Surprising lack of concern about a serious symptom"],["Lanugo","Fine downy body hair in starvation"],["Leaden paralysis","Heavy limbs in atypical depression"],["Loose associations","Speech jumping between unrelated ideas"],["Malingering","Faking symptoms for external gain"],["Mania","Elevated or irritable mood with high energy for at least 1 week"],["Neologism","A made-up word"],["NMDA receptor","Glutamate receptor blocked by PCP and ketamine"],["Obsession","Intrusive, unwanted thought or urge"],["Orthostatic hypotension","Blood pressure drop on standing"],["Piloerection","Goosebumps, seen in opioid withdrawal"],["Priapism","Painful erection lasting over 4 hours"],["Psychosis","Loss of contact with reality"],["Reality testing","Ability to tell inner experience from external reality"],["Refeeding syndrome","Electrolyte crash, mainly low phosphate, when feeding a starved patient"],["Russell sign","Knuckle calluses from inducing vomiting"],["SIADH","Excess antidiuretic hormone causing low sodium"],["Tangentiality","Drifting off topic without returning"],["Tardive dyskinesia","Late, often permanent involuntary movements from long-term dopamine blockade"],["Tolerance","Needing more drug for the same effect"],["Transference","Patient projecting feelings about someone important onto the doctor"],["Tyramine","Food amine that causes hypertensive crisis with MAOIs"],["VMAT2 inhibitor","Drug reducing dopamine packaging for release; treats tardive dyskinesia"],["Word salad","Jumbled, meaningless speech"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

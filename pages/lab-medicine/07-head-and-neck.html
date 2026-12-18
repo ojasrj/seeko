@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Head and neck revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to head and neck pathology: the differential diagnosis of a neck lump, infection, lymphoma, metastatic disease, salivary gland tumours including pleomorphic adenoma and Warthin tumour, granulomatous disease, IgG4-related disease, HPV-related squamous cell carcinoma and nasopharyngeal carcinoma. Reasoning boxes, a neck diagram and clickable MCQs with explanations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Head and neck, reasoned from first principles</h1>
+<p>Section 9 of the Lab Med syllabus: the neck lump, salivary gland tumours and head and neck cancers. Work out each answer from three questions: <b>how old is the patient, where is the lump, and how long has it been there?</b></p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#neck-lump">The neck lump: a way of thinking</a><a href="#salivary">Salivary gland tumours</a><a href="#granulomatous">Granulomatous disease and IgG4-related disease</a><a href="#hn-cancer">Head and neck tumours</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#neck-lump">The neck lump: a way of thinking</a><a href="#salivary">Salivary gland tumours</a><a href="#granulomatous">Granulomatous disease and IgG4-related disease</a><a href="#hn-cancer">Head and neck tumours</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="neck-lump">
+<h2>1. The neck lump: a way of thinking</h2>
+<p>A neck lump can come from any structure in the neck: lymph nodes (by far the commonest), salivary glands, thyroid, skin, or leftover embryological tissue. The <b>"rule of 80"</b> is a helpful starting point: in children, about 80% of neck lumps are benign and inflammatory; in adults over 40, about 80% of persistent non-thyroid lumps are malignant, usually metastatic.</p>
+<div class="why"><b>Reason it out:</b> lymph nodes filter lymph from a defined area, so <b>where</b> an enlarged node sits tells you where to look for the cause. A node draining an infected tonsil enlarges fast and is tender; a node filled with cancer grows steadily, is hard, painless and often fixed to surrounding tissue because the tumour invades through the node capsule. <b>Time</b> separates them: reactive nodes settle within 2 to 6 weeks; anything persisting beyond about 3 weeks in an adult needs investigation.</div>
+<figure>
+<svg viewBox="0 0 640 330" width="100%" role="img" aria-label="Side view of the neck showing anterior and posterior triangles, with typical lumps in each location">
+<path d="M150 40 Q120 120 130 200 Q140 270 180 310 L430 310 Q420 230 400 160 Q380 90 330 50 Z" class="fp" stroke="none"/>
+<path d="M260 60 L360 300" class="sr" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+<text x="318" y="110" class="small">Sternocleidomastoid</text>
+<circle cx="190" cy="130" r="9" class="ft"/><circle cx="215" cy="200" r="11" class="fr"/><circle cx="175" cy="240" r="9" class="fa"/><circle cx="395" cy="200" r="9" class="ft"/><circle cx="350" cy="295" r="9" class="fr"/><circle cx="225" cy="85" r="10" class="fa"/>
+<text x="20" y="100" class="hd">Anterior triangle</text>
+<text x="20" y="128" class="small">Submandibular gland, nodes</text>
+<text x="20" y="200" class="small">Branchial cyst, nodes (upper</text><text x="20" y="214" class="small">aerodigestive tract SCC)</text>
+<text x="20" y="255" class="small">Midline: thyroid, thyroglossal cyst</text>
+<text x="235" y="78" class="small">Parotid (in front of ear)</text>
+<text x="440" y="180" class="hd">Posterior triangle</text>
+<text x="440" y="202" class="small">Nodes: lymphoma, nasopharyngeal</text><text x="440" y="216" class="small">carcinoma, TB, scalp infection</text>
+<text x="440" y="285" class="hd">Supraclavicular</text>
+<text x="440" y="303" class="small">Left (Virchow's node): stomach</text><text x="440" y="317" class="small">and abdomen; right: lung, oesophagus</text>
+</svg>
+<figcaption>Location narrows the differential. The left supraclavicular node receives lymph from the thoracic duct, which drains the abdomen, so a hard left supraclavicular node (Troisier's sign) suggests gastric or other abdominal cancer.</figcaption>
+</figure>
+<h3>The differential diagnosis, organised by mechanism</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Group</th><th>Examples</th><th>Clues</th></tr></thead><tbody>
+<tr><td><b>Infection</b></td><td>Reactive lymphadenitis (viral URTI, tonsillitis, dental infection); <b>infectious mononucleosis</b> (EBV: sore throat, fever, posterior cervical nodes, splenomegaly, atypical lymphocytes, positive heterophile "monospot" or EBV IgM); bacterial lymphadenitis or abscess (<i>S. aureus</i>, Group A strep); <b>TB</b> (<span class="t">scrofula</span> <span class="d">(TB of neck nodes: painless, matted nodes that may discharge, a "cold abscess")</span>); toxoplasmosis; <span class="t">cat scratch disease</span> <span class="d">(<i>Bartonella henselae</i> from a cat scratch)</span>; HIV</td><td>Short history, tender, fever, sore throat, recent infection; children and young adults</td></tr>
+<tr><td><b>Lymphoproliferative</b></td><td>Hodgkin lymphoma, non-Hodgkin lymphoma, CLL</td><td>Painless rubbery nodes, often several groups; B symptoms (fever, night sweats, weight loss); itch; splenomegaly</td></tr>
+<tr><td><b>Metastatic</b></td><td>Squamous cell carcinoma from mouth, pharynx or larynx (commonest); papillary thyroid carcinoma; nasopharyngeal carcinoma; melanoma (scalp); from below the clavicle (stomach, lung, breast)</td><td>Hard, painless, fixed, persistent; age over 40; smoking and alcohol; hoarseness, dysphagia, ear pain</td></tr>
+<tr><td><b>Salivary gland tumours</b></td><td>Pleomorphic adenoma, Warthin tumour; malignant: mucoepidermoid carcinoma, adenoid cystic carcinoma</td><td>Lump in the parotid (in front of or below the ear) or submandibular gland</td></tr>
+<tr><td><b>Granulomatous disease</b></td><td>TB, sarcoidosis, cat scratch, fungal infection</td><td><span class="t">Granulomas</span> <span class="d">(organised clusters of activated macrophages, formed when the immune system can't clear something)</span> on biopsy</td></tr>
+<tr><td><b>IgG4-related disease</b></td><td>Salivary and lacrimal gland swelling</td><td>Painless, bilateral, often older men, with pancreatitis or other organ involvement</td></tr>
+<tr><td><b>Congenital</b></td><td><span class="t">Thyroglossal duct cyst</span> <span class="d">(remnant of the thyroid's path of descent; midline, moves up when the tongue is stuck out)</span>; <span class="t">branchial cyst</span> <span class="d">(remnant of embryonic pharyngeal arches; lateral, front border of sternocleidomastoid, young adults)</span>; dermoid cyst</td><td>Present since young; smooth, cystic. In an adult over 40, a "branchial cyst" is a cystic SCC metastasis (often HPV-related) until proven otherwise</td></tr>
+</tbody></table></div>
+<h3>Laboratory and clinical diagnostics</h3>
+<div class="steps">
+<div><b>History and examination</b>Age, duration, tenderness, consistency, other nodes, spleen; full ENT examination including <span class="t">flexible nasendoscopy</span> <span class="d">(a thin camera through the nose to see the nasopharynx, oropharynx and larynx)</span></div>
+<div><b>Bloods as guided</b>FBC and film, EBV serology or monospot, CRP, HIV test, IGRA for TB, serum IgG4, ACE and calcium (sarcoid), thyroid function</div>
+<div><b>Ultrasound</b>Shows whether it's a node, cyst or gland, and its features (abnormal shape, loss of the fatty hilum, necrosis)</div>
+<div><b>Ultrasound-guided FNA or core biopsy</b><span class="t">FNA</span> <span class="d">(fine needle aspiration: a thin needle sucks out cells for cytology)</span>; <span class="t">core biopsy</span> <span class="d">(a wider needle takes a thin cylinder of tissue, preserving architecture)</span>. Send for culture and TB PCR if infection is possible</div>
+<div><b>Excision biopsy</b>For suspected lymphoma, because the whole node architecture is needed for subtyping</div>
+</div>
+<div class="warn"><b>Don't excise a suspicious neck node before the ENT examination and imaging.</b> If it's a squamous carcinoma metastasis, cutting it out spills tumour into the neck and makes later surgery and cure harder. The primary tumour must be looked for first.</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="salivary" class="band">
+<h2>2. Salivary gland tumours</h2>
+<p>Three paired major glands (parotid, submandibular, sublingual) plus hundreds of tiny minor glands in the mouth lining. The rule of 80s again:</p>
+<div class="rule2"><div><b>80%</b>of salivary tumours are in the parotid</div><div><b>80%</b>of parotid tumours are benign</div><div><b>80%</b>of benign parotid tumours are pleomorphic adenomas</div></div>
+<div class="why"><b>Reason it out:</b> the smaller the gland, the more likely a tumour in it is malignant (about 20 to 25% in the parotid, about 50% in the submandibular, most in the sublingual and minor glands). The <b>facial nerve</b> runs through the parotid, so a parotid lump with <b>facial weakness</b> means the tumour is invading nerve: malignant until proven otherwise. Pain, rapid growth, fixation and skin involvement point the same way.</div>
+<div class="two">
+<div class="box"><h4>Pleomorphic adenoma</h4>
+<p><b>What:</b> the commonest salivary tumour; benign. <span class="t">Pleomorphic</span> <span class="d">(many forms)</span> because it contains both epithelial/myoepithelial cells and a <b>myxoid or chondroid stroma</b> <span class="d">(jelly-like or cartilage-like background tissue)</span>.</p>
+<p><b>Who:</b> any adult, often 30 to 60, more women. Slow-growing painless firm lump, usually in the parotid's superficial lobe.</p>
+<p><b>Key pathology:</b> the capsule is incomplete, with finger-like <b>pseudopods</b> poking through it. So simply shelling it out leaves tumour behind and it <b>recurs</b>, often as multiple nodules. Treated by <span class="t">superficial parotidectomy</span> with a margin, protecting the facial nerve.</p>
+<p><b>Risk:</b> left for many years, it can turn malignant (<span class="t">carcinoma ex pleomorphic adenoma</span>): sudden growth, pain or facial weakness in a long-standing lump.</p></div>
+<div class="box"><h4>Warthin tumour</h4>
+<p><b>What:</b> second commonest; benign. Two parts: a double layer of <span class="t">oncocytic</span> <span class="d">(pink cells packed with mitochondria)</span> epithelium lining cystic spaces, sitting on dense <b>lymphoid tissue</b> (probably arising from salivary tissue trapped in lymph nodes inside the parotid).</p>
+<p><b>Who:</b> older men, strongly linked to <b>smoking</b>. Almost only in the parotid (often the lower tail), and <b>bilateral or multifocal</b> in about 10%.</p>
+<p><b>Clues:</b> soft or cystic lump; aspirate is brown fluid with oncocytes and lymphocytes; takes up technetium on a scan (the mitochondria-rich cells concentrate it).</p>
+<p><b>Behaviour:</b> doesn't turn malignant; can be watched or removed.</p></div>
+</div>
+<p><b>Malignant salivary tumours</b> (good to recognise): <span class="t">mucoepidermoid carcinoma</span> <span class="d">(the commonest salivary cancer; mix of mucus-producing and squamous-type cells)</span> and <span class="t">adenoid cystic carcinoma</span> <span class="d">(slow but relentless; famous for creeping along nerves, called perineural invasion, so pain and facial palsy; late lung metastases)</span>. Diagnosis: ultrasound-guided FNA or core biopsy, MRI for extent.</p>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="granulomatous" class="band">
+<h2>3. Granulomatous disease and IgG4-related disease</h2>
+<div class="why"><b>Reason it out: what a granuloma means.</b> When macrophages meet something they can't destroy (mycobacteria, fungi, foreign material, or an unknown trigger in sarcoidosis), T cells release interferon-gamma, which turns macrophages into <span class="t">epithelioid cells</span> <span class="d">(activated macrophages that look like epithelial cells)</span> that wall it off. Some fuse into <span class="t">multinucleate giant cells</span>. If the centre dies and looks cheesy, that's <span class="t">caseous necrosis</span> <span class="d">("cheese-like" dead tissue)</span>, which points strongly to TB.</div>
+<table class="stack"><thead><tr><th>Cause</th><th>Pathology</th><th>Clinical and lab</th></tr></thead><tbody>
+<tr><td>Tuberculosis</td><td><b>Caseating</b> granulomas; acid-fast bacilli on Ziehl-Neelsen stain</td><td>Matted painless nodes, may form a cold abscess or discharge through the skin (collar-stud abscess). Higher risk in people born in high-incidence countries, HIV. Diagnose by biopsy with TB culture and PCR; IGRA supports exposure. Non-tuberculous mycobacteria cause similar nodes in young children (often treated by excision)</td></tr>
+<tr><td>Sarcoidosis</td><td><b>Non-caseating</b> granulomas, no organism</td><td>Bilateral hilar lymph nodes on chest X-ray, erythema nodosum, uveitis, parotid swelling. <span class="t">Heerfordt syndrome</span> <span class="d">(parotid swelling, uveitis, facial palsy and fever)</span>. Raised serum ACE and calcium (granulomas make active vitamin D). Diagnosis of exclusion: rule out TB and lymphoma</td></tr>
+<tr><td>Cat scratch disease</td><td>Granulomas with central abscess (stellate microabscesses)</td><td>Tender node near a scratch, young person; Bartonella serology or PCR</td></tr>
+</tbody></table>
+<h3>IgG4-related disease</h3>
+<p>A fibro-inflammatory condition that can affect almost any organ. Tissue fills with <b>IgG4-producing plasma cells</b> and lymphocytes, and lays down scar tissue in a characteristic swirling pattern.</p>
+<ul>
+<li><b>Histology</b> (the key): dense lymphoplasmacytic infiltrate rich in IgG4-positive plasma cells; <span class="t">storiform fibrosis</span> <span class="d">(scarring in a cartwheel or woven-mat pattern)</span>; <span class="t">obliterative phlebitis</span> <span class="d">(veins choked by inflammation)</span>.</li>
+<li><b>Head and neck:</b> painless swelling of salivary glands (especially submandibular) and lacrimal glands, previously called Mikulicz disease or Küttner tumour; can mimic Sjögren syndrome or lymphoma.</li>
+<li><b>Elsewhere:</b> autoimmune pancreatitis (type 1) and IgG4 sclerosing cholangitis (can mimic pancreatic cancer), retroperitoneal fibrosis, thyroid (Riedel thyroiditis), kidney, aorta.</li>
+<li><b>Labs:</b> serum IgG4 often raised, but neither necessary nor specific; eosinophilia and high IgE common.</li>
+<li><b>Treatment:</b> responds well to steroids; rituximab for relapse.</li>
+</ul>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="hn-cancer" class="band">
+<h2>4. Head and neck tumours</h2>
+<h3>Squamous cell carcinoma (SCC)</h3>
+<p>Over 90% of head and neck cancers are SCC, because the mouth, pharynx and larynx are lined by squamous epithelium. Sites: oral cavity, oropharynx (tonsils, base of tongue), larynx, hypopharynx.</p>
+<div class="two">
+<div class="box"><h4>Classic: tobacco and alcohol</h4>
+<p>Tobacco carcinogens mutate DNA (especially <b>TP53</b>). Alcohol dissolves them and helps them penetrate the lining, and its breakdown product acetaldehyde is itself a carcinogen, so the two together multiply risk. Also betel quid (paan), common in South Asian communities.</p>
+<p><span class="t">Field cancerisation</span> <span class="d">(the whole lining is exposed to the same carcinogens, so it's patchily damaged; patients often get a second primary cancer elsewhere in the head, neck, lung or oesophagus)</span>.</p>
+<p>Precursors: <span class="t">leukoplakia</span> <span class="d">(white patch that can't be rubbed off)</span> and <span class="t">erythroplakia</span> <span class="d">(red patch; much higher risk of dysplasia or cancer)</span>.</p>
+<p>Older patients, smokers and drinkers; worse prognosis.</p></div>
+<div class="box"><h4>HPV-related oropharyngeal SCC</h4>
+<p><b>Human papillomavirus</b>, mostly type 16, infects the deep crypts of the tonsils and tongue base. Spread by oral sex. Rising fast; now the majority of oropharyngeal cancers in the UK.</p>
+<p>Younger patients, often non-smokers. Often presents as a <b>cystic neck node</b> with a small primary. <b>Much better prognosis</b> (more sensitive to radiotherapy, fewer other mutations), and has its own staging system.</p>
+<p>Prevention: the UK HPV vaccine programme for all 12 to 13 year olds.</p></div>
+</div>
+<div class="why"><b>Reason it out: how HPV causes cancer, and why p16 tests for it.</b> HPV makes two oncoproteins. <b>E6</b> tags p53 for destruction (so damaged cells don't stop or die). <b>E7</b> inactivates the retinoblastoma protein (Rb), the brake on the cell cycle. When Rb is knocked out, the cell responds by making huge amounts of <b>p16</b>, a protein that would normally act upstream of Rb. So strong, diffuse p16 staining on immunohistochemistry is a surrogate marker for HPV-driven cancer (confirmed by HPV DNA or RNA testing). In tobacco-related SCC, p53 is mutated instead, and p16 is usually not raised.</div>
+<p><b>Presentation:</b> neck lump; persistent sore throat or mouth ulcer over 3 weeks; dysphagia; <span class="t">referred otalgia</span> <span class="d">(ear pain with a normal ear, because the throat and ear share sensory nerves, IX and X)</span>; hoarseness (glottic laryngeal cancer is noticed early because the vocal cords are affected, and the cords have few lymphatics, so it spreads late); stridor; weight loss.</p>
+<p><b>Diagnosis:</b> ENT examination and nasendoscopy, biopsy (under general anaesthetic if needed), p16/HPV testing for oropharyngeal tumours, CT or MRI of the head and neck, CT chest (lung metastasis or second primary), PET-CT to find an unknown primary. <b>Pathology:</b> keratinising SCC with keratin pearls and intercellular bridges (tobacco type) vs non-keratinising, basaloid (HPV type).</p>
+<h3>Nasopharyngeal carcinoma</h3>
+<p>Cancer of the <span class="t">nasopharynx</span> <span class="d">(the space behind the nose, above the soft palate, where the Eustachian tubes open)</span>.</p>
+<ul>
+<li><b>Cause:</b> strongly linked to <b>EBV</b>, plus genetic susceptibility (certain HLA types) and diet (salted fish containing nitrosamines). Endemic in Southern China, Southeast Asia and North Africa; rare in the UK.</li>
+<li><b>Pathology:</b> usually non-keratinising undifferentiated carcinoma with many lymphocytes. EBV shown in tumour cells by <span class="t">EBER in situ hybridisation</span> <span class="d">(a probe that lights up EBV RNA inside cells)</span>.</li>
+<li><b>Presentation, reasoned from anatomy:</b> painless <b>upper or posterior neck node</b> (commonest; the nasopharynx drains early to these nodes); <b>unilateral glue ear</b> (serous otitis media) in an adult, because the tumour blocks the Eustachian tube; nasal blockage and bloody discharge; <b>cranial nerve palsies</b> (double vision from VI, facial numbness from V) as it grows up into the skull base.</li>
+<li><b>Lab:</b> plasma EBV DNA is used for diagnosis support, prognosis and monitoring. Treated with radiotherapy (very radiosensitive) plus chemotherapy.</li>
+</ul>
+<div class="warn"><b>Exam trap:</b> one-sided glue ear in an adult, especially of Southeast Asian origin, needs the nasopharynx examining.</div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 58-year-old smoker has a 6-week painless hard lump in the upper anterior triangle of his neck. What is the most appropriate next step?",["Excision biopsy of the lump","Full ENT examination with nasendoscopy, then ultrasound-guided FNA","Course of antibiotics and review in 6 months","Serum IgG4","Reassure: reactive node"],1,"A persistent hard node in a smoker over 40 is metastatic SCC until proven otherwise. Find the primary first and sample the node with a needle. Excision first risks spilling tumour into the neck."],
+q2:["A 19-year-old student has fever, a sore throat, tender posterior cervical nodes and splenomegaly. The blood film shows atypical lymphocytes. What is the most likely diagnosis?",["Hodgkin lymphoma","Infectious mononucleosis (EBV)","Tuberculous lymphadenitis","Acute lymphoblastic leukaemia","Cat scratch disease"],1,"EBV glandular fever causes fever, pharyngitis, posterior cervical nodes, splenomegaly and atypical lymphocytes (reactive T cells). Confirm with a monospot or EBV serology, and avoid contact sports because the spleen can rupture."],
+q3:["A 45-year-old woman has a slow-growing painless parotid lump. Core biopsy shows epithelial and myoepithelial cells in a myxoid, cartilage-like stroma. Why is simple enucleation avoided?",["The tumour is usually malignant","Finger-like extensions through an incomplete capsule cause recurrence","It always involves the facial nerve","It is bilateral in most cases","It responds to steroids instead"],1,"This is a pleomorphic adenoma. Pseudopods through an incomplete capsule mean shelling it out leaves tumour behind. Superficial parotidectomy with a margin is used."],
+q4:["A 68-year-old male heavy smoker has bilateral soft lumps at the lower tail of both parotids. FNA yields brown fluid with oncocytic cells and lymphocytes. What is the diagnosis?",["Pleomorphic adenoma","Warthin tumour","Adenoid cystic carcinoma","IgG4-related sialadenitis","Lymphoma"],1,"Warthin tumour: older male smokers, parotid tail, often bilateral, cystic with oncocytic epithelium over lymphoid stroma. It is benign."],
+q5:["A 30-year-old has bilateral parotid swelling, uveitis, facial nerve palsy and fever. Serum calcium and ACE are raised. Biopsy would most likely show:",["Caseating granulomas with acid-fast bacilli","Non-caseating granulomas","Storiform fibrosis with IgG4 plasma cells","Reed-Sternberg cells","Pleomorphic adenoma"],1,"Heerfordt syndrome is a form of sarcoidosis. Granulomas make active vitamin D (raising calcium) and ACE. Non-caseating granulomas without organisms are typical; TB must be excluded."],
+q6:["A 65-year-old man has painless swelling of both submandibular and lacrimal glands and a history of 'autoimmune pancreatitis'. Biopsy shows dense plasma cells, cartwheel-like fibrosis and inflamed obliterated veins. What is the diagnosis?",["Sjögren syndrome","IgG4-related disease","Sarcoidosis","MALT lymphoma","Mumps"],1,"Storiform fibrosis, obliterative phlebitis and IgG4-rich plasma cells across several organs (salivary, lacrimal, pancreas) define IgG4-related disease. It responds well to steroids."],
+q7:["A 44-year-old non-smoker has a cystic level II neck node. Tonsil biopsy shows non-keratinising SCC with strong, diffuse p16 staining. Why is p16 raised?",["p53 is mutated by tobacco","HPV E7 inactivates Rb, and the cell overproduces p16 in response","EBV latent proteins induce p16","p16 is a marker of keratinisation","p16 is raised in all SCCs"],1,"HPV E7 knocks out Rb, removing negative feedback on p16, which then accumulates. Strong p16 staining is a surrogate for HPV-driven oropharyngeal SCC, which has a better prognosis."],
+q8:["A 50-year-old man of Southern Chinese origin has new right-sided glue ear, a painless upper neck node and nasal blockage. Which virus is most associated with the likely tumour?",["HPV 16","Epstein-Barr virus","HHV-8","Hepatitis B","HTLV-1"],1,"Nasopharyngeal carcinoma blocks the Eustachian tube (one-sided glue ear in an adult) and spreads early to neck nodes. It is EBV-driven, with plasma EBV DNA used in diagnosis and monitoring."],
+q9:["Why does glottic laryngeal cancer often have a better prognosis than supraglottic cancer?",["It is always HPV-positive","Hoarseness appears early and the vocal cords have few lymphatics, so it spreads late","It is a different cell type","It doesn't respond to radiotherapy","It occurs only in young people"],1,"A small tumour on the vocal cord changes the voice early, so it's found early, and the cords' sparse lymphatic drainage delays spread to nodes."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Branchial cyst","Lateral neck cyst from embryonic pharyngeal arch remnants"],["Caseous necrosis","Cheese-like dead tissue in a granuloma, typical of TB"],["Core biopsy","Needle sample of a thin cylinder of tissue keeping architecture"],["EBER","In situ probe detecting EBV RNA in cells"],["Erythroplakia","Red mucosal patch with a high risk of dysplasia or cancer"],["Field cancerisation","Carcinogen damage across a whole lining, causing second primaries"],["FNA","Fine needle aspiration of cells for cytology"],["Granuloma","Cluster of activated macrophages walling off something they can't destroy"],["Leukoplakia","White mucosal patch that can't be rubbed off"],["Nasendoscopy","Thin camera through the nose to examine the upper airway"],["Oncocyte","Pink epithelial cell packed with mitochondria"],["Perineural invasion","Tumour spreading along nerves"],["p16","Protein overexpressed when HPV E7 inactivates Rb"],["Scrofula","Tuberculous neck lymph nodes"],["Storiform fibrosis","Scarring in a cartwheel pattern, typical of IgG4 disease"],["Thyroglossal cyst","Midline cyst from the thyroid's descent path; moves with tongue protrusion"],["Virchow's node","Left supraclavicular node; suggests abdominal cancer"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Microbiology and infection revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to microbiology and infection: sepsis and Sepsis Six, antibiotic stewardship, antibiotic classes and resistance (MRSA, ESBL, CPE), herpes viruses, HIV testing and opportunistic infections, PrEP and PEP, healthcare-associated infection including C. difficile and norovirus, infection control and notifiable diseases, and the febrile returning traveller with malaria, dengue, typhoid and travel vaccines. Reasoning boxes and clickable MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Microbiology and infection, reasoned from first principles</h1>
+<p>Section 4 of the Lab Med syllabus. Infection questions come down to: <b>who is the host</b>, <b>which organism</b>, and <b>which drug reaches and kills it</b>. Each antibiotic choice follows from what the drug targets and where it can reach.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#sepsis">Sepsis</a><a href="#antimicrobials">Approach to antimicrobial therapy</a><a href="#herpes">Herpes virus infections</a><a href="#hiv">HIV infection</a><a href="#hai">Healthcare-associated infection (HAI)</a><a href="#traveller">The febrile returning traveller</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#sepsis">Sepsis</a><a href="#antimicrobials">Approach to antimicrobial therapy</a><a href="#herpes">Herpes virus infections</a><a href="#hiv">HIV infection</a><a href="#hai">Healthcare-associated infection (HAI)</a><a href="#traveller">The febrile returning traveller</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="sepsis">
+<h2>1. Sepsis</h2>
+<p><span class="t">Sepsis</span> <span class="d">(life-threatening organ dysfunction caused by a dysregulated host response to infection)</span>. <span class="t">Septic shock</span> <span class="d">(sepsis with low blood pressure needing vasopressors to keep mean arterial pressure at 65 mmHg or more, plus lactate over 2 mmol/L despite adequate fluids)</span>.</p>
+<div class="why"><b>Reason it out: the body causes the damage.</b> Microbial molecules (e.g. lipopolysaccharide from Gram-negative walls) trigger immune receptors, releasing a flood of cytokines (TNF, IL-1, IL-6). These <b>dilate vessels</b> (low blood pressure), make capillaries <b>leaky</b> (fluid leaves the circulation, tissues swell), switch on <b>clotting</b> (microthrombi, DIC) and disturb cell metabolism. Tissues get too little oxygen and switch to anaerobic metabolism, so <b>lactate</b> rises. Organs fail: kidney (low urine), brain (confusion), lungs (ARDS), liver, clotting.</div>
+<p><b>Clinical features:</b> fever or <b>hypothermia</b>, tachycardia, tachypnoea (often the earliest sign), hypotension, new confusion, reduced urine output, mottled or cold skin, slow capillary refill, non-blanching rash. Early warning scores (NEWS2 of 5 or more) prompt a sepsis review. Older and immunocompromised patients may have no fever.</p>
+<div class="steps">
+<div><b>Give oxygen</b>Target saturations 94 to 98% (88 to 92% if at risk of CO<sub>2</sub> retention)</div>
+<div><b>Take blood cultures</b>Before antibiotics, but without delaying them</div>
+<div><b>Give IV antibiotics</b>Broad-spectrum, per local guidelines, within 1 hour</div>
+<div><b>Give IV fluids</b>Crystalloid boluses if hypotensive or lactate raised</div>
+<div><b>Measure lactate</b>(and Hb) to judge severity and response</div>
+<div><b>Measure urine output</b>Hourly; catheter if needed</div>
+</div>
+<p>These are the <b>Sepsis Six</b>, all to be done within the first hour. Then find and control the source (drain the abscess, remove the infected line) and escalate to critical care if not responding.</p>
+<div class="mcq" data-q="q1"></div>
+</section>
+
+<section id="antimicrobials" class="band">
+<h2>2. Approach to antimicrobial therapy</h2>
+<h3>Rational prescribing: "Start smart, then focus"</h3>
+<div class="two">
+<div class="box"><h4>Start smart</h4><ul><li>Only start if there's evidence of bacterial infection</li><li>Take cultures first</li><li>Use local guidelines (based on local resistance)</li><li>Document indication, drug, dose, route and review/stop date</li><li><b>Empirical</b> treatment covers likely organisms before results; <b>targeted</b> treatment is matched to the identified organism and sensitivities</li></ul></div>
+<div class="box"><h4>Then focus (review at 48 to 72 hours)</h4><ul><li><b>Stop</b> if not infection</li><li><b>Switch</b> IV to oral</li><li><b>Change</b>: narrow the spectrum to the culture result</li><li><b>Continue</b> with a set duration</li><li>Outpatient parenteral therapy (OPAT) if IV needed long term</li></ul></div>
+</div>
+<h3>Host factors</h3>
+<ul>
+<li><b>Neutropenia:</b> no neutrophils to help, so use broad bactericidal cover including <i>Pseudomonas</i> (e.g. piperacillin-tazobactam) within an hour of fever.</li>
+<li><b>Renal impairment:</b> reduce dose or interval of renally cleared drugs (gentamicin, vancomycin, many β-lactams); avoid nitrofurantoin if eGFR is under 45.</li>
+<li><b>Hepatic impairment:</b> care with drugs metabolised by the liver.</li>
+<li><b>Pregnancy:</b> penicillins and cephalosporins are safe. Avoid tetracyclines (stain teeth, affect bone), trimethoprim in the first trimester (folate antagonist), nitrofurantoin at term (neonatal haemolysis), aminoglycosides (fetal deafness), quinolones.</li>
+<li>Age, allergies, interactions, site of infection (can the drug get there?).</li>
+</ul>
+<h3>Impact on colonising flora and stewardship</h3>
+<p>Every antibiotic also kills harmless bacteria in the gut, skin and mouth. That lets <b><i>C. difficile</i></b> and <i>Candida</i> overgrow and selects resistant bacteria. High-risk drugs for <i>C. difficile</i>: the "4 Cs": <b>cephalosporins, co-amoxiclav, clindamycin, ciprofloxacin</b> (quinolones). <span class="t">Antimicrobial stewardship</span> <span class="d">(organised efforts to use antibiotics only when needed, with the narrowest spectrum, shortest effective duration and right dose)</span> limits resistance, <i>C. difficile</i> and side effects.</p>
+<h3>Hypersensitivity and allergy</h3>
+<ul><li>About 90% of people labelled "penicillin allergic" aren't. Mislabelling pushes doctors to broader drugs, raising <i>C. difficile</i> and MRSA rates. Take a careful history and consider de-labelling.</li><li><b>Immediate (IgE)</b>: anaphylaxis, urticaria, angioedema within an hour: true allergy, avoid.</li><li><b>Non-immediate</b>: rash after days: often not a contraindication to related drugs.</li><li><b>Severe delayed</b> (SJS/TEN, DRESS): never rechallenge.</li><li><b>Cross-reactivity</b> with cephalosporins is low (about 1 to 2%, mostly from similar side chains) and with carbapenems very low.</li></ul>
+<h3>Toxicity, levels and interactions</h3>
+<ul><li><b>Gentamicin:</b> kills more the higher the peak (concentration-dependent), but is toxic to the kidney and inner ear (vestibular damage, deafness) if levels stay high. Given once daily, with a level checked to adjust the interval. <b>Vancomycin:</b> trough or AUC monitoring; nephrotoxic.</li><li><b>Interactions:</b> clarithromycin inhibits CYP3A4 (statins: rhabdomyolysis); rifampicin induces enzymes (makes the contraceptive pill and warfarin fail); quinolones and macrolides prolong QT; metronidazole with alcohol (flushing, vomiting); trimethoprim with methotrexate (marrow toxicity); linezolid with SSRIs (serotonin syndrome).</li></ul>
+<h3>Antibiotic classes</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Class</th><th>How it works</th><th>Covers and uses</th><th>Notes</th></tr></thead><tbody>
+<tr><td><b>β-lactams</b>: penicillins (amoxicillin, flucloxacillin, piperacillin-tazobactam), cephalosporins (cefalexin, ceftriaxone), carbapenems (meropenem)</td><td>Bind penicillin-binding proteins and block cross-linking of the cell wall: the cell bursts. Bactericidal</td><td>Wide; flucloxacillin for <i>S. aureus</i>; ceftriaxone for meningitis; meropenem for ESBL</td><td>Allergy; <i>C. difficile</i>; destroyed by β-lactamases (inhibitors like clavulanate and tazobactam protect them)</td></tr>
+<tr><td><b>Glycopeptides</b> (vancomycin, teicoplanin)</td><td>Bind the D-Ala-D-Ala end of cell wall building blocks</td><td><b>Gram-positives only</b> (too big to cross the Gram-negative outer membrane): MRSA, enterococci; oral vancomycin for <i>C. difficile</i> (not absorbed, stays in the gut)</td><td>Nephrotoxic; levels; "red man" reaction if infused fast</td></tr>
+<tr><td><b>Macrolides</b> (clarithromycin, azithromycin), <b>lincosamides</b> (clindamycin)</td><td>Block the 50S ribosome subunit: protein synthesis stops</td><td>Atypical pneumonia (<i>Mycoplasma</i>, <i>Legionella</i>), penicillin allergy; clindamycin also <b>switches off toxin production</b> (necrotising fasciitis, toxic shock) and covers anaerobes</td><td>QT, CYP3A4 interactions; clindamycin has high <i>C. difficile</i> risk</td></tr>
+<tr><td><b>Aminoglycosides</b> (gentamicin, amikacin)</td><td>Bind the 30S ribosome; bactericidal. Uptake needs oxygen, so no anaerobic activity</td><td>Gram-negatives including <i>Pseudomonas</i>; urosepsis; synergy with β-lactams in endocarditis</td><td>Kidney and ear toxicity; levels</td></tr>
+<tr><td><b>Quinolones</b> (ciprofloxacin, levofloxacin)</td><td>Block DNA gyrase and topoisomerase IV</td><td>Gram-negatives; ciprofloxacin is the only <b>oral</b> anti-<i>Pseudomonas</i> drug; levofloxacin for pneumonia; excellent absorption</td><td>Tendinitis and rupture, QT, <i>C. difficile</i>, seizures, aortic aneurysm: reserved for when others are unsuitable</td></tr>
+<tr><td><b>Tetracyclines</b> (doxycycline)</td><td>Block the 30S ribosome</td><td>Atypicals, chlamydia, Lyme disease, rickettsia, MRSA skin infection, COPD exacerbations</td><td>Avoid under 12 and in pregnancy (teeth, bone); photosensitivity; take upright with water (oesophagitis)</td></tr>
+<tr><td><b>Metronidazole</b></td><td>Activated only inside anaerobic cells, where it damages DNA</td><td><b>Anaerobes</b> and protozoa (<i>Giardia</i>, <i>Entamoeba</i>, <i>Trichomonas</i>); bacterial vaginosis</td><td>Disulfiram-like reaction with alcohol; metallic taste</td></tr>
+<tr><td><b>Trimethoprim</b></td><td>Blocks bacterial dihydrofolate reductase (folate synthesis)</td><td>Lower UTI (high resistance); with sulfamethoxazole (co-trimoxazole) for PCP</td><td>Raises potassium and creatinine; avoid early pregnancy</td></tr>
+<tr><td><b>Nitrofurantoin</b></td><td>Reduced inside bacteria to reactive products damaging DNA and ribosomes</td><td>Lower UTI only (concentrated in urine, no tissue levels)</td><td>Avoid if eGFR under 45; lung and liver toxicity with long use</td></tr>
+</tbody></table></div>
+<h3>Mechanisms of resistance</h3>
+<div class="why"><b>Reason it out: four ways a bacterium survives an antibiotic.</b> (1) <b>Destroy it</b> with an enzyme (β-lactamases); (2) <b>change the target</b> so the drug can't bind; (3) <b>keep it out</b> by losing porin channels; (4) <b>pump it out</b> with efflux pumps. Bacteria gain these by mutation or by <b>picking up genes</b> from other bacteria on <span class="t">plasmids</span> <span class="d">(small circles of DNA swapped between bacteria, even between species)</span>. Antibiotic use selects them: susceptible bacteria die, resistant ones take over.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Organism</th><th>Mechanism</th><th>Consequence and treatment</th></tr></thead><tbody>
+<tr><td><b>MRSA</b></td><td>The <b>mecA</b> gene makes an altered penicillin-binding protein, <b>PBP2a</b>, which β-lactams can't bind (target change)</td><td>Resistant to essentially all β-lactams (flucloxacillin, cephalosporins, carbapenems). Treat with vancomycin or teicoplanin, linezolid, daptomycin; doxycycline or co-trimoxazole for skin. Screening and decolonisation (nasal mupirocin, chlorhexidine washes)</td></tr>
+<tr><td><b>ESBL</b> producers (<i>E. coli</i>, <i>Klebsiella</i>)</td><td>Plasmid-encoded β-lactamases (often CTX-M) that destroy penicillins and cephalosporins, including ceftriaxone</td><td><b>Carbapenems</b> for serious infection; nitrofurantoin, fosfomycin or pivmecillinam for lower UTI</td></tr>
+<tr><td><b>Carbapenemase-producing Enterobacterales (CPE)</b></td><td>Enzymes that also destroy carbapenems (KPC, OXA-48, NDM, VIM, IMP), often on plasmids with other resistance genes</td><td>Very few options (ceftazidime-avibactam for some, cefiderocol, colistin). Infection control is critical: screening (rectal swabs) of at-risk admissions, e.g. after hospital care abroad, and isolation</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="herpes" class="band">
+<h2>3. Herpes virus infections</h2>
+<div class="why"><b>Reason it out: the herpes rule.</b> All herpesviruses are enveloped double-stranded DNA viruses that establish <span class="t">latency</span> <span class="d">(the viral genome sits quietly in certain cells for life, making no virus)</span> and <b>reactivate</b> when immunity drops (stress, age, illness, immunosuppression). Where they hide explains how they reactivate: HSV and VZV in <b>sensory nerve ganglia</b> (so reactivation travels down a nerve to the skin), EBV in <b>B cells</b>, CMV in <b>myeloid cells</b>. <b>Aciclovir</b> is selective because it has to be activated by the virus's own thymidine kinase, so it only works in infected cells.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Virus</th><th>Spread and epidemiology</th><th>Disease</th><th>Diagnosis and treatment</th></tr></thead><tbody>
+<tr><td><b>HSV-1 and HSV-2</b></td><td>Direct contact with lesions or asymptomatic shedding. HSV-1 classically oral (now a common cause of genital herpes); HSV-2 mainly genital</td><td>Primary: gingivostomatitis in children, painful genital ulcers with fever. Reactivation: cold sores, recurrent genital ulcers. Also keratitis (dendritic ulcer), <b>encephalitis</b> (HSV-1), meningitis (HSV-2), eczema herpeticum, <b>neonatal herpes</b> (highest risk if mother's primary infection is near delivery)</td><td>PCR of a lesion swab; aciclovir or valaciclovir; IV aciclovir for encephalitis</td></tr>
+<tr><td><b>VZV</b></td><td>Respiratory droplets and airborne; very contagious. Primary infection in childhood (chickenpox), reactivation in older or immunocompromised people (shingles)</td><td><b>Chickenpox:</b> crops of itchy vesicles at different stages, starting on the trunk. Worse in adults, pregnancy (pneumonia), smokers, immunocompromised; secondary group A strep skin infection; cerebellar ataxia; congenital varicella syndrome (first 20 weeks); severe neonatal varicella if the mother's rash appears around delivery. <b>Shingles:</b> painful vesicular rash in one dermatome; post-herpetic neuralgia; ophthalmic shingles (Hutchinson's sign: vesicles on the nose tip mean the eye may be involved)</td><td>Clinical or PCR. Aciclovir/valaciclovir. Exposed susceptible pregnant or immunocompromised people: check VZV IgG; if negative, give VZ immunoglobulin or antivirals. Shingles vaccine for older adults</td></tr>
+<tr><td><b>EBV</b></td><td>Saliva ("kissing disease"); infects B cells through CD21; most people infected by adulthood</td><td><b>Infectious mononucleosis</b> in teenagers and young adults: fever, sore throat, big lymph nodes, splenomegaly, mild hepatitis, fatigue; <span class="t">atypical lymphocytes</span> <span class="d">(large reactive CD8 T cells attacking infected B cells)</span>. Rash if given amoxicillin. Risk of splenic rupture. Linked cancers: Burkitt, Hodgkin, nasopharyngeal carcinoma, post-transplant lymphoproliferative disease, HIV-associated lymphoma; oral hairy leukoplakia</td><td><b>Monospot</b> (heterophile antibodies; often negative in young children); EBV VCA IgM. Supportive; avoid contact sport for several weeks</td></tr>
+<tr><td><b>CMV</b></td><td>Saliva, sex, breast milk, transfusion, transplanted organs; very common</td><td>Healthy people: usually silent or a mild glandular fever-like illness (monospot negative). <b>Congenital CMV</b>: commonest congenital infection; sensorineural hearing loss, microcephaly, brain calcification, chorioretinitis. <b>Immunocompromised</b>: retinitis (HIV, CD4 under 50), colitis, oesophagitis, pneumonitis and hepatitis (transplant)</td><td>PCR viral load; biopsy shows <b>"owl's eye"</b> inclusions. Ganciclovir or valganciclovir (marrow suppression), foscarnet (kidney toxicity). After transplant: monitor PCR and treat early (pre-emptive), or prophylaxis; CMV-safe blood</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="hiv" class="band">
+<h2>4. HIV infection</h2>
+<p>HIV is a <span class="t">retrovirus</span> <span class="d">(an RNA virus that uses its reverse transcriptase enzyme to copy its RNA into DNA, which is then integrated permanently into the host cell's genome)</span>. It enters <b>CD4 T cells</b> using CD4 plus a co-receptor (CCR5 or CXCR4). Over years, CD4 cells are destroyed faster than replaced, removing the "conductor" of the immune response: the patient becomes vulnerable to opportunistic infections and cancers (AIDS).</p>
+<h3>Testing</h3>
+<ul>
+<li><b>Fourth-generation laboratory test</b> detects both HIV antibody and <b>p24 antigen</b> (a viral protein that appears before antibodies), shortening the <span class="t">window period</span> to about 4 weeks (6 weeks to be certain). Point-of-care and self-tests detect antibody only, so their window is longer (up to about 12 weeks).</li>
+<li>A reactive result is confirmed with further assays and a second sample. Then: viral load (HIV RNA by PCR), CD4 count, resistance genotype, HLA-B*57:01 (abacavir hypersensitivity).</li>
+<li><b>Consent:</b> verbal consent is enough; no special counselling needed. HIV testing should be routine (opt-out) in areas of high prevalence, in sexual health and antenatal services, and for anyone with an <span class="t">indicator condition</span> <span class="d">(illnesses that suggest undiagnosed HIV: TB, lymphoma, hepatitis B or C, an STI, pneumonia, shingles in younger people, unexplained weight loss or low counts, glandular fever-like illness)</span>.</li>
+<li><span class="t">Seroconversion illness</span> <span class="d">(2 to 4 weeks after infection: fever, sore throat, rash, lymph nodes, sometimes meningitis; the viral load is very high, so very infectious)</span>.</li>
+</ul>
+<h3>Opportunistic infections: the CD4 count predicts them</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Infection</th><th>Usual CD4</th><th>Features and diagnosis</th><th>Treatment and prevention</th></tr></thead><tbody>
+<tr><td><b>Tuberculosis</b></td><td>Any</td><td>HIV hugely increases reactivation; more extrapulmonary and atypical chest X-rays</td><td>Standard TB therapy; drug interactions with ART</td></tr>
+<tr><td><b>Pneumocystis pneumonia (PCP)</b></td><td>Under 200</td><td><i>Pneumocystis jirovecii</i> (a fungus). Subacute dry cough, breathlessness, <b>oxygen saturation falls on exertion</b>; CXR may be normal or show bilateral perihilar haziness; pneumothorax. Induced sputum or bronchoalveolar lavage (immunofluorescence or PCR); raised β-D-glucan</td><td>High-dose co-trimoxazole plus steroids if hypoxic. <b>Prophylaxis</b> with co-trimoxazole when CD4 is under 200</td></tr>
+<tr><td><b>Candida</b></td><td>Under 200 (oral at higher counts)</td><td>Oral thrush; <b>oesophageal candidiasis</b> (painful swallowing) is AIDS-defining</td><td>Fluconazole</td></tr>
+<tr><td><b>Toxoplasmosis</b></td><td>Under 100</td><td>Reactivation of cysts (from cats or undercooked meat) in the brain: <b>multiple ring-enhancing lesions</b>, headache, fever, focal signs, seizures; toxoplasma IgG positive</td><td>Pyrimethamine plus sulfadiazine; co-trimoxazole prophylaxis also protects</td></tr>
+<tr><td><b>Cryptococcus</b></td><td>Under 100</td><td>Subacute meningitis with very high CSF pressure; cryptococcal antigen in serum and CSF; India ink</td><td>Amphotericin plus flucytosine, then fluconazole; repeated LPs for pressure</td></tr>
+<tr><td><b>CMV</b></td><td>Under 50</td><td>Retinitis ("pizza pie" retina, floaters, blindness), colitis, oesophagitis</td><td>Ganciclovir or valganciclovir</td></tr>
+<tr><td><b><i>Mycobacterium avium-intracellulare</i></b> (MAI)</td><td>Under 50</td><td>Disseminated: fever, sweats, weight loss, diarrhoea, anaemia, lymph nodes; mycobacterial blood cultures</td><td>Clarithromycin plus ethambutol</td></tr>
+<tr><td><b>Herpes viruses</b></td><td>Falling CD4</td><td>Severe or chronic HSV ulcers, recurrent or widespread shingles; <b>Kaposi sarcoma</b> from <b>HHV-8</b> (purple skin, mouth and organ lesions made of spindle cells and slit-like vessels)</td><td>Antivirals; Kaposi improves with ART</td></tr>
+</tbody></table></div>
+<h3>Management principles</h3>
+<ul>
+<li><b>ART for everyone at diagnosis</b>, whatever the CD4 count: a combination (usually two nucleoside reverse transcriptase inhibitors plus an integrase inhibitor), because single drugs quickly select resistance.</li>
+<li>Goal: an <b>undetectable viral load</b>. <b>U=U</b> (undetectable = untransmittable): a person with a sustained undetectable load doesn't pass HIV on sexually. Life expectancy is close to normal.</li>
+<li>Watch for <span class="t">IRIS</span> <span class="d">(immune reconstitution inflammatory syndrome: as immunity recovers on ART, it attacks hidden infections, causing a paradoxical flare)</span>.</li>
+<li><b>PrEP</b> (pre-exposure prophylaxis): HIV-negative people at high risk take tenofovir with emtricitabine before exposure; highly effective.</li>
+<li><b>PEP</b> (post-exposure prophylaxis): after a significant exposure (e.g. needlestick from a source with detectable HIV, condomless sex with a high-risk partner), start a 28-day ART course as soon as possible, ideally within 24 hours and no later than 72 hours. Not needed if the source has an undetectable viral load. Baseline and follow-up HIV tests.</li>
+</ul>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="hai" class="band">
+<h2>5. Healthcare-associated infection (HAI)</h2>
+<table class="stack"><thead><tr><th>Organism</th><th>Key points</th></tr></thead><tbody>
+<tr><td><b>MRSA</b></td><td>Colonises nose, skin and wounds; causes surgical site and line infections, bacteraemia. Admission screening for high-risk groups, decolonisation, contact precautions</td></tr>
+<tr><td><b>Resistant Gram-negatives</b> (ESBL, CPE)</td><td>Carried in the gut; spread on hands, equipment and via sinks and drains; cause UTI, intra-abdominal and ventilator-associated infections. Rectal screening of at-risk patients; isolation</td></tr>
+<tr><td><b>Norovirus</b></td><td>Explosive vomiting and diarrhoea outbreaks; tiny infectious dose; survives on surfaces; not killed by alcohol gel. Close bays, soap and water, staff off until 48 hours symptom-free</td></tr>
+<tr><td><b><i>Clostridioides difficile</i></b></td><td>See below</td></tr>
+<tr><td><b>Influenza</b></td><td>Droplet spread in winter; staff vaccination, isolation or cohorting, antivirals (oseltamivir) for treatment and prophylaxis in outbreaks</td></tr>
+</tbody></table>
+<h3><i>C. difficile</i>: reasoned</h3>
+<div class="steps">
+<div><b>Spores</b>A Gram-positive anaerobic rod that forms spores: survive for months on surfaces and resist alcohol</div>
+<div><b>Antibiotics</b>Wipe out the normal gut flora that keep it in check (4 Cs; PPIs also increase risk)</div>
+<div><b>Overgrowth</b><i>C. difficile</i> multiplies and releases toxins A and B</div>
+<div><b>Colitis</b>Toxins damage the colon: diarrhoea, pain, fever, very high WCC; <span class="t">pseudomembranes</span> <span class="d">(yellow plaques of fibrin, mucus and neutrophils on the colon lining)</span>; toxic megacolon and perforation if severe</div>
+</div>
+<p><b>Diagnosis:</b> a two-step stool test: <b>GDH antigen or PCR</b> (shows the organism or its toxin gene is present: sensitive) then <b>toxin test</b> (shows toxin is actively being made: confirms disease). Test only unformed stool. <b>Management:</b> isolate, soap and water hand washing, chlorine-based cleaning; stop the triggering antibiotic and PPIs if possible; oral vancomycin or fidaxomicin; faecal microbiota transplant for recurrent disease; surgery for severe complicated disease.</p>
+<h3>Why infection spreads in hospitals</h3>
+<div class="two">
+<div class="box"><h4>Environment and hands</h4><ul><li><b>Hand hygiene</b> is the commonest route of transmission and the most important control: WHO "5 moments" (before patient contact, before a clean or aseptic procedure, after body fluid exposure, after patient contact, after touching patient surroundings). Alcohol gel works for most organisms but <b>not spores or norovirus</b></li><li>Surfaces, shared equipment, crowded wards, poorly cleaned rooms; water systems (<i>Legionella</i>, <i>Pseudomonas</i> in sinks)</li></ul></div>
+<div class="box"><h4>Host susceptibility</h4><ul><li>Age, comorbidities, immunosuppression</li><li><b>Devices</b>: urinary catheters, central lines and ventilators bypass natural barriers and grow biofilms</li><li><b>Antibiotic exposure</b>: selects resistance and <i>C. difficile</i></li><li>Surgery, wounds, malnutrition</li></ul></div>
+</div>
+<h3>Infection prevention and control</h3>
+<ul>
+<li><span class="t">Surveillance</span> <span class="d">(systematic, continuous collection and analysis of infection data, e.g. mandatory reporting of MRSA and E. coli bacteraemia and C. difficile)</span>: detects outbreaks early, shows trends, benchmarks hospitals and tests whether interventions work.</li>
+<li><b>Outbreak management:</b> recognise (two or more linked cases, or more cases than expected), confirm and define a case, convene an outbreak control team, isolate or cohort, enhance cleaning, restrict admissions or close wards, type isolates (whole genome sequencing proves links), communicate, and review lessons.</li>
+<li><b>Cleaning</b> removes dirt and organic matter (needed before anything else works). <b>Disinfection</b> reduces microbes to a safe level, not necessarily spores (alcohol, chlorine). <b>Sterilisation</b> kills all microbes including spores (steam autoclave at 134°C); prions resist standard sterilisation.</li>
+</ul>
+<h3>Statutory notification</h3>
+<p>Registered doctors must notify the local health protection team (UKHSA) on <b>clinical suspicion</b>, without waiting for confirmation, so public health action (contact tracing, prophylaxis, finding the source) can start. Examples: meningitis and meningococcal septicaemia, TB, measles, mumps, rubella, whooping cough, food poisoning, infectious bloody diarrhoea, HUS, acute hepatitis, Legionnaires' disease, invasive group A strep and scarlet fever, malaria, typhoid, cholera, diphtheria, tetanus, botulism, rabies, viral haemorrhagic fevers, COVID-19. (HIV and most STIs are reported through separate confidential surveillance instead.)</p>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+
+<section id="traveller" class="band">
+<h2>6. The febrile returning traveller</h2>
+<h3>Assessment</h3>
+<div class="steps">
+<div><b>Where?</b>Geography decides what's possible: malaria (sub-Saharan Africa highest for falciparum), dengue (Asia, Latin America, Caribbean), typhoid (South Asia)</div>
+<div><b>When?</b>Incubation periods rule things in and out: under 10 days suggests dengue, chikungunya, rickettsia; 7 to 21 days typhoid; malaria from 7 days to months (falciparum usually within 3 months); over 21 days TB, viral hepatitis, amoebic liver abscess, HIV. VHFs need exposure within 21 days</div>
+<div><b>What exposures?</b>Mosquito bites and prophylaxis, fresh water (schistosomiasis, leptospirosis), animals (rabies), food and water, sexual contact, healthcare abroad, rural vs urban, sick contacts</div>
+<div><b>Investigate</b><b>Malaria films (thick and thin) and rapid antigen test, the same day, repeated over 3 days if negative</b>; FBC (low platelets in malaria and dengue; eosinophilia suggests helminths), LFTs, blood cultures (typhoid), dengue NS1/PCR/serology, HIV test, urine</div>
+</div>
+<div class="warn"><b>Malaria is the first diagnosis to exclude in any fever after visiting an endemic area</b>, because falciparum can kill within days.</div>
+<h3>Dangerous pathogens: risk assessment</h3>
+<p><b>Viral haemorrhagic fevers</b> (Ebola, Marburg, Lassa, Crimean-Congo haemorrhagic fever): consider in fever within <b>21 days</b> of being in an area with current cases, especially with high-risk exposures (caring for the sick, contact with body fluids or bodies, healthcare work, bushmeat, bats and caves, rodents for Lassa), or bleeding. Isolate immediately with appropriate PPE, discuss urgently with infection specialists and the national imported fever service, minimise lab tests, and send VHF testing to the reference lab. Malaria testing still happens (safely), since it's the commonest cause even in these travellers.</p>
+<p><b>MERS-CoV</b> (Middle East respiratory syndrome coronavirus): severe respiratory illness within 14 days of travel to the Arabian Peninsula, especially with camel or healthcare exposure; isolate and test.</p>
+<h3>Malaria</h3>
+<div class="steps">
+<div><b>Mosquito bite</b>Female <i>Anopheles</i> (biting dusk to dawn) injects sporozoites</div>
+<div><b>Liver stage</b>Multiply silently in liver cells; <i>P. vivax</i> and <i>P. ovale</i> can leave dormant <span class="t">hypnozoites</span> that cause relapses months later</div>
+<div><b>Blood stage</b>Merozoites invade red cells, multiply and burst them in cycles: fever, rigors, haemolysis</div>
+<div><b>Falciparum danger</b>Infected cells stick to blood vessel walls (cytoadherence) in brain, kidney and lungs, blocking small vessels: cerebral malaria, AKI, ARDS</div>
+</div>
+<ul>
+<li><b>Species:</b> <i>P. falciparum</i> (most dangerous), <i>P. vivax</i> and <i>P. ovale</i> (relapse; treat hypnozoites with primaquine after checking G6PD), <i>P. malariae</i>, <i>P. knowlesi</i> (Southeast Asia; can be severe).</li>
+<li><b>Features:</b> fever, rigors, headache, myalgia, vomiting, diarrhoea; jaundice, splenomegaly; low platelets are very common.</li>
+<li><b>Severe malaria</b> (treat with <b>IV artesunate</b>): parasitaemia over 2% (UK criterion), impaired consciousness or seizures, hypoglycaemia, acidosis, AKI, severe anaemia, shock, ARDS or pulmonary oedema, DIC or bleeding, haemoglobinuria.</li>
+<li><b>Uncomplicated falciparum:</b> oral artemisinin combination therapy (e.g. artemether-lumefantrine), usually observed in hospital.</li>
+</ul>
+<h3>Dengue</h3>
+<p>A flavivirus spread by <i>Aedes</i> mosquitoes (day-biting, urban). Incubation 4 to 10 days. Sudden fever, severe headache, pain behind the eyes, severe muscle and joint pain ("breakbone fever"), rash, low white cells and platelets, raised transaminases. The dangerous <b>critical phase</b> comes as the fever settles (days 3 to 7): plasma leakage, bleeding and shock. Severe dengue is more likely with a <b>second infection by a different serotype</b>: antibodies from the first infection bind the new virus without neutralising it and help it enter cells (antibody-dependent enhancement). <b>Diagnosis:</b> NS1 antigen or PCR early, IgM later. <b>Management:</b> supportive fluids; avoid NSAIDs and aspirin (bleeding).</p>
+<h3>Typhoid (enteric fever)</h3>
+<p><i>Salmonella</i> Typhi or Paratyphi, spread faecal-orally, mainly from South Asia. Incubation 7 to 21 days. Gradually rising fever, headache, malaise, abdominal pain, constipation (then diarrhoea), dry cough; relative bradycardia, faint <span class="t">rose spots</span> on the trunk, splenomegaly. Complications in the 2nd to 3rd week: intestinal bleeding and perforation (ulcerated Peyer's patches). <b>Diagnosis:</b> <b>blood cultures</b> (repeat; bone marrow culture is most sensitive); stool culture later; serology (Widal) is unreliable. <b>Treatment:</b> ceftriaxone or azithromycin; ciprofloxacin resistance is common, and extensively drug-resistant strains from Pakistan need carbapenems or azithromycin.</p>
+<h3>Principles of travel vaccination</h3>
+<ul>
+<li>Individual risk assessment: destination, duration, activities, accommodation, time before travel, medical history, pregnancy.</li>
+<li>Bring routine UK vaccines up to date (MMR, tetanus, polio, diphtheria).</li>
+<li>Travel-specific: hepatitis A, typhoid, hepatitis B, rabies (pre-exposure), Japanese encephalitis, tick-borne encephalitis, meningococcal ACWY (required for Hajj), cholera, and <b>yellow fever</b> (live vaccine, given only at designated centres, a certificate required by some countries).</li>
+<li><b>Live vaccines</b> (yellow fever, oral typhoid, MMR) are generally avoided in pregnancy and significant immunosuppression.</li>
+<li>Vaccines are only part of it: malaria prevention follows <b>ABCD</b>: Awareness of risk, Bite prevention, Chemoprophylaxis, and prompt Diagnosis of fever. Plus food and water hygiene.</li>
+</ul>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+<div class="mcq" data-q="q15"></div>
+<div class="mcq" data-q="q16"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 70-year-old with pyelonephritis has BP 85/50, HR 120, RR 28, new confusion and lactate 4.5 mmol/L. Which statement is correct?",["Wait for urine culture before antibiotics","Give IV antibiotics within the hour after taking blood cultures, as part of the Sepsis Six","Give antipyretics only","Lactate is irrelevant","Start oral antibiotics and review tomorrow"],1,"This is sepsis (possibly septic shock). Blood cultures, IV antibiotics, fluids, oxygen, lactate and urine output monitoring should all happen within the first hour."],
+q2:["A patient with an MRSA bacteraemia is started on flucloxacillin. Why will it fail?",["MRSA produces ESBL","MRSA has PBP2a (from mecA), which β-lactams can't bind","MRSA lacks a cell wall","Flucloxacillin can't enter the blood","MRSA pumps out all antibiotics"],1,"mecA encodes PBP2a, an altered penicillin-binding protein with low affinity for β-lactams, so all standard β-lactams fail. Use vancomycin, teicoplanin, daptomycin or linezolid."],
+q3:["Why does vancomycin not work against E. coli?",["E. coli has no peptidoglycan","Vancomycin is too large to cross the Gram-negative outer membrane","E. coli always makes vancomycinase","Vancomycin works only in anaerobes","It is destroyed by stomach acid"],1,"Vancomycin is a large glycopeptide that can't pass through the outer membrane porins of Gram-negative bacteria, so it only works on Gram-positives."],
+q4:["A woman develops profuse diarrhoea 5 days after starting clindamycin. Which mechanism best explains it?",["Direct toxicity of clindamycin to the colon","Loss of normal gut flora allowing C. difficile to overgrow and produce toxins","Allergy","Norovirus from the ward","Bile acid malabsorption"],1,"Antibiotics, especially the '4 Cs' (clindamycin, cephalosporins, co-amoxiclav, ciprofloxacin), disrupt the gut microbiota, letting C. difficile proliferate and release toxins A and B."],
+q5:["A 30-year-old has a painful band of vesicles over the right T6 dermatome. Where has the virus been latent?",["B lymphocytes","Dorsal root (sensory) ganglion","Liver","Bone marrow","Skin keratinocytes"],1,"VZV lies latent in sensory ganglia after chickenpox. Reactivation travels down the sensory nerve, producing a painful rash limited to one dermatome."],
+q6:["A transplant recipient has fever, falling blood counts and pneumonitis 6 weeks after surgery. Lung biopsy shows enlarged cells with large 'owl's eye' nuclear inclusions. Which drug is appropriate?",["Aciclovir","Ganciclovir","Oseltamivir","Fluconazole","Co-trimoxazole"],1,"CMV causes owl's eye inclusions and pneumonitis after transplantation. Ganciclovir or valganciclovir is used; foscarnet if resistant or marrow-suppressed."],
+q7:["A man is tested for HIV 2 weeks after a high-risk exposure with a 4th-generation lab test, which is negative. What is correct?",["HIV is excluded","The test should be repeated after the window period (around 6 weeks), and PEP considered if within 72 hours of exposure","A self-test is more sensitive","Viral load is never useful","He needs no follow-up"],1,"4th-generation tests detect p24 antigen and antibody, but at 2 weeks infection can still be missed. Repeat after the window period. PEP is only useful within 72 hours (ideally 24)."],
+q8:["A man with HIV (CD4 60) has 3 weeks of dry cough and breathlessness; his saturation falls from 96% to 88% on walking. CXR shows bilateral perihilar haziness. What is the most likely diagnosis and treatment?",["Pneumococcal pneumonia: amoxicillin","Pneumocystis pneumonia: high-dose co-trimoxazole with steroids if hypoxic","TB: quadruple therapy","CMV pneumonitis: ganciclovir","Kaposi sarcoma: chemotherapy"],1,"PCP occurs when CD4 is under 200, with subacute dry cough and exertional desaturation. Diagnose on induced sputum or BAL. Co-trimoxazole also prevents it."],
+q9:["A man with HIV and CD4 40 has headache, fever and confusion. MRI shows multiple ring-enhancing lesions; toxoplasma IgG is positive. What is the likely diagnosis?",["Primary CNS lymphoma","Cerebral toxoplasmosis","Cryptococcal meningitis","PML","HSV encephalitis"],1,"Reactivated toxoplasmosis classically causes multiple ring-enhancing lesions at CD4 under 100 in a seropositive patient. Treat with pyrimethamine and sulfadiazine; lymphoma is the main alternative if it doesn't respond."],
+q10:["During a ward outbreak of diarrhoea, which hand hygiene measure is needed and why?",["Alcohol gel, because it kills all pathogens","Soap and water, because alcohol does not kill C. difficile spores or norovirus","Gloves alone","No hand hygiene if gloves worn","Chlorhexidine gel only"],1,"C. difficile spores and norovirus are resistant to alcohol. Physical removal with soap and water, plus chlorine-based environmental cleaning, is needed."],
+q11:["A stool sample is GDH antigen positive but C. difficile toxin negative in a patient with mild diarrhoea. What does this most likely mean?",["Active C. difficile infection","C. difficile is present (possibly colonisation), but toxin isn't detected; interpret clinically","False positive GDH always","Norovirus infection","C. difficile is absent"],1,"GDH or PCR shows the organism or toxin gene is present. A positive toxin test confirms active disease. GDH positive with toxin negative may mean carriage; treat if clinical suspicion is high, and isolate."],
+q12:["Which statement about notifiable diseases is correct?",["Notify only after lab confirmation","Doctors notify the health protection team on clinical suspicion","Only microbiologists can notify","HIV is notified by name","Notification needs patient consent"],1,"Registered medical practitioners must notify suspected cases promptly so public health action (contact tracing, prophylaxis, source investigation) can start before confirmation."],
+q13:["A 28-year-old returned from Nigeria 2 weeks ago with fever and headache. Platelets are 60. What is the most urgent test?",["Dengue serology","Malaria thick and thin films plus rapid antigen test, same day","Widal test","HIV test","Stool culture"],1,"Falciparum malaria must be excluded first in any febrile traveller from an endemic area. Low platelets are common. Repeat films over 3 days if negative."],
+q14:["A traveller has falciparum malaria with 6% parasitaemia and confusion. What is the treatment?",["Oral chloroquine","IV artesunate","Primaquine alone","Oral doxycycline only","Supportive care only"],1,"Parasitaemia over 2% or impaired consciousness means severe malaria. IV artesunate clears parasites fastest and reduces mortality."],
+q15:["A woman who had dengue 3 years ago in Thailand now has dengue in Brazil with severe plasma leakage. What explains the increased severity?",["She has no immunity","Antibody-dependent enhancement: non-neutralising antibodies from a previous serotype help the new virus infect cells","Vaccine failure","Mosquito resistance","Co-infection with malaria"],1,"Antibodies from a first infection bind a different serotype without neutralising it, enhancing uptake into Fc receptor-bearing cells. That's why second infections carry more risk of severe dengue."],
+q16:["A man returned from Pakistan 12 days ago with gradually rising fever, headache, constipation and relative bradycardia. What is the best initial diagnostic test?",["Widal serology","Blood cultures","Stool microscopy","Malaria films only","Urine culture"],1,"Enteric fever (typhoid). Blood cultures are the key test in the first week; bone marrow culture is most sensitive. Widal serology is unreliable."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Antimicrobial stewardship","Using antibiotics only when needed, narrowly and briefly"],["Cytoadherence","Falciparum-infected red cells sticking to vessel walls"],["Empirical therapy","Treatment covering likely organisms before results"],["ESBL","Extended-spectrum β-lactamase, destroying cephalosporins"],["CPE","Carbapenemase-producing Enterobacterales"],["Hypnozoite","Dormant liver stage of P. vivax and P. ovale"],["IRIS","Inflammatory flare as immunity recovers on ART"],["Latency","Viral genome persisting silently in cells"],["mecA","Gene giving MRSA its altered PBP2a"],["PEP","Post-exposure prophylaxis"],["PrEP","Pre-exposure prophylaxis"],["Plasmid","Mobile DNA circle that spreads resistance genes"],["Pseudomembrane","Plaque of fibrin and inflammatory cells on the colon in C. difficile"],["Septic shock","Sepsis needing vasopressors with lactate over 2"],["Sterilisation","Killing all microbes including spores"],["Surveillance","Systematic ongoing collection and analysis of infection data"],["U=U","Undetectable equals untransmittable"],["Window period","Time after infection before a test turns positive"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

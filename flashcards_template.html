@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medical Flashcards with Spaced Repetition | {{NAME}}</title>
+<meta name="description" content="{{DESC}}">
+<link rel="canonical" href="{{SITE}}/flashcards"><meta name="robots" content="index, follow">{{FAV}}
+<meta property="og:type" content="website"><meta property="og:title" content="Medical flashcards with spaced repetition"><meta property="og:description" content="{{DESC}}"><meta property="og:url" content="{{SITE}}/flashcards">
+{{FONTS}}
+<style>{{BASECSS}}
+[hidden]{display:none!important}
+.wrap{max-width:900px;margin:0 auto;padding:24px 16px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:18px}
+.panel h2{font:800 22px Figtree,sans-serif;margin:0 0 10px}
+.sec{margin:12px 0 4px;font:700 16px Figtree,sans-serif;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.sec button{font:600 13px Figtree,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:3px 10px;cursor:pointer}
+.decks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:6px 16px;margin:6px 0 10px}
+.decks label{display:flex;gap:8px;align-items:flex-start;font-size:15px;cursor:pointer}.decks input{margin-top:5px;accent-color:var(--acc)}
+.decks small{color:var(--mut);display:block;font-size:13px}
+.opts{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:var(--bg);color:var(--ink);font:600 14px Figtree,sans-serif;padding:7px 14px;cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff}
+.go{background:var(--acc);color:#fff;border:0;border-radius:999px;font:800 18px Figtree,sans-serif;padding:12px 26px;cursor:pointer}
+.go:disabled{opacity:.45;cursor:default}
+.meta{color:var(--mut);font-size:15px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0 16px}.bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.scene{perspective:1400px;margin:6px 0 16px}
+.card{position:relative;min-height:340px;transition:transform .45s;transform-style:preserve-3d;cursor:pointer;outline:none}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c,var(--acc));border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;overflow:auto}
+.back{transform:rotateY(180deg)}
+.tag{font:700 13px Figtree,sans-serif;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;margin-bottom:8px}
+.big{font:700 clamp(22px,4vw,30px)/1.25 Figtree,sans-serif;margin:auto 0;text-align:center}
+.q{font-size:18px;margin:0 0 10px}.q ol{margin:6px 0 0;padding-left:0;list-style:none}.q li{padding:6px 10px;border:1px solid var(--line);border-radius:10px;margin:6px 0;background:var(--bg)}
+.q li{cursor:pointer}.q li:hover{border-color:var(--acc)}.q li b{color:var(--acc);margin-right:8px}
+.pick{font:600 16px Figtree,sans-serif;margin:0 0 8px}.pick.y{color:var(--ok,#1d7a3a)}.pick.n{color:#b4332f}
+.ans{font:700 20px Figtree,sans-serif;color:var(--ok,#1d7a3a);margin:0 0 8px}.ex{font-size:17px}
+.hint{text-align:center;color:var(--mut);font-size:14px;margin-top:auto;padding-top:12px}
+.rate{display:none;gap:10px;justify-content:center;flex-wrap:wrap}.rate.on{display:flex}
+.rate button{min-width:120px;border:0;border-radius:14px;padding:12px 16px;font:800 17px Figtree,sans-serif;color:#fff;cursor:pointer}
+.rate small{display:block;font:600 12px Figtree,sans-serif;opacity:.9}
+.again{background:#b4332f}.good{background:#1d5fa0}.easy{background:#18794e}
+.flipb{display:block;margin:0 auto;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:12px 28px;font:800 17px Figtree,sans-serif;cursor:pointer}
+.done{text-align:center}.done .big{margin:10px 0}
+.link{background:none;border:0;color:var(--acc);font:600 15px "Source Sans 3",sans-serif;cursor:pointer;text-decoration:underline;padding:0}
+kbd{border:1px solid var(--line);border-radius:5px;padding:0 5px;font-size:13px}
+</style></head><body>
+<header class="h"><div><h1>Flashcards</h1><p>Every term from the glossaries and every practice question, as flashcards with spaced repetition: cards you know come back less often, cards you miss come back soon. Progress is saved in this browser.</p><a class="btn" href="/">All revision topics</a></div></header>
+<div class="wrap">
+<div id="setup">
+<div class="panel"><h2>1. Choose topics</h2><div id="decklist"><p class="meta">Loading cards…</p></div></div>
+<div class="panel"><h2>2. Choose cards</h2>
+<div class="opts">
+<div><div class="meta">Card type</div><div class="seg" id="type"><button data-v="both" class="on">Both</button><button data-v="g">Key terms</button><button data-v="q">Questions</button></div></div>
+<div><div class="meta">Key terms show</div><div class="seg" id="dir"><button data-v="tf" class="on">Term first</button><button data-v="mf">Meaning first</button></div></div>
+<div><div class="meta">Session size</div><div class="seg" id="size"><button data-v="20" class="on">20</button><button data-v="50">50</button><button data-v="9999">All due</button></div></div>
+</div>
+<p class="meta" style="margin:14px 0 0"><label><input type="checkbox" id="cram"> Include cards that aren't due yet (cramming before an exam)</label></p>
+</div>
+<div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><button class="go" id="start" disabled>Start</button><span class="meta" id="avail"></span></div>
+<p class="meta" style="margin-top:22px">Shortcuts: <kbd>Space</kbd> flip · <kbd>1</kbd> again · <kbd>2</kbd> good · <kbd>3</kbd> easy. <button class="link" id="reset">Reset all progress</button></p>
+</div>
+
+<div id="study" hidden>
+<div class="top"><span class="meta" id="pos"></span><button class="link" id="quit">End session</button></div>
+<div class="bar"><i id="prog"></i></div>
+<div class="scene"><div class="card" id="card" tabindex="0" role="button" aria-label="Flashcard, press space to flip"><div class="face front" id="front"></div><div class="face back" id="back"></div></div></div>
+<button class="flipb" id="flipb">Show answer</button>
+<div class="rate" id="rate">
+<button class="again" data-r="0">Again<small>show again soon</small></button>
+<button class="good" data-r="1">Good<small id="gi"></small></button>
+<button class="easy" data-r="2">Easy<small id="ei"></small></button>
+</div>
+</div>
+
+<div id="done" class="panel done" hidden>
+<div class="big" id="donemsg">Session complete</div>
+<p class="meta" id="donestats"></p>
+<button class="go" id="again">Another session</button>
+</div>
+</div>
+<footer><a href="/">All revision topics</a></footer>
+<script>
+(()=>{
+const SECTIONS={{SECTIONS}};
+const DAY=864e5, IV=[0,1,3,7,16,35,90]; // days until next review for each box
+let decks={},prog={},sel=new Set(),opt={type:'both',dir:'tf',size:20},queue=[],cur=null,flipped=false,stats={seen:0,again:0,good:0};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function load(){try{prog=JSON.parse(localStorage.getItem('fc-progress')||'{}')}catch(e){prog={}}}
+function save(){try{localStorage.setItem('fc-progress',JSON.stringify(prog))}catch(e){}}
+function hash(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h.toString(36)}
+function cardsOf(slug){return decks[slug].cards.map(c=>({...c,id:slug+':'+hash(c.f),deck:slug}))}
+function isDue(c,now){const p=prog[c.id];return !p||p.d<=now}
+function status(slug){const now=Date.now();let n=0,d=0,l=0;for(const c of cardsOf(slug)){const p=prog[c.id];if(!p)n++;else if(p.d<=now)d++;else l++}return {n,d,l}}
+function render(){
+  let h='';
+  for(const s of SECTIONS){if(!s.decks.length)continue;
+    h+=`<div class="sec">${esc(s.title)} <button data-all="${s.folder}">Select all</button><button data-none="${s.folder}">None</button></div><div class="decks">`;
+    for(const k of s.decks){const d=decks[k];if(!d)continue;const st=status(k);
+      h+=`<label><input type="checkbox" value="${k}" ${sel.has(k)?'checked':''}><span>${esc(d.name)}<small>${d.cards.length} cards · ${st.n} new · ${st.d} due · ${st.l} learning</small></span></label>`}
+    h+='</div>'}
+  $('decklist').innerHTML=h;
+  $('decklist').querySelectorAll('input').forEach(i=>i.onchange=()=>{i.checked?sel.add(i.value):sel.delete(i.value);avail()});
+  $('decklist').querySelectorAll('[data-all]').forEach(b=>b.onclick=()=>{SECTIONS.find(s=>s.folder===b.dataset.all).decks.forEach(k=>sel.add(k));render()});
+  $('decklist').querySelectorAll('[data-none]').forEach(b=>b.onclick=()=>{SECTIONS.find(s=>s.folder===b.dataset.none).decks.forEach(k=>sel.delete(k));render()});
+  avail();
+}
+function pool(){const now=Date.now();let all=[];for(const k of sel)all=all.concat(cardsOf(k));
+  if(opt.type!=='both')all=all.filter(c=>c.t===opt.type);
+  if(!$('cram').checked)all=all.filter(c=>isDue(c,now));return all}
+function avail(){const n=pool().length;$('avail').textContent=sel.size?(n?`${n} cards ready`:'Nothing due in these topics. Tick "include cards that aren\'t due yet" to keep going.'):'Pick at least one topic.';$('start').disabled=!n}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function start(){const p=pool();
+  // due cards first (oldest due), then new cards, both shuffled
+  const seen=shuffle(p.filter(c=>prog[c.id])),fresh=shuffle(p.filter(c=>!prog[c.id]));
+  queue=seen.concat(fresh).slice(0,opt.size);stats={seen:0,again:0,good:0,total:queue.length};
+  $('setup').hidden=true;$('done').hidden=true;$('study').hidden=false;next()}
+function face(c){const d=decks[c.deck];
+  if(c.t==='g'){const tf=opt.dir==='tf';
+    return [`<div class="tag">${esc(d.name)} · key term</div><div class="big">${esc(tf?c.f:c.b)}</div><div class="hint">${tf?'What does it mean?':'Which term is this?'}</div>`,
+            `<div class="tag">${esc(d.name)} · key term</div><div class="big">${esc(tf?c.b:c.f)}</div><div class="hint">${esc(tf?c.f:c.b)}</div>`]}
+  const ol='<ol>'+c.o.map((o,i)=>`<li data-i="${i}"><b>${'ABCDE'[i]}</b>${esc(o)}</li>`).join('')+'</ol>';
+  return [`<div class="tag">${esc(d.name)} · question</div><div class="q">${esc(c.f)}${ol}</div><div class="hint">Tap your answer to check it</div>`,
+          `<div class="tag">${esc(d.name)} · answer</div><p class="pick" id="pick"></p><p class="ans">${'ABCDE'[c.a]}. ${esc(c.o[c.a])}</p><p class="ex">${esc(c.x)}</p>`]}
+function ivl(c,r){const p=prog[c.id]||{b:0};const b=r===2?Math.min(p.b+2,IV.length-1):Math.min(p.b+1,IV.length-1);const d=IV[b];return d<1?'today':d===1?'1 day':d+' days'}
+function next(){
+  if(!queue.length){finish();return}
+  cur=queue.shift();flipped=false;const [f,b]=face(cur);
+  $('card').classList.remove('flip');$('card').style.setProperty('--c',decks[cur.deck].color);
+  $('front').innerHTML=f;$('back').innerHTML=b;$('front').querySelectorAll('li[data-i]').forEach(li=>li.onclick=ev=>{ev.stopPropagation();const i=+li.dataset.i,ok=i===cur.a,pk=$('pick');pk.className='pick '+(ok?'y':'n');pk.textContent=ok?'You chose '+'ABCDE'[i]+': correct.':'You chose '+'ABCDE'[i]+': not quite.';if(!flipped)flip()});$('front').style.setProperty('--c',decks[cur.deck].color);$('back').style.setProperty('--c',decks[cur.deck].color);
+  $('rate').classList.remove('on');$('flipb').hidden=false;
+  $('pos').textContent=`${stats.seen} done · ${queue.length+1} to go`;$('prog').style.width=(stats.total?100*stats.seen/stats.total:0)+'%';
+  $('gi').textContent='next in '+ivl(cur,1);$('ei').textContent='next in '+ivl(cur,2);
+  const h=Math.max($('front').scrollHeight,$('back').scrollHeight,340);$('card').style.minHeight=h+'px';$('card').focus({preventScroll:true})}
+function flip(){if(!cur)return;flipped=!flipped;$('card').classList.toggle('flip',flipped);if(flipped){$('rate').classList.add('on');$('flipb').hidden=true}}
+function rate(r){if(!cur||!flipped)return;const p=prog[cur.id]||{b:0,d:0};const now=Date.now();
+  if(r===0){p.b=0;p.d=now;queue.splice(Math.min(3,queue.length),0,cur);stats.again++;stats.total++}
+  else{p.b=r===2?Math.min(p.b+2,IV.length-1):Math.min(p.b+1,IV.length-1);p.d=now+IV[p.b]*DAY-36e5;stats.good++}
+  prog[cur.id]=p;save();stats.seen++;next()}
+function finish(){$('study').hidden=true;$('done').hidden=false;
+  $('donestats').textContent=`${stats.seen} cards reviewed · ${stats.good} remembered · ${stats.again} to see again`;render()}
+document.querySelectorAll('.seg').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+  opt[g.id]=g.id==='size'?+b.dataset.v:b.dataset.v;avail()}));
+$('cram').onchange=avail;$('start').onclick=start;$('card').onclick=flip;$('flipb').onclick=flip;
+$('rate').querySelectorAll('button').forEach(b=>b.onclick=e=>{e.stopPropagation();rate(+b.dataset.r)});
+$('quit').onclick=finish;$('again').onclick=()=>{$('done').hidden=true;$('setup').hidden=false;render()};
+$('reset').onclick=()=>{if(confirm('Reset all flashcard progress in this browser?')){prog={};save();render()}};
+document.addEventListener('keydown',e=>{if($('study').hidden)return;if(e.key===' '){e.preventDefault();flip()}else if(['1','2','3'].includes(e.key)&&flipped)rate(+e.key-1)});
+load();
+fetch('/decks.json').then(r=>r.json()).then(d=>{decks=d;const q=new URLSearchParams(location.search);
+  if(q.get('deck')&&decks[q.get('deck')])sel.add(q.get('deck'));
+  else if(q.get('section')){const s=SECTIONS.find(s=>s.folder===q.get('section'));if(s)s.decks.forEach(k=>sel.add(k))}
+  render()}).catch(()=>{$('decklist').innerHTML='<p class="meta">Could not load the cards. Refresh the page to try again.</p>'});
+})();
+</script>
+</body></html>

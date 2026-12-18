@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep dive: molecular and cell biology (USMLE Step 1)</title>
+<meta name="claude:search" content="USMLE Step 1 deep dive into molecular and cell biology from first principles: chromatin, histone acetylation, DNA methylation, DNA replication, helicase, topoisomerases, Okazaki fragments, telomerase, mutations, DNA repair, xeroderma pigmentosum, Lynch syndrome, BRCA, PARP inhibitors, ataxia telangiectasia, transcription, RNA polymerases, α-amanitin, rifampin, splicing, translation, ribosomes, antibiotics, diphtheria toxin, protein folding, proteasome, vesicle trafficking, collagen synthesis, osteogenesis imperfecta, Ehlers-Danlos, Menkes, Alport, Marfan, cell cycle, cyclins and CDKs, p53, Rb, oncogenes and tumor suppressors. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Molecular and cell biology, step by step</h1>
+<p>A deep dive from the <a href="https://claude.ai/artifact/YGRA4Ptr8QSy8sA7i6xw7e" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Biochemistry, genetics and nutrition</a> page. Follow information from <b>DNA → RNA → protein → finished, folded, delivered protein</b>. Every step is a place where a mutation causes disease, or where a drug or toxin can jam the machinery, and bacteria's slightly different machines are why antibiotics can be selective.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#chromatin">DNA packaging and switching genes on and off</a><a href="#replication">DNA replication</a><a href="#repair">Mutations and DNA repair</a><a href="#transcription">Transcription and RNA processing</a><a href="#translation">Translation and the antibiotics that exploit it</a><a href="#processing">Folding, delivering and destroying proteins</a><a href="#collagen">Collagen: a protein built in six steps</a><a href="#cellcycle">The cell cycle and cancer genes</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#chromatin">DNA packaging and switching genes on and off</a><a href="#replication">DNA replication</a><a href="#repair">Mutations and DNA repair</a><a href="#transcription">Transcription and RNA processing</a><a href="#translation">Translation and the antibiotics that exploit it</a><a href="#processing">Folding, delivering and destroying proteins</a><a href="#collagen">Collagen: a protein built in six steps</a><a href="#cellcycle">The cell cycle and cancer genes</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="chromatin">
+<h2>1. DNA packaging and switching genes on and off</h2>
+<p>DNA wraps around <b>histone</b> proteins (8 histones form a <span class="t">nucleosome</span> <span class="d">(the bead of DNA wound around histones; "beads on a string")</span>), which coil further into chromatin. How tightly it's packed decides whether genes can be read.</p>
+<div class="two">
+<div class="box"><h4>Euchromatin: open and active</h4>Loosely packed, lightly stained, transcriptionally active. <b>Histone acetylation</b> neutralizes the positive charge on histones, loosening their grip on negatively charged DNA, so genes switch <b>on</b>.</div>
+<div class="box"><h4>Heterochromatin: closed and silent</h4>Densely packed, dark-staining, inactive (e.g. the inactive X as the Barr body). <b>DNA methylation</b> at CpG sites and histone deacetylation switch genes <b>off</b>: the basis of imprinting and of fragile X silencing.</div>
+</div>
+<p>Memory hook: <b>acetylation</b> <b>a</b>ctivates; <b>methylation</b> <b>m</b>utes. HDAC inhibitors (vorinostat) and DNA methyltransferase inhibitors (azacitidine) are used in some cancers to switch silenced tumor suppressor genes back on.</p>
+<div class="mcq" data-q="q1"></div>
+</section>
+
+<section id="replication" class="band">
+<h2>2. DNA replication</h2>
+<figure>
+<svg viewBox="0 0 680 250" width="100%" role="img" aria-label="Replication fork with leading and lagging strands">
+<defs><marker id="r1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<g class="sk" stroke-width="3" fill="none"><path d="M680 112 H500 L110 40"/><path d="M680 128 H500 L110 200"/></g>
+<circle cx="500" cy="120" r="16" class="fr"/><text x="500" y="125" text-anchor="middle" class="small" style="fill:#fff">H</text>
+<circle cx="600" cy="120" r="14" class="fa"/><text x="600" y="125" text-anchor="middle" class="small">T</text>
+<path d="M120 58 L470 120" class="st" stroke-width="3" fill="none" marker-end="url(#r1)"/>
+<g class="st" stroke-width="3" marker-end="url(#r1)"><line x1="455" y1="140" x2="370" y2="156"/><line x1="345" y1="160" x2="260" y2="176"/><line x1="235" y1="180" x2="150" y2="196"/></g>
+<g class="fr"><rect x="455" y="134" width="16" height="7"/><rect x="345" y="154" width="16" height="7"/><rect x="235" y="174" width="16" height="7"/></g>
+<text x="180" y="30" class="small">leading strand: made continuously toward the fork</text>
+<text x="150" y="228" class="small">lagging strand: short Okazaki fragments, each started by an RNA primer (dark block)</text>
+<text x="520" y="100" class="small">H = helicase unzips</text><text x="520" y="155" class="small">T = topoisomerase relieves</text><text x="520" y="171" class="small">twisting ahead of the fork</text>
+</svg>
+<figcaption>DNA polymerase can only add nucleotides to a 3' end (it builds 5' → 3'), so one strand is made smoothly and the other in back-stitched pieces.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Tool</th><th>Job</th><th>Drugs and diseases</th></tr></thead><tbody>
+<tr><td data-l="Tool"><b>Helicase</b></td><td data-l="Job">Unwinds the double helix</td><td data-l="Drugs">Bloom and Werner syndromes (helicase defects): genome instability, cancer, premature aging</td></tr>
+<tr><td data-l="Tool"><b>Topoisomerases</b></td><td data-l="Job">Cut and rejoin DNA to relieve the twisting ahead of the fork. Type I cuts one strand; type II cuts both</td><td data-l="Drugs">Human topo I: <b>irinotecan, topotecan</b>. Human topo II: <b>etoposide</b>, doxorubicin. Bacterial topo II (DNA gyrase) and topo IV: <b>fluoroquinolones</b></td></tr>
+<tr><td data-l="Tool"><b>Primase</b></td><td data-l="Job">Lays down short RNA primers (polymerases can't start from nothing)</td><td data-l="Drugs"></td></tr>
+<tr><td data-l="Tool"><b>DNA polymerases</b></td><td data-l="Job">Bacteria: <b>pol III</b> builds the new strand and proofreads (3' → 5' exonuclease); <b>pol I</b> removes RNA primers (5' → 3' exonuclease) and fills the gaps. Eukaryotes: pol α (primase), δ and ε (main builders), γ (mitochondria)</td><td data-l="Drugs">Nucleoside analogs (acyclovir, zidovudine) end chains because they lack a 3' OH</td></tr>
+<tr><td data-l="Tool"><b>DNA ligase</b></td><td data-l="Job">Seals the nicks between fragments</td><td data-l="Drugs"></td></tr>
+<tr><td data-l="Tool"><b>Telomerase</b></td><td data-l="Job">An <b>RNA-dependent DNA polymerase</b> that adds repeats (TTAGGG) to chromosome ends, which otherwise shorten each division</td><td data-l="Drugs">Active in stem cells, germ cells and most <b>cancers</b> (lets them divide indefinitely)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="repair" class="band">
+<h2>3. Mutations and DNA repair</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Mutation</th><th>What happens</th><th>Example</th></tr></thead><tbody>
+<tr><td data-l="Mutation"><b>Silent</b></td><td data-l="What">Codon changes but codes the same amino acid (the code is redundant, often at the third base)</td><td data-l="Example">Usually harmless</td></tr>
+<tr><td data-l="Mutation"><b>Missense</b></td><td data-l="What">One amino acid swapped for another</td><td data-l="Example">Sickle cell disease (glutamate → valine)</td></tr>
+<tr><td data-l="Mutation"><b>Nonsense</b></td><td data-l="What">Creates a <b>stop</b> codon: protein cut short</td><td data-l="Example">Some cystic fibrosis and β-thalassemia alleles</td></tr>
+<tr><td data-l="Mutation"><b>Frameshift</b></td><td data-l="What">Insertion or deletion not a multiple of 3: every codon after it is misread</td><td data-l="Example"><b>Duchenne</b> (frameshift, no dystrophin) vs <b>Becker</b> (in-frame deletion, shorter but partly working dystrophin, milder)</td></tr>
+<tr><td data-l="Mutation"><b>Splice site</b></td><td data-l="What">Introns kept or exons skipped</td><td data-l="Example">Some β-thalassemias</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Repair system</th><th>Fixes</th><th>Defect causes</th></tr></thead><tbody>
+<tr><td data-l="System"><b>Nucleotide excision repair</b></td><td data-l="Fixes">Bulky lesions that distort the helix, especially UV-induced <b>thymine dimers</b>: cuts out a stretch of strand and resynthesizes it</td><td data-l="Defect"><b>Xeroderma pigmentosum</b> (AR): extreme sun sensitivity, freckling, skin cancers (BCC, SCC, melanoma) in childhood</td></tr>
+<tr><td data-l="System"><b>Base excision repair</b></td><td data-l="Fixes">Single damaged bases (e.g. cytosine deaminated to uracil): glycosylase removes the base, then the gap is filled</td><td data-l="Defect">MUTYH-associated polyposis</td></tr>
+<tr><td data-l="System"><b>Mismatch repair</b></td><td data-l="Fixes">Wrong bases left after replication; most important in repetitive DNA</td><td data-l="Defect"><b>Lynch syndrome</b> (HNPCC; MLH1, MSH2 and others): colorectal (proximal), endometrial, ovarian cancers; tumors show <b>microsatellite instability</b></td></tr>
+<tr><td data-l="System"><b>Homologous recombination</b></td><td data-l="Fixes">Double-strand breaks, using the sister chromatid as an accurate template</td><td data-l="Defect"><b>BRCA1/BRCA2</b> (breast, ovarian, prostate, pancreatic cancer); Fanconi anemia</td></tr>
+<tr><td data-l="System"><b>Non-homologous end joining</b></td><td data-l="Fixes">Double-strand breaks by sticking the ends back together (fast but error-prone); also used to build antibody and T-cell receptor genes</td><td data-l="Defect"><b>Ataxia telangiectasia</b> (ATM, the break sensor): cerebellar ataxia, spider veins on eyes and skin, IgA deficiency, radiation sensitivity, lymphoma</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why PARP inhibitors work in BRCA cancers.</b> PARP repairs single-strand breaks. Block it, and those breaks turn into double-strand breaks during replication. Normal cells fix them by homologous recombination, but BRCA-deficient cancer cells can't, so they die while normal cells survive. Killing cells only when two repair routes are both lost is called <b>synthetic lethality</b>; olaparib is the example.</div>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="transcription" class="band">
+<h2>4. Transcription and RNA processing</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Polymerase</th><th>Makes</th><th>Blocked by</th></tr></thead><tbody>
+<tr><td data-l="Polymerase"><b>RNA polymerase I</b></td><td data-l="Makes">Ribosomal RNA (in the nucleolus)</td><td data-l="Blocked by"></td></tr>
+<tr><td data-l="Polymerase"><b>RNA polymerase II</b></td><td data-l="Makes"><b>Messenger RNA</b></td><td data-l="Blocked by"><b>α-amanitin</b> (death cap mushroom, <i>Amanita phalloides</i>): severe hepatotoxicity</td></tr>
+<tr><td data-l="Polymerase"><b>RNA polymerase III</b></td><td data-l="Makes">Transfer RNA, small rRNA</td><td data-l="Blocked by"></td></tr>
+<tr><td data-l="Polymerase"><b>Bacterial RNA polymerase</b></td><td data-l="Makes">All bacterial RNA (one enzyme)</td><td data-l="Blocked by"><b>Rifampin</b> (orange body fluids, induces CYP450)</td></tr>
+</tbody></table></div>
+<p>Pol II binds the <b>promoter</b> (often a TATA box upstream of the gene) with help from transcription factors; <b>enhancers</b> and <b>silencers</b> can act from far away. The first RNA copy (hnRNA) is processed in the nucleus before it's allowed out:</p>
+<div class="steps"><div><b>5' cap</b>7-methylguanosine: protects the RNA and helps ribosomes bind</div><div><b>Poly-A tail</b>About 200 adenines on the 3' end: stability and export (signal AAUAAA)</div><div><b>Splicing</b>The <b>spliceosome</b> (snRNPs) cuts out introns and joins exons; alternative splicing makes several proteins from one gene</div></div>
+<p>Antibodies against spliceosome proteins are diagnostic: <b>anti-Smith</b> (specific for SLE) and <b>anti-U1 RNP</b> (mixed connective tissue disease).</p>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="translation" class="band">
+<h2>5. Translation and the antibiotics that exploit it</h2>
+<p>Ribosomes read mRNA three bases (a codon) at a time from <b>AUG</b> (methionine; N-formylmethionine in bacteria) until a stop codon (<b>UAA, UAG, UGA</b>). <b>Aminoacyl-tRNA synthetases</b> load each tRNA with its correct amino acid, the real point where accuracy is decided. Human ribosomes are <b>80S</b> (60S + 40S); bacterial ribosomes are <b>70S</b> (50S + 30S). That difference is what makes ribosomal antibiotics selective.</p>
+<div class="two">
+<div class="box"><h4>30S inhibitors: "buy AT 30"</h4><b>A</b>minoglycosides (gentamicin): cause misreading and block initiation; bactericidal; nephrotoxic and ototoxic. <b>T</b>etracyclines (doxycycline): block tRNA binding; avoid in children and pregnancy (teeth, bone).</div>
+<div class="box"><h4>50S inhibitors: "CCEL (sell) at 50"</h4><b>C</b>hloramphenicol (gray baby syndrome, aplastic anemia), <b>C</b>lindamycin (C. difficile), <b>E</b>rythromycin and other macrolides (QT, GI upset), <b>L</b>inezolid (serotonin syndrome, myelosuppression).</div>
+</div>
+<p><b>Toxins</b> that hit human translation: <b>diphtheria toxin</b> and <i>Pseudomonas</i> exotoxin A inactivate <b>elongation factor 2</b> (by ADP-ribosylation); <b>Shiga toxin</b> and ricin damage the 60S ribosomal RNA. Cells stop making proteins and die.</p>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="processing" class="band">
+<h2>6. Folding, delivering and destroying proteins</h2>
+<ul>
+<li>Proteins for <b>secretion, membranes and lysosomes</b> start with a <b>signal peptide</b> that sends the ribosome to the <b>rough ER</b>. They're then folded (helped by <b>chaperones</b>), sent to the <b>Golgi</b> for further sugar tags, and sorted. The <b>mannose-6-phosphate</b> tag sends enzymes to lysosomes (absent in I-cell disease).</li>
+<li><b>Vesicle coats</b>: COPII carries cargo forward from ER to Golgi; COPI carries it back; <b>clathrin</b> carries it from the Golgi to lysosomes and from the cell surface inward (endocytosis, as with LDL receptors).</li>
+<li><b>Misfolded proteins</b> are tagged with <b>ubiquitin</b> and destroyed by the <b>proteasome</b>. Some diseases are disorders of folding: <b>α1-antitrypsin deficiency</b> (PiZZ protein misfolds and gets stuck in liver cells, causing cirrhosis, while too little reaches the lungs, causing emphysema); <b>cystic fibrosis ΔF508</b> (CFTR misfolds and is destroyed before reaching the membrane).</li>
+<li><b>Bortezomib</b> (proteasome inhibitor) is used in multiple myeloma: plasma cells make huge amounts of antibody and rely on the proteasome to cope with misfolded protein.</li>
+</ul>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="collagen" class="band">
+<h2>7. Collagen: a protein built in six steps</h2>
+<p>Collagen is the body's main structural protein: three chains twisted into a rope, with <b>glycine</b> at every third position (Gly-X-Y; glycine is small enough to fit inside the helix), and X and Y often proline and lysine. A defect at each step gives a different disease.</p>
+<div class="steps"><div><b>1. Chains made</b>(rough ER) Gly-X-Y repeats. <b>Osteogenesis imperfecta</b>: COL1A1/2 mutations, often glycine swaps</div><div><b>2. Hydroxylation</b>Proline and lysine hydroxylated; needs <b>vitamin C</b>. <b>Scurvy</b></div><div><b>3. Glycosylation and triple helix</b>Three chains wind into procollagen, linked by disulfide bonds</div><div><b>4. Exocytosis</b>Secreted from the cell</div><div><b>5. Ends trimmed</b>Procollagen peptidases cut the loose ends to make tropocollagen. Some forms of <b>Ehlers-Danlos</b></div><div><b>6. Cross-linking</b><b>Lysyl oxidase</b> (needs <b>copper</b>) links molecules into strong fibrils. <b>Menkes disease</b></div></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Collagen type</th><th>Where</th><th>Disease</th></tr></thead><tbody>
+<tr><td data-l="Type"><b>I</b> (90% of the body's collagen)</td><td data-l="Where">Bone, skin, tendon, dentin, cornea, late scars</td><td data-l="Disease"><b>Osteogenesis imperfecta</b>: many fractures from minor trauma (can be mistaken for child abuse), <b>blue sclerae</b> (thin sclera shows the dark layer beneath), hearing loss (ossicles), dental problems. Mostly AD</td></tr>
+<tr><td data-l="Type"><b>II</b></td><td data-l="Where">Cartilage, vitreous, nucleus pulposus</td><td data-l="Disease">Some skeletal dysplasias</td></tr>
+<tr><td data-l="Type"><b>III</b></td><td data-l="Where">Blood vessels, skin, uterus, gut, granulation tissue</td><td data-l="Disease"><b>Vascular Ehlers-Danlos</b>: arterial, bowel and uterine <b>rupture</b>; thin skin, easy bruising</td></tr>
+<tr><td data-l="Type"><b>IV</b></td><td data-l="Where"><b>Basement membranes</b></td><td data-l="Disease"><b>Alport syndrome</b> (usually X-linked, α5 chain): hematuria progressing to kidney failure, <b>sensorineural deafness</b>, lens and retina problems ("can't see, can't pee, can't hear high C"). <b>Goodpasture</b>: antibodies against the α3 chain</td></tr>
+</tbody></table></div>
+<p><b>Ehlers-Danlos syndromes</b> (hypermobile joints, stretchy skin, easy bruising, poor wound healing) are a group: hypermobile type is commonest; classical type involves type V collagen; vascular type involves type III. <b>Marfan syndrome</b> isn't collagen but <b>fibrillin-1</b> (FBN1, AD), the scaffold for elastic fibers, which also regulates TGF-β: tall with long limbs and fingers, hypermobility, pectus deformity, <b>lens dislocation up and out</b>, mitral valve prolapse, and <b>aortic root dilation and dissection</b> (the main cause of death). Losartan and β-blockers slow aortic growth.</p>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+</section>
+
+<section id="cellcycle" class="band">
+<h2>8. The cell cycle and cancer genes</h2>
+<figure>
+<svg viewBox="0 0 660 300" width="100%" role="img" aria-label="Cell cycle phases with checkpoints">
+<path d="M295.8 56 A100 100 0 0 1 364.2 56" fill="none" stroke-width="24" style="stroke:var(--rose)"/>
+<path d="M364.2 56 A100 100 0 0 1 347.4 248.5" fill="none" stroke-width="24" style="stroke:var(--teal)"/>
+<path d="M347.4 248.5 A100 100 0 0 1 231.5 132.6" fill="none" stroke-width="24" style="stroke:var(--amb)"/>
+<path d="M231.5 132.6 A100 100 0 0 1 295.8 56" fill="none" stroke-width="24" style="stroke:var(--mut)"/>
+<g class="hd" text-anchor="middle"><text x="330" y="22">M (mitosis)</text><text x="475" y="160">G1</text><text x="230" y="262">S</text><text x="218" y="62">G2</text></g>
+<text x="330" y="145" text-anchor="middle" class="small">G0: resting cells</text><text x="330" y="161" text-anchor="middle" class="small">leave from G1</text>
+<circle cx="347.4" cy="248.5" r="7" class="fi"/><circle cx="295.8" cy="56" r="7" class="fi"/>
+<text x="365" y="278" class="small" font-weight="700">G1/S checkpoint: p53, Rb</text>
+<text x="455" y="182" class="small">growth, makes proteins</text><text x="120" y="210" class="small">DNA replicated</text><text x="40" y="100" class="small">checks DNA before division</text>
+<text x="150" y="36" class="small" font-weight="700">G2/M checkpoint (CDK1-cyclin B)</text>
+</svg>
+<figcaption>Cyclin-dependent kinases (CDKs) are always present; their partner <b>cyclins</b> rise and fall through the cycle, switching each CDK on at the right time.</figcaption>
+</figure>
+<div class="why"><b>Reason it out: Rb and p53 are the brakes at G1/S.</b> Unphosphorylated <b>Rb</b> holds the transcription factor <b>E2F</b>, which would switch on S-phase genes. Growth signals activate cyclin D-CDK4/6, which phosphorylates Rb, releasing E2F: the cell commits to dividing. <b>p53</b> senses DNA damage and switches on <b>p21</b>, a CDK inhibitor that keeps Rb unphosphorylated (pause to repair), or triggers apoptosis if the damage is too great. Lose either brake and damaged cells keep dividing. High-risk HPV takes out both: <b>E6</b> destroys p53, <b>E7</b> binds Rb.</div>
+<div class="two">
+<div class="box"><h4>Oncogenes: stuck accelerator</h4><b>Gain of function</b> in <b>one</b> allele is enough. Examples: <b>RAS</b> (stuck "on" GTPase), <b>MYC</b> (Burkitt lymphoma), <b>HER2/ERBB2</b> (breast cancer), <b>BCR-ABL</b> (CML), <b>KIT</b> (GIST), <b>RET</b> (MEN2), <b>BRAF</b> (melanoma).</div>
+<div class="box"><h4>Tumor suppressors: failed brake</h4><b>Both</b> alleles must be lost (two hits; inheriting one bad copy gives a family cancer syndrome). Examples: <b>TP53</b> (Li-Fraumeni: sarcomas, breast, brain, adrenal), <b>RB1</b> (retinoblastoma, osteosarcoma), <b>APC</b> (FAP), <b>BRCA1/2</b>, <b>NF1</b>, <b>VHL</b>, <b>WT1</b>.</div>
+</div>
+<h3>Which cells can divide</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Behavior</th><th>Examples</th></tr></thead><tbody>
+<tr><td data-l="Type"><b>Permanent</b></td><td data-l="Behavior">Left the cycle for good: damage heals by <b>scar</b></td><td data-l="Examples">Neurons, cardiac muscle, skeletal muscle (limited satellite-cell repair), red cells</td></tr>
+<tr><td data-l="Type"><b>Stable (quiescent)</b></td><td data-l="Behavior">Rest in G0 but can re-enter when needed</td><td data-l="Examples">Hepatocytes, kidney tubule cells, lymphocytes, fibroblasts</td></tr>
+<tr><td data-l="Type"><b>Labile</b></td><td data-l="Behavior">Divide constantly: most affected by chemotherapy and radiation</td><td data-l="Examples">Bone marrow, gut epithelium, skin, hair follicles, germ cells</td></tr>
+</tbody></table></div>
+<p>Drugs by phase: antimetabolites (methotrexate, 5-FU, hydroxyurea) act in <b>S phase</b>; <b>vinca alkaloids</b> (block microtubule assembly) and <b>taxanes</b> (stop microtubules from disassembling) act in <b>M phase</b>; bleomycin in G2; <b>CDK4/6 inhibitors</b> (palbociclib) block G1/S in hormone-receptor-positive breast cancer.</p>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["Treating cultured cells with an HDAC inhibitor increases transcription of a silenced tumor suppressor gene. What change in chromatin explains this?",["Increased DNA methylation","Increased histone acetylation, loosening chromatin","Increased heterochromatin","Removal of telomeres","Increased histone methylation at silencing sites"],1,"Blocking histone deacetylase keeps histones acetylated, neutralizing their positive charge so DNA is less tightly bound: euchromatin forms and genes can be transcribed. DNA methylation and heterochromatin silence genes."],
+q2:["A 30-year-old woman with a urinary tract infection is treated with ciprofloxacin. Which bacterial enzyme does it inhibit?",["RNA polymerase","DNA gyrase (topoisomerase II) and topoisomerase IV","DNA polymerase III","Dihydrofolate reductase","Peptidyl transferase"],1,"Fluoroquinolones inhibit bacterial topoisomerase II (DNA gyrase) and topoisomerase IV, preventing DNA unwinding and separation. Rifampin inhibits RNA polymerase; trimethoprim DHFR; chloramphenicol peptidyl transferase."],
+q3:["A 7-year-old girl has severe sunburn after minimal sun exposure, heavy freckling, and has already had two basal cell carcinomas removed. Which DNA repair process is defective?",["Mismatch repair","Nucleotide excision repair","Base excision repair","Homologous recombination","Non-homologous end joining"],1,"Xeroderma pigmentosum: nucleotide excision repair can't remove UV-induced thymine dimers, causing skin cancers in childhood. Mismatch repair defects cause Lynch syndrome; homologous recombination defects BRCA cancers."],
+q4:["A 42-year-old man has a right-sided colon cancer. His mother had endometrial cancer at 48 and his uncle colon cancer at 45. Tumor testing shows microsatellite instability. Which process is defective?",["Nucleotide excision repair","Mismatch repair","Homologous recombination","Base excision repair","Telomere maintenance"],1,"Lynch syndrome (HNPCC): germline mismatch repair defects (MLH1, MSH2, MSH6, PMS2) cause errors in repetitive DNA (microsatellite instability), with colorectal, endometrial and ovarian cancers at young ages."],
+q5:["A 45-year-old woman with a germline BRCA1 mutation and ovarian cancer starts olaparib. Why does this drug selectively kill her tumor cells?",["It activates p53 in tumor cells","Tumor cells can't repair double-strand breaks by homologous recombination when PARP-dependent repair is blocked","It inhibits topoisomerase I","It blocks estrogen receptors","It prevents angiogenesis"],1,"PARP inhibition turns single-strand breaks into double-strand breaks. Normal cells repair these by homologous recombination; BRCA-deficient tumor cells can't, so they die: synthetic lethality."],
+q6:["A family becomes ill after eating wild mushrooms. Two days later, one member develops liver failure. The toxin most likely inhibits which enzyme?",["RNA polymerase I","RNA polymerase II","DNA polymerase δ","Elongation factor 2","Peptidyl transferase"],1,"α-amanitin from Amanita phalloides inhibits RNA polymerase II, blocking mRNA synthesis; liver cells, which take up the toxin avidly, die. Diphtheria toxin targets elongation factor 2."],
+q7:["An unvaccinated 6-year-old has a sore throat, fever and a gray membrane over the tonsils and pharynx, then develops myocarditis. The responsible toxin acts by which mechanism?",["Cleaving SNARE proteins","ADP-ribosylating elongation factor 2","Increasing cAMP","Removing adenine from 60S ribosomal RNA","Forming pores in cell membranes"],1,"Diphtheria toxin ADP-ribosylates elongation factor 2, stopping protein synthesis and killing cells in the throat, heart and nerves. Shiga toxin damages 60S rRNA; botulinum and tetanus toxins cleave SNAREs; cholera toxin raises cAMP."],
+q8:["A 52-year-old with multiple myeloma is treated with bortezomib. What is its mechanism?",["Inhibits the proteasome, so misfolded proteins accumulate and trigger apoptosis","Blocks topoisomerase II","Inhibits tyrosine kinases","Blocks CD38","Inhibits ribonucleotide reductase"],0,"Bortezomib inhibits the proteasome. Myeloma cells make large amounts of immunoglobulin and depend on the proteasome to clear misfolded protein; blocking it overwhelms them. Daratumumab targets CD38."],
+q9:["A 4-year-old has had six fractures from minor falls. His sclerae are blue, and his parents have been questioned about abuse. Which molecule is most likely abnormal?",["Fibrillin-1","Type I collagen","Type III collagen","Type IV collagen","Elastin"],1,"Osteogenesis imperfecta: defective type I collagen (bone, sclera, dentin, ossicles) causes brittle bones, blue sclerae, hearing loss and dental problems. Type III defects cause vascular Ehlers-Danlos; type IV Alport; fibrillin-1 Marfan."],
+q10:["A 32-year-old woman with thin, translucent skin and easy bruising dies suddenly of a ruptured splenic artery aneurysm. Her mother had a colon perforation at 40. Which collagen type is most likely defective?",["Type I","Type II","Type III","Type IV","Type V"],2,"Vascular Ehlers-Danlos syndrome involves type III collagen, which is abundant in blood vessels, gut and uterus, leading to arterial, bowel and uterine rupture."],
+q11:["A 4-month-old boy has seizures, poor growth, hypotonia and sparse, brittle, kinky hair. Serum copper and ceruloplasmin are low. Which enzyme in collagen synthesis is impaired?",["Prolyl hydroxylase","Lysyl oxidase","Procollagen peptidase","Glycosyltransferase","Collagenase"],1,"Menkes disease (X-linked ATP7A defect) impairs copper absorption, and lysyl oxidase needs copper to cross-link collagen and elastin. Prolyl hydroxylase needs vitamin C (scurvy)."],
+q12:["Cervical cancer cells infected with HPV-16 show inactivated Rb. Which viral protein is responsible?",["E6","E7","L1","E2","E5"],1,"HPV E7 binds and inactivates Rb, releasing E2F and pushing cells into S phase; E6 promotes p53 degradation. L1 is the capsid protein used in vaccines."],
+q13:["Three weeks after a large myocardial infarction, the damaged area of the left ventricle has been replaced by a fibrous scar rather than new muscle. Why?",["Cardiac myocytes are labile cells","Cardiac myocytes are permanent cells that can't re-enter the cell cycle","Fibroblasts outcompete myocytes for nutrients","Myocytes are stable cells that need growth factors","Scar forms only after infection"],1,"Cardiac myocytes are permanent cells that don't divide, so lost myocardium is replaced by scar. Stable cells (hepatocytes) can re-enter the cycle; labile cells (gut, marrow) divide continuously."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["α-amanitin","Mushroom toxin that inhibits RNA polymerase II"],["Barr body","Condensed, inactive X chromosome"],["Chaperone","Protein that helps others fold correctly"],["Codon","Three-base unit of mRNA coding one amino acid"],["Cyclin","Protein that activates a CDK at a specific cell cycle stage"],["Euchromatin","Loosely packed, active chromatin"],["Frameshift","Insertion or deletion that shifts the reading frame"],["Heterochromatin","Densely packed, silent chromatin"],["Histone acetylation","Loosens chromatin to switch genes on"],["Lysyl oxidase","Copper-dependent enzyme that cross-links collagen"],["Microsatellite instability","Errors in repetitive DNA from faulty mismatch repair"],["Nucleosome","DNA wound around eight histones"],["Okazaki fragment","Short DNA piece made on the lagging strand"],["Oncogene","Gene that drives growth when overactive"],["Primase","Enzyme that makes RNA primers for replication"],["Proteasome","Complex that destroys ubiquitin-tagged proteins"],["Spliceosome","Complex that removes introns from RNA"],["Synthetic lethality","Cell death only when two repair routes are both lost"],["Telomerase","Enzyme that rebuilds chromosome ends"],["Topoisomerase","Enzyme that cuts DNA to relieve twisting"],["Tumor suppressor","Gene whose loss in both copies allows cancer"],["Ubiquitin","Small protein tag marking proteins for destruction"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

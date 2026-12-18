@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Epidemiology and population health revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to epidemiology and population health: incidence and prevalence, crude and adjusted rates, standardized mortality ratio, infant and maternal mortality, YPLL, QALY, DALY, population pyramids, demographic transition, chain of infection, R0, herd immunity threshold, vaccine efficacy, attack rates, epidemic curves, outbreak investigation, surveillance, reportable diseases, levels of prevention, prevention paradox and social determinants of health. Diagrams, a glossary and clickable vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Epidemiology, reasoned from first principles</h1>
+<p>The epidemiology and population health part of the USMLE Step 1 outline. Clinical medicine asks "what is wrong with this patient?"; epidemiology asks <b>"who gets ill, where, when, and why?"</b> Almost everything here comes from counting people carefully and dividing by the right denominator.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#frequency">Measuring disease in populations</a><a href="#population">Populations: pyramids and transitions</a><a href="#transmission">How infections spread</a><a href="#outbreaks">Investigating outbreaks and surveillance</a><a href="#prevention">Prevention and points of intervention</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#frequency">Measuring disease in populations</a><a href="#population">Populations: pyramids and transitions</a><a href="#transmission">How infections spread</a><a href="#outbreaks">Investigating outbreaks and surveillance</a><a href="#prevention">Prevention and points of intervention</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="frequency">
+<h2>1. Measuring disease in populations</h2>
+<h3>Incidence vs prevalence: the bathtub</h3>
+<figure>
+<svg viewBox="0 0 660 270" width="100%" role="img" aria-label="Bathtub model: incidence flows in, cures and deaths drain out, water level is prevalence">
+<defs><marker id="bt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<path d="M150 70 V210 Q150 240 180 240 H440 Q470 240 470 210 V70" class="sk" stroke-width="4" fill="none"/>
+<path d="M153 130 H467 V210 Q467 237 440 237 H180 Q153 237 153 210 Z" class="fr" opacity=".75"/>
+<text x="230" y="190" class="hd" style="fill:#fff">Prevalence = water in the tub</text>
+<text x="230" y="210" class="small" style="fill:#fff">everyone who has the disease now</text>
+<rect x="110" y="20" width="120" height="22" rx="6" class="fm"/><path d="M200 42 V110" class="sr" stroke-width="10"/>
+<text x="20" y="34" class="hd">Incidence</text><text x="20" y="54" class="small">new cases flowing in</text>
+<line x1="470" y1="170" x2="600" y2="140" class="sk" stroke-width="3" marker-end="url(#bt)"/><text x="520" y="128" class="small">Cure</text>
+<line x1="440" y1="240" x2="560" y2="262" class="sk" stroke-width="3" marker-end="url(#bt)"/><text x="565" y="262" class="small">Death</text>
+</svg>
+<figcaption>Prevalence ≈ incidence × average duration of disease (when the disease is stable and fairly rare).</figcaption>
+</figure>
+<div class="two">
+<div class="box"><h4>Incidence (a flow)</h4><b>New</b> cases during a time period ÷ people <b>at risk</b> at the start. People who already have the disease are left out of the denominator, because they can't become a new case. Best for studying <b>causes</b>.</div>
+<div class="box"><h4>Prevalence (a stock)</h4><b>All existing</b> cases (old and new) ÷ total population at one point (point prevalence) or over a period. Best for planning <b>services</b>. Measured by cross-sectional studies.</div>
+</div>
+<div class="why"><b>Reason it out with the tub:</b> a new drug that keeps people alive longer without curing them blocks the "death" drain, so the tub fills: <b>prevalence rises</b>, incidence doesn't change. A cure opens the drain faster: prevalence falls. A vaccine turns down the tap: incidence falls first, prevalence follows. An outbreak of a short illness (flu) has high incidence but low prevalence because people leave the tub quickly. For a chronic disease (diabetes), prevalence greatly exceeds annual incidence.</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+
+<h3>Rates you need</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Measure</th><th>Definition</th></tr></thead><tbody>
+<tr><td data-l="Measure"><b>Crude rate</b></td><td data-l="Definition">Events ÷ whole population. Misleading when comparing populations with different age structures (a retirement town has a higher crude death rate)</td></tr>
+<tr><td data-l="Measure"><b>Adjusted (standardized) rate</b></td><td data-l="Definition">Removes the effect of age (or another factor) so populations can be compared fairly. <b>Direct</b>: apply each population's age-specific rates to one standard population. <b>Indirect</b>: apply standard rates to the study population to get expected deaths</td></tr>
+<tr><td data-l="Measure"><b>Standardized mortality ratio (SMR)</b></td><td data-l="Definition">Observed deaths ÷ expected deaths. Over 1 means more deaths than expected</td></tr>
+<tr><td data-l="Measure"><b>Infant mortality rate</b></td><td data-l="Definition">Deaths under 1 year ÷ 1,000 live births</td></tr>
+<tr><td data-l="Measure"><b>Neonatal mortality rate</b></td><td data-l="Definition">Deaths in the first 28 days ÷ 1,000 live births</td></tr>
+<tr><td data-l="Measure"><b>Maternal mortality ratio</b></td><td data-l="Definition">Deaths from pregnancy-related causes during pregnancy or within 42 days after ÷ 100,000 live births</td></tr>
+<tr><td data-l="Measure"><b>Case fatality rate</b></td><td data-l="Definition">Deaths from a disease ÷ people with that disease (a measure of severity)</td></tr>
+<tr><td data-l="Measure"><b>Attack rate</b></td><td data-l="Definition">People who became ill ÷ people exposed, in an outbreak (e.g. ate the potato salad)</td></tr>
+<tr><td data-l="Measure"><b>Years of potential life lost (YPLL)</b></td><td data-l="Definition">Sum of years each person died before a set age (e.g. 75). Weighs deaths in the young heavily</td></tr>
+<tr><td data-l="Measure"><b>QALY</b></td><td data-l="Definition"><span class="t">Quality-adjusted life year</span> <span class="d">(years lived × a quality weight from 0, dead, to 1, perfect health)</span>. Used to compare value of treatments</td></tr>
+<tr><td data-l="Measure"><b>DALY</b></td><td data-l="Definition"><span class="t">Disability-adjusted life year</span> <span class="d">(years lost to early death + years lived with disability)</span>. One DALY = one lost year of healthy life</td></tr>
+</tbody></table></div>
+<p><b>Population pyramids</b> plot a population by age and sex. A wide base (triangle) means high birth and death rates (low-income countries); a column or inverted shape means low birth rates and an aging population, which shifts disease burden toward chronic illness.</p>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+
+<section id="population" class="band">
+<h2>2. Populations: pyramids and transitions</h2>
+<p>A <b>population pyramid</b> stacks bars for each age group (men on one side, women on the other). Its shape tells you the population's past birth and death rates, and therefore which diseases will dominate.</p>
+<figure>
+<svg viewBox="0 0 660 260" width="100%" role="img" aria-label="Expansive and constrictive population pyramids">
+<text x="160" y="20" text-anchor="middle" class="hd">Expansive (triangle)</text><text x="500" y="20" text-anchor="middle" class="hd">Constrictive (column)</text>
+<g class="fr"><rect x="160" y="40" width="10" height="16"/><rect x="160" y="60" width="22" height="16"/><rect x="160" y="80" width="36" height="16"/><rect x="160" y="100" width="52" height="16"/><rect x="160" y="120" width="70" height="16"/><rect x="160" y="140" width="90" height="16"/><rect x="160" y="160" width="110" height="16"/><rect x="160" y="180" width="130" height="16"/><rect x="160" y="200" width="150" height="16"/>
+<rect x="500" y="40" width="22" height="16"/><rect x="500" y="60" width="40" height="16"/><rect x="500" y="80" width="56" height="16"/><rect x="500" y="100" width="64" height="16"/><rect x="500" y="120" width="70" height="16"/><rect x="500" y="140" width="72" height="16"/><rect x="500" y="160" width="68" height="16"/><rect x="500" y="180" width="60" height="16"/><rect x="500" y="200" width="54" height="16"/></g>
+<g class="ft"><rect x="150" y="40" width="10" height="16"/><rect x="140" y="60" width="20" height="16"/><rect x="126" y="80" width="34" height="16"/><rect x="110" y="100" width="50" height="16"/><rect x="92" y="120" width="68" height="16"/><rect x="72" y="140" width="88" height="16"/><rect x="52" y="160" width="108" height="16"/><rect x="32" y="180" width="128" height="16"/><rect x="12" y="200" width="148" height="16"/>
+<rect x="472" y="40" width="28" height="16"/><rect x="455" y="60" width="45" height="16"/><rect x="440" y="80" width="60" height="16"/><rect x="434" y="100" width="66" height="16"/><rect x="430" y="120" width="70" height="16"/><rect x="428" y="140" width="72" height="16"/><rect x="432" y="160" width="68" height="16"/><rect x="440" y="180" width="60" height="16"/><rect x="446" y="200" width="54" height="16"/></g>
+<text x="370" y="52" text-anchor="middle" class="small">oldest ↑</text><text x="370" y="212" text-anchor="middle" class="small">youngest ↓</text>
+<text x="160" y="240" text-anchor="middle" class="small">high births, high deaths: young population</text><text x="500" y="240" text-anchor="middle" class="small">low births, long lives: aging population</text>
+</svg>
+<figcaption>Green = men, blue = women (women outnumber men at older ages because they live longer).</figcaption>
+</figure>
+<div class="why"><b>Reason it out: the demographic and epidemiologic transitions.</b> As a country develops, clean water, sanitation, vaccines and nutrition cut child deaths from infection first, so the population grows fast (wide base). Later, birth rates fall (contraception, education of women, urban living), the pyramid becomes a column, and more people live long enough to get <b>chronic, noncommunicable diseases</b> (heart disease, cancer, dementia). That shift from infection to chronic disease is the <b>epidemiologic transition</b>. An aging population means more falls, polypharmacy, caregiver burden and a higher <b>dependency ratio</b> <span class="d">(people too young or old to work ÷ working-age people)</span>.</div>
+<ul>
+<li><b>Life expectancy</b>: average years a newborn would live at current death rates. Strongly pulled down by infant deaths.</li>
+<li><b>Health-adjusted life expectancy (HALE)</b>: years expected in good health.</li>
+</ul>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="transmission" class="band">
+<h2>3. How infections spread</h2>
+<div class="steps"><div><b>Agent</b>The organism</div><div><b>Reservoir</b>Where it lives: people, animals (zoonosis), soil, water</div><div><b>Portal of exit</b>Respiratory droplets, feces, blood</div><div><b>Mode</b>Contact, droplet, airborne, vehicle (food, water), vector (mosquito, tick)</div><div><b>Portal of entry</b>Mouth, airway, broken skin, mucosa</div><div><b>Susceptible host</b>No immunity</div></div>
+<p>Break <b>any</b> link and transmission stops: that's why hand-washing (mode), vaccination (host), mosquito control (vector) and treating carriers (reservoir) all work. Some useful terms:</p>
+<ul>
+<li><b>Incubation period</b>: infection to symptoms. <b>Latent period</b>: infection to becoming infectious (can be shorter than incubation, allowing spread before symptoms, as with COVID-19).</li>
+<li><b>Carrier</b>: infected and able to transmit without illness (typhoid carriers, hepatitis B).</li>
+<li><b>Attack rate</b> = ill ÷ exposed. <b>Secondary attack rate</b> = new cases among contacts ÷ susceptible contacts of a primary case: a measure of contagiousness.</li>
+<li><b>Endemic</b>: usual, steady level in an area (malaria in parts of Africa). <b>Epidemic (outbreak)</b>: clearly more cases than expected. <b>Pandemic</b>: an epidemic across several countries or continents.</li>
+</ul>
+
+<h3>R0 and herd immunity</h3>
+<p>The <span class="t">basic reproduction number (R0)</span> <span class="d">(average number of people one case infects in a fully susceptible population)</span> measures how contagious something is. The <b>effective reproduction number (Rt)</b> is the same thing once some people are immune. If Rt is above 1 the outbreak grows; below 1 it shrinks.</p>
+<div class="why"><b>Reason it out: deriving the herd immunity threshold.</b> If a fraction p of people are immune, each case infects R0 × (1 − p) others. For the outbreak to shrink, that must be below 1: R0(1 − p) &lt; 1, so <b>p &gt; 1 − 1/R0</b>. Measles (R0 about 15) needs about 93% immune; influenza (R0 about 2) needs about 50%. No formula to memorize: just "each case must infect fewer than one person".</div>
+<figure>
+<svg viewBox="0 0 660 290" width="100%" role="img" aria-label="Herd immunity threshold rises steeply then plateaus as R0 increases">
+<line x1="60" y1="250" x2="630" y2="250" class="sk"/><line x1="60" y1="250" x2="60" y2="20" class="sk"/>
+<g class="sm" stroke-dasharray="3 4"><line x1="60" y1="140" x2="630" y2="140"/><line x1="60" y1="52" x2="630" y2="52"/></g>
+<text x="52" y="254" text-anchor="end" class="small">0%</text><text x="52" y="144" text-anchor="end" class="small">50%</text><text x="52" y="56" text-anchor="end" class="small">90%</text><text x="52" y="34" text-anchor="end" class="small">100%</text>
+<path d="M60 250 L76.5 176.7 L92.9 140 L125.9 103.3 L158.8 85 L191.8 74 L224.7 66.7 L290.6 57.5 L356.5 52 L422.4 48.3 L521.2 44.7 L620 42.3" class="sr" stroke-width="3" fill="none"/>
+<g class="ft"><circle cx="92.9" cy="140" r="6"/><circle cx="125.9" cy="103.3" r="6"/><circle cx="224.7" cy="66.7" r="6"/><circle cx="521.2" cy="44.7" r="6"/></g>
+<text x="100" y="160" class="small">influenza (R0 ~2): 50%</text><text x="135" y="118" class="small">COVID-19 original (~3): 67%</text><text x="232" y="85" class="small">polio (~6): 83%</text><text x="470" y="72" class="small">measles (~15): 93%</text>
+<text x="345" y="280" text-anchor="middle" class="small">R0 (people infected per case)</text><text x="70" y="270" class="small">1</text><text x="610" y="270" class="small">18</text>
+</svg>
+<figcaption>Threshold = 1 − 1/R0. Highly contagious diseases need near-universal vaccination, so small drops in coverage (vaccine hesitancy) bring measles back first.</figcaption>
+</figure>
+<p><b>Vaccine efficacy</b> = (attack rate in unvaccinated − attack rate in vaccinated) ÷ attack rate in unvaccinated: the same as relative risk reduction. If 20% of unvaccinated and 2% of vaccinated children get the disease, efficacy = 18/20 = <b>90%</b>. <i>Efficacy</i> is measured in trials; <i>effectiveness</i> in real-world use. Herd immunity protects those who can't be vaccinated: newborns, pregnant people (for live vaccines) and the immunocompromised.</p>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="outbreaks" class="band">
+<h2>4. Investigating outbreaks and surveillance</h2>
+<div class="steps"><div><b>1. Confirm</b>Is it a real excess? Check the diagnosis and the expected numbers</div><div><b>2. Define a case</b>Who counts (time, place, person, clinical criteria)</div><div><b>3. Find cases</b>Count them; describe by time, place, person</div><div><b>4. Hypothesize</b>Draw the epidemic curve; suspect a source</div><div><b>5. Test</b>Compare attack rates (cohort) or exposures (case-control)</div><div><b>6. Control</b>Act early, even before proof; communicate; keep watching</div></div>
+<h3>The epidemic curve tells you the source</h3>
+<figure>
+<svg viewBox="0 0 660 220" width="100%" role="img" aria-label="Epidemic curves for point source, continuous source and propagated outbreaks">
+<g class="sk"><line x1="20" y1="170" x2="210" y2="170"/><line x1="235" y1="170" x2="425" y2="170"/><line x1="450" y1="170" x2="640" y2="170"/></g>
+<g class="fr"><rect x="50" y="160" width="18" height="10"/><rect x="70" y="120" width="18" height="50"/><rect x="90" y="60" width="18" height="110"/><rect x="110" y="100" width="18" height="70"/><rect x="130" y="140" width="18" height="30"/><rect x="150" y="162" width="18" height="8"/>
+<rect x="245" y="150" width="16" height="20"/><rect x="263" y="110" width="16" height="60"/><rect x="281" y="95" width="16" height="75"/><rect x="299" y="100" width="16" height="70"/><rect x="317" y="92" width="16" height="78"/><rect x="335" y="98" width="16" height="72"/><rect x="353" y="94" width="16" height="76"/><rect x="371" y="140" width="16" height="30"/>
+<rect x="460" y="160" width="14" height="10"/><rect x="476" y="155" width="14" height="15"/><rect x="508" y="140" width="14" height="30"/><rect x="524" y="130" width="14" height="40"/><rect x="556" y="105" width="14" height="65"/><rect x="572" y="85" width="14" height="85"/><rect x="604" y="50" width="14" height="120"/><rect x="620" y="70" width="14" height="100"/></g>
+<text x="115" y="25" text-anchor="middle" class="hd">Point source</text><text x="330" y="25" text-anchor="middle" class="hd">Continuous source</text><text x="545" y="25" text-anchor="middle" class="hd">Propagated</text>
+<text x="115" y="195" text-anchor="middle" class="small">one sharp peak within one</text><text x="115" y="211" text-anchor="middle" class="small">incubation period: a wedding meal</text>
+<text x="330" y="195" text-anchor="middle" class="small">plateau while exposure continues:</text><text x="330" y="211" text-anchor="middle" class="small">a contaminated water supply</text>
+<text x="545" y="195" text-anchor="middle" class="small">rising waves, one incubation period</text><text x="545" y="211" text-anchor="middle" class="small">apart: person to person (measles)</text>
+</svg>
+<figcaption>Cases on the y-axis, time on the x-axis.</figcaption>
+</figure>
+<div class="why"><b>Reason it out: finding the bad dish.</b> In a food poisoning outbreak, calculate the attack rate among people who ate each food and among those who didn't. The culprit has a <b>high attack rate in eaters</b>, a <b>low rate in non-eaters</b>, and therefore the <b>highest relative risk</b>. A food that everyone ate can't be singled out by attack rate alone.</div>
+<h3>Surveillance</h3>
+<div class="two">
+<div class="box"><h4>Passive surveillance</h4>Clinicians and labs report cases as they see them (to the local or state health department, which passes data to the CDC). Cheap, but underreports. US examples: notifiable diseases, VAERS <span class="d">(Vaccine Adverse Event Reporting System: anyone can report, so it detects signals but can't prove causation)</span>.</div>
+<div class="box"><h4>Active surveillance</h4>Health departments go out and look for cases (calling clinics, reviewing records). More complete, used during outbreaks. <b>Sentinel</b> surveillance uses selected sites to track trends (e.g. influenza-like illness).</div>
+</div>
+<p><b>Reportable (notifiable) diseases</b> in the US are set by each state, but all include diseases needing urgent public health action: e.g. measles, meningococcal disease, tuberculosis, syphilis, gonorrhea, chlamydia, HIV, hepatitis A, B and C, salmonella, shigella, E. coli O157:H7, pertussis, Lyme disease, rabies and possible bioterrorism agents (anthrax, botulism). Reporting is a legal duty that overrides confidentiality; it is not optional and doesn't need patient consent.</p>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+
+<section id="prevention" class="band">
+<h2>5. Prevention and points of intervention</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Level</th><th>Aim</th><th>Examples</th></tr></thead><tbody>
+<tr><td data-l="Level"><b>Primary</b></td><td data-l="Aim">Stop the disease from <b>starting</b></td><td data-l="Examples">Vaccination, seat belts, smoking cessation, folic acid before pregnancy, condoms, HIV pre-exposure prophylaxis</td></tr>
+<tr><td data-l="Level"><b>Secondary</b></td><td data-l="Aim">Detect early, <b>before symptoms</b>, to stop progression</td><td data-l="Examples">Screening: mammography, Pap smear and HPV testing, colonoscopy, newborn screening, blood pressure checks</td></tr>
+<tr><td data-l="Level"><b>Tertiary</b></td><td data-l="Aim">Limit <b>disability and complications</b> of established disease</td><td data-l="Examples">Cardiac rehabilitation after MI, diabetic foot care, physical therapy after stroke</td></tr>
+<tr><td data-l="Level"><b>Quaternary</b></td><td data-l="Aim">Protect patients from <b>overmedicalization</b></td><td data-l="Examples">Stopping unnecessary drugs (deprescribing), avoiding unneeded imaging</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Trap:</b> a statin started in someone who has <b>never</b> had a heart attack is primary prevention, even though they have a risk factor (high LDL). After an MI, the same statin is secondary (some sources say tertiary) prevention. Screening is always secondary.</div>
+
+<h3>Rose's prevention paradox: high-risk vs population strategy</h3>
+<figure>
+<svg viewBox="0 0 660 230" width="100%" role="img" aria-label="Shifting the whole blood pressure distribution prevents more disease than treating the high-risk tail">
+<path d="M60 190 C170 190 200 40 280 40 C360 40 390 190 500 190" class="sm" stroke-width="2.5" fill="none" stroke-dasharray="6 4"/>
+<path d="M40 190 C150 190 180 40 260 40 C340 40 370 190 480 190" class="sr" stroke-width="3" fill="none"/>
+<line x1="20" y1="190" x2="640" y2="190" class="sk"/>
+<rect x="400" y="140" width="110" height="48" class="fa" opacity=".35"/>
+<text x="410" y="116" class="small">high-risk tail: few people,</text><text x="410" y="130" class="small">each at high risk</text>
+<text x="190" y="215" class="small">most heart attacks happen in the large middle group at modest risk</text>
+<text x="300" y="30" class="small">small shift of the whole curve (less salt for everyone)</text>
+<text x="560" y="205" class="small">blood pressure →</text>
+</svg>
+<figcaption>A small change across the whole population prevents more cases than a big change in the few at highest risk, because most cases come from the many people at moderate risk. But each individual benefits only a little.</figcaption>
+</figure>
+<p>This is why the outline lists <b>community-level interventions</b>: cigarette and sugary drink taxes, smoke-free laws for restaurants and public buildings, school nutrition and activity policies, fluoridated water, access to healthy food, safe streets and public transport, and clean air. They change the environment so the healthy choice is the easy one, reaching people who never see a doctor.</p>
+<h3>Social determinants of health</h3>
+<p>The conditions people are born, live, work and age in (income, education, housing, neighborhood safety, food security, transport, discrimination, access to care) shape health more than medical care does. They explain much of the gap in life expectancy between richest and poorest US neighborhoods, and they're a core part of the Step 1 social sciences content.</p>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A new drug for amyotrophic lateral sclerosis extends survival by an average of 2 years but does not cure the disease or prevent new cases. Over the next decade, what happens to the incidence and prevalence of ALS?",["Incidence falls, prevalence falls","Incidence unchanged, prevalence rises","Incidence rises, prevalence unchanged","Incidence unchanged, prevalence falls","Both rise"],1,"Incidence counts new cases, which the drug doesn't prevent. Living longer with the disease keeps people in the 'tub' longer, so prevalence rises (prevalence ≈ incidence × duration)."],
+q2:["A town of 10,000 people has 500 residents with diabetes on January 1. Over the year, 190 new cases are diagnosed. What is the annual incidence?",["1.9%","2.0%","6.9%","7.3%","5.0%"],1,"Incidence = new cases ÷ people at risk = 190 ÷ (10,000 − 500) = 190/9,500 = 2.0%. Using 10,000 as denominator gives 1.9%; 6.9% (690/10,000) is closer to a period prevalence; 5% is the starting prevalence."],
+q3:["In a cohort of chemical plant workers, 30 deaths from bladder cancer occurred, while 20 would be expected from national age- and sex-specific rates. What is the standardized mortality ratio, and what does it mean?",["0.67; fewer deaths than expected","1.5; 50% more deaths than expected","10; ten extra deaths","1.5; the plant causes bladder cancer","0.5; the workers are protected"],1,"SMR = observed ÷ expected = 30/20 = 1.5: 50% more deaths than expected after adjusting for age and sex. It shows excess mortality but doesn't on its own prove causation; 10 is the absolute excess, not the SMR."],
+q4:["A country's population pyramid has a very wide base that narrows steadily toward the top. Which is most likely?",["Low birth rate and long life expectancy","High birth rate and high mortality at all ages","Large aging population with high dementia burden","Recent large emigration of children","Low infant mortality and low fertility"],1,"An expansive (triangle) pyramid reflects high fertility and high mortality, typical of low-income countries where infectious disease and child deaths dominate. A column or inverted shape reflects low fertility and long life."],
+q5:["Three people die of preventable causes in a county: at ages 25, 45 and 70. Using 75 years as the reference age, how many years of potential life were lost?",["140","85","3","50","215"],1,"YPLL = (75 − 25) + (75 − 45) + (75 − 70) = 50 + 30 + 5 = 85. The measure weighs early deaths heavily."],
+q6:["A respiratory virus has a basic reproduction number (R0) of 5. What proportion of the population must be immune to prevent sustained spread?",["20%","80%","50%","95%","100%"],1,"Herd immunity threshold = 1 − 1/R0 = 1 − 1/5 = 80%. Then each case infects 5 × 0.2 = 1 person on average, the tipping point; above 80% immunity the outbreak shrinks."],
+q7:["During a pertussis outbreak, 40 of 200 unvaccinated children and 6 of 600 vaccinated children develop pertussis. What is the vaccine efficacy?",["80%","95%","90%","20%","15%"],1,"Attack rate unvaccinated = 40/200 = 20%; vaccinated = 6/600 = 1%. Efficacy = (20 − 1)/20 = 95%. 20% is the unvaccinated attack rate; 90% would need a vaccinated rate of 2%."],
+q8:["At a picnic, 60 of 120 people who ate chicken salad became ill, compared with 8 of 80 who did not eat it. What is the attack rate among people who ate the chicken salad?",["10%","50%","5.0","34%","60%"],1,"Attack rate = ill ÷ exposed = 60/120 = 50%. Among non-eaters it was 10%, so the relative risk is 5.0. 34% is the overall attack rate (68/200)."],
+q9:["Over 2 days, 45 guests at a wedding develop vomiting and diarrhea. The epidemic curve shows a single sharp peak about 4 hours after the reception, with no later cases. What type of outbreak is this?",["Propagated","Point source","Continuous common source","Endemic","Zoonotic"],1,"A single sharp peak within one incubation period means everyone was exposed to one source at one time: a point-source outbreak (the short incubation suggests a preformed toxin such as S. aureus). Propagated outbreaks show successive waves; continuous sources produce a plateau."],
+q10:["A state health department wants a complete count of measles cases during an outbreak, so staff phone every clinic and emergency department weekly to ask about new cases. What type of surveillance is this?",["Passive","Active","Sentinel","Syndromic","Ecological"],1,"Health officials seeking out cases is active surveillance: more complete but resource-intensive. Passive relies on providers reporting on their own; sentinel uses selected sites; syndromic tracks symptom patterns in data."],
+q11:["A 55-year-old woman with no symptoms has a screening colonoscopy, and a small adenomatous polyp is removed. Which level of prevention is this?",["Primary","Secondary","Tertiary","Quaternary","Primordial"],1,"Screening to detect disease (or precancer) early in someone without symptoms is secondary prevention. Primary prevents disease from starting (e.g. vaccination); tertiary reduces complications of established disease; quaternary prevents overmedicalization."],
+q12:["A 64-year-old man completes a supervised exercise program after a myocardial infarction to improve his function and reduce further cardiac events. Which level of prevention is this?",["Primary","Secondary","Tertiary","Quaternary","Primordial"],2,"Cardiac rehabilitation limits disability and complications after disease is established: tertiary prevention."],
+q13:["A city cuts the salt content of bread and processed foods, lowering average blood pressure by 2 mmHg. Why might this prevent more strokes than intensively treating only residents with severe hypertension?",["Severe hypertension is rare and causes few strokes","Most strokes occur in the large number of people at moderate risk","Salt reduction cures hypertension","Population measures have larger individual benefits","Treating hypertension doesn't prevent stroke"],1,"The prevention paradox: a small shift across the whole population prevents more cases, because most events arise from the many people at modest risk rather than the few at high risk. Each individual gains only a little, the reverse of the high-risk strategy."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Active surveillance","Health officials actively seek out cases"],["Attack rate","Ill people ÷ exposed people in an outbreak"],["Carrier","Infected person who can transmit without being ill"],["Case fatality rate","Deaths from a disease ÷ people with the disease"],["Crude rate","Rate in the whole population, not adjusted for age"],["DALY","Disability-adjusted life year: one lost year of healthy life"],["Demographic transition","Shift from high to low birth and death rates with development"],["Dependency ratio","Non-working-age people ÷ working-age people"],["Endemic","Usual, steady level of disease in an area"],["Epidemic","Clearly more cases than expected"],["Epidemic curve","Graph of cases over time in an outbreak"],["Epidemiologic transition","Shift from infectious to chronic disease as populations age"],["Herd immunity","Protection of the unimmune when enough people are immune"],["Incidence","New cases ÷ people at risk over a period"],["Incubation period","Time from infection to symptoms"],["Infant mortality rate","Deaths under 1 year per 1,000 live births"],["Maternal mortality ratio","Pregnancy-related deaths per 100,000 live births"],["Pandemic","Epidemic spreading across countries or continents"],["Passive surveillance","Providers and labs report cases routinely"],["Point source outbreak","Everyone exposed to one source at one time"],["Prevalence","All existing cases ÷ population at a point or period"],["Prevention paradox","Small population-wide changes prevent more cases than targeting the high-risk"],["Primary prevention","Stopping disease from starting"],["Propagated outbreak","Person-to-person spread in successive waves"],["QALY","Quality-adjusted life year: years × quality weight"],["R0","Average infections caused by one case in a fully susceptible population"],["Reportable disease","Disease clinicians must legally report to public health"],["Secondary attack rate","New cases among contacts ÷ susceptible contacts"],["Secondary prevention","Early detection before symptoms (screening)"],["Social determinants of health","Living and working conditions that shape health"],["SMR","Standardized mortality ratio: observed ÷ expected deaths"],["Tertiary prevention","Limiting complications of established disease"],["Vaccine efficacy","Proportional reduction in attack rate in the vaccinated"],["YPLL","Years of potential life lost before a reference age"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

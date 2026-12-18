@@ -1,0 +1,227 @@
+{
+ "lab-medicine/01-lab-diagnosis-pathology-biochemistry.html": {
+  "short": "Lab Diagnosis, Pathology and Biochemistry",
+  "nav": "Lab diagnosis, general pathology and biochemistry",
+  "description": "Revision notes and MCQs on test sensitivity and specificity, molecular diagnostics, infection testing, inflammation, neoplasia, sodium, potassium and acid-base balance.",
+  "keywords": [
+   "sensitivity and specificity",
+   "reference intervals",
+   "PCR and NGS",
+   "death certification",
+   "neoplasia",
+   "hyponatraemia",
+   "hyperkalaemia",
+   "acid-base balance"
+  ]
+ },
+ "lab-medicine/02-microbiology-infection.html": {
+  "short": "Microbiology and Infection",
+  "nav": "Microbiology and infection",
+  "description": "Revision notes and MCQs on sepsis, antibiotic classes and resistance (MRSA, ESBL, CPE), herpesviruses, HIV, C. difficile, infection control, malaria, dengue and typhoid.",
+  "keywords": [
+   "sepsis",
+   "antibiotic resistance",
+   "MRSA",
+   "HIV",
+   "C. difficile",
+   "malaria",
+   "dengue",
+   "typhoid"
+  ]
+ },
+ "lab-medicine/03-haematology.html": {
+  "short": "Haematology",
+  "nav": "Haematology",
+  "description": "Haematology revision notes and MCQs: anaemia and iron studies, B12, haemolysis, thalassaemia, sickle cell, transfusion, leukaemia, lymphoma, myeloma, clotting and platelets.",
+  "keywords": [
+   "anaemia",
+   "iron studies",
+   "haemolysis",
+   "thalassaemia",
+   "sickle cell disease",
+   "blood transfusion",
+   "leukaemia",
+   "lymphoma",
+   "myeloma",
+   "coagulation"
+  ]
+ },
+ "lab-medicine/04-immunology.html": {
+  "short": "Immunology",
+  "nav": "Immunology",
+  "description": "Immunology revision notes and MCQs: hypersensitivity types I to IV, anaphylaxis, autoantibodies, vasculitis, SLE, rheumatoid arthritis and primary immunodeficiency.",
+  "keywords": [
+   "hypersensitivity",
+   "anaphylaxis",
+   "autoimmune disease",
+   "vasculitis",
+   "SLE",
+   "immunodeficiency",
+   "complement"
+  ]
+ },
+ "lab-medicine/05-cardiovascular.html": {
+  "short": "Cardiovascular Pathology",
+  "nav": "Cardiovascular",
+  "description": "Cardiovascular pathology revision notes and MCQs: atherosclerosis, MI timeline, cardiomyopathy, lipids, troponin, valve disease, endocarditis and Duke criteria, heart failure.",
+  "keywords": [
+   "atherosclerosis",
+   "myocardial infarction",
+   "cardiomyopathy",
+   "hyperlipidaemia",
+   "troponin",
+   "infective endocarditis",
+   "heart failure",
+   "pulmonary embolism"
+  ]
+ },
+ "lab-medicine/06-respiratory.html": {
+  "short": "Respiratory Pathology",
+  "nav": "Respiratory",
+  "description": "Respiratory revision notes and MCQs: pneumonia and CURB-65, pleural effusion, asthma, COPD, cystic fibrosis, interstitial lung disease, tuberculosis and lung cancer.",
+  "keywords": [
+   "pneumonia",
+   "CURB-65",
+   "pleural effusion",
+   "COPD",
+   "cystic fibrosis",
+   "interstitial lung disease",
+   "tuberculosis",
+   "lung cancer"
+  ]
+ },
+ "lab-medicine/07-head-and-neck.html": {
+  "short": "Head and Neck Pathology",
+  "nav": "Head and neck",
+  "description": "Head and neck pathology revision notes and MCQs: neck lump differential, salivary gland tumours, pleomorphic adenoma, Warthin tumour, IgG4 disease, HPV and nasopharyngeal cancer.",
+  "keywords": [
+   "neck lump",
+   "salivary gland tumours",
+   "pleomorphic adenoma",
+   "Warthin tumour",
+   "IgG4-related disease",
+   "HPV oropharyngeal cancer",
+   "nasopharyngeal carcinoma"
+  ]
+ },
+ "lab-medicine/08-oesophagus-stomach-liver-biliary.html": {
+  "short": "Oesophagus, Stomach, Liver and Biliary",
+  "nav": "Oesophagus, stomach, liver and biliary",
+  "description": "Revision notes and MCQs on achalasia, Barrett's, peptic ulcers, gastric cancer, LFTs and jaundice, hepatitis B serology, cirrhosis, haemochromatosis, Wilson's and liver tumours.",
+  "keywords": [
+   "Barrett's oesophagus",
+   "H. pylori",
+   "liver function tests",
+   "jaundice",
+   "hepatitis B serology",
+   "cirrhosis",
+   "haemochromatosis",
+   "hepatocellular carcinoma"
+  ]
+ },
+ "lab-medicine/09-small-bowel-ibd-colon-infection.html": {
+  "short": "Small Bowel, IBD, Colon and GI Infection",
+  "nav": "Small bowel, IBD, colon and GI infection",
+  "description": "GI revision notes and MCQs: coeliac disease, Crohn's vs UC, pancreatitis, malabsorption, refeeding syndrome, colorectal cancer and Lynch, diverticulitis, appendicitis, food poisoning.",
+  "keywords": [
+   "coeliac disease",
+   "inflammatory bowel disease",
+   "pancreatitis",
+   "refeeding syndrome",
+   "colorectal cancer",
+   "Lynch syndrome",
+   "appendicitis",
+   "gastroenteritis"
+  ]
+ },
+ "lab-medicine/10-endocrine.html": {
+  "short": "Endocrinology",
+  "nav": "Endocrine",
+  "description": "Endocrinology revision notes and MCQs: Cushing's, Addison's, Conn's, thyroid disease and cancer, acromegaly, pituitary tumours, MEN, diabetes, MODY and hypoglycaemia.",
+  "keywords": [
+   "Cushing's syndrome",
+   "Addison's disease",
+   "thyroid function tests",
+   "thyroid cancer",
+   "pituitary adenoma",
+   "MEN syndromes",
+   "diabetes",
+   "hypoglycaemia"
+  ]
+ },
+ "lab-medicine/11-kidney-male-urogenital.html": {
+  "short": "Kidney and Male Urogenital",
+  "nav": "Kidney and male urogenital",
+  "description": "Renal and urology revision notes and MCQs: eGFR, AKI, CKD, nephrotic vs nephritic, RTA, kidney stones, renal and bladder cancer, PSA, testicular tumours, UTI and STIs.",
+  "keywords": [
+   "acute kidney injury",
+   "nephrotic syndrome",
+   "glomerulonephritis",
+   "renal tubular acidosis",
+   "kidney stones",
+   "prostate cancer",
+   "testicular cancer",
+   "urinary tract infection"
+  ]
+ },
+ "lab-medicine/12-nervous-system.html": {
+  "short": "Neuropathology",
+  "nav": "Nervous system",
+  "description": "Neuropathology revision notes and MCQs: intracranial haemorrhage, stroke, brain tumours, raised ICP, Alzheimer's, Parkinson's, MS, Guillain-Barré, meningitis and CSF results.",
+  "keywords": [
+   "subarachnoid haemorrhage",
+   "stroke",
+   "brain tumours",
+   "raised intracranial pressure",
+   "Alzheimer's disease",
+   "multiple sclerosis",
+   "meningitis",
+   "CSF interpretation"
+  ]
+ },
+ "lab-medicine/13-bone-and-joints.html": {
+  "short": "Bone and Joint Pathology",
+  "nav": "Bone and joints",
+  "description": "Bone and joint revision notes and MCQs: gout, pseudogout, spondyloarthropathy, bone tumours, septic arthritis, osteomyelitis, calcium and PTH, osteoporosis and Paget's.",
+  "keywords": [
+   "gout",
+   "septic arthritis",
+   "osteomyelitis",
+   "osteosarcoma",
+   "hypercalcaemia",
+   "hyperparathyroidism",
+   "osteoporosis",
+   "Paget's disease"
+  ]
+ },
+ "lab-medicine/14-skin-and-breast.html": {
+  "short": "Skin and Breast Pathology",
+  "nav": "Skin and breast",
+  "description": "Skin and breast revision notes and MCQs: eczema, psoriasis, SJS/TEN, cellulitis, necrotising fasciitis, BCC, SCC, melanoma, fibroadenoma, DCIS, breast cancer and HER2.",
+  "keywords": [
+   "psoriasis",
+   "Stevens-Johnson syndrome",
+   "necrotising fasciitis",
+   "melanoma",
+   "basal cell carcinoma",
+   "DCIS",
+   "breast cancer",
+   "HER2"
+  ]
+ },
+ "lab-medicine/15-female-genital.html": {
+  "short": "Gynaecological Pathology",
+  "nav": "Female genital",
+  "description": "Gynaecological pathology revision notes and MCQs: endometrial hyperplasia and cancer, fibroids, pre-eclampsia, molar pregnancy, HPV and CIN, cervical screening, ovarian tumours.",
+  "keywords": [
+   "endometrial cancer",
+   "fibroids",
+   "pre-eclampsia",
+   "molar pregnancy",
+   "CIN",
+   "cervical screening",
+   "ovarian cancer",
+   "ectopic pregnancy"
+  ]
+ }
+}

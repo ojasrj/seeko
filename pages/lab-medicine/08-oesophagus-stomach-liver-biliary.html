@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oesophagus, stomach, liver and biliary revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to oesophageal and gastric disease, liver biochemistry and jaundice, Gilbert's syndrome, viral hepatitis serology, needlestick injury, hepatitis B vaccination, alcohol and metabolic fatty liver disease, haemochromatosis, Wilson's disease, PBC, PSC, autoimmune hepatitis, cirrhosis, portal hypertension, liver failure, liver tumours, gallstones and biliary and pancreatic cancers. Reasoning boxes and clickable MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Oesophagus, stomach, liver and biliary tree, reasoned from first principles</h1>
+<p>The parts of section 10 not on the earlier GI page: oesophagus and stomach, then the whole liver and biliary system. The liver questions mostly come down to <b>reading LFTs</b>: work out whether the problem is in the <b>hepatocytes</b>, the <b>bile ducts</b>, or <b>before the liver</b> (haemolysis), then whether the liver can still do its job (synthetic function).</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#oesophagus">Oesophageal disease</a><a href="#stomach">Gastric disease</a><a href="#liver-biochem">Liver biochemistry</a><a href="#viral-liver">Viral liver disease</a><a href="#nonviral-liver">Non-viral liver disease</a><a href="#cirrhosis">Cirrhosis, portal hypertension, liver failure and tumours</a><a href="#biliary">Gallbladder, biliary tract and pancreas</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#oesophagus">Oesophageal disease</a><a href="#stomach">Gastric disease</a><a href="#liver-biochem">Liver biochemistry</a><a href="#viral-liver">Viral liver disease</a><a href="#nonviral-liver">Non-viral liver disease</a><a href="#cirrhosis">Cirrhosis, portal hypertension, liver failure and tumours</a><a href="#biliary">Gallbladder, biliary tract and pancreas</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="oesophagus">
+<h2>1. Oesophageal disease</h2>
+<div class="two">
+<div class="box"><h4>Achalasia</h4><p>The <span class="t">myenteric plexus</span> <span class="d">(the nerve network between the gut's muscle layers)</span> loses its inhibitory neurons (which release nitric oxide and VIP). Two results: the <b>lower oesophageal sphincter can't relax</b>, and the oesophagus loses <b>peristalsis</b>.</p><p><b>Features:</b> dysphagia to <b>both solids and liquids from the start</b> (a motility problem, unlike a stricture, which affects solids first), regurgitation of undigested food, chest pain, weight loss, aspiration. Barium swallow: dilated oesophagus tapering to a <b>"bird's beak"</b>. Diagnosis: <b>high-resolution manometry</b>. Exclude a tumour at the gastro-oesophageal junction (pseudoachalasia) with endoscopy. Raised SCC risk. Secondary achalasia: Chagas disease. Treatment: balloon dilatation, surgical myotomy, POEM, botulinum toxin.</p></div>
+<div class="box"><h4>Oesophageal varices</h4><p>Portal hypertension forces portal blood into collateral routes to the systemic veins. At the gastro-oesophageal junction, the left gastric vein connects to oesophageal veins draining to the azygos system, so submucosal veins balloon into <b>varices</b> that can rupture.</p><p><b>Features:</b> massive haematemesis and melaena in someone with liver disease; high mortality. <b>Management:</b> resuscitation, <b>terlipressin</b> (constricts splanchnic vessels, lowering portal pressure), <b>antibiotics</b> (infection triggers bleeding and kills cirrhotic patients), endoscopic <b>band ligation</b>, TIPS if uncontrolled. <b>Prevention:</b> non-selective β-blockers (carvedilol, propranolol) or banding.</p></div>
+</div>
+<h3>Oesophagitis</h3>
+<table class="stack"><thead><tr><th>Type</th><th>Cause</th><th>Clues</th></tr></thead><tbody>
+<tr><td><b>Reflux</b></td><td>Acid reflux through an incompetent lower sphincter (hiatus hernia, obesity, pregnancy, smoking)</td><td>Heartburn, regurgitation; histology: thickened basal layer, elongated papillae, scattered eosinophils and neutrophils</td></tr>
+<tr><td><b>Eosinophilic</b></td><td>Allergic (Th2) inflammation from food allergens</td><td>Young atopic men, dysphagia, <b>food bolus impaction</b>; endoscopy: rings ("trachealisation") and <b>linear furrows</b>; over 15 eosinophils per high-power field. PPI, topical steroids, diet</td></tr>
+<tr><td><b>Infective</b></td><td>Immunocompromised</td><td><i>Candida</i> (white plaques), HSV (small punched-out ulcers), CMV (deep linear ulcers)</td></tr>
+<tr><td>Pill and corrosive</td><td>Doxycycline, bisphosphonates, NSAIDs, potassium tablets; swallowed caustics</td><td>Pain on swallowing after a pill taken without water or lying down</td></tr>
+</tbody></table>
+<h3>Barrett's oesophagus and oesophageal cancer</h3>
+<div class="steps">
+<div><b>Chronic acid reflux</b>Damages the squamous lining</div>
+<div><b>Barrett's (metaplasia)</b>Squamous replaced by columnar epithelium with <b>intestinal goblet cells</b>: more acid-resistant</div>
+<div><b>Dysplasia</b>Low then high grade: endoscopic surveillance and ablation</div>
+<div><b>Adenocarcinoma</b>Lower third of the oesophagus</div>
+</div>
+<div class="two">
+<div class="box"><h4>Adenocarcinoma</h4>Lower third; from Barrett's; risk: reflux, obesity, white men, smoking. The commonest type in the UK.</div>
+<div class="box"><h4>Squamous cell carcinoma</h4>Upper and middle thirds; smoking, alcohol, very hot drinks, nitrosamines, achalasia, caustic injury, <span class="t">Plummer-Vinson syndrome</span> <span class="d">(iron deficiency with an oesophageal web)</span>. The commonest type worldwide.</div>
+</div>
+<p>Both present with <b>progressive dysphagia</b> (solids, then liquids as the lumen narrows), weight loss, and sometimes hoarseness or iron deficiency. Usually advanced at diagnosis: poor prognosis.</p>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="stomach" class="band">
+<h2>2. Gastric disease</h2>
+<h3>Gastritis and peptic ulcer disease</h3>
+<div class="why"><b>Reason it out:</b> ulcers form when <b>aggressive</b> factors (acid, pepsin, <i>H. pylori</i>, NSAIDs, bile) beat <b>protective</b> factors (mucus, bicarbonate, blood flow, cell renewal). Prostaglandins made by COX-1 maintain the protection, which is why <b>NSAIDs</b> (COX inhibitors) cause ulcers. <b><i>H. pylori</i></b> survives acid by making <b>urease</b>, which splits urea into ammonia (a buffer); that same urease is what the breath and biopsy tests detect.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Gastritis</th><th>Where and why</th><th>Consequences</th></tr></thead><tbody>
+<tr><td><b><i>H. pylori</i></b> (commonest)</td><td>A spiral Gram-negative bacterium living under the mucus. Mostly <b>antrum</b>: less somatostatin, more gastrin, more acid</td><td><b>Duodenal ulcers</b> (most); if it spreads to the body: atrophy, intestinal metaplasia, <b>gastric adenocarcinoma</b>, <b>MALT lymphoma</b></td></tr>
+<tr><td><b>Autoimmune</b></td><td><b>Body and fundus</b> (where parietal cells are)</td><td>Pernicious anaemia; no acid, so gastrin rises and drives ECL cells: gastric neuroendocrine tumours; adenocarcinoma risk</td></tr>
+<tr><td>Chemical (reactive)</td><td>NSAIDs, alcohol, bile reflux</td><td>Erosions, ulcers</td></tr>
+<tr><td>Acute stress</td><td>Severe burns (Curling ulcer), head injury (Cushing ulcer), ICU</td><td>Bleeding</td></tr>
+</tbody></table></div>
+<p><b><i>H. pylori</i> testing:</b> <b>urea breath test</b> or <b>stool antigen</b> (stop PPIs 2 weeks and antibiotics 4 weeks before, or false negatives); rapid urease test on biopsy at endoscopy; serology can't show cure. Eradication: PPI plus two antibiotics.</p>
+<div class="two">
+<div class="box"><h4>Duodenal ulcer</h4>Commoner; <i>H. pylori</i> in most; pain often eased by eating, waking at night. Posterior ulcers erode the <b>gastroduodenal artery</b> (major bleeding); anterior ulcers <b>perforate</b> (free gas under the diaphragm).</div>
+<div class="box"><h4>Gastric ulcer</h4>Pain often worse with eating; NSAIDs and <i>H. pylori</i>. <b>Always biopsy and re-scope</b> to confirm healing, because a gastric cancer can look like a benign ulcer. Complications: bleeding, perforation, gastric outlet obstruction.</div>
+</div>
+<p>Also: <b>Zollinger-Ellison syndrome</b> (gastrinoma, multiple or unusual ulcers; see the GI page).</p>
+<h3>Gastric tumours</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Tumour</th><th>Biology</th><th>Features</th></tr></thead><tbody>
+<tr><td><b>Adenocarcinoma, intestinal type</b></td><td>The <b><i>H. pylori</i></b> cascade: chronic gastritis, atrophy, intestinal metaplasia, dysplasia, cancer. Also smoking, salty and smoked foods, pernicious anaemia</td><td>Older men; forms glands; often distal stomach</td></tr>
+<tr><td><b>Adenocarcinoma, diffuse type</b></td><td>Loss of <b>E-cadherin</b> (CDH1), the protein that sticks cells together, so cells infiltrate singly: <span class="t">signet ring cells</span> <span class="d">(cells pushed aside by a mucin vacuole)</span>. Hereditary diffuse gastric cancer (germline CDH1) also causes lobular breast cancer: prophylactic gastrectomy</td><td>Younger; thickens the whole wall: <span class="t">linitis plastica</span> <span class="d">("leather bottle" stomach)</span></td></tr>
+<tr><td colspan="3">Gastric cancer presents with dyspepsia, early satiety, weight loss, iron deficiency anaemia, vomiting; spread signs: <b>Virchow's node</b> (left supraclavicular), <span class="t">Sister Mary Joseph nodule</span> <span class="d">(umbilical deposit)</span>, <span class="t">Krukenberg tumours</span> <span class="d">(ovarian metastases of signet ring cells)</span>, ascites. HER2 testing guides treatment.</td></tr>
+<tr><td><b>GIST</b> (gastrointestinal stromal tumour)</td><td>From the <span class="t">interstitial cells of Cajal</span> <span class="d">(the gut's pacemaker cells)</span>. Activating mutations in <b>KIT</b> (CD117) or PDGFRA switch on growth. Stained by CD117 and DOG1</td><td>Commonest in the stomach; submucosal mass, bleeding, anaemia. Risk depends on size, mitotic rate and site. <b>Imatinib</b> (blocks KIT) for advanced or high-risk disease</td></tr>
+<tr><td><b>MALT lymphoma</b></td><td>Driven by <i>H. pylori</i></td><td>Eradication cures early disease (see the haematology page)</td></tr>
+</tbody></table></div>
+<h3>Congenital pyloric stenosis</h3>
+<p>The pyloric muscle thickens in the first weeks of life (2 to 8 weeks; more in first-born boys), blocking gastric emptying: <b>projectile non-bilious vomiting</b> after feeds, a hungry baby, a palpable "olive" in the upper abdomen, visible peristalsis. Loss of stomach acid causes a <b>hypochloraemic, hypokalaemic metabolic alkalosis</b> (with paradoxical aciduria). Ultrasound confirms. Correct fluids and electrolytes first, then pyloromyotomy.</p>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="liver-biochem" class="band">
+<h2>3. Liver biochemistry</h2>
+<h3>Bilirubin: follow the pathway</h3>
+<div class="steps">
+<div><b>Old red cells broken down</b>In macrophages (spleen): haem becomes biliverdin, then <b>unconjugated bilirubin</b></div>
+<div><b>Carried to liver</b>Unconjugated bilirubin is fat-soluble, so it travels bound to albumin and <b>can't enter urine</b></div>
+<div><b>Conjugated</b>Hepatocytes attach glucuronic acid using the enzyme <b>UGT1A1</b>: now water-soluble</div>
+<div><b>Excreted in bile</b>Into the gut</div>
+<div><b>Gut bacteria</b>Convert it to urobilinogen (some reabsorbed and passed in urine) and <b>stercobilin</b> (makes stool brown)</div>
+</div>
+<div class="two">
+<div class="box"><h4>Unconjugated (pre-hepatic) hyperbilirubinaemia</h4><p>Too much made, or not taken up or conjugated: <b>haemolysis</b>, ineffective erythropoiesis, resorbing haematoma, <b>Gilbert's</b>, Crigler-Najjar, physiological neonatal jaundice.</p><p>Urine has <b>no bilirubin</b> ("acholuric" jaundice); stools normal colour.</p></div>
+<div class="box"><h4>Conjugated hyperbilirubinaemia</h4><p><b>Hepatocellular</b> (hepatitis, cirrhosis) or <b>cholestatic</b>: inside the liver (PBC, PSC, drugs, sepsis, pregnancy) or outside it (gallstones, pancreatic head cancer, cholangiocarcinoma, strictures).</p><p>Conjugated bilirubin is water-soluble, so it appears in urine: <b>dark urine</b>. Less reaches the gut: <b>pale stools</b>. Retained bile salts: <b>itch</b>.</p></div>
+</div>
+<h3>Liver enzymes and function tests</h3>
+<table class="stack"><thead><tr><th>Test</th><th>Where it comes from</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><b>ALT</b></td><td>Hepatocyte cytoplasm; fairly liver-specific</td><td>Hepatocyte injury. Over 1,000: viral hepatitis, ischaemic hepatitis ("shock liver"), paracetamol, autoimmune, sometimes a stone just passed</td></tr>
+<tr><td><b>AST</b></td><td>Hepatocytes (cytoplasm and mitochondria), but also muscle, heart, red cells</td><td>AST:ALT over 2 suggests <b>alcohol</b> (alcohol damages mitochondria and depletes the vitamin B6 that ALT production needs more)</td></tr>
+<tr><td><b>ALP</b></td><td>Bile duct lining; also bone, placenta, gut</td><td>Cholestasis. If GGT is also raised, the ALP is from the liver; if GGT is normal, think bone or pregnancy</td></tr>
+<tr><td><b>GGT</b></td><td>Bile ducts and hepatocytes; induced by alcohol and enzyme-inducing drugs</td><td>Confirms hepatic ALP; marker of alcohol excess</td></tr>
+<tr><td><b>Albumin</b></td><td>Made by the liver; half-life about 20 days</td><td>Falls in <b>chronic</b> liver failure (also inflammation, malnutrition, nephrotic syndrome)</td></tr>
+<tr><td><b>PT / INR</b></td><td>Clotting factors made by the liver (factor VII half-life is hours)</td><td>Rises fast in <b>acute</b> liver failure: the best marker of synthetic function. If due to cholestasis (vitamin K malabsorption), IV vitamin K corrects it; if hepatocellular failure, it doesn't</td></tr>
+</tbody></table>
+<p><b>Patterns:</b> <span class="t">hepatitic</span> (ALT much higher than ALP) vs <span class="t">cholestatic</span> (ALP and GGT disproportionately raised). <b>Low platelets</b> are often the first clue to cirrhosis (splenic pooling from portal hypertension, plus less thrombopoietin from the liver).</p>
+<h3>Gilbert's syndrome</h3>
+<p>Reduced UGT1A1 activity (an extra TA repeat in the gene's promoter; autosomal recessive; about 5 to 10% of people). Mild <b>unconjugated</b> hyperbilirubinaemia that rises with <b>fasting, illness, dehydration or exertion</b>; otherwise normal LFTs, FBC and reticulocytes (no haemolysis). Completely benign; diagnosed by exclusion. Clinical relevance: increased toxicity of irinotecan.</p>
+<h3>Acute hepatitis</h3>
+<p><b>Causes:</b> viruses (A, B, E; CMV, EBV, HSV), <b>drugs</b> (paracetamol overdose, co-amoxiclav (cholestatic), anti-TB drugs, statins, NSAIDs, herbal remedies), alcohol, autoimmune hepatitis, ischaemia, Wilson's disease, Budd-Chiari, pregnancy-related (acute fatty liver of pregnancy, HELLP). Malaise, nausea, RUQ pain, jaundice, dark urine, very high ALT.</p>
+<div class="warn"><b>Acute liver failure</b> = jaundice, coagulopathy (INR over 1.5) and <b>encephalopathy</b> within 26 weeks in someone without previous liver disease. In the UK, paracetamol is the commonest cause. A <b>falling ALT with a rising INR</b> is ominous (few hepatocytes left to release enzymes). Refer early to a liver unit (transplant criteria).</div>
+<h3>Alcoholic liver disease</h3>
+<div class="steps">
+<div><b>Fatty liver (steatosis)</b>Alcohol metabolism floods the liver with NADH, driving fat synthesis. Reversible with abstinence</div>
+<div><b>Alcoholic hepatitis</b>Ballooned hepatocytes, <span class="t">Mallory-Denk bodies</span> <span class="d">(clumped pink cytoskeletal protein)</span>, neutrophils, fibrosis around cells. Jaundice, fever, tender enlarged liver, neutrophilia; can be fatal; severity scores guide steroids</div>
+<div><b>Cirrhosis</b>Typically micronodular</div>
+</div>
+<p><b>Labs:</b> raised GGT, <b>macrocytosis</b>, AST:ALT over 2, sometimes low platelets; carbohydrate-deficient transferrin marks heavy drinking.</p>
+<h3>Testing for primary biliary cholangitis</h3>
+<p>Middle-aged woman with fatigue and itch, <b>raised ALP</b> (and GGT), raised <b>IgM</b>, and <b>anti-mitochondrial antibody (M2)</b> in about 95%. Specific ANA patterns (anti-sp100, anti-gp210) also support it. Biopsy (rarely needed): lymphocytes and granulomas destroying small bile ducts. Response to <b>ursodeoxycholic acid</b> predicts prognosis. Associations: Sjögren's, thyroid disease, scleroderma; complications: osteoporosis, fat-soluble vitamin deficiency, xanthelasma, cirrhosis.</p>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="viral-liver" class="band">
+<h2>4. Viral liver disease</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Virus</th><th>Type and spread</th><th>Course</th><th>Diagnosis</th></tr></thead><tbody>
+<tr><td><b>Hepatitis A</b></td><td>RNA; faecal-oral: travel, shellfish, outbreaks, sexual (oral-anal)</td><td>Acute only, <b>never chronic</b>; children often asymptomatic, adults sicker with age</td><td>Anti-HAV IgM. Vaccine available</td></tr>
+<tr><td><b>Hepatitis E</b></td><td>RNA; in the UK mostly genotype 3 from <b>undercooked pork</b> (sausages, pâté); genotypes 1 and 2 waterborne in Asia and Africa</td><td>Usually acute and self-limiting; <b>chronic in immunosuppressed</b> (transplant); severe in pregnancy (genotype 1); neurological complications (Guillain-Barré)</td><td>Anti-HEV IgM, HEV RNA PCR</td></tr>
+<tr><td><b>Hepatitis B</b></td><td>DNA; blood, sexual, <b>vertical</b> (mother to baby: most chronic infections worldwide)</td><td>Chance of chronic infection depends on age at infection: about <b>90% of infected newborns</b>, about 5% of adults (infant immune systems tolerate the virus). Liver damage is caused by the patient's T cells killing infected cells</td><td>Serology (below), HBV DNA</td></tr>
+<tr><td><b>Hepatitis C</b></td><td>RNA; blood: <b>injecting drug use</b>, historic transfusion, unsafe healthcare abroad; sexual and vertical transmission less common</td><td>Mostly silent; about 75% become <b>chronic</b>; decades later cirrhosis and HCC. <b>Direct-acting antivirals cure over 95%</b>. No vaccine</td><td>Anti-HCV antibody (ever exposed), then <b>HCV RNA</b> or core antigen (current infection). Antibody positive with RNA negative = cleared</td></tr>
+<tr><td><b>Herpesviruses</b></td><td>CMV, EBV, HSV</td><td>Mild hepatitis common in glandular fever. <b>HSV hepatitis</b> can be fulminant in pregnancy or immunosuppression: fever, very high ALT with relatively low bilirubin</td><td>PCR; aciclovir for HSV</td></tr>
+</tbody></table></div>
+<h3>Interpreting hepatitis B serology</h3>
+<div class="why"><b>Reason it out: what each marker means.</b> <b>HBsAg</b> (surface antigen) means virus is present now. <b>Anti-HBs</b> means immunity (from vaccine or recovery). <b>Anti-HBc</b> (core antibody) means you've met the <b>whole virus</b>, because the vaccine contains only surface protein: so it separates natural infection from vaccination. <b>IgM anti-HBc</b> means recent (acute) infection. <b>HBeAg</b> means high replication and high infectivity. <b>HBV DNA</b> measures viral load directly.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Pattern</th><th>HBsAg</th><th>Anti-HBc</th><th>IgM anti-HBc</th><th>Anti-HBs</th></tr></thead><tbody>
+<tr><td>Acute infection</td><td>+</td><td>+</td><td>+</td><td>−</td></tr>
+<tr><td>Chronic infection (HBsAg over 6 months)</td><td>+</td><td>+</td><td>− (or low)</td><td>−</td></tr>
+<tr><td>Past infection, recovered (immune)</td><td>−</td><td>+</td><td>−</td><td>+</td></tr>
+<tr><td>Vaccinated (immune)</td><td>−</td><td>−</td><td>−</td><td>+</td></tr>
+<tr><td>Never exposed (susceptible)</td><td>−</td><td>−</td><td>−</td><td>−</td></tr>
+<tr><td>Isolated anti-HBc</td><td>−</td><td>+</td><td>−</td><td>−</td></tr>
+</tbody></table></div>
+<p>Isolated anti-HBc: past infection with waning anti-HBs, occult infection, or a false positive; matters before immunosuppression (rituximab can reactivate HBV).</p>
+<h3>Complications of chronic hepatitis</h3>
+<p>Fibrosis, <b>cirrhosis</b>, portal hypertension, liver failure and <b>hepatocellular carcinoma</b>. HBV can cause HCC <b>without cirrhosis</b>, because its DNA integrates into the host genome and its X protein disrupts cell control. Extrahepatic: HBV with polyarteritis nodosa and membranous GN; HCV with cryoglobulinaemia, membranoproliferative GN, porphyria cutanea tarda, lymphoma, diabetes.</p>
+<h3>Needlestick injury</h3>
+<div class="steps">
+<div><b>First aid</b>Encourage bleeding, wash with soap and running water; don't scrub or suck</div>
+<div><b>Report</b>Occupational health or ED immediately</div>
+<div><b>Assess risk</b>Type of injury (hollow needle, deep, visible blood); source patient tested for HBV, HCV and HIV with consent; recipient's HBV immunity checked</div>
+<div><b>Act</b>Per virus, below</div>
+</div>
+<table class="stack"><thead><tr><th>Virus</th><th>Approximate risk per needlestick</th><th>Action</th></tr></thead><tbody>
+<tr><td><b>Hepatitis B</b></td><td>Up to about 30% if source is HBeAg positive</td><td>If recipient is non-immune: accelerated HBV vaccine course, plus <b>hepatitis B immunoglobulin</b> if the source is positive (ideally within 48 hours). If known responder: booster may be given</td></tr>
+<tr><td><b>Hepatitis C</b></td><td>About 1 to 2%</td><td><b>No post-exposure prophylaxis</b>; follow-up testing (HCV RNA at about 6 weeks, antibody at 12 and 24 weeks) and early curative treatment if infected</td></tr>
+<tr><td>HIV</td><td>About 0.3%</td><td>PEP within 72 hours if the source has detectable HIV</td></tr>
+</tbody></table>
+<h3>Principles of hepatitis B vaccination</h3>
+<ul><li>A <b>recombinant</b> vaccine: just the surface protein (HBsAg) made in yeast, so it can't cause infection; produces anti-HBs.</li><li>UK: part of the routine infant schedule (6-in-1 vaccine at 8, 12 and 16 weeks). Adults at risk: healthcare workers, people who inject drugs, MSM, sex workers, household and sexual contacts of carriers, dialysis and chronic liver disease patients, prisoners, some travellers.</li><li><b>Healthcare workers:</b> check anti-HBs 1 to 4 months after the course. 100 mIU/mL or more: good response. 10 to 100: booster. Under 10: <b>non-responder</b>: repeat course, and test for current or past infection.</li><li><b>Babies of HBsAg-positive mothers:</b> vaccine within 24 hours of birth, plus HBIG if high risk (high viral load or HBeAg positive); complete the schedule; test at 12 months. High-viral-load mothers also take antivirals in late pregnancy.</li></ul>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+
+<section id="nonviral-liver" class="band">
+<h2>5. Non-viral liver disease</h2>
+<div class="two">
+<div class="box"><h4>MASLD and MASH</h4><p><span class="t">Metabolic dysfunction-associated steatotic liver disease</span> <span class="d">(fatty liver with at least one cardiometabolic risk factor: obesity, type 2 diabetes, high triglycerides or low HDL, hypertension)</span>. The commonest liver disease (about a quarter of adults).</p><p><b>Mechanism:</b> insulin resistance releases excess fatty acids from fat tissue to the liver and drives new fat synthesis. Some fats are toxic to hepatocytes (lipotoxicity): <b>MASH</b> (steatohepatitis: ballooning, inflammation), then fibrosis, cirrhosis and HCC.</p><p>Usually silent; raised ALT (ALT higher than AST) or fatty liver on ultrasound. <b>Fibrosis assessment</b> decides who's at risk: FIB-4 score (age, AST, ALT, platelets), then ELF blood test or transient elastography. Treatment: 7 to 10% weight loss, diabetes and cardiovascular risk control.</p></div>
+<div class="box"><h4>Haemochromatosis</h4><p>Commonly <b>HFE C282Y homozygosity</b> (autosomal recessive; about 1 in 200 Northern Europeans, especially Celtic). <b>Too little hepcidin</b>, so too much iron absorbed, with no way to excrete it.</p><p>Iron deposits in liver (cirrhosis, HCC), pancreas (diabetes), heart (cardiomyopathy), joints (arthritis of 2nd and 3rd MCPs), pituitary (hypogonadism), skin ("bronze diabetes"). Men present in their 40s; women later (menstruation removes iron).</p><p><b>Labs:</b> <b>transferrin saturation over 45 to 50%</b> (earliest), raised ferritin; HFE genotyping; MRI liver iron; biopsy with Perls stain. <b>Venesection</b>; screen first-degree relatives.</p></div>
+<div class="box"><h4>Wilson's disease</h4><p><b>ATP7B</b> mutation (autosomal recessive): the liver can't excrete copper into bile or load it onto caeruloplasmin. Copper builds up in the liver then spills over.</p><p><b>Liver</b> (hepatitis, cirrhosis, acute liver failure), <b>brain</b> (basal ganglia: tremor, dystonia, parkinsonism, dysarthria, psychiatric change), <b>eyes</b> (<span class="t">Kayser-Fleischer rings</span> <span class="d">(golden-brown copper rings at the edge of the cornea)</span>), kidney (Fanconi), <b>Coombs-negative haemolysis</b> (copper released from dying liver cells damages red cells). Usually age 5 to 35.</p><p><b>Labs:</b> low caeruloplasmin, high 24-hour urine copper, high liver copper, genetic testing. Acute Wilson's liver failure: very low ALP relative to bilirubin plus haemolysis. Treatment: chelators (penicillamine, trientine), zinc, transplant.</p></div>
+<div class="box"><h4>Alpha-1 antitrypsin deficiency</h4><p>Misfolded Z protein gets stuck in hepatocytes (<b>PAS-positive, diastase-resistant globules</b>): neonatal cholestasis, chronic hepatitis, cirrhosis, HCC; plus emphysema (see the respiratory page).</p></div>
+<div class="box"><h4>Primary sclerosing cholangitis</h4><p>Chronic inflammation and scarring of bile ducts inside and outside the liver: alternating strictures and dilatations (<b>"beaded"</b> ducts on MRCP); <span class="t">"onion-skin" fibrosis</span> around ducts on biopsy. Young to middle-aged men; about 70 to 80% have <b>IBD (usually UC)</b>; atypical p-ANCA in many. Raised ALP.</p><p>Complications: cholangitis, cirrhosis, <b>cholangiocarcinoma</b>, colorectal cancer (yearly colonoscopy with UC), gallbladder cancer. No proven drug treatment; transplant. Exclude IgG4-related cholangitis (steroid-responsive).</p></div>
+<div class="box"><h4>Autoimmune hepatitis and PBC</h4><p><b>AIH:</b> young women (also any age), raised ALT and <b>IgG</b>, ANA and anti-smooth muscle (type 1) or anti-LKM-1 (type 2, children); biopsy shows interface hepatitis with plasma cells; steroids and azathioprine. <b>PBC:</b> see section 3.</p></div>
+</div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+</section>
+
+<section id="cirrhosis" class="band">
+<h2>6. Cirrhosis, portal hypertension, liver failure and tumours</h2>
+<h3>Cirrhosis</h3>
+<p>A diffuse process in which <b>fibrosis</b> turns the normal liver architecture into <b>regenerative nodules</b> surrounded by scar.</p>
+<div class="steps">
+<div><b>Chronic injury</b>Alcohol, MASLD, HBV, HCV, autoimmune, PBC, PSC, haemochromatosis, Wilson's, AAT, Budd-Chiari, drugs, heart failure</div>
+<div><b>Stellate cells activate</b><span class="t">Hepatic stellate cells</span> <span class="d">(vitamin A-storing cells in the space between hepatocytes and sinusoids)</span> become collagen-making myofibroblasts</div>
+<div><b>Sinusoids stiffen</b>Collagen in the space of Disse and loss of the sinusoid's normal pores block exchange between blood and hepatocytes</div>
+<div><b>Nodules</b>Surviving hepatocytes regenerate in disorganised nodules: micronodular (alcohol, haemochromatosis) or macronodular (viral)</div>
+</div>
+<p><b>Signs:</b> spider naevi, palmar erythema, gynaecomastia and testicular atrophy (the liver breaks down oestrogen less), clubbing, leuconychia (low albumin), Dupuytren's contracture (alcohol), asterixis. <b>Compensated</b> cirrhosis may be silent; <b>decompensation</b> means ascites, variceal bleeding, encephalopathy or jaundice. Severity: Child-Pugh (bilirubin, albumin, INR, ascites, encephalopathy) and MELD scores.</p>
+<h3>Portal hypertension</h3>
+<table class="stack"><thead><tr><th>Level</th><th>Causes</th></tr></thead><tbody>
+<tr><td>Pre-hepatic</td><td>Portal vein thrombosis</td></tr>
+<tr><td>Hepatic</td><td><b>Cirrhosis</b> (by far the commonest); schistosomiasis (worldwide); sarcoidosis</td></tr>
+<tr><td>Post-hepatic</td><td><span class="t">Budd-Chiari syndrome</span> <span class="d">(hepatic vein thrombosis: myeloproliferative neoplasms, oral contraceptive, pregnancy, PNH, thrombophilia)</span>, right heart failure, constrictive pericarditis</td></tr>
+</tbody></table>
+<p><b>Features, reasoned from back-pressure:</b> <b>splenomegaly</b> with hypersplenism (low platelets first, then white cells), <b>varices</b> where portal and systemic veins meet (oesophagus, stomach, rectum, around the umbilicus as <span class="t">caput medusae</span>), <b>ascites</b> (SAAG 11 g/L or more), and <b>encephalopathy</b> (blood bypasses the liver, so gut toxins such as ammonia reach the brain).</p>
+<h3>Hepatic failure</h3>
+<div class="two">
+<div class="box"><h4>What fails</h4><ul><li><b>Synthesis:</b> INR rises, albumin falls (oedema, ascites), glucose falls (acute failure)</li><li><b>Excretion:</b> jaundice</li><li><b>Detoxification:</b> <span class="t">hepatic encephalopathy</span> <span class="d">(confusion, drowsiness, asterixis or "liver flap", coma)</span>, precipitated by GI bleeding, infection, constipation, sedatives, electrolyte upset, dehydration; treated with lactulose and rifaximin</li><li><b>Circulation:</b> <span class="t">hepatorenal syndrome</span> <span class="d">(splanchnic vessels dilate, so the kidneys sense low volume and clamp down: functional AKI with low urine sodium; terlipressin plus albumin)</span></li><li><b>Immunity:</b> infections, including SBP</li></ul></div>
+<div class="box"><h4>Causes</h4><ul><li><b>Acute:</b> <b>paracetamol</b> (its toxic metabolite NAPQI uses up glutathione, then kills hepatocytes; antidote N-acetylcysteine replaces glutathione), viral hepatitis, idiosyncratic drug reactions, autoimmune hepatitis, Wilson's, Budd-Chiari, acute fatty liver of pregnancy, ischaemia, HSV</li><li><b>Chronic:</b> decompensated cirrhosis</li><li><b>Acute-on-chronic:</b> a trigger (alcoholic hepatitis, infection, bleed) on top of cirrhosis</li></ul><p>Lab markers of severity: INR, bilirubin, creatinine, lactate, arterial pH (in paracetamol), glucose, ammonia.</p></div>
+</div>
+<h3>Liver and biliary tumours</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Tumour</th><th>Who and why</th><th>Key points</th></tr></thead><tbody>
+<tr><td><b>Hepatocellular adenoma</b> (benign)</td><td>Young women on the <b>oral contraceptive</b>; anabolic steroids; glycogen storage disease</td><td>Can <b>bleed or rupture</b> (especially over 5 cm) and some subtypes (β-catenin mutated) can turn malignant. Stop the pill; resect if large</td></tr>
+<tr><td><b>Haemangioma</b> (benign)</td><td>The commonest benign liver tumour; blood-filled vascular spaces</td><td>Usually found by chance on imaging; <b>don't biopsy</b> (bleeding)</td></tr>
+<tr><td><b>Bile duct adenoma</b> (benign)</td><td>Small, firm, white nodule under the liver capsule</td><td>Incidental; matters because at surgery it can look like a metastasis, so it's checked by frozen section</td></tr>
+<tr><td><b>Hepatocellular carcinoma</b></td><td>Usually in <b>cirrhosis</b> of any cause; <b>HBV</b> (even without cirrhosis), HCV, alcohol, MASLD (sometimes before cirrhosis), haemochromatosis, <span class="t">aflatoxin</span> <span class="d">(a mould toxin on badly stored grain and peanuts that mutates TP53)</span></td><td>Decompensation, weight loss, RUQ pain, mass. <b>AFP</b> raised in many. <b>Surveillance</b>: 6-monthly ultrasound (with or without AFP) in cirrhosis and high-risk HBV. Diagnosed by typical imaging (arterial enhancement with washout) or biopsy; invades the portal vein. Resection, transplant, ablation, chemoembolisation, systemic therapy</td></tr>
+<tr><td><b>Cholangiocarcinoma</b></td><td>Adenocarcinoma of bile ducts (intrahepatic, perihilar at the bifurcation, or distal). Risks: <b>PSC</b>, liver flukes (Southeast Asia), choledochal cysts, bile duct stones, chronic viral hepatitis</td><td>Painless obstructive jaundice, itch, weight loss. <b>CA19-9</b> raised (also by obstruction itself). MRCP, ERCP brushings, biopsy. Dense scarring stroma; poor prognosis</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q14"></div>
+<div class="mcq" data-q="q15"></div>
+</section>
+
+<section id="biliary" class="band">
+<h2>7. Gallbladder, biliary tract and pancreas</h2>
+<h3>Gallstones</h3>
+<div class="why"><b>Reason it out:</b> bile keeps cholesterol dissolved in micelles made with bile salts and lecithin. Stones form when bile has too much cholesterol for its bile salts (supersaturation), the gallbladder empties poorly (stasis), or crystals have something to form around (nucleation).</div>
+<table class="stack"><thead><tr><th>Stone</th><th>Why</th><th>Risks</th></tr></thead><tbody>
+<tr><td><b>Cholesterol</b> (commonest in the West)</td><td>Supersaturated bile plus stasis</td><td>Female, forties, fertile (oestrogen raises cholesterol secretion, progesterone slows the gallbladder), obesity, <b>rapid weight loss</b>, ileal disease or resection (bile salts lost), certain ethnic groups, drugs (fibrates, octreotide)</td></tr>
+<tr><td><b>Black pigment</b></td><td>Excess bilirubin precipitates as calcium bilirubinate in the gallbladder</td><td><b>Chronic haemolysis</b> (sickle cell, hereditary spherocytosis), cirrhosis</td></tr>
+<tr><td><b>Brown pigment</b></td><td>Bacteria in the bile ducts deconjugate bilirubin, which precipitates</td><td>Biliary infection, parasites; form in the ducts; commoner in Asia</td></tr>
+</tbody></table>
+<p><b>Complications</b> depend on where the stone goes: <b>biliary colic</b> and <b>cholecystitis</b> (cystic duct), <b>choledocholithiasis</b> with obstructive jaundice and <b>cholangitis</b> (common bile duct), <b>pancreatitis</b> (ampulla), gallstone ileus (eroding into the bowel), <span class="t">Mirizzi syndrome</span> <span class="d">(a stone in the gallbladder neck compressing the common hepatic duct)</span>, gallbladder cancer.</p>
+<p><b>Clinical and lab features:</b> obstructive LFTs (raised ALP, GGT, conjugated bilirubin; ALT can spike briefly when a stone passes), raised amylase or lipase in pancreatitis, raised WCC and CRP with inflammation. <b>Ultrasound</b> first (stones, wall thickening, duct dilation over about 6 mm); MRCP for duct stones; ERCP to clear them. Cholecystitis and cholangitis are covered in detail on the GI page.</p>
+<h3>Pancreatitis</h3>
+<p>Acute and chronic pancreatitis (causes, mechanisms, diagnosis, severity, complications, faecal elastase) are covered in detail on the GI page.</p>
+<h3>Neoplastic biliary and pancreatic disease</h3>
+<div class="two">
+<div class="box"><h4>Gallbladder adenocarcinoma</h4><p>Risk: long-standing <b>gallstones</b> and chronic cholecystitis, <span class="t">porcelain gallbladder</span> <span class="d">(calcified wall)</span>, polyps over 1 cm, abnormal pancreatobiliary junction; commoner in women and in Chile and India. Often found by chance after cholecystectomy, or late with jaundice and a mass. Poor prognosis.</p></div>
+<div class="box"><h4>Cholangiocarcinoma</h4><p>See section 6.</p></div>
+<div class="box"><h4>Pancreatic ductal adenocarcinoma</h4><p>About 90% of pancreatic cancers; mostly the <b>head</b>. Risks: <b>smoking</b> (biggest modifiable), age, chronic pancreatitis, diabetes, obesity, family history, BRCA2, PALB2, Lynch, Peutz-Jeghers. Precursors: PanIN, IPMN (cystic). <b>KRAS</b> mutated in over 90%, plus CDKN2A, TP53, SMAD4.</p><p><b>Features:</b> <b>painless obstructive jaundice</b> with a palpable gallbladder, weight loss, epigastric pain radiating to the back (body and tail, invading nerves), steatorrhoea, <b>new-onset diabetes</b> in an older person, migratory thrombophlebitis.</p><p><span class="t">Courvoisier's law</span>: a palpable gallbladder with painless jaundice is unlikely to be gallstones, because a gallbladder that has made stones is chronically scarred and can't distend; a tumour blocking the duct below lets a healthy gallbladder swell.</p><p><b>Labs and imaging:</b> obstructive LFTs; <b>CA19-9</b> for monitoring (not screening; raised by any obstruction; not made by Lewis antigen-negative people); pancreas-protocol CT, EUS with FNA. Only about 15 to 20% are resectable (Whipple's operation); 5-year survival under 10%.</p></div>
+</div>
+<div class="mcq" data-q="q16"></div>
+<div class="mcq" data-q="q17"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 40-year-old has 2 years of dysphagia for both solids and liquids from the start, regurgitation of undigested food and weight loss. Barium swallow shows a 'bird's beak'. What is the underlying defect?",["Peptic stricture","Loss of inhibitory neurons so the lower sphincter can't relax and peristalsis is lost","Oesophageal web","Squamous cell carcinoma","Eosinophilic infiltration"],1,"Achalasia: loss of nitric oxide and VIP neurons in the myenteric plexus. Dysphagia to liquids and solids from the outset points to motility rather than a mechanical stricture. High-resolution manometry confirms it."],
+q2:["A 25-year-old atopic man presents with food stuck in his oesophagus. Endoscopy shows rings and linear furrows; biopsies show over 30 eosinophils per high-power field. What is the diagnosis?",["Reflux oesophagitis","Eosinophilic oesophagitis","Candida oesophagitis","Barrett's oesophagus","Achalasia"],1,"Eosinophilic oesophagitis is an allergic Th2 inflammation: young atopic men, food bolus impaction, rings and furrows, and high eosinophil counts on biopsy."],
+q3:["A 30-year-old with dyspepsia has a positive H. pylori stool antigen test. Why does antral H. pylori infection cause duodenal ulcers?",["It directly invades the duodenum","Reduced somatostatin in the antrum raises gastrin and acid output, overwhelming duodenal defences","It blocks prostaglandin synthesis","It causes achlorhydria","It destroys parietal cells"],1,"Antral H. pylori damages D cells, so less somatostatin brakes the G cells. Gastrin rises, driving acid secretion that damages the duodenum."],
+q4:["A 45-year-old woman has a thickened rigid stomach wall on CT. Biopsy shows single infiltrating cells with mucin vacuoles pushing the nucleus aside. Her mother had lobular breast cancer. Which gene is most likely involved?",["KIT","CDH1 (E-cadherin)","APC","BRCA1","KRAS"],1,"Diffuse gastric cancer with signet ring cells (linitis plastica) is linked to loss of E-cadherin. Germline CDH1 mutations cause hereditary diffuse gastric cancer and lobular breast cancer."],
+q5:["A 22-year-old student has mild jaundice during a fasting period. Bilirubin 48 µmol/L (unconjugated), with normal ALT, ALP, FBC and reticulocytes. What is the diagnosis?",["Haemolytic anaemia","Gilbert's syndrome","Acute hepatitis","Biliary obstruction","Crigler-Najjar type 1"],1,"Reduced UGT1A1 activity gives a mild unconjugated hyperbilirubinaemia that worsens with fasting or illness. Normal blood count and reticulocytes exclude haemolysis. It's benign."],
+q6:["A man has jaundice, dark urine and pale stools with ALP 680 U/L, GGT 520 U/L and ALT 95 U/L. Which pattern is this?",["Pre-hepatic (haemolytic)","Cholestatic (obstructive)","Pure hepatitic","Gilbert's","Normal"],1,"Raised ALP and GGT out of proportion to ALT is cholestatic. Dark urine (conjugated bilirubin is water-soluble) and pale stools (no bilirubin reaching the gut) point to obstruction. Ultrasound next."],
+q7:["A patient with obstructive jaundice from a pancreatic tumour has an INR of 1.9. It corrects after IV vitamin K. What does this tell you?",["Severe hepatocellular failure","The raised INR was from vitamin K malabsorption (no bile salts), not loss of liver synthetic function","DIC","Warfarin overdose","Haemophilia"],1,"Without bile in the gut, fat-soluble vitamin K isn't absorbed, so clotting factors aren't activated. Synthesis itself is fine, so vitamin K corrects it. In hepatocellular failure it wouldn't."],
+q8:["Hepatitis B serology: HBsAg negative, anti-HBc positive, anti-HBs positive. What does this mean?",["Acute infection","Chronic infection","Past infection with natural immunity","Vaccinated, never infected","Susceptible"],2,"Anti-HBc shows past contact with the whole virus (vaccine contains only surface antigen). Anti-HBs with no HBsAg means the infection has been cleared and the person is immune."],
+q9:["A nurse sustains a needlestick from a patient with chronic hepatitis C (RNA positive). What is correct?",["Start antiviral post-exposure prophylaxis immediately","There's no PEP for HCV: arrange follow-up HCV RNA and antibody testing, and treat early if infection occurs","Give hepatitis C vaccine","Give immunoglobulin","No follow-up needed"],1,"There's no vaccine or PEP for HCV. Risk is about 1 to 2% per needlestick. Follow-up testing detects infection, which is curable with direct-acting antivirals."],
+q10:["A man who ate undercooked pork sausages has acute hepatitis. HAV IgM and HBsAg are negative. Which virus should be tested, and in whom can it become chronic?",["Hepatitis D; in children","Hepatitis E; in immunosuppressed people such as transplant recipients","Hepatitis C; never","Hepatitis A; in the elderly","CMV; in pregnancy"],1,"Genotype 3 HEV is a zoonosis from pigs in the UK. It's usually self-limiting but can become chronic in the immunosuppressed. Test for HEV IgM and RNA."],
+q11:["A 48-year-old man has diabetes, arthritis of his 2nd and 3rd MCP joints, bronzed skin and raised ALT. What is the earliest and most useful blood test?",["Ferritin alone","Transferrin saturation (fasting), then HFE genotype","Caeruloplasmin","Alpha-1 antitrypsin level","Anti-mitochondrial antibody"],1,"Hereditary haemochromatosis: transferrin saturation over 45 to 50% is the earliest abnormality (ferritin rises later and also with inflammation). Confirm with HFE C282Y testing; treat by venesection."],
+q12:["A 17-year-old has a tremor, slurred speech, Coombs-negative haemolytic anaemia and acute hepatitis. Slit-lamp shows golden-brown corneal rings. Which test result supports the diagnosis?",["High caeruloplasmin","Low caeruloplasmin and high 24-hour urinary copper","High transferrin saturation","Positive AMA","High AFP"],1,"Wilson's disease (ATP7B): copper can't be excreted into bile or bound to caeruloplasmin, so caeruloplasmin is low and urine copper is high. Copper damages liver, brain, cornea (Kayser-Fleischer rings) and red cells."],
+q13:["A 35-year-old man with ulcerative colitis has a raised ALP. MRCP shows beaded intra- and extrahepatic ducts. Which cancer is he at particular risk of?",["Hepatocellular adenoma","Cholangiocarcinoma","Pancreatic neuroendocrine tumour","Gastric MALT lymphoma","Oesophageal squamous cell carcinoma"],1,"Primary sclerosing cholangitis (strongly linked to UC) carries a high risk of cholangiocarcinoma, plus colorectal and gallbladder cancer."],
+q14:["Why is a falling ALT with a rising INR and worsening encephalopathy a bad sign in acute liver failure?",["It shows recovery","Few viable hepatocytes are left to release enzymes, while synthetic function keeps failing","ALT is not a liver enzyme","It means cholestasis","It suggests haemolysis"],1,"ALT comes from injured hepatocytes; when most have died, ALT falls even as the liver fails. The INR and encephalopathy reflect true function. Refer to a liver transplant unit."],
+q15:["A man with cirrhosis has a 6-monthly surveillance ultrasound showing a new 3 cm nodule with arterial enhancement and washout. AFP is raised. What is the likely diagnosis?",["Haemangioma","Hepatocellular carcinoma","Hepatocellular adenoma","Bile duct adenoma","Simple cyst"],1,"HCC usually arises in cirrhosis, and arterial enhancement with washout is diagnostic in that setting. Surveillance ultrasound every 6 months aims to catch it early enough for curative treatment."],
+q16:["A 70-year-old has painless jaundice, weight loss, new diabetes and a palpable non-tender gallbladder. What is the most likely diagnosis?",["Gallstones in the common bile duct","Carcinoma of the head of the pancreas","Hepatitis A","Primary biliary cholangitis","Gilbert's syndrome"],1,"Courvoisier's law: a palpable gallbladder with painless jaundice suggests malignant obstruction rather than stones, because a stone-forming gallbladder is scarred and can't distend. New diabetes in an older person can be an early sign."],
+q17:["A patient with sickle cell disease has recurrent biliary colic. Which type of gallstone is most likely?",["Cholesterol","Black pigment (calcium bilirubinate)","Brown pigment","Struvite","Uric acid"],1,"Chronic haemolysis floods bile with bilirubin, which precipitates as calcium bilirubinate in the gallbladder: black pigment stones."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Achalasia","Failure of the lower oesophageal sphincter to relax with loss of peristalsis"],["Anti-HBc","Antibody to the hepatitis B core: shows natural infection"],["Barrett's oesophagus","Intestinal metaplasia of the lower oesophagus from reflux"],["Budd-Chiari syndrome","Hepatic vein thrombosis causing post-hepatic portal hypertension"],["Cholestasis","Impaired bile flow; raised ALP and GGT"],["Courvoisier's law","Palpable gallbladder with painless jaundice suggests malignancy"],["GIST","Gastrointestinal stromal tumour from cells of Cajal"],["HBsAg","Hepatitis B surface antigen: current infection"],["Hepatic encephalopathy","Confusion from gut toxins bypassing a failing liver"],["Hepatic stellate cell","Liver cell that becomes collagen-producing in cirrhosis"],["Hepatorenal syndrome","Functional AKI from splanchnic vasodilation in liver failure"],["Kayser-Fleischer ring","Corneal copper ring in Wilson's disease"],["Linitis plastica","Diffusely thickened stomach wall from diffuse gastric cancer"],["MASLD","Fatty liver with cardiometabolic risk factors"],["Signet ring cell","Cell with a mucin vacuole pushing the nucleus aside"],["Varices","Dilated portosystemic collateral veins"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

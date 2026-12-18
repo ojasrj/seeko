@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardiovascular pharmacology revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to cardiovascular pharmacology: blood pressure equation, diuretics and their sites in the nephron, carbonic anhydrase inhibitors, loop diuretics, thiazides, potassium-sparing diuretics, ACE inhibitors, ARBs, sacubitril-valsartan, calcium channel blockers, hydralazine, minoxidil, nitroprusside, nitrates, heart failure drugs, SGLT2 inhibitors, digoxin, antiarrhythmics by class, amiodarone, adenosine, antianginals, antiplatelets, heparin, warfarin, DOACs, thrombolytics. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Cardiovascular pharmacology, reasoned from first principles</h1>
+<p>Page 4 of the USMLE pharmacology series. Almost every cardiovascular drug pulls one lever in a single equation: <b>blood pressure = cardiac output × vascular resistance</b>. Know which lever, and you know the drug's uses, its side effects and which drugs combine well. Builds on <a href="https://claude.ai/artifact/AVhwyjjDzoTjZS7muQS1hv" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">autonomic pharmacology</a>; lipid drugs are in the <a href="https://claude.ai/artifact/Hvoi5Sru2sRzCMd3wcCUU9" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">lipids deep dive</a>.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#levers">The levers</a><a href="#diuretics">Diuretics</a><a href="#raas">The renin-angiotensin-aldosterone system</a><a href="#vasodilators">Calcium channel blockers and vasodilators</a><a href="#hf">Heart failure and digoxin</a><a href="#arrhythmia">Antiarrhythmics</a><a href="#clotting">Antiplatelets, anticoagulants and thrombolytics</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#levers">The levers</a><a href="#diuretics">Diuretics</a><a href="#raas">The renin-angiotensin-aldosterone system</a><a href="#vasodilators">Calcium channel blockers and vasodilators</a><a href="#hf">Heart failure and digoxin</a><a href="#arrhythmia">Antiarrhythmics</a><a href="#clotting">Antiplatelets, anticoagulants and thrombolytics</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="levers">
+<h2>1. The levers</h2>
+<figure>
+<svg viewBox="0 0 700 300" width="100%" role="img" aria-label="Blood pressure equation and the drugs acting on each term">
+<defs><marker id="c1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="200" y="10" width="300" height="44" rx="12" class="fr"/><text x="350" y="38" text-anchor="middle" class="hd" style="fill:#fff">Blood pressure = CO × SVR</text>
+<rect x="40" y="90" width="260" height="40" rx="10" class="fp"/><text x="170" y="115" text-anchor="middle" class="hd">Cardiac output = HR × stroke volume</text>
+<rect x="420" y="90" width="240" height="40" rx="10" class="fp"/><text x="540" y="115" text-anchor="middle" class="hd">Systemic vascular resistance</text>
+<g class="sk" stroke-width="2" marker-end="url(#c1)"><line x1="300" y1="54" x2="200" y2="87"/><line x1="400" y1="54" x2="500" y2="87"/><line x1="100" y1="130" x2="80" y2="167"/><line x1="220" y1="130" x2="240" y2="167"/><line x1="480" y1="130" x2="460" y2="167"/><line x1="600" y1="130" x2="610" y2="167"/></g>
+<rect x="10" y="170" width="150" height="120" rx="10" class="ftb"/><text x="20" y="192" class="hd">Heart rate</text><text x="20" y="214" class="small">β-blockers</text><text x="20" y="232" class="small">verapamil, diltiazem</text><text x="20" y="250" class="small">ivabradine, digoxin</text>
+<rect x="170" y="170" width="190" height="120" rx="10" class="ftb"/><text x="180" y="192" class="hd">Stroke volume</text><text x="180" y="214" class="small">Preload ↓: diuretics, nitrates</text><text x="180" y="232" class="small">Contractility ↓: β-blockers,</text><text x="180" y="250" class="small">non-DHP CCBs; ↑: digoxin,</text><text x="180" y="268" class="small">dobutamine</text>
+<rect x="380" y="170" width="160" height="120" rx="10" class="ftb"/><text x="390" y="192" class="hd">Arteriolar tone</text><text x="390" y="214" class="small">Dihydropyridine CCBs</text><text x="390" y="232" class="small">hydralazine, minoxidil</text><text x="390" y="250" class="small">α1-blockers</text><text x="390" y="268" class="small">nitroprusside</text>
+<rect x="550" y="170" width="140" height="120" rx="10" class="ftb"/><text x="560" y="192" class="hd">RAAS, nerves</text><text x="560" y="214" class="small">ACE inhibitors,</text><text x="560" y="232" class="small">ARBs, aliskiren,</text><text x="560" y="250" class="small">spironolactone,</text><text x="560" y="268" class="small">clonidine</text>
+</svg>
+<figcaption>The body defends blood pressure: pull one lever and another compensates (reflex tachycardia with vasodilators, fluid retention with vasodilators). That's why combinations work: a vasodilator with a β-blocker and a diuretic blocks the compensations.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Situation</th><th>Preferred drugs</th><th>Why</th></tr></thead><tbody>
+<tr><td data-l="Situation"><b>Uncomplicated hypertension</b></td><td data-l="Drugs">Thiazide, ACE inhibitor or ARB, or dihydropyridine CCB</td><td data-l="Why">All reduce cardiovascular events</td></tr>
+<tr><td data-l="Situation"><b>Diabetes or CKD with proteinuria</b></td><td data-l="Drugs">ACE inhibitor or ARB (+ SGLT2 inhibitor)</td><td data-l="Why">Dilate the efferent arteriole, lowering glomerular pressure and protein leak</td></tr>
+<tr><td data-l="Situation"><b>Heart failure with reduced EF</b></td><td data-l="Drugs">ARNI/ACEi/ARB, β-blocker, MRA, SGLT2 inhibitor</td><td data-l="Why">The four drugs that reduce death</td></tr>
+<tr><td data-l="Situation"><b>Pregnancy</b></td><td data-l="Drugs">Labetalol, nifedipine, methyldopa, hydralazine</td><td data-l="Why">ACE inhibitors and ARBs harm fetal kidneys</td></tr>
+<tr><td data-l="Situation"><b>Black patients without CKD or heart failure</b></td><td data-l="Drugs">Thiazide or CCB first</td><td data-l="Why">Larger BP response on average in US trials</td></tr>
+<tr><td data-l="Situation"><b>Hypertensive emergency</b> (organ damage)</td><td data-l="Drugs">IV labetalol, nicardipine, clevidipine, nitroprusside, esmolol</td><td data-l="Why">Lower mean pressure by no more than about 25% in the first hour</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="diuretics" class="band">
+<h2>2. Diuretics</h2>
+<figure>
+<svg viewBox="0 0 790 330" width="100%" role="img" aria-label="Nephron with the site of each diuretic">
+<path d="M90 60 H320 V270 Q320 300 350 300 H410 Q440 300 440 270 V90 H600 V300" class="sm" stroke-width="18" fill="none" stroke-linecap="round" opacity=".5"/>
+<circle cx="70" cy="60" r="28" class="fp"/><text x="70" y="64" text-anchor="middle" class="small">glomerulus</text>
+<g class="small" font-weight="700"><text x="110" y="40">Proximal tubule</text><text x="332" y="200">Descending</text><text x="332" y="216">limb</text><text x="452" y="200">Thick</text><text x="452" y="216">ascending limb</text><text x="460" y="80">Distal tubule</text><text x="612" y="200">Collecting duct</text></g>
+<g class="small"><text x="110" y="100">Acetazolamide (CA inhibitor):</text><text x="110" y="116">↓ HCO3 reabsorption</text><text x="110" y="136">SGLT2 inhibitors</text><text x="110" y="156">Mannitol (osmotic, also</text><text x="110" y="172">loop): holds water in</text>
+<text x="452" y="240" font-weight="700">Loops: NKCC2</text><text x="452" y="256">furosemide,</text><text x="452" y="272">bumetanide</text>
+<text x="460" y="30" font-weight="700">Thiazides: NCC</text><text x="460" y="46">hydrochlorothiazide</text>
+<text x="612" y="240" font-weight="700">K-sparing</text><text x="612" y="256">spironolactone, eplerenone</text><text x="612" y="272">(block aldosterone)</text><text x="612" y="288">amiloride, triamterene (ENaC)</text><text x="612" y="314">tolvaptan (V2: ADH)</text></g>
+</svg>
+<figcaption>Further along the nephron, less sodium is left to act on, so the diuretic is weaker: loops (about 25% of filtered Na reabsorbed there) are the strongest; thiazides (about 5%) and K-sparing (about 2%) are milder.</figcaption>
+</figure>
+<div class="why"><b>Reason it out: why loops and thiazides lower potassium and raise pH.</b> Both block sodium reabsorption upstream, so more sodium reaches the collecting duct. There, sodium is reabsorbed through ENaC in exchange for secreting <b>K⁺</b> and <b>H⁺</b>. Volume loss also triggers aldosterone, which speeds that exchange. Result: <b>hypokalemia and metabolic alkalosis</b>. Drugs acting at the collecting duct (spironolactone, amiloride) block the exchange itself, so they <b>raise potassium</b> and cause mild acidosis.</div>
+<div class="why"><b>Reason it out: loops lose calcium, thiazides keep it.</b> In the thick ascending limb, NKCC2 activity creates a positive charge in the tubule that pushes calcium and magnesium back into the blood between cells. Blocking NKCC2 removes that push, so <b>loops increase calcium loss</b> (used for hypercalcemia). Thiazides make DCT cells lower in sodium, which speeds the sodium-calcium exchanger at their blood side, pulling more calcium out of the urine: <b>thiazides raise blood calcium</b> (used to prevent calcium kidney stones).</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Class</th><th>Uses</th><th>Side effects</th></tr></thead><tbody>
+<tr><td data-l="Class"><b>Carbonic anhydrase inhibitors</b> (acetazolamide)</td><td data-l="Uses">Altitude sickness, glaucoma, idiopathic intracranial hypertension, metabolic alkalosis</td><td data-l="Side effects"><b>Hyperchloremic metabolic acidosis</b> (bicarbonate lost), paresthesias, calcium phosphate stones, sulfa allergy</td></tr>
+<tr><td data-l="Class"><b>Osmotic</b> (mannitol)</td><td data-l="Uses">Raised intracranial or eye pressure</td><td data-l="Side effects">Pulmonary edema (draws fluid into blood first), dehydration; avoid in heart failure and anuria</td></tr>
+<tr><td data-l="Class"><b>Loop diuretics</b> (furosemide, bumetanide, torsemide; ethacrynic acid)</td><td data-l="Uses"><b>Edema</b> (heart failure, cirrhosis, nephrotic), pulmonary edema, hypercalcemia, hyperkalemia</td><td data-l="Side effects">"<b>OH DANG</b>": Ototoxicity, Hypokalemia and hypomagnesemia, Dehydration, Allergy (sulfa; ethacrynic acid is the non-sulfa option), Nephritis (interstitial), Gout (hyperuricemia). Also hypocalcemia and metabolic alkalosis</td></tr>
+<tr><td data-l="Class"><b>Thiazides</b> (hydrochlorothiazide, chlorthalidone, indapamide)</td><td data-l="Uses">Hypertension, mild heart failure, <b>calcium stones</b>, <b>nephrogenic diabetes insipidus</b>, osteoporosis</td><td data-l="Side effects">"<b>Hyper GLUC</b>": hyperGlycemia, hyperLipidemia, hyperUricemia, hyperCalcemia; plus <b>hyponatremia</b>, hypokalemia, metabolic alkalosis, sulfa allergy</td></tr>
+<tr><td data-l="Class"><b>Aldosterone antagonists</b> (spironolactone, eplerenone)</td><td data-l="Uses">HFrEF (reduce mortality), primary hyperaldosteronism, cirrhotic ascites, resistant hypertension, hirsutism and acne (spironolactone)</td><td data-l="Side effects"><b>Hyperkalemia</b>; spironolactone: <b>gynecomastia</b> and erectile dysfunction (anti-androgen); eplerenone more selective</td></tr>
+<tr><td data-l="Class"><b>ENaC blockers</b> (amiloride, triamterene)</td><td data-l="Uses">With other diuretics to save potassium; amiloride for lithium-induced diabetes insipidus</td><td data-l="Side effects">Hyperkalemia</td></tr>
+<tr><td data-l="Class"><b>Vasopressin (V2) antagonists</b> (tolvaptan, conivaptan)</td><td data-l="Uses">Euvolemic or hypervolemic hyponatremia (SIADH, heart failure); slows ADPKD</td><td data-l="Side effects">Too-rapid sodium rise (osmotic demyelination), liver injury</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Why thiazides help nephrogenic diabetes insipidus:</b> mild volume loss makes the proximal tubule reabsorb more sodium and water, so less fluid reaches the ADH-unresponsive collecting duct and urine volume paradoxically falls. Amiloride helps lithium-induced DI by blocking the ENaC channel lithium uses to enter collecting duct cells.</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="raas" class="band">
+<h2>3. The renin-angiotensin-aldosterone system</h2>
+<figure>
+<svg viewBox="0 0 700 270" width="100%" role="img" aria-label="Renin angiotensin aldosterone system with drug sites">
+<defs><marker id="c2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<g class="fp"><rect x="10" y="20" width="140" height="36" rx="9"/><rect x="210" y="20" width="120" height="36" rx="9"/><rect x="400" y="20" width="120" height="36" rx="9"/><rect x="10" y="150" width="140" height="36" rx="9"/></g>
+<rect x="560" y="20" width="130" height="36" rx="9" class="fr"/>
+<g text-anchor="middle" class="hd"><text x="80" y="43">Angiotensinogen</text><text x="270" y="43">Angiotensin I</text><text x="460" y="43">Angiotensin II</text><text x="625" y="43" style="fill:#fff">AT1 receptor</text><text x="80" y="173">Bradykinin</text></g>
+<g class="sk" stroke-width="2" marker-end="url(#c2)"><line x1="150" y1="38" x2="207" y2="38"/><line x1="330" y1="38" x2="397" y2="38"/><line x1="520" y1="38" x2="557" y2="38"/><line x1="150" y1="168" x2="270" y2="168"/></g>
+<text x="155" y="72" class="small">renin (kidney)</text><text x="155" y="88" class="small" font-weight="700">✕ aliskiren</text>
+<text x="335" y="72" class="small">ACE (lungs)</text><text x="335" y="88" class="small" font-weight="700">✕ "-prils"</text>
+<text x="525" y="72" class="small" font-weight="700">✕ "-sartans"</text>
+<line x1="365" y1="95" x2="230" y2="150" class="sm" stroke-dasharray="4 4"/>
+<text x="275" y="160" class="small">ACE also breaks it down → inactive</text><text x="275" y="200" class="small">so ACE inhibitors raise bradykinin:</text><text x="275" y="216" class="small" font-weight="700">cough, angioedema</text>
+<g class="small"><text x="560" y="90">Effects of Ang II:</text><text x="560" y="108">vasoconstriction</text><text x="560" y="126">aldosterone ↑ (Na, H2O</text><text x="560" y="142">kept; K lost)</text><text x="560" y="160">ADH ↑, thirst ↑</text><text x="560" y="178">efferent arteriole</text><text x="560" y="194">constriction (keeps GFR)</text><text x="560" y="212">heart and vessel</text><text x="560" y="228">remodeling</text></g>
+</svg>
+<figcaption>Sacubitril blocks <b>neprilysin</b>, which breaks down natriuretic peptides (and bradykinin), so they last longer: more sodium excretion and vasodilation.</figcaption>
+</figure>
+<div class="two">
+<div class="box"><h4>ACE inhibitors (lisinopril, enalapril, ramipril)</h4>Uses: hypertension, HFrEF, after MI, diabetic and proteinuric kidney disease. Side effects: "<b>CAPTOPRIL</b>": Cough, Angioedema (bradykinin; more common in Black patients), Proteinuria (rare), Taste change, hypOtension, Pregnancy harm (fetal kidney damage), Rise in creatinine, Increased potassium, Leukopenia (rare).</div>
+<div class="box"><h4>ARBs (losartan, valsartan, candesartan)</h4>Block the AT1 receptor directly, so the same benefits <b>without bradykinin buildup</b>: switch to an ARB for ACE inhibitor cough. Same risks of hyperkalemia, creatinine rise and fetal harm. Never combine an ACE inhibitor with an ARB or aliskiren (more harm, no benefit).</div>
+</div>
+<div class="why"><b>Reason it out: why creatinine rises, and when that's dangerous.</b> Angiotensin II constricts the <b>efferent</b> (outflow) arteriole to keep glomerular pressure up when kidney blood flow is low. Blocking it lowers glomerular pressure: good for proteinuria (less leak), and a creatinine rise of up to about 30% is acceptable. But if kidney perfusion depends entirely on that constriction, as in <b>bilateral renal artery stenosis</b> or severe volume depletion, GFR collapses: acute kidney injury.</div>
+<p><b>Sacubitril-valsartan</b> (ARNI) beats ACE inhibitors in HFrEF. Never give within 36 hours of an ACE inhibitor (both raise bradykinin: angioedema).</p>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="vasodilators" class="band">
+<h2>4. Calcium channel blockers and vasodilators</h2>
+<div class="two">
+<div class="box"><h4>Dihydropyridines ("-dipines": amlodipine, nifedipine)</h4>Act mainly on <b>blood vessels</b>: hypertension, angina, Raynaud, Prinzmetal (vasospastic) angina. Side effects: <b>peripheral edema</b> (dilates arterioles more than venules, raising capillary pressure), flushing, headache, <b>reflex tachycardia</b>, gingival hyperplasia.</div>
+<div class="box"><h4>Non-dihydropyridines (verapamil, diltiazem)</h4>Act mainly on the <b>heart</b>: slow the SA and AV nodes and reduce contractility. Uses: rate control in atrial fibrillation, SVT, angina, hypertrophic cardiomyopathy, cluster headache prevention (verapamil). Side effects: bradycardia, AV block, worse <b>HFrEF</b>, <b>constipation</b> (verapamil). Inhibit CYP3A4; raise digoxin levels.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Uses and pitfalls</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Hydralazine</b></td><td data-l="Mechanism">Arteriolar dilation (raises cGMP)</td><td data-l="Uses">Hypertension in pregnancy; HFrEF with isosorbide dinitrate (especially Black patients). Causes <b>reflex tachycardia</b> and fluid retention (give with a β-blocker and diuretic), <b>drug-induced lupus</b></td></tr>
+<tr><td data-l="Drug"><b>Minoxidil</b></td><td data-l="Mechanism">Opens potassium channels in arteriolar muscle (hyperpolarization)</td><td data-l="Uses">Severe resistant hypertension; topical for hair loss. <b>Hypertrichosis</b>, pericardial effusion, reflex tachycardia</td></tr>
+<tr><td data-l="Drug"><b>Nitroprusside</b></td><td data-l="Mechanism">Releases nitric oxide: dilates arteries and veins equally; very short-acting</td><td data-l="Uses">Hypertensive emergency. Prolonged use: <b>cyanide toxicity</b> (treat with thiosulfate, hydroxocobalamin)</td></tr>
+<tr><td data-l="Drug"><b>Nitrates</b> (nitroglycerin, isosorbide mononitrate and dinitrate)</td><td data-l="Mechanism">Release NO → cGMP → smooth muscle relaxation, mostly in <b>veins</b>: lower preload and so cardiac oxygen demand</td><td data-l="Uses">Angina, acute heart failure. Headache, flushing, postural hypotension, reflex tachycardia, <b>tolerance</b> (needs a nitrate-free interval each day). <b>Never with PDE-5 inhibitors</b> (sildenafil): profound hypotension. Avoid in right ventricular infarct and severe aortic stenosis (preload dependent)</td></tr>
+<tr><td data-l="Drug"><b>Ranolazine</b></td><td data-l="Mechanism">Blocks the late sodium current, reducing calcium overload and wall tension</td><td data-l="Uses">Chronic angina; QT prolongation; doesn't change heart rate or BP</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: angina drugs work by cutting oxygen demand.</b> Myocardial oxygen demand rises with <b>heart rate, contractility and wall tension</b> (which depends on preload and afterload). β-blockers and non-DHP CCBs cut rate and contractility; nitrates cut preload; DHP CCBs cut afterload. β-blockers also lengthen diastole, when the left ventricle is perfused. Combining a nitrate (which causes reflex tachycardia) with a β-blocker (which prevents it) is synergistic.</div>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="hf" class="band">
+<h2>5. Heart failure and digoxin</h2>
+<div class="why"><b>Reason it out: why the drugs that help in the long run are not the ones that help today.</b> A failing heart triggers the sympathetic system and RAAS to hold up blood pressure. In the short term that helps; over months, the same hormones make the heart remodel, scar and dilate, and drive arrhythmias. So the drugs that <b>block these neurohormones</b> (ARNI or ACE inhibitor or ARB, β-blocker, aldosterone antagonist) reduce <b>death</b>, even though they don't make patients feel better on day one. <b>Loop diuretics</b> relieve congestion and symptoms quickly but don't reduce mortality.</div>
+<div class="rule2"><div><b>ARNI</b>sacubitril-valsartan (or ACE inhibitor or ARB)</div><div><b>β-blocker</b>metoprolol succinate, bisoprolol, carvedilol</div><div><b>MRA</b>spironolactone, eplerenone</div><div><b>SGLT2i</b>dapagliflozin, empagliflozin</div></div>
+<p>These four "pillars" each reduce mortality in <b>heart failure with reduced ejection fraction</b>. Also: hydralazine with isosorbide dinitrate (Black patients, or if ARNI/ACEi/ARB not tolerated), <b>ivabradine</b> (blocks the funny current to slow sinus rate), and devices. SGLT2 inhibitors also help heart failure with preserved ejection fraction.</p>
+<h3>Digoxin</h3>
+<div class="why"><b>Reason it out: how digoxin strengthens the heart.</b> Digoxin inhibits the <b>Na⁺/K⁺-ATPase</b>. Sodium builds up inside the myocyte, which slows the Na⁺/Ca²⁺ exchanger (it relies on the sodium gradient to push calcium out). More calcium stays in the cell and is loaded into the sarcoplasmic reticulum, so each beat releases more: <b>stronger contraction</b>. Separately, it boosts <b>vagal</b> tone, slowing the AV node (useful in atrial fibrillation). It reduces hospital admissions but not deaths.</div>
+<div class="two">
+<div class="box"><h4>Toxicity</h4>Nausea, vomiting, abdominal pain, confusion, <b>blurred yellow-green vision</b>. Arrhythmias: almost any, classically <b>atrial tachycardia with block</b> and <b>bidirectional ventricular tachycardia</b>. ECG "scooped" ST segments are a drug effect, not toxicity. Acute overdose causes <b>hyperkalemia</b> (pump blocked).</div>
+<div class="box"><h4>Risk factors and treatment</h4><b>Hypokalemia</b> (potassium normally competes with digoxin for the pump, so low K lets more digoxin bind), hypomagnesemia, hypercalcemia, <b>kidney failure</b> (renally cleared), older age. Interactions raising levels: <b>verapamil, amiodarone, quinidine</b>, macrolides. Treat: stop it, correct electrolytes, <b>digoxin-specific Fab fragments</b>.</div>
+</div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="arrhythmia" class="band">
+<h2>6. Antiarrhythmics</h2>
+<figure>
+<svg viewBox="0 0 700 260" width="100%" role="img" aria-label="Ventricular and nodal action potentials with antiarrhythmic class sites">
+<text x="30" y="20" class="hd">Ventricular myocyte</text><text x="380" y="20" class="hd">SA / AV node cell</text>
+<line x1="30" y1="200" x2="330" y2="200" class="sm" stroke-dasharray="3 4"/><line x1="380" y1="200" x2="680" y2="200" class="sm" stroke-dasharray="3 4"/>
+<path d="M30 200 H80 L86 50 L100 72 C140 70 180 74 210 92 C230 120 245 192 270 200 H330" class="sr" stroke-width="3" fill="none"/>
+<path d="M380 175 Q420 160 450 135 C462 100 472 72 485 68 C510 72 530 120 550 175 Q590 160 620 135 C632 100 642 72 655 68" class="st" stroke-width="3" fill="none"/>
+<g class="small"><text x="92" y="130" font-weight="700">0</text><text x="105" y="145">Na⁺ in:</text><text x="105" y="160">class I</text>
+<text x="150" y="60" font-weight="700">2 plateau</text><text x="150" y="44">Ca²⁺ in, K⁺ out</text>
+<text x="240" y="125" font-weight="700">3</text><text x="252" y="125">K⁺ out:</text><text x="252" y="140">class III</text><text x="252" y="155">lengthens</text>
+<text x="290" y="220" font-weight="700">4 resting</text>
+<text x="388" y="222" font-weight="700">4</text><text x="400" y="222">slow rise (funny current, Ca²⁺):</text><text x="400" y="238">β-blockers (II) and ivabradine slow it</text>
+<text x="490" y="60" font-weight="700">0</text><text x="502" y="60">Ca²⁺ in: class IV</text></g>
+</svg>
+<figcaption>Ventricular cells fire with a fast <b>sodium</b> upstroke; nodal cells with a slow <b>calcium</b> upstroke after a gradual "pacemaker" rise. That's why sodium blockers act on muscle and conduction, while β-blockers and CCBs act on the nodes.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Class</th><th>Drugs</th><th>Effect</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Class"><b>IA</b>: Na⁺ block, moderate</td><td data-l="Drugs">Quinidine, procainamide, disopyramide</td><td data-l="Effect">Slows upstroke and <b>lengthens</b> the action potential (also blocks K⁺): QRS and <b>QT ↑</b></td><td data-l="Know">Torsades. Quinidine: cinchonism (tinnitus, headache), thrombocytopenia. Procainamide: drug-induced lupus; used in WPW with AF</td></tr>
+<tr><td data-l="Class"><b>IB</b>: Na⁺ block, weak, fast on/off</td><td data-l="Drugs">Lidocaine, mexiletine</td><td data-l="Effect"><b>Shortens</b> the action potential; acts mostly on depolarized (ischemic) tissue</td><td data-l="Know">Ventricular arrhythmias after MI; CNS toxicity (tremor, seizures)</td></tr>
+<tr><td data-l="Class"><b>IC</b>: Na⁺ block, strong</td><td data-l="Drugs">Flecainide, propafenone</td><td data-l="Effect">Marked QRS widening; no change in action potential duration</td><td data-l="Know">AF in structurally <b>normal</b> hearts; <b>contraindicated after MI or with structural heart disease</b> (raised death in trials)</td></tr>
+<tr><td data-l="Class"><b>II</b>: β-blockers</td><td data-l="Drugs">Metoprolol, esmolol, propranolol</td><td data-l="Effect">Slow phase 4 in nodes; PR ↑</td><td data-l="Know">Rate control, SVT, post-MI arrhythmias</td></tr>
+<tr><td data-l="Class"><b>III</b>: K⁺ block</td><td data-l="Drugs">Amiodarone, sotalol, dofetilide, dronedarone</td><td data-l="Effect">Lengthen repolarization and refractory period: <b>QT ↑</b></td><td data-l="Know">Sotalol and dofetilide: torsades (start in hospital). Amiodarone has all four class effects and rarely causes torsades despite a long QT</td></tr>
+<tr><td data-l="Class"><b>IV</b>: Ca²⁺ block</td><td data-l="Drugs">Verapamil, diltiazem</td><td data-l="Effect">Slow AV node conduction: PR ↑</td><td data-l="Know">Rate control, SVT; avoid in HFrEF and in WPW with AF</td></tr>
+</tbody></table></div>
+<div class="warn"><b>Amiodarone toxicity</b> (iodine-rich, fat-soluble, huge Vd, half-life of weeks): <b>pulmonary fibrosis</b>, <b>hypo- or hyperthyroidism</b>, hepatotoxicity, corneal deposits, blue-gray skin, photosensitivity, neuropathy, and many interactions (raises warfarin and digoxin levels). Check lung, liver and thyroid function before and during treatment.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Other drug</th><th>Mechanism</th><th>Use</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Adenosine</b></td><td data-l="Mechanism">A1 receptors open K⁺ channels in the AV node: a few seconds of AV block (half-life about 10 seconds)</td><td data-l="Use">Terminates <b>SVT</b> (AV nodal re-entry). Flushing, chest discomfort, sense of doom, brief asystole. Blunted by caffeine and theophylline; enhanced by dipyridamole</td></tr>
+<tr><td data-l="Drug"><b>Magnesium</b></td><td data-l="Mechanism">Stabilizes membranes</td><td data-l="Use"><b>Torsades de pointes</b>, digoxin toxicity</td></tr>
+<tr><td data-l="Drug"><b>Atropine</b></td><td data-l="Mechanism">Blocks vagal M2 slowing</td><td data-l="Use">Symptomatic sinus bradycardia, AV nodal block</td></tr>
+<tr><td data-l="Drug"><b>Ivabradine</b></td><td data-l="Mechanism">Blocks the funny current (If) in the SA node</td><td data-l="Use">HFrEF with high heart rate; luminous visual phenomena</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why AV nodal blockers are dangerous in WPW with atrial fibrillation.</b> In Wolff-Parkinson-White, an accessory pathway bypasses the AV node. Normally the AV node limits how many atrial impulses reach the ventricles. Block the node (adenosine, β-blockers, verapamil, digoxin) and all those rapid atrial impulses race down the accessory pathway instead, risking ventricular fibrillation. Use <b>procainamide</b> or electrical cardioversion.</div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+
+<section id="clotting" class="band">
+<h2>7. Antiplatelets, anticoagulants and thrombolytics</h2>
+<figure>
+<svg viewBox="0 0 700 300" width="100%" role="img" aria-label="Sites of antiplatelet, anticoagulant and thrombolytic drugs">
+<defs><marker id="c3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="10" y="10" width="220" height="280" rx="14" class="fp"/><rect x="240" y="10" width="270" height="280" rx="14" class="ftb"/><rect x="520" y="10" width="170" height="280" rx="14" class="fc"/>
+<text x="120" y="36" text-anchor="middle" class="hd">Platelets (arteries)</text><text x="375" y="36" text-anchor="middle" class="hd">Coagulation (veins)</text><text x="605" y="36" text-anchor="middle" class="hd">Fibrinolysis</text>
+<g class="small"><text x="22" y="66" font-weight="700">COX-1 → thromboxane A2</text><text x="22" y="82">✕ aspirin (irreversible)</text>
+<text x="22" y="114" font-weight="700">ADP → P2Y12 receptor</text><text x="22" y="130">✕ clopidogrel, prasugrel,</text><text x="22" y="146">ticagrelor</text>
+<text x="22" y="178" font-weight="700">GP IIb/IIIa binds fibrinogen</text><text x="22" y="194">✕ abciximab, eptifibatide,</text><text x="22" y="210">tirofiban</text>
+<text x="22" y="242" font-weight="700">PDE3 (cAMP ↑ = less active)</text><text x="22" y="258">cilostazol, dipyridamole</text>
+<text x="252" y="66" font-weight="700">Liver makes II, VII, IX, X, C, S</text><text x="252" y="82">needs vitamin K: ✕ warfarin</text>
+<text x="252" y="120" font-weight="700">Factor Xa</text><text x="252" y="136">✕ apixaban, rivaroxaban</text><text x="252" y="152">✕ LMWH, fondaparinux (via antithrombin)</text>
+<text x="252" y="190" font-weight="700">Thrombin (IIa)</text><text x="252" y="206">✕ dabigatran, argatroban, bivalirudin</text><text x="252" y="222">✕ unfractionated heparin (via antithrombin,</text><text x="252" y="238">hits both IIa and Xa)</text>
+<text x="252" y="272" font-weight="700">Fibrinogen → fibrin clot</text>
+<text x="532" y="66" font-weight="700">Plasminogen</text><text x="532" y="82">→ plasmin</text><text x="532" y="98">dissolves fibrin</text>
+<text x="532" y="136">alteplase, tenecteplase</text><text x="532" y="152">(tPA): activate it</text>
+<text x="532" y="190">✕ tranexamic acid,</text><text x="532" y="206">aminocaproic acid</text><text x="532" y="222">(stop bleeding)</text></g>
+<g class="sk" stroke-width="2" marker-end="url(#c3)"><line x1="300" y1="90" x2="300" y2="106"/><line x1="300" y1="160" x2="300" y2="176"/><line x1="300" y1="246" x2="300" y2="260"/></g>
+</svg>
+<figcaption>Arterial clots (heart attack, stroke) are platelet-rich, so antiplatelets prevent them. Venous clots (DVT, PE) and AF clots are fibrin-rich, so anticoagulants prevent them.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Monitor</th><th>Reverse</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Unfractionated heparin</b></td><td data-l="Monitor">aPTT (or anti-Xa)</td><td data-l="Reverse">Protamine</td><td data-l="Know">IV, fast on and off: ACS, perioperative, kidney failure. <b>Heparin-induced thrombocytopenia</b> (antibodies to heparin-PF4: platelets fall at 5 to 10 days with <b>thrombosis</b>; stop all heparin, use argatroban). Safe in pregnancy; osteoporosis with long use</td></tr>
+<tr><td data-l="Drug"><b>LMWH</b> (enoxaparin)</td><td data-l="Monitor">Usually none (anti-Xa if needed)</td><td data-l="Reverse">Protamine (partial)</td><td data-l="Know">Subcutaneous, predictable; cleared by kidneys (adjust or avoid in kidney failure); preferred in pregnancy and cancer VTE</td></tr>
+<tr><td data-l="Drug"><b>Warfarin</b></td><td data-l="Monitor">INR (PT)</td><td data-l="Reverse">Vitamin K; prothrombin complex concentrate for bleeding</td><td data-l="Know">Blocks vitamin K epoxide reductase (VKORC1). Takes days (existing factors must decay). <b>Teratogenic</b>. Many CYP interactions. <b>Warfarin skin necrosis</b> and early clotting: protein C (short half-life) falls first, so start with heparin "bridging". Needed for <b>mechanical valves</b></td></tr>
+<tr><td data-l="Drug"><b>DOACs</b>: apixaban, rivaroxaban (Xa); dabigatran (thrombin)</td><td data-l="Monitor">None routinely</td><td data-l="Reverse">Andexanet alfa (Xa); idarucizumab (dabigatran)</td><td data-l="Know">First line for AF and VTE. Not for mechanical valves. Kidney-dependent (especially dabigatran)</td></tr>
+<tr><td data-l="Drug"><b>Aspirin</b></td><td data-l="Monitor">None</td><td data-l="Reverse">Platelet transfusion</td><td data-l="Know">Irreversible COX inhibition lasts the platelet's life (about 7 to 10 days); GI bleeding, aspirin-exacerbated respiratory disease, Reye syndrome in children</td></tr>
+<tr><td data-l="Drug"><b>P2Y12 inhibitors</b></td><td data-l="Monitor">None</td><td data-l="Reverse">Platelets</td><td data-l="Know">Dual antiplatelet therapy after ACS and stents. Clopidogrel is a prodrug (CYP2C19 poor metabolizers get less effect); ticagrelor: dyspnea; prasugrel: avoid after stroke</td></tr>
+<tr><td data-l="Drug"><b>Thrombolytics</b> (alteplase, tenecteplase)</td><td data-l="Monitor">Clinical</td><td data-l="Reverse">Tranexamic acid, cryoprecipitate</td><td data-l="Know">Ischemic stroke (within 4.5 hours), STEMI without timely PCI, massive PE. Contraindicated: active bleeding, recent surgery or trauma, past intracranial bleed, severe uncontrolled hypertension</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+<div class="mcq" data-q="q15"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 68-year-old woman on a diuretic for hypertension has a serum calcium of 10.9 mg/dL, sodium of 129 mEq/L and new gout. Which diuretic is she most likely taking?",["Furosemide","Hydrochlorothiazide","Spironolactone","Acetazolamide","Amiloride"],1,"Thiazides cause hypercalcemia (increased distal calcium reabsorption), hyponatremia, hyperuricemia, hyperglycemia and hyperlipidemia. Loop diuretics lower calcium; spironolactone and amiloride raise potassium; acetazolamide causes acidosis."],
+q2:["A 60-year-old man is treated with IV furosemide for pulmonary edema. Which set of changes is expected?",["Hyperkalemia and metabolic acidosis","Hypokalemia, metabolic alkalosis and increased urinary calcium","Hypercalcemia and hyponatremia only","Hypokalemia and metabolic acidosis","Hyperkalemia and hypercalcemia"],1,"Loop diuretics deliver more sodium to the collecting duct (more K⁺ and H⁺ secretion) and trigger aldosterone: hypokalemia and metabolic alkalosis. Blocking NKCC2 removes the lumen-positive charge that drives calcium and magnesium reabsorption, so calcium excretion rises."],
+q3:["A 52-year-old woman with HFrEF starts a drug that reduces mortality. Six months later she has tender breast enlargement and her potassium is 5.6 mEq/L. Which drug, and what should replace it?",["Furosemide; bumetanide","Spironolactone; eplerenone","Lisinopril; losartan","Digoxin; ivabradine","Hydrochlorothiazide; chlorthalidone"],1,"Spironolactone blocks androgen receptors as well as aldosterone receptors, causing gynecomastia. Eplerenone is more selective, with the same mortality benefit; potassium must still be monitored."],
+q4:["A 55-year-old Black man starts lisinopril and two weeks later develops swelling of his lips and tongue. What is the mechanism?",["IgE-mediated allergy","Accumulation of bradykinin","Angiotensin II excess","Histamine release from mast cells","Complement activation"],1,"ACE breaks down bradykinin; ACE inhibitors raise bradykinin, causing cough and angioedema, which is more common in Black patients. It's not IgE-mediated (antihistamines and epinephrine work poorly). ARBs carry much lower risk but should be used with caution."],
+q5:["A 72-year-old man with hypertension and peripheral arterial disease starts ramipril. A week later his creatinine has risen from 1.1 to 2.8 mg/dL. Which underlying condition is most likely?",["Diabetic nephropathy","Bilateral renal artery stenosis","Minimal change disease","Interstitial nephritis from ramipril","Urinary tract obstruction"],1,"With bilateral renal artery stenosis, GFR depends on angiotensin II constricting the efferent arteriole. Blocking it collapses glomerular pressure, causing acute kidney injury. A small rise (under about 30%) is expected and acceptable in other patients."],
+q6:["A 62-year-old woman on amlodipine for hypertension has bilateral ankle swelling that doesn't improve with furosemide. What is the mechanism?",["Sodium retention by the kidney","Preferential arteriolar dilation raising capillary hydrostatic pressure","Low albumin","Heart failure from negative inotropy","Lymphatic obstruction"],1,"Dihydropyridines dilate arterioles more than venules, raising pressure in capillaries and pushing fluid into tissues. It isn't sodium retention, so diuretics help little; adding an ACE inhibitor (which dilates venules) or lowering the dose helps."],
+q7:["A 58-year-old man with stable angina uses sublingual nitroglycerin. Which drug must he avoid?",["Metoprolol","Sildenafil","Aspirin","Atorvastatin","Amlodipine"],1,"Nitrates raise cGMP; PDE-5 inhibitors stop cGMP being broken down. Together they cause severe, potentially fatal hypotension. The others are standard angina treatment."],
+q8:["A 70-year-old woman on digoxin for atrial fibrillation starts furosemide. She develops nausea, yellow-tinged vision and palpitations. Which lab abnormality most likely triggered toxicity?",["Hyperkalemia","Hypokalemia","Hypernatremia","Hypocalcemia","Hypermagnesemia"],1,"Potassium competes with digoxin at the Na⁺/K⁺-ATPase; loop diuretic-induced hypokalemia lets more digoxin bind, causing toxicity. Hypomagnesemia and hypercalcemia also increase risk."],
+q9:["Digoxin increases myocardial contractility. Which sequence explains this?",["β1 activation → cAMP ↑ → calcium entry ↑","Na⁺/K⁺-ATPase inhibition → intracellular Na⁺ ↑ → less Ca²⁺ exported → more Ca²⁺ stored and released","Calcium channel opening","PDE-3 inhibition","Increased sympathetic tone"],1,"Blocking the sodium pump raises intracellular sodium, which reduces the gradient driving the Na⁺/Ca²⁺ exchanger, so more calcium stays in the cell and is released with each beat."],
+q10:["A 60-year-old man taking a long-term antiarrhythmic develops progressive breathlessness with reticular changes on chest CT, and his TSH is 18 mU/L. Which drug is responsible?",["Sotalol","Amiodarone","Flecainide","Lidocaine","Verapamil"],1,"Amiodarone causes pulmonary fibrosis and thyroid dysfunction (it's iodine-rich and structurally like thyroid hormone), along with liver toxicity, corneal deposits and blue-gray skin."],
+q11:["A 24-year-old woman has a regular narrow-complex tachycardia at 190/min that doesn't stop with vagal maneuvers. Which drug is first line, and how does it work?",["Amiodarone; potassium channel block","Adenosine; transient AV nodal block via A1 receptors","Lidocaine; sodium channel block","Digoxin; Na⁺/K⁺-ATPase inhibition","Atropine; muscarinic block"],1,"Adenosine activates A1 receptors, opening potassium channels and briefly blocking AV node conduction, terminating re-entry that uses the node. Its effect lasts seconds."],
+q12:["A 50-year-old man had an MI 2 years ago with reduced EF. A doctor considers flecainide for his atrial fibrillation. Why is this inappropriate?",["Flecainide causes pulmonary fibrosis","Flecainide increases mortality in structural heart disease","Flecainide is ineffective in AF","Flecainide causes hypothyroidism","Flecainide prolongs QT more than any other drug"],1,"Class IC drugs increased deaths after MI in the CAST trial (proarrhythmia in scarred myocardium). They're reserved for AF in structurally normal hearts."],
+q13:["Seven days after starting heparin for DVT, a 64-year-old woman's platelet count falls from 250,000 to 90,000/μL and she develops a new arterial thrombosis. What is the next step?",["Switch to enoxaparin","Stop heparin and start argatroban","Give platelet transfusion","Start warfarin immediately","Give protamine"],1,"Heparin-induced thrombocytopenia: antibodies against heparin-PF4 complexes activate platelets, causing thrombosis despite low platelets. Stop all heparin (including LMWH, which cross-reacts) and use a non-heparin anticoagulant such as argatroban. Warfarin alone early can cause skin necrosis; platelet transfusion may worsen thrombosis."],
+q14:["A patient starting warfarin develops painful dark skin lesions on the thighs on day 4. What is the mechanism?",["Allergy to warfarin","Rapid fall in protein C causing a temporary hypercoagulable state","Vitamin K excess","Platelet antibodies","Vasculitis"],1,"Protein C has a short half-life, so it falls before factors II, IX and X, leaving a brief prothrombotic window; microthrombi cause skin necrosis, especially with protein C deficiency. Starting with heparin 'bridging' prevents it."],
+q15:["A 74-year-old man on apixaban for atrial fibrillation has a large intracranial hemorrhage. Which agent specifically reverses his anticoagulant?",["Protamine sulfate","Andexanet alfa","Idarucizumab","Vitamin K","Tranexamic acid"],1,"Andexanet alfa is a decoy factor Xa that binds apixaban and rivaroxaban. Idarucizumab reverses dabigatran; protamine reverses heparin; vitamin K reverses warfarin."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["ACE inhibitor","Blocks conversion of angiotensin I to II and breakdown of bradykinin"],["Adenosine","Briefly blocks the AV node; terminates SVT"],["Afterload","Resistance the ventricle pumps against"],["Angioedema","Deep swelling of lips, tongue, airway"],["Antithrombin","Natural anticoagulant activated by heparin"],["ARB","Angiotensin II receptor blocker"],["ARNI","Angiotensin receptor-neprilysin inhibitor (sacubitril-valsartan)"],["Bradykinin","Vasodilator peptide broken down by ACE"],["DOAC","Direct oral anticoagulant (apixaban, rivaroxaban, dabigatran)"],["Efferent arteriole","Vessel leaving the glomerulus; constricted by angiotensin II"],["Funny current","Pacemaker sodium current in the SA node (blocked by ivabradine)"],["HIT","Heparin-induced thrombocytopenia: low platelets with clotting"],["INR","Standardized PT used to monitor warfarin"],["Neprilysin","Enzyme breaking down natriuretic peptides"],["NKCC2","Na-K-2Cl transporter in the thick ascending limb (loop target)"],["NCC","Na-Cl transporter in the distal tubule (thiazide target)"],["P2Y12","Platelet ADP receptor targeted by clopidogrel"],["Preload","Filling of the ventricle before contraction"],["Reflex tachycardia","Faster heart rate in response to falling BP"],["Torsades de pointes","Polymorphic VT associated with long QT"],["WPW","Wolff-Parkinson-White: accessory pathway bypassing the AV node"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

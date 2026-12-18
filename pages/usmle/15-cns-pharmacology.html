@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNS pharmacology revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to CNS pharmacology: GABA-A receptor, benzodiazepines, barbiturates, Z-drugs, insomnia drugs, antiepileptics by mechanism, phenytoin, carbamazepine, valproate, lamotrigine, ethosuximide, levetiracetam, status epilepticus, epilepsy in pregnancy, opioids and opioid receptors, tolerance, tramadol, meperidine, inhaled anesthetics, MAC and blood-gas partition coefficient, propofol, ketamine, etomidate, local anesthetics, Parkinson disease drugs, levodopa-carbidopa, MAO-B and COMT inhibitors, dementia drugs, multiple sclerosis drugs, migraine drugs, triptans, CGRP, spasticity drugs. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>CNS pharmacology, reasoned from first principles</h1>
+<p>Page 6 of the USMLE pharmacology series. The brain balances an <b>accelerator</b> (glutamate, sodium and calcium channels) against a <b>brake</b> (GABA). Sedatives, anesthetics and antiepileptics press the brake or ease the accelerator; Parkinson drugs restore one missing transmitter. Psychiatric drugs are on the <a href="https://claude.ai/artifact/Vpy4oVD92Ai7kWNPMqiezo" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">behavioral health page</a>; neuromuscular blockers on <a href="https://claude.ai/artifact/AVhwyjjDzoTjZS7muQS1hv" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">autonomic pharmacology</a>.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#sedatives">Sedative-hypnotics and the GABA-A receptor</a><a href="#epilepsy">Antiepileptics</a><a href="#opioids">Opioids</a><a href="#anesthesia">Anesthetics</a><a href="#parkinson">Parkinson disease</a><a href="#neurodegen">Dementia, MS, ALS and Huntington drugs</a><a href="#headache">Migraine, neuropathic pain and spasticity</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#sedatives">Sedative-hypnotics and the GABA-A receptor</a><a href="#epilepsy">Antiepileptics</a><a href="#opioids">Opioids</a><a href="#anesthesia">Anesthetics</a><a href="#parkinson">Parkinson disease</a><a href="#neurodegen">Dementia, MS, ALS and Huntington drugs</a><a href="#headache">Migraine, neuropathic pain and spasticity</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="sedatives">
+<h2>1. Sedative-hypnotics and the GABA-A receptor</h2>
+<figure>
+<svg viewBox="0 0 680 250" width="100%" role="img" aria-label="GABA-A chloride channel with drug binding sites">
+<defs><marker id="n1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="0" y="95" width="680" height="60" class="fa" opacity=".25"/>
+<rect x="250" y="60" width="70" height="130" rx="20" class="fp"/><rect x="360" y="60" width="70" height="130" rx="20" class="fp"/>
+<line x1="340" y1="20" x2="340" y2="225" class="sr" stroke-width="3" marker-end="url(#n1)"/>
+<text x="350" y="40" class="small" font-weight="700">Cl⁻ flows in</text><text x="350" y="240" class="small">neuron hyperpolarized: harder to fire</text>
+<g class="small"><text x="10" y="40" font-weight="700">GABA</text><text x="10" y="56">opens the channel</text>
+<text x="10" y="180" font-weight="700">Benzodiazepines</text><text x="10" y="196">↑ <tspan font-weight="700">frequency</tspan> of opening</text><text x="10" y="212">(need GABA present)</text>
+<text x="460" y="40" font-weight="700">Barbiturates</text><text x="460" y="56">↑ <tspan font-weight="700">duration</tspan> of opening; at high</text><text x="460" y="72">doses open it without GABA</text>
+<text x="460" y="180" font-weight="700">Also act here:</text><text x="460" y="196">alcohol, propofol, etomidate,</text><text x="460" y="212">neurosteroids (zuranolone)</text></g>
+<g class="sk" stroke-width="1.2"><line x1="128" y1="36" x2="248" y2="80"/><line x1="122" y1="176" x2="248" y2="160"/><line x1="458" y1="55" x2="432" y2="80"/><line x1="458" y1="190" x2="432" y2="160"/></g>
+</svg>
+<figcaption>"<b>Frenzodiazepines</b>" increase frequency; "<b>barbidurates</b>" increase duration. Because barbiturates can open the channel by themselves, they have no ceiling: overdose stops breathing. Benzodiazepines alone rarely do, unless combined with alcohol or opioids.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Uses</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Benzodiazepines</b> (lorazepam, diazepam, midazolam, alprazolam, chlordiazepoxide)</td><td data-l="Uses">Anxiety, panic, <b>status epilepticus</b>, alcohol withdrawal, sedation for procedures, muscle spasm</td><td data-l="Know">Tolerance, dependence, dangerous withdrawal (seizures); falls and confusion in older adults; overdose antidote flumazenil (risk of seizures in dependent users). Short-acting (midazolam, triazolam) cause more rebound; long-acting (diazepam, chlordiazepoxide) accumulate</td></tr>
+<tr><td data-l="Drug"><b>Barbiturates</b> (phenobarbital, pentobarbital)</td><td data-l="Uses">Neonatal seizures, refractory status epilepticus (coma)</td><td data-l="Know">Respiratory depression; strong <b>CYP450 inducers</b>; <b>contraindicated in porphyria</b> (induce ALA synthase)</td></tr>
+<tr><td data-l="Drug"><b>Z-drugs</b> (zolpidem, eszopiclone)</td><td data-l="Uses">Insomnia</td><td data-l="Know">Act at the benzodiazepine site of GABA-A receptors with the α1 subunit; less muscle relaxation and anticonvulsant effect. <b>Complex sleep behaviors</b> (sleepwalking, sleep-driving), next-morning impairment</td></tr>
+<tr><td data-l="Drug"><b>Ramelteon</b></td><td data-l="Uses">Trouble falling asleep</td><td data-l="Know">Melatonin MT1/MT2 agonist; no dependence</td></tr>
+<tr><td data-l="Drug"><b>Suvorexant, lemborexant</b></td><td data-l="Uses">Insomnia</td><td data-l="Know">Block orexin (the wakefulness signal lost in narcolepsy); avoid in narcolepsy</td></tr>
+<tr><td data-l="Drug"><b>Buspirone</b></td><td data-l="Uses">Generalized anxiety</td><td data-l="Know">5-HT1A partial agonist: not sedating, no dependence, takes weeks</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Sleep disorder drugs to know:</b> narcolepsy: modafinil (wake-promoting), stimulants, sodium oxybate (GABA-B, improves cataplexy), pitolisant. Restless legs: iron if ferritin low, gabapentinoids, dopamine agonists. Insomnia: cognitive behavioral therapy first.</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="epilepsy" class="band">
+<h2>2. Antiepileptics</h2>
+<p>Seizures are runaway excitation. Every antiepileptic either <b>blocks sodium channels</b> (stops rapid repetitive firing), <b>blocks calcium channels</b>, <b>enhances GABA</b>, or <b>reduces glutamate</b> release.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Uses</th><th>Signature toxicity</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Phenytoin</b>, fosphenytoin (IV)</td><td data-l="Mechanism">Na⁺ channel block</td><td data-l="Uses">Focal and tonic-clonic seizures, status epilepticus (second line)</td><td data-l="Toxicity"><b>Zero-order kinetics</b>; nystagmus, ataxia, diplopia; <b>gingival hyperplasia</b>, hirsutism, coarse facies; teratogenic (fetal hydantoin syndrome); SJS; CYP inducer; megaloblastic anemia (folate); osteomalacia; IV: hypotension, arrhythmia, purple glove syndrome</td></tr>
+<tr><td data-l="Drug"><b>Carbamazepine</b> (oxcarbazepine)</td><td data-l="Mechanism">Na⁺ channel block</td><td data-l="Uses">Focal seizures, <b>trigeminal neuralgia</b> (first line), bipolar disorder</td><td data-l="Toxicity"><b>Agranulocytosis and aplastic anemia</b>, <b>SIADH</b> (hyponatremia, worse with oxcarbazepine), SJS (HLA-B*15:02), strong <b>CYP inducer</b> (induces itself), teratogenic, diplopia</td></tr>
+<tr><td data-l="Drug"><b>Lamotrigine</b></td><td data-l="Mechanism">Na⁺ channel block</td><td data-l="Uses">Focal and generalized seizures, bipolar depression; safer in pregnancy</td><td data-l="Toxicity"><b>Stevens-Johnson syndrome</b>: titrate slowly; valproate doubles its level</td></tr>
+<tr><td data-l="Drug"><b>Valproate</b></td><td data-l="Mechanism">Na⁺ block, ↑ GABA, T-type Ca²⁺ block</td><td data-l="Uses">Broad: generalized (tonic-clonic, <b>absence</b>, myoclonic), focal, bipolar, migraine prevention</td><td data-l="Toxicity"><b>Hepatotoxicity</b> (young children on several drugs), <b>pancreatitis</b>, <b>neural tube defects</b> and lower IQ in exposed fetuses, weight gain, tremor, hair loss, thrombocytopenia, hyperammonemia; CYP <b>inhibitor</b></td></tr>
+<tr><td data-l="Drug"><b>Ethosuximide</b></td><td data-l="Mechanism">Blocks <b>T-type Ca²⁺</b> channels in the thalamus</td><td data-l="Uses"><b>Absence seizures only</b></td><td data-l="Toxicity">GI upset, fatigue, headache, SJS</td></tr>
+<tr><td data-l="Drug"><b>Levetiracetam</b></td><td data-l="Mechanism">Binds synaptic vesicle protein SV2A, reducing release</td><td data-l="Uses">Broad; easy to use, few interactions; status epilepticus; pregnancy</td><td data-l="Toxicity"><b>Irritability, mood change</b>, depression</td></tr>
+<tr><td data-l="Drug"><b>Gabapentin, pregabalin</b></td><td data-l="Mechanism">Bind the α2δ subunit of voltage-gated Ca²⁺ channels</td><td data-l="Uses">Neuropathic pain, postherpetic neuralgia, fibromyalgia; focal seizures (weak)</td><td data-l="Toxicity">Sedation, dizziness, edema; misuse; adjust for kidney function</td></tr>
+<tr><td data-l="Drug"><b>Topiramate</b></td><td data-l="Mechanism">Na⁺ block, ↑ GABA, ↓ glutamate, carbonic anhydrase inhibition</td><td data-l="Uses">Seizures, migraine prevention, weight loss</td><td data-l="Toxicity"><b>Kidney stones</b>, weight loss, word-finding difficulty ("Dopamax"), paresthesias, acute angle-closure glaucoma</td></tr>
+<tr><td data-l="Drug"><b>Vigabatrin</b></td><td data-l="Mechanism">Irreversibly inhibits GABA transaminase (raises GABA)</td><td data-l="Uses"><b>Infantile spasms</b> (especially tuberous sclerosis)</td><td data-l="Toxicity">Permanent visual field loss</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why ethosuximide for absence seizures.</b> Absence seizures are generated by a rhythmic loop between the thalamus and cortex, paced by <b>T-type calcium channels</b> in thalamic neurons (they produce the 3 Hz spike-and-wave on EEG). Ethosuximide blocks exactly those channels. Sodium channel blockers (carbamazepine, phenytoin) don't target this loop and can <b>worsen</b> absence and myoclonic seizures.</div>
+<div class="steps"><div><b>Status epilepticus: 0 to 5 min</b>Airway, oxygen, glucose (thiamine first if alcohol use)</div><div><b>5 to 20 min</b><b>Benzodiazepine</b>: IV lorazepam, IM midazolam or IV diazepam</div><div><b>20 to 40 min</b>Second line: fosphenytoin, levetiracetam or valproate IV</div><div><b>Over 40 min</b>Anesthesia: propofol, midazolam infusion or pentobarbital, with EEG monitoring</div></div>
+<div class="pearl"><b>Pregnancy:</b> lamotrigine and levetiracetam are preferred; avoid valproate (neural tube defects, developmental delay). Give high-dose folic acid. CYP inducers (carbamazepine, phenytoin, phenobarbital, topiramate at higher doses) make combined oral contraceptives fail.</div>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="opioids" class="band">
+<h2>3. Opioids</h2>
+<p>Opioids act on <b>μ</b> (mu: analgesia, euphoria, respiratory depression, dependence), <b>κ</b> (kappa: analgesia, dysphoria) and <b>δ</b> receptors. All are <b>Gi-coupled</b>: they open potassium channels (hyperpolarizing the neuron), close presynaptic calcium channels (less transmitter release, e.g. substance P in pain pathways) and lower cAMP.</p>
+<div class="two">
+<div class="box"><h4>Effects</h4>Analgesia, sedation, euphoria, <b>respiratory depression</b> (the cause of death), cough suppression, <b>miosis</b>, nausea (chemoreceptor trigger zone), <b>constipation</b>, urinary retention, itching and flushing (morphine releases histamine), biliary spasm.</div>
+<div class="box"><h4>Tolerance</h4>Develops to analgesia, euphoria, sedation, nausea and respiratory depression, but <b>not to constipation or miosis</b>. So long-term users still need laxatives, and pinpoint pupils remain a reliable sign. Loss of tolerance (after prison or detox) is why relapse overdoses are so deadly.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Morphine</b></td><td data-l="Know">Active metabolites (M6G, M3G) accumulate in <b>kidney failure</b>; histamine release</td></tr>
+<tr><td data-l="Drug"><b>Fentanyl</b></td><td data-l="Know">About 100 times more potent than morphine, very lipophilic; patches, anesthesia; drives most US overdose deaths; chest wall rigidity with fast IV doses</td></tr>
+<tr><td data-l="Drug"><b>Hydromorphone, oxycodone</b></td><td data-l="Know">Strong oral options; hydromorphone safer than morphine in kidney failure</td></tr>
+<tr><td data-l="Drug"><b>Methadone</b></td><td data-l="Know">Long, variable half-life; <b>QT prolongation</b>; opioid use disorder and pain</td></tr>
+<tr><td data-l="Drug"><b>Buprenorphine</b></td><td data-l="Know">Partial μ agonist with ceiling on respiratory depression; can precipitate withdrawal</td></tr>
+<tr><td data-l="Drug"><b>Codeine</b></td><td data-l="Know">Prodrug activated to morphine by <b>CYP2D6</b>: ultrarapid metabolizers overdose, poor metabolizers get no relief. Avoid in children</td></tr>
+<tr><td data-l="Drug"><b>Tramadol</b></td><td data-l="Know">Weak μ agonist plus serotonin and norepinephrine reuptake inhibition: <b>seizures</b>, <b>serotonin syndrome</b>, hypoglycemia</td></tr>
+<tr><td data-l="Drug"><b>Meperidine</b></td><td data-l="Know">Metabolite normeperidine causes <b>seizures</b> (accumulates in kidney failure); serotonin syndrome with MAOIs; avoid</td></tr>
+<tr><td data-l="Drug"><b>Loperamide</b></td><td data-l="Know">Doesn't cross the blood-brain barrier: antidiarrheal; cardiac arrhythmia in huge doses</td></tr>
+<tr><td data-l="Drug"><b>Dextromethorphan</b></td><td data-l="Know">Cough suppressant; NMDA antagonist; serotonin syndrome with SSRIs or MAOIs</td></tr>
+<tr><td data-l="Drug"><b>Naloxone</b> / naltrexone / methylnaltrexone</td><td data-l="Know">Antagonists: naloxone reverses overdose (short-acting, so re-sedation can occur with long-acting opioids); naltrexone for alcohol and opioid use disorder; methylnaltrexone and naloxegol don't enter the brain: opioid-induced constipation</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="anesthesia" class="band">
+<h2>4. Anesthetics</h2>
+<h3>Inhaled anesthetics</h3>
+<div class="two">
+<div class="box"><h4>Potency: MAC</h4><b>Minimum alveolar concentration</b>: the concentration that prevents movement to an incision in 50% of patients. <b>Lower MAC = more potent</b> (more lipid-soluble, follows the Meyer-Overton rule). Nitrous oxide has a MAC over 100%, so it can't be used alone.</div>
+<div class="box"><h4>Speed: blood/gas partition coefficient</h4>How soluble the gas is in <b>blood</b>. A <b>low</b> coefficient (nitrous oxide, desflurane, sevoflurane) means blood soaks up little, so partial pressure in blood and brain rises quickly: <b>fast induction and recovery</b>. A highly blood-soluble agent fills blood like a sponge before the brain sees much.</div>
+</div>
+<p>Effects: myocardial depression, vasodilation and hypotension, respiratory depression, <b>increased cerebral blood flow</b> (bad with raised intracranial pressure), uterine relaxation. Specific: <b>halothane</b> hepatitis; all halogenated agents and succinylcholine trigger <b>malignant hyperthermia</b> (RYR1: rigidity, hyperthermia, rising CO2, hyperkalemia; treat with <b>dantrolene</b>). <b>Nitrous oxide</b> expands gas spaces (avoid with pneumothorax or bowel obstruction) and inactivates B12 (subacute combined degeneration with repeated use).</p>
+<h3>IV anesthetics</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Strengths</th><th>Downsides</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Propofol</b></td><td data-l="Mechanism">GABA-A potentiation</td><td data-l="Strengths">Smooth fast induction and recovery, antiemetic; ICU sedation</td><td data-l="Downsides"><b>Hypotension</b>, respiratory depression, injection pain, hypertriglyceridemia; propofol infusion syndrome (acidosis, rhabdomyolysis) with long high-dose use</td></tr>
+<tr><td data-l="Drug"><b>Ketamine</b></td><td data-l="Mechanism"><b>NMDA antagonist</b>: "dissociative" anesthesia</td><td data-l="Strengths">Preserves <b>blood pressure</b> (sympathetic stimulation) and airway reflexes and breathing; analgesia; bronchodilation: trauma, asthma, field use. Esketamine for refractory depression</td><td data-l="Downsides">Emergence hallucinations and nightmares, raised secretions, hypertension, raised intracranial pressure</td></tr>
+<tr><td data-l="Drug"><b>Etomidate</b></td><td data-l="Mechanism">GABA-A</td><td data-l="Strengths">Most <b>hemodynamically stable</b> induction agent: shock, cardiac disease</td><td data-l="Downsides"><b>Adrenal suppression</b> (inhibits 11β-hydroxylase), myoclonus, nausea</td></tr>
+<tr><td data-l="Drug"><b>Midazolam</b></td><td data-l="Mechanism">Benzodiazepine</td><td data-l="Strengths">Sedation, anterograde <b>amnesia</b> for procedures</td><td data-l="Downsides">Respiratory depression, especially with opioids</td></tr>
+<tr><td data-l="Drug"><b>Dexmedetomidine</b></td><td data-l="Mechanism">α2 agonist</td><td data-l="Strengths">Sedation without respiratory depression; reduces delirium</td><td data-l="Downsides">Bradycardia, hypotension</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why a single dose of propofol wears off in minutes.</b> A lipid-soluble drug reaches the brain first because the brain gets a big share of blood flow. Over the next minutes it <b>redistributes</b> into muscle and then fat, so brain levels fall and the patient wakes, long before the drug is metabolized. Repeated doses or infusions saturate these stores, so recovery becomes much slower.</div>
+<h3>Local anesthetics</h3>
+<div class="why"><b>Reason it out: how they work and why infection stops them.</b> Local anesthetics block <b>voltage-gated sodium channels from inside</b> the nerve. They're weak bases given as a charged salt; only the <b>uncharged</b> form can cross the nerve membrane, then it picks up a proton again inside and the <b>charged</b> form blocks the channel. In <b>acidic, infected tissue</b> (an abscess), more drug stays charged outside the nerve and can't get in: the block fails. Small, myelinated pain and temperature fibers are blocked before large motor fibers.</div>
+<div class="two">
+<div class="box"><h4>Amides vs esters</h4><b>Amides</b> have two letter i's in the name: l<b>i</b>doca<b>i</b>ne, bup<b>i</b>vaca<b>i</b>ne, rop<b>i</b>vaca<b>i</b>ne, mep<b>i</b>vaca<b>i</b>ne. Metabolized by the liver; true allergy rare. <b>Esters</b> (procaine, tetracaine, benzocaine, cocaine): broken down by plasma esterases to PABA, a common allergen.</div>
+<div class="box"><h4>Toxicity</h4>Adding <b>epinephrine</b> constricts vessels, prolonging the block and reducing systemic absorption. Too much drug in the blood: CNS first (perioral numbness, tinnitus, metallic taste, seizures), then cardiovascular collapse (<b>bupivacaine</b> is most cardiotoxic). Treat with <b>IV lipid emulsion</b>. Benzocaine and prilocaine cause <b>methemoglobinemia</b>.</div>
+</div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+</section>
+
+<section id="parkinson" class="band">
+<h2>5. Parkinson disease</h2>
+<figure>
+<svg viewBox="0 0 700 260" width="100%" role="img" aria-label="Levodopa pathway across the blood-brain barrier with drug sites">
+<defs><marker id="n2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="10" y="20" width="300" height="220" rx="14" class="fc"/><rect x="390" y="20" width="300" height="220" rx="14" class="ftb"/>
+<rect x="335" y="20" width="30" height="220" class="fa" opacity=".5"/><text x="350" y="252" text-anchor="middle" class="small">blood-brain barrier</text>
+<text x="160" y="42" text-anchor="middle" class="hd">Blood (periphery)</text><text x="540" y="42" text-anchor="middle" class="hd">Brain (striatum)</text>
+<rect x="30" y="100" width="100" height="34" rx="8" class="fp"/><text x="80" y="122" text-anchor="middle" class="hd">Levodopa</text>
+<rect x="420" y="100" width="100" height="34" rx="8" class="fp"/><text x="470" y="122" text-anchor="middle" class="hd">Levodopa</text>
+<rect x="420" y="180" width="110" height="34" rx="8" class="fr"/><text x="475" y="202" text-anchor="middle" class="hd" style="fill:#fff">Dopamine</text>
+<g class="sk" stroke-width="2" marker-end="url(#n2)"><line x1="130" y1="117" x2="417" y2="117"/><line x1="470" y1="134" x2="470" y2="177"/><line x1="80" y1="134" x2="80" y2="177"/><line x1="530" y1="197" x2="600" y2="197"/></g>
+<text x="20" y="196" class="small">→ dopamine in blood:</text><text x="20" y="212" class="small">nausea, hypotension</text>
+<text x="90" y="160" class="small" font-weight="700">✕ carbidopa (DOPA decarboxylase)</text>
+<text x="140" y="96" class="small" font-weight="700">✕ entacapone (COMT)</text>
+<text x="480" y="160" class="small">DOPA decarboxylase</text>
+<text x="430" y="232" class="small" font-weight="700">✕ selegiline, rasagiline (MAO-B)</text>
+<text x="605" y="190" class="small">breakdown</text>
+<text x="540" y="78" class="small">D2 receptors: pramipexole,</text><text x="540" y="94" class="small">ropinirole act directly</text>
+</svg>
+<figcaption>Dopamine itself can't cross the blood-brain barrier, but levodopa can. Every add-on drug either stops levodopa being wasted in the blood, or stops dopamine being broken down in the brain.</figcaption>
+</figure>
+<div class="why"><b>Reason it out:</b> loss of dopamine neurons in the substantia nigra leaves the striatum with too little dopamine and a relative excess of acetylcholine. So treatment either <b>adds dopamine</b> (levodopa), <b>mimics it</b> (agonists), <b>slows its breakdown</b> (MAO-B and COMT inhibitors), or <b>reduces acetylcholine</b> (antimuscarinics, for tremor). Anything that blocks dopamine (antipsychotics, metoclopramide, prochlorperazine) worsens Parkinson disease.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Levodopa-carbidopa</b></td><td data-l="Know">Most effective. Over years: "<b>wearing off</b>" before the next dose, <b>dyskinesias</b> at peak dose, "on-off" fluctuations; also hallucinations, orthostatic hypotension. Avoid sudden withdrawal (NMS-like syndrome)</td></tr>
+<tr><td data-l="Drug"><b>Dopamine agonists</b> (pramipexole, ropinirole, rotigotine patch)</td><td data-l="Know">Often first in younger patients; also restless legs. <b>Impulse control disorders</b> (gambling, shopping, hypersexuality), sudden sleep attacks, hallucinations, edema</td></tr>
+<tr><td data-l="Drug"><b>MAO-B inhibitors</b> (selegiline, rasagiline, safinamide)</td><td data-l="Know">Mild benefit, reduce wearing off; serotonin syndrome risk with some antidepressants and meperidine</td></tr>
+<tr><td data-l="Drug"><b>COMT inhibitors</b> (entacapone, opicapone; tolcapone)</td><td data-l="Know">Extend each levodopa dose; tolcapone is hepatotoxic; entacapone turns urine orange</td></tr>
+<tr><td data-l="Drug"><b>Amantadine</b></td><td data-l="Know">Increases dopamine release, blocks NMDA: reduces <b>dyskinesias</b>; livedo reticularis, ankle edema</td></tr>
+<tr><td data-l="Drug"><b>Antimuscarinics</b> (trihexyphenidyl, benztropine)</td><td data-l="Know">Tremor in younger patients; avoid in older adults (confusion)</td></tr>
+<tr><td data-l="Drug"><b>Pimavanserin</b> (also quetiapine, clozapine)</td><td data-l="Know">Parkinson psychosis: 5-HT2A inverse agonist, no dopamine block</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+</section>
+
+<section id="neurodegen" class="band">
+<h2>6. Dementia, MS, ALS and Huntington drugs</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Condition</th><th>Drugs</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Condition"><b>Alzheimer disease</b></td><td data-l="Drugs">Donepezil, rivastigmine, galantamine (AChE inhibitors); <b>memantine</b> (NMDA antagonist, moderate to severe); <b>lecanemab, donanemab</b> (anti-amyloid antibodies, early disease)</td><td data-l="Know">AChE inhibitors: bradycardia, syncope, nausea, vivid dreams. Anti-amyloid antibodies: <b>ARIA</b> (amyloid-related imaging abnormalities: brain edema and microbleeds), higher risk with APOE ε4</td></tr>
+<tr><td data-l="Condition"><b>Multiple sclerosis</b></td><td data-l="Drugs">Relapses: high-dose steroids. Disease-modifying: interferon-β, glatiramer, dimethyl fumarate, fingolimod, natalizumab, ocrelizumab</td><td data-l="Know">Interferon: flu-like symptoms, depression. Fingolimod (S1P modulator traps lymphocytes in nodes): first-dose bradycardia, macular edema. Natalizumab: PML. Ocrelizumab (anti-CD20): infections</td></tr>
+<tr><td data-l="Condition"><b>ALS</b></td><td data-l="Drugs">Riluzole (reduces glutamate release); edaravone (antioxidant)</td><td data-l="Know">Modestly prolong survival</td></tr>
+<tr><td data-l="Condition"><b>Huntington disease</b> (chorea)</td><td data-l="Drugs">Tetrabenazine, deutetrabenazine (VMAT2 inhibitors deplete dopamine); antipsychotics</td><td data-l="Know">Depression and suicidality with VMAT2 inhibitors</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="headache" class="band">
+<h2>7. Migraine, neuropathic pain and spasticity</h2>
+<div class="why"><b>Reason it out: migraine drugs.</b> In a migraine attack, trigeminal nerve endings release <b>CGRP</b> (calcitonin gene-related peptide), which dilates meningeal vessels and sensitizes pain pathways. <b>Triptans</b> (5-HT1B/1D agonists) block that release and constrict the vessels. Because they constrict vessels, they're <b>contraindicated in coronary artery disease</b>, stroke, peripheral vascular disease, vasospastic angina and uncontrolled hypertension. <b>Gepants</b> (ubrogepant, rimegepant) block the CGRP receptor without vasoconstriction; <b>lasmiditan</b> (5-HT1F) also doesn't constrict vessels.</div>
+<div class="two">
+<div class="box"><h4>Migraine prevention</h4>Propranolol, topiramate, amitriptyline, valproate (avoid in pregnancy), candesartan, <b>CGRP monoclonal antibodies</b> (erenumab, fremanezumab), botulinum toxin injections for chronic migraine.</div>
+<div class="box"><h4>Other headaches</h4><b>Cluster</b>: acute 100% oxygen or subcutaneous sumatriptan; prevention verapamil. <b>Trigeminal neuralgia</b>: carbamazepine. <b>Medication-overuse headache</b>: stop the overused painkiller.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Use</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Baclofen</b></td><td data-l="Mechanism">GABA-B agonist in the spinal cord</td><td data-l="Use">Spasticity (MS, spinal cord injury, cerebral palsy)</td><td data-l="Know">Sedation; abrupt withdrawal (especially intrathecal) causes seizures, hyperthermia</td></tr>
+<tr><td data-l="Drug"><b>Tizanidine</b></td><td data-l="Mechanism">Central α2 agonist</td><td data-l="Use">Spasticity</td><td data-l="Know">Hypotension, liver toxicity; CYP1A2 (ciprofloxacin raises levels)</td></tr>
+<tr><td data-l="Drug"><b>Dantrolene</b></td><td data-l="Mechanism">Blocks <b>RYR1</b> calcium release in skeletal muscle</td><td data-l="Use">Malignant hyperthermia, NMS, spasticity</td><td data-l="Know">Hepatotoxicity with long use</td></tr>
+<tr><td data-l="Drug"><b>Cyclobenzaprine</b></td><td data-l="Mechanism">Central, TCA-like structure</td><td data-l="Use">Acute muscle spasm</td><td data-l="Know">Anticholinergic, sedating</td></tr>
+<tr><td data-l="Drug"><b>Neuropathic pain drugs</b></td><td data-l="Mechanism">Gabapentinoids, duloxetine, TCAs (amitriptyline), topical lidocaine or capsaicin</td><td data-l="Use">Diabetic neuropathy, postherpetic neuralgia</td><td data-l="Know">Opioids work poorly for neuropathic pain</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q14"></div>
+<div class="mcq" data-q="q15"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["Drug A increases the frequency of chloride channel opening at the GABA-A receptor; Drug B increases the duration of opening and can open the channel without GABA. Which statement is correct?",["Drug A is a barbiturate","Drug B carries a greater risk of fatal respiratory depression on its own","Drug A can open the channel without GABA","Both are reversed by flumazenil","Drug B is a benzodiazepine"],1,"Barbiturates (Drug B) increase opening duration and at high doses act without GABA, so they have no ceiling effect and can stop breathing alone. Benzodiazepines (Drug A) increase frequency and need GABA. Flumazenil reverses only benzodiazepines."],
+q2:["A 64-year-old woman starts a sleeping tablet and is later found by her husband driving the car at 3 a.m. with no memory of it. Which drug is most likely?",["Ramelteon","Zolpidem","Suvorexant","Melatonin","Trazodone"],1,"Z-drugs (zolpidem, eszopiclone) can cause complex sleep behaviors such as sleepwalking, sleep-driving and sleep-eating, with amnesia; this is a boxed warning."],
+q3:["An 8-year-old girl has many brief staring spells a day, with eyelid fluttering and no postictal confusion. EEG shows 3 Hz spike-and-wave discharges. What is the first-line drug's mechanism?",["Sodium channel blockade","T-type calcium channel blockade in the thalamus","GABA transaminase inhibition","SV2A binding","α2δ calcium channel subunit binding"],1,"Childhood absence epilepsy is driven by thalamic T-type calcium channels; ethosuximide blocks them. Sodium channel blockers like carbamazepine can worsen absence seizures."],
+q4:["A 50-year-old woman with trigeminal neuralgia improves on a drug, but 6 weeks later her sodium is 126 mEq/L and her neutrophil count is low. Which drug is she taking?",["Gabapentin","Carbamazepine","Phenytoin","Amitriptyline","Baclofen"],1,"Carbamazepine is first-line for trigeminal neuralgia and causes SIADH (hyponatremia) and agranulocytosis or aplastic anemia, so blood counts and sodium are monitored."],
+q5:["A 26-year-old woman with juvenile myoclonic epilepsy wants to become pregnant. She takes valproate. What is the most appropriate change?",["Continue valproate with standard folic acid","Switch to levetiracetam or lamotrigine, with high-dose folic acid","Switch to carbamazepine","Stop all antiepileptics","Switch to phenytoin"],1,"Valproate carries the highest risk of neural tube defects and impaired neurodevelopment. Levetiracetam and lamotrigine are safer and cover generalized epilepsy. Carbamazepine and phenytoin are teratogenic and may worsen myoclonic seizures."],
+q6:["A woman on valproate starts lamotrigine at the usual dose and develops fever, mouth ulcers and blistering skin peeling over 10% of her body. What explains this?",["Lamotrigine induces valproate metabolism","Valproate inhibits lamotrigine metabolism, raising its level","Valproate causes SJS on its own","Lamotrigine is a CYP inducer","Allergy to valproate"],1,"Valproate inhibits lamotrigine glucuronidation, roughly doubling its level; lamotrigine's risk of Stevens-Johnson syndrome rises with higher levels and fast titration. Lamotrigine must be started at a lower dose with valproate."],
+q7:["A 58-year-old man on long-term oxycodone for back pain has needed dose increases for pain control. Which effect will persist despite tolerance?",["Euphoria","Constipation","Nausea","Respiratory depression","Sedation"],1,"Tolerance develops to most opioid effects but not to constipation or miosis, so laxatives are continued throughout opioid therapy."],
+q8:["A 70-year-old man with chronic kidney disease receives repeated doses of meperidine after surgery and develops tremor, myoclonus and a seizure. What is the cause?",["Opioid withdrawal","Accumulation of normeperidine","Serotonin syndrome from meperidine alone","Hypoglycemia","Hyponatremia"],1,"Meperidine is metabolized to normeperidine, a neurotoxic metabolite cleared by the kidneys; it accumulates in kidney disease and causes seizures. Meperidine also causes serotonin syndrome with MAOIs."],
+q9:["Which property makes an inhaled anesthetic produce fast induction and fast recovery?",["High lipid solubility","Low blood/gas partition coefficient","Low MAC","High blood/gas partition coefficient","High oil/gas partition coefficient"],1,"A low blood/gas coefficient means little anesthetic dissolves in blood, so its partial pressure rises (and falls) quickly in blood and brain. Lipid solubility and low MAC indicate potency, not speed."],
+q10:["A 25-year-old man is brought in after a motorcycle crash, hypotensive at 82/50 mmHg, and needs urgent intubation. Which induction agent is least likely to worsen his blood pressure?",["Propofol","Ketamine","Thiopental","Midazolam high dose","Isoflurane"],1,"Ketamine stimulates the sympathetic system, maintaining blood pressure and preserving airway reflexes. Propofol and barbiturates cause marked hypotension. Etomidate is the other hemodynamically stable option."],
+q11:["A surgeon struggles to numb a large, inflamed abscess with lidocaine despite several injections. Why?",["Lidocaine is an ester broken down quickly","Acidic tissue keeps lidocaine charged, so less crosses the nerve membrane","Infection increases sodium channel numbers","Lidocaine needs epinephrine to work at all","Pus inactivates amides by hydrolysis"],1,"Local anesthetics are weak bases; only the uncharged form crosses the nerve membrane to reach the sodium channel from inside. Acidic inflamed tissue protonates more drug, trapping it outside the nerve."],
+q12:["A 68-year-old man with Parkinson disease is given levodopa with carbidopa. What is the purpose of carbidopa?",["It crosses the blood-brain barrier and converts levodopa to dopamine","It inhibits peripheral DOPA decarboxylase, so more levodopa reaches the brain","It inhibits MAO-B","It is a dopamine receptor agonist","It inhibits COMT in the brain"],1,"Carbidopa doesn't cross the blood-brain barrier; it blocks peripheral conversion of levodopa to dopamine, so more levodopa reaches the brain and peripheral side effects (nausea, hypotension) fall."],
+q13:["A 59-year-old retired teacher with Parkinson disease started a new medication a year ago. His wife reports he has lost $40,000 gambling online, which is completely out of character. Which drug is most likely responsible?",["Carbidopa-levodopa","Pramipexole","Entacapone","Amantadine","Trihexyphenidyl"],1,"Dopamine agonists (pramipexole, ropinirole), which act strongly on D3 receptors in reward pathways, cause impulse control disorders such as gambling, compulsive shopping and hypersexuality."],
+q14:["A 55-year-old woman with migraines also has angina from coronary artery disease. Which acute migraine treatment should be avoided?",["Ibuprofen","Sumatriptan","Ubrogepant","Acetaminophen","Metoclopramide"],1,"Triptans activate 5-HT1B receptors on blood vessels, including coronary arteries, and can cause vasoconstriction and ischemia. Gepants block CGRP without vasoconstriction."],
+q15:["A 30-year-old man with spasticity after spinal cord injury has an intrathecal pump that malfunctions. Within a day he has high fever, rigidity, confusion and a seizure. Which drug was being delivered?",["Morphine","Baclofen","Bupivacaine","Clonidine","Dantrolene"],1,"Abrupt withdrawal of intrathecal baclofen (a GABA-B agonist) causes rebound spasticity, hyperthermia, altered mental state, seizures and rhabdomyolysis; it can be fatal."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["α2δ subunit","Calcium channel subunit bound by gabapentin and pregabalin"],["ARIA","Brain edema or microbleeds with anti-amyloid antibodies"],["Blood/gas partition coefficient","Solubility of an anesthetic gas in blood; low = fast onset"],["CGRP","Peptide released in migraine that dilates vessels and sensitizes pain"],["COMT","Enzyme breaking down catecholamines and levodopa"],["DOPA decarboxylase","Converts levodopa to dopamine; blocked peripherally by carbidopa"],["Dyskinesia","Involuntary writhing movements, often at peak levodopa dose"],["GABA-A receptor","Chloride channel opened by GABA; the main inhibitory receptor"],["GABA-B receptor","G protein-coupled GABA receptor targeted by baclofen"],["MAC","Minimum alveolar concentration; lower = more potent"],["MAO-B","Brain enzyme breaking down dopamine"],["Malignant hyperthermia","Hypermetabolic crisis from RYR1 mutation with anesthetics"],["NMDA receptor","Glutamate receptor blocked by ketamine and memantine"],["Redistribution","Movement of a drug from brain to muscle and fat, ending its effect"],["Status epilepticus","Seizure lasting over 5 minutes or repeated without recovery"],["SV2A","Synaptic vesicle protein bound by levetiracetam"],["T-type calcium channel","Thalamic channel driving absence seizures"],["Tolerance","Reduced effect with repeated dosing"],["Triptan","5-HT1B/1D agonist for acute migraine"],["Wearing off","Return of Parkinson symptoms before the next levodopa dose"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep dive: metabolic pathways (USMLE Step 1)</title>
+<meta name="claude:search" content="USMLE Step 1 deep dive into metabolic pathways from first principles: ATP, NADH, NADPH, glycolysis and its regulation, hexokinase vs glucokinase, PFK-1, fructose-2,6-bisphosphate, pyruvate kinase, pyruvate dehydrogenase cofactors, arsenic, Cori cycle, TCA cycle, electron transport chain, oxidative phosphorylation, cyanide, carbon monoxide, uncouplers, gluconeogenesis, glycogen synthesis and breakdown, cAMP signaling, pentose phosphate pathway, G6PD and NADPH. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Metabolic pathways, step by step</h1>
+<p>A deep dive from the <a href="https://claude.ai/artifact/YGRA4Ptr8QSy8sA7i6xw7e" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Biochemistry, genetics and nutrition</a> page. You don't need every intermediate. You need the <b>irreversible steps</b> (where control and disease live), the <b>cofactors</b> (where vitamins come in) and the <b>poisons</b> (where Step 1 vignettes come from).</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#currency">The cell's three currencies</a><a href="#glycolysis">Glycolysis</a><a href="#pyruvate">Where pyruvate goes</a><a href="#tca">The TCA cycle</a><a href="#etc">Electron transport and oxidative phosphorylation</a><a href="#gluconeo">Gluconeogenesis</a><a href="#glycogen">Glycogen: storing and releasing glucose</a><a href="#hmp">The pentose phosphate pathway (HMP shunt)</a><a href="#summary">Summary: rate-limiting enzymes and their regulators</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#currency">The cell's three currencies</a><a href="#glycolysis">Glycolysis</a><a href="#pyruvate">Where pyruvate goes</a><a href="#tca">The TCA cycle</a><a href="#etc">Electron transport and oxidative phosphorylation</a><a href="#gluconeo">Gluconeogenesis</a><a href="#glycogen">Glycogen: storing and releasing glucose</a><a href="#hmp">The pentose phosphate pathway (HMP shunt)</a><a href="#summary">Summary: rate-limiting enzymes and their regulators</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="currency">
+<h2>1. The cell's three currencies</h2>
+<div class="rule2"><div><b>ATP</b>Energy to spend: made by glycolysis and, mostly, by mitochondria</div><div><b>NADH</b>Electrons for burning: carried to the electron transport chain to make ATP</div><div><b>NADPH</b>Electrons for building and defending: fat and steroid synthesis, glutathione, respiratory burst</div></div>
+<div class="why"><b>Reason it out: why two almost identical carriers?</b> Keeping NADH (catabolism) and NADPH (anabolism and defense) as separate pools lets the cell run burning and building at the same time without them draining each other. The cell keeps NAD+ mostly oxidized (ready to accept electrons from fuel) and NADP mostly reduced as NADPH (ready to donate them for synthesis).</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Where</th><th>Pathways</th></tr></thead><tbody>
+<tr><td data-l="Where"><b>Cytoplasm</b></td><td data-l="Pathways">Glycolysis, pentose phosphate pathway, fatty acid synthesis, glycogen synthesis and breakdown</td></tr>
+<tr><td data-l="Where"><b>Mitochondria</b></td><td data-l="Pathways">Pyruvate dehydrogenase, TCA cycle, electron transport chain, β-oxidation, ketogenesis</td></tr>
+<tr><td data-l="Where"><b>Both</b></td><td data-l="Pathways"><b>Heme synthesis</b>, <b>urea cycle</b>, <b>gluconeogenesis</b> ("HUGs take two")</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="glycolysis" class="band">
+<h2>2. Glycolysis</h2>
+<p>Glucose (6 carbons) is split into two pyruvates (3 carbons each) in the cytoplasm, with no oxygen needed. Net yield: <b>2 ATP and 2 NADH</b> per glucose. Most steps are reversible; three are not, and those three are where control and gluconeogenic bypasses happen.</p>
+<figure>
+<svg viewBox="0 0 680 420" width="100%" role="img" aria-label="Glycolysis with irreversible steps and gluconeogenesis bypasses">
+<defs><marker id="g1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<g class="fp"><rect x="230" y="10" width="170" height="28" rx="8"/><rect x="230" y="54" width="170" height="28" rx="8"/><rect x="230" y="98" width="170" height="28" rx="8"/><rect x="230" y="142" width="170" height="28" rx="8"/><rect x="230" y="186" width="170" height="28" rx="8"/><rect x="230" y="230" width="170" height="28" rx="8"/><rect x="230" y="274" width="170" height="28" rx="8"/><rect x="230" y="318" width="170" height="28" rx="8"/><rect x="230" y="362" width="170" height="28" rx="8" class="fr"/></g>
+<g text-anchor="middle" class="hd"><text x="315" y="29">Glucose</text><text x="315" y="73">Glucose-6-P</text><text x="315" y="117">Fructose-6-P</text><text x="315" y="161">Fructose-1,6-BP</text><text x="315" y="205">Glyceraldehyde-3-P ×2</text><text x="315" y="249">1,3-BPG</text><text x="315" y="293">3-phosphoglycerate</text><text x="315" y="337">PEP</text><text x="315" y="381" style="fill:#fff">Pyruvate</text></g>
+<g class="sk" stroke-width="2" marker-end="url(#g1)"><line x1="280" y1="38" x2="280" y2="52"/><line x1="280" y1="82" x2="280" y2="96"/><line x1="280" y1="126" x2="280" y2="140"/><line x1="280" y1="170" x2="280" y2="184"/><line x1="280" y1="214" x2="280" y2="228"/><line x1="280" y1="258" x2="280" y2="272"/><line x1="280" y1="302" x2="280" y2="316"/><line x1="280" y1="346" x2="280" y2="360"/></g>
+<g class="st" stroke-width="2.5" fill="none" marker-end="url(#g1)"><path d="M402 68 H418 V24 H405"/><path d="M402 156 H418 V112 H405"/></g>
+<rect x="470" y="362" width="110" height="28" rx="8" class="ftb"/><text x="525" y="381" text-anchor="middle" class="hd">Oxaloacetate</text>
+<g class="st" stroke-width="2.5" fill="none" marker-end="url(#g1)"><line x1="402" y1="376" x2="467" y2="376"/><path d="M525 360 Q525 332 404 332"/></g>
+<g text-anchor="end" class="small"><text x="222" y="48" font-weight="700">★ hexokinase / glucokinase (−ATP)</text><text x="222" y="136" font-weight="700">★ PFK-1, rate-limiting (−ATP)</text><text x="222" y="224">GAPDH: makes NADH</text><text x="222" y="268">+ATP (PGK)</text><text x="222" y="356" font-weight="700">★ pyruvate kinase (+ATP)</text></g>
+<g class="small"><text x="426" y="50">glucose-6-phosphatase</text><text x="426" y="138">fructose-1,6-bisphosphatase</text><text x="440" y="405">pyruvate carboxylase</text><text x="440" y="322">PEPCK</text></g>
+<text x="420" y="240" class="small">green arrows = gluconeogenesis</text><text x="420" y="256" class="small">bypasses of the 3 one-way steps</text>
+</svg>
+<figcaption>★ = irreversible, regulated steps of glycolysis. Gluconeogenesis uses the same reversible steps backwards, plus four bypass enzymes (green).</figcaption>
+</figure>
+<h3>Hexokinase vs glucokinase</h3>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Hexokinase</th><th>Glucokinase</th></tr></thead><tbody>
+<tr><td data-l=""><b>Where</b></td><td data-l="Hexokinase">Most tissues</td><td data-l="Glucokinase"><b>Liver</b> and pancreatic <b>β cells</b></td></tr>
+<tr><td data-l=""><b>Affinity</b></td><td data-l="Hexokinase">High (low Km): grabs glucose even when levels are low</td><td data-l="Glucokinase">Low (high Km): works mainly when glucose is high</td></tr>
+<tr><td data-l=""><b>Capacity</b></td><td data-l="Hexokinase">Low (low Vmax)</td><td data-l="Glucokinase">High (high Vmax): can soak up a big meal</td></tr>
+<tr><td data-l=""><b>Control</b></td><td data-l="Hexokinase">Inhibited by its product, glucose-6-P</td><td data-l="Glucokinase">Induced by insulin; held in the nucleus by a regulatory protein when glucose is low</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out:</b> during fasting, the brain and red cells (hexokinase) keep taking glucose while the liver (glucokinase) leaves it alone. After a meal, the liver steps in to store the excess. In β cells, glucokinase is the <b>glucose sensor</b> that sets the insulin threshold, so heterozygous loss-of-function mutations raise the set point: <b>MODY 2</b>, mild stable fasting hyperglycemia that rarely needs treatment.</div>
+<h3>PFK-1: the main control point</h3>
+<ul>
+<li><b>Activated</b> by AMP (energy is low) and by <b>fructose-2,6-bisphosphate</b>.</li>
+<li><b>Inhibited</b> by ATP and <b>citrate</b> (energy is plentiful; the TCA cycle is full).</li>
+</ul>
+<div class="why"><b>Reason it out: fructose-2,6-bisphosphate is the fed-fast switch.</b> It's made by a two-headed enzyme (PFK-2 / FBPase-2). <b>Insulin</b> dephosphorylates it so the PFK-2 head works: F-2,6-BP rises, PFK-1 is switched on, and F-1,6-BPase is switched off, so the liver runs <b>glycolysis</b>. <b>Glucagon</b> (cAMP, PKA) phosphorylates it so the FBPase-2 head works: F-2,6-BP falls, and the liver switches to <b>gluconeogenesis</b>. One molecule flips the direction of the whole pathway.</div>
+<p><b>Pyruvate kinase</b> is activated by fructose-1,6-bisphosphate (feed-forward) and inhibited by ATP, alanine and, in the liver, glucagon. Red cells depend on it completely for ATP, so <b>pyruvate kinase deficiency</b> causes hemolytic anemia. Red cells also divert 1,3-BPG to make <b>2,3-BPG</b>, which lowers hemoglobin's oxygen affinity to release O2 to tissues.</p>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="pyruvate" class="band">
+<h2>3. Where pyruvate goes</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Fate</th><th>Enzyme</th><th>When and why</th></tr></thead><tbody>
+<tr><td data-l="Fate"><b>Lactate</b></td><td data-l="Enzyme">Lactate dehydrogenase</td><td data-l="When">No oxygen or no mitochondria (red cells, sprinting muscle). Turning pyruvate into lactate <b>regenerates NAD+</b> so glycolysis can keep going</td></tr>
+<tr><td data-l="Fate"><b>Alanine</b></td><td data-l="Enzyme">Alanine aminotransferase (B6)</td><td data-l="When">Muscle sends nitrogen to the liver safely as alanine (glucose-alanine cycle)</td></tr>
+<tr><td data-l="Fate"><b>Oxaloacetate</b></td><td data-l="Enzyme"><b>Pyruvate carboxylase</b> (biotin), mitochondria</td><td data-l="When">Fasting: first step of gluconeogenesis; also tops up the TCA cycle. <b>Activated by acetyl-CoA</b></td></tr>
+<tr><td data-l="Fate"><b>Acetyl-CoA</b></td><td data-l="Enzyme"><b>Pyruvate dehydrogenase (PDH)</b>, mitochondria</td><td data-l="When">Fed state with oxygen: feeds the TCA cycle or fat synthesis. <b>Irreversible</b></td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: acetyl-CoA directs pyruvate.</b> In fasting, fat is being burned, so acetyl-CoA piles up. It <b>inhibits PDH</b> (don't burn glucose, we have fat) and <b>activates pyruvate carboxylase</b> (make oxaloacetate for new glucose). One signal sends pyruvate away from burning and toward glucose making.</div>
+<p><b>PDH cofactors</b> (also used by α-ketoglutarate dehydrogenase and branched-chain ketoacid dehydrogenase): "<b>T</b>ender <b>L</b>oving <b>C</b>are <b>F</b>or <b>N</b>obody": <b>T</b>hiamine pyrophosphate (B1), <b>L</b>ipoic acid, <b>C</b>oA (B5), <b>F</b>AD (B2), <b>N</b>AD+ (B3). PDH is activated by insulin, ADP, NAD+ and calcium; inhibited by its products (acetyl-CoA, NADH) and ATP.</p>
+<div class="warn"><b>Arsenic</b> binds lipoic acid, blocking PDH and α-ketoglutarate dehydrogenase: vomiting, <b>rice-water stools</b>, garlic breath, QT prolongation, later skin changes and neuropathy. Treat with dimercaprol.</div>
+<p><b>Cori cycle</b>: lactate from red cells and exercising muscle goes to the liver, which turns it back into glucose (costing energy there) and returns it. That's why liver failure and metformin (which blocks hepatic gluconeogenesis) can cause lactic acidosis.</p>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="tca" class="band">
+<h2>4. The TCA cycle</h2>
+<figure>
+<svg viewBox="0 0 660 380" width="100%" role="img" aria-label="TCA cycle with products of each step">
+<defs><marker id="t1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<circle cx="330" cy="200" r="130" class="sm" fill="none" stroke-width="2" stroke-dasharray="5 5"/>
+<g class="fp"><rect x="275" y="57" width="110" height="26" rx="8"/><rect x="367" y="95" width="110" height="26" rx="8"/><rect x="405" y="187" width="110" height="26" rx="8"/><rect x="367" y="279" width="110" height="26" rx="8"/><rect x="275" y="317" width="110" height="26" rx="8"/><rect x="183" y="279" width="110" height="26" rx="8"/><rect x="145" y="187" width="110" height="26" rx="8"/><rect x="183" y="95" width="110" height="26" rx="8"/></g>
+<g text-anchor="middle" class="hd"><text x="330" y="75">Citrate</text><text x="422" y="113">Isocitrate</text><text x="460" y="205">α-ketoglutarate</text><text x="422" y="297">Succinyl-CoA</text><text x="330" y="335">Succinate</text><text x="238" y="297">Fumarate</text><text x="200" y="205">Malate</text><text x="238" y="113">Oxaloacetate</text></g>
+<rect x="60" y="20" width="110" height="28" rx="8" class="fr"/><text x="115" y="39" text-anchor="middle" class="hd" style="fill:#fff">Acetyl-CoA</text>
+<path d="M170 34 Q260 30 280 60" class="sk" stroke-width="2" fill="none" marker-end="url(#t1)"/>
+<g class="small"><text x="490" y="140" font-weight="700">★ isocitrate DH</text><text x="490" y="156">(rate-limiting): NADH + CO2</text>
+<text x="490" y="250">α-KG DH (same cofactors</text><text x="490" y="266">as PDH): NADH + CO2</text>
+<text x="420" y="330">GTP</text><text x="150" y="335">FADH2 (complex II)</text><text x="80" y="150">NADH</text><text x="60" y="166">(malate DH)</text></g>
+</svg>
+<figcaption>Order: "<b>C</b>itrate <b>I</b>s <b>K</b>rebs' <b>S</b>tarting <b>S</b>ubstrate <b>F</b>or <b>M</b>aking <b>O</b>xaloacetate". Per acetyl-CoA: 3 NADH, 1 FADH2, 1 GTP, 2 CO2, about 10 ATP in total.</figcaption>
+</figure>
+<p>The cycle doesn't use oxygen directly, but it stops without it, because NADH and FADH2 can only be recycled by the electron transport chain. <b>Succinyl-CoA</b> is also the entry point for odd-chain fatty acids and some amino acids (via methylmalonyl-CoA, B12) and the starting material for <b>heme</b>. Oxaloacetate is used for gluconeogenesis, so in fasting the cycle slows and acetyl-CoA is diverted to ketones.</p>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="etc" class="band">
+<h2>5. Electron transport and oxidative phosphorylation</h2>
+<p>NADH and FADH2 hand electrons down a chain of protein complexes in the inner mitochondrial membrane to oxygen, the final acceptor. The energy released pumps protons out, building a gradient. Protons flowing back through <b>ATP synthase</b> drive it like a turbine.</p>
+<figure>
+<svg viewBox="0 0 700 295" width="100%" role="img" aria-label="Electron transport chain with sites of poisons">
+<defs><marker id="e1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<text x="20" y="30" class="small">Intermembrane space: protons build up</text><text x="250" y="185" class="small">Matrix</text>
+<rect x="10" y="100" width="680" height="50" class="fa" opacity=".25"/>
+<g class="fp"><rect x="40" y="85" width="80" height="80" rx="10"/><rect x="140" y="105" width="60" height="60" rx="10"/><rect x="260" y="85" width="80" height="80" rx="10"/><rect x="400" y="85" width="80" height="80" rx="10"/></g>
+<rect x="560" y="70" width="100" height="95" rx="12" class="fr"/>
+<g text-anchor="middle" class="hd"><text x="80" y="130">I</text><text x="170" y="140">II</text><text x="300" y="130">III</text><text x="440" y="130">IV</text><text x="610" y="115" style="fill:#fff">ATP</text><text x="610" y="133" style="fill:#fff">synthase</text></g>
+<circle cx="225" cy="140" r="14" class="ft"/><text x="225" y="145" text-anchor="middle" class="small" style="fill:#fff">Q</text>
+<circle cx="370" cy="92" r="14" class="ft"/><text x="370" y="96" text-anchor="middle" class="small" style="fill:#fff">c</text>
+<g class="sk" stroke-width="2" marker-end="url(#e1)"><line x1="80" y1="83" x2="80" y2="45"/><line x1="300" y1="83" x2="300" y2="45"/><line x1="440" y1="83" x2="440" y2="45"/><line x1="610" y1="45" x2="610" y2="67"/></g>
+<g class="small"><text x="88" y="55">H+</text><text x="308" y="55">H+</text><text x="448" y="55">H+</text><text x="618" y="55">H+ in</text></g>
+<text x="40" y="185" class="small">NADH →</text><text x="140" y="185" class="small">FADH2 →</text><text x="395" y="185" class="small">O2 → H2O</text><text x="575" y="185" class="small">ADP → ATP</text>
+<g class="small" font-weight="700"><text x="40" y="220">rotenone</text><text x="40" y="236">(metformin, mild)</text><text x="260" y="220">antimycin A</text><text x="400" y="220">cyanide, CO,</text><text x="400" y="236">azide, H2S</text><text x="560" y="220">oligomycin</text></g>
+<text x="20" y="265" class="small">Uncouplers (2,4-dinitrophenol, aspirin overdose, thermogenin in brown fat) let protons leak back:</text><text x="20" y="282" class="small">O2 is used, no ATP is made, and the energy is released as heat.</text>
+</svg>
+<figcaption>Bold labels = poisons and where they act. Q = coenzyme Q (ubiquinone); c = cytochrome c.</figcaption>
+</figure>
+<p>Yield: about <b>2.5 ATP per NADH</b> and <b>1.5 per FADH2</b> (FADH2 enters at complex II, which pumps no protons), so about <b>30 to 32 ATP per glucose</b> aerobically vs 2 anaerobically.</p>
+<div class="two">
+<div class="box"><h4>Electron transport blockers</h4>Electrons can't reach oxygen, so the gradient collapses and <b>ATP falls</b>, <b>O2 consumption falls</b>, cells switch to glycolysis (<b>lactic acidosis</b>). <b>Cyanide</b> (smoke inhalation, nitroprusside, some seeds): tissues can't extract O2, so <b>venous blood stays oxygenated</b> (bright red, high venous O2), almond smell, seizures, collapse. Treat: <b>hydroxocobalamin</b> (binds cyanide to make cyanocobalamin), or nitrites (make methemoglobin, which binds cyanide) plus thiosulfate (converts it to thiocyanate). <b>Carbon monoxide</b> both blocks complex IV and grabs hemoglobin: 100% oxygen or hyperbaric oxygen.</div>
+<div class="box"><h4>ATP synthase blockers vs uncouplers</h4><b>Oligomycin</b> plugs the turbine: the gradient stays high, pumping stops, so electron transport and O2 use stop too. <b>Uncouplers</b> punch holes in the membrane: electron transport speeds up trying to rebuild the gradient, so <b>O2 consumption rises</b> but ATP falls and the energy becomes <b>heat</b> (hyperthermia in salicylate and 2,4-DNP poisoning). Brown fat uses thermogenin on purpose to keep newborns warm.</div>
+</div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="gluconeo" class="band">
+<h2>6. Gluconeogenesis</h2>
+<p>Making new glucose in the <b>liver</b> (and kidney cortex, especially in prolonged fasting) from non-carbohydrate sources. It runs glycolysis backwards using the reversible steps, with four bypass enzymes for the one-way steps:</p>
+<div class="steps"><div><b>Pyruvate carboxylase</b>Pyruvate → oxaloacetate (mitochondria, biotin, activated by acetyl-CoA)</div><div><b>PEPCK</b>Oxaloacetate → PEP (uses GTP; induced by glucagon and cortisol)</div><div><b>Fructose-1,6-bisphosphatase</b>Rate-limiting; inhibited by F-2,6-BP and AMP, activated by citrate</div><div><b>Glucose-6-phosphatase</b>Releases free glucose (ER; liver and kidney only, not muscle)</div></div>
+<p><b>Substrates</b>: lactate (Cori cycle), alanine and other glucogenic amino acids (from muscle), <b>glycerol</b> (from triglyceride breakdown), and <b>propionyl-CoA</b> from odd-chain fatty acids.</p>
+<div class="why"><b>Reason it out: why fat (mostly) can't make glucose.</b> Even-chain fatty acids break down entirely to acetyl-CoA. PDH is irreversible, so acetyl-CoA can't go back to pyruvate, and in the TCA cycle its two carbons are lost as two CO2 before oxaloacetate is regenerated, so there's no <b>net</b> gain of oxaloacetate. Only the glycerol backbone and odd-chain fatty acids (via succinyl-CoA) give net glucose. That's why prolonged starvation must break down muscle protein, until ketones spare it.</div>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="glycogen" class="band">
+<h2>7. Glycogen: storing and releasing glucose</h2>
+<div class="two">
+<div class="box"><h4>Building (fed)</h4>Glucose-6-P → glucose-1-P → UDP-glucose → <b>glycogen synthase</b> (rate-limiting) adds glucose in α-1,4 chains; <b>branching enzyme</b> makes α-1,6 branches (more ends to work on, more soluble).</div>
+<div class="box"><h4>Breaking down (fasting, exercise)</h4><b>Glycogen phosphorylase</b> (rate-limiting, needs B6) chops off glucose-1-P from chain ends until 4 residues from a branch; <b>debranching enzyme</b> moves 3 residues and releases the last as free glucose. In the liver, glucose-6-phosphatase then releases glucose to the blood.</div>
+</div>
+<h3>The hormone switch</h3>
+<div class="steps"><div><b>Glucagon (liver) or epinephrine (liver, muscle)</b>Bind G-protein receptors (Gs)</div><div><b>cAMP rises</b>Adenylyl cyclase activated</div><div><b>Protein kinase A</b>Phosphorylates enzymes</div><div><b>Result</b>Phosphorylase <b>on</b>, synthase <b>off</b>: glycogen broken down</div></div>
+<p><b>Insulin</b> does the opposite by activating protein phosphatase 1, which removes the phosphates: synthase on, phosphorylase off. Muscle phosphorylase is also activated directly by <b>calcium</b> (released when muscle contracts) and <b>AMP</b> (energy is low), so glycogen is broken down the instant exercise starts, before any hormone arrives.</p>
+<div class="pearl"><b>Rule of thumb:</b> phosphorylation by glucagon or epinephrine switches on the "release fuel" enzymes (glycogen phosphorylase, hormone-sensitive lipase, FBPase-2) and switches off the "store fuel" enzymes (glycogen synthase, acetyl-CoA carboxylase, PFK-2). Insulin removes those phosphates.</div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="hmp" class="band">
+<h2>8. The pentose phosphate pathway (HMP shunt)</h2>
+<p>A side road off glucose-6-P in the cytoplasm that makes <b>NADPH</b> and <b>ribose-5-phosphate</b> (for nucleotides) and no ATP. Especially active in the liver, adrenal cortex, lactating breast, fat tissue and red cells.</p>
+<div class="two">
+<div class="box"><h4>Oxidative phase (irreversible)</h4><b>Glucose-6-phosphate dehydrogenase (G6PD)</b> is rate-limiting: makes NADPH. Activated by NADP+, inhibited by NADPH.</div>
+<div class="box"><h4>Non-oxidative phase (reversible)</h4><b>Transketolase</b> (needs thiamine) shuffles sugars between the pathway and glycolysis, so the cell can make ribose without NADPH or vice versa. Red cell transketolase activity is a test for thiamine deficiency.</div>
+</div>
+<h3>What NADPH is for</h3>
+<ul>
+<li><b>Glutathione reduction</b>: reduced glutathione mops up hydrogen peroxide. Red cells have no other source of NADPH, so in <b>G6PD deficiency</b> (X-linked) oxidant stress (fava beans, sulfonamides, primaquine, dapsone, nitrofurantoin, infection) damages hemoglobin: <b>Heinz bodies</b> (clumped hemoglobin) and <b>bite cells</b> (where the spleen pulls them out), with episodic hemolysis.</li>
+<li><b>Respiratory burst</b>: NADPH oxidase in neutrophils makes superoxide to kill bacteria. Defective in <b>chronic granulomatous disease</b> (infections with catalase-positive organisms such as <i>S. aureus</i>, <i>Aspergillus</i>, <i>Burkholderia</i>).</li>
+<li><b>Synthesis</b> of fatty acids, cholesterol and steroids; cytochrome P450 reactions; nitric oxide synthase.</li>
+</ul>
+<div class="mcq" data-q="q10"></div>
+</section>
+
+<section id="summary" class="band">
+<h2>9. Summary: rate-limiting enzymes and their regulators</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Pathway</th><th>Rate-limiting enzyme</th><th>Turned on by</th><th>Turned off by</th></tr></thead><tbody>
+<tr><td data-l="Pathway">Glycolysis</td><td data-l="Enzyme">PFK-1</td><td data-l="On">AMP, F-2,6-BP (insulin)</td><td data-l="Off">ATP, citrate</td></tr>
+<tr><td data-l="Pathway">Gluconeogenesis</td><td data-l="Enzyme">F-1,6-bisphosphatase</td><td data-l="On">Citrate (glucagon lowers F-2,6-BP)</td><td data-l="Off">AMP, F-2,6-BP</td></tr>
+<tr><td data-l="Pathway">TCA cycle</td><td data-l="Enzyme">Isocitrate dehydrogenase</td><td data-l="On">ADP</td><td data-l="Off">ATP, NADH</td></tr>
+<tr><td data-l="Pathway">Glycogenesis</td><td data-l="Enzyme">Glycogen synthase</td><td data-l="On">Insulin, glucose-6-P</td><td data-l="Off">Glucagon, epinephrine</td></tr>
+<tr><td data-l="Pathway">Glycogenolysis</td><td data-l="Enzyme">Glycogen phosphorylase</td><td data-l="On">Glucagon, epinephrine, AMP, Ca²⁺ (muscle)</td><td data-l="Off">Insulin, glucose-6-P, ATP</td></tr>
+<tr><td data-l="Pathway">HMP shunt</td><td data-l="Enzyme">G6PD</td><td data-l="On">NADP+</td><td data-l="Off">NADPH</td></tr>
+<tr><td data-l="Pathway">Fatty acid synthesis</td><td data-l="Enzyme">Acetyl-CoA carboxylase</td><td data-l="On">Insulin, citrate</td><td data-l="Off">Glucagon, palmitoyl-CoA</td></tr>
+<tr><td data-l="Pathway">β-oxidation</td><td data-l="Enzyme">CPT-1</td><td data-l="On">(low malonyl-CoA)</td><td data-l="Off">Malonyl-CoA</td></tr>
+<tr><td data-l="Pathway">Ketogenesis</td><td data-l="Enzyme">HMG-CoA synthase</td><td data-l="On">Glucagon, fasting</td><td data-l="Off">Insulin</td></tr>
+<tr><td data-l="Pathway">Cholesterol synthesis</td><td data-l="Enzyme">HMG-CoA reductase</td><td data-l="On">Insulin</td><td data-l="Off">Glucagon, cholesterol, statins</td></tr>
+<tr><td data-l="Pathway">Urea cycle</td><td data-l="Enzyme">Carbamoyl phosphate synthetase I</td><td data-l="On">N-acetylglutamate</td><td data-l="Off"></td></tr>
+<tr><td data-l="Pathway">Heme synthesis</td><td data-l="Enzyme">ALA synthase</td><td data-l="On">(low heme)</td><td data-l="Off">Heme, glucose</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q11"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 19-year-old has had stable fasting glucose of 120 to 140 mg/dL for years without symptoms. His mother and grandfather have the same mild hyperglycemia. Islet antibodies are negative. Which enzyme is most likely affected?",["Hexokinase","Glucokinase","PFK-1","Pyruvate kinase","Glucose-6-phosphatase"],1,"MODY 2: heterozygous glucokinase mutations raise the glucose level at which β cells release insulin, causing mild, stable, autosomal dominant fasting hyperglycemia. Hexokinase isn't the β-cell sensor; pyruvate kinase deficiency causes hemolysis; G6Pase deficiency causes hypoglycemia."],
+q2:["After a carbohydrate meal, insulin rises in the liver. Which change directly switches hepatic metabolism from gluconeogenesis to glycolysis?",["Increased cAMP","Increased fructose-2,6-bisphosphate","Increased citrate","Increased glucagon","Phosphorylation of PFK-2/FBPase-2"],1,"Insulin dephosphorylates the bifunctional enzyme, activating PFK-2, which raises fructose-2,6-bisphosphate: this activates PFK-1 and inhibits F-1,6-bisphosphatase. cAMP, glucagon and phosphorylation do the opposite; citrate inhibits PFK-1."],
+q3:["A 34-year-old man has vomiting, profuse watery diarrhea and a garlic odor on his breath after his business partner served him a meal. Which enzyme cofactor is the poison targeting?",["Thiamine pyrophosphate","Lipoic acid","Biotin","Pyridoxal phosphate","FAD"],1,"Arsenic binds lipoic acid, inhibiting pyruvate dehydrogenase and α-ketoglutarate dehydrogenase. Thiamine and FAD are also PDH cofactors, but arsenic's target is lipoic acid; biotin serves carboxylases; B6 transaminases."],
+q4:["Which TCA cycle enzyme is the main rate-limiting step and is inhibited by ATP and NADH?",["Citrate synthase","Isocitrate dehydrogenase","Succinate dehydrogenase","Malate dehydrogenase","Fumarase"],1,"Isocitrate dehydrogenase is the rate-limiting TCA enzyme, activated by ADP and inhibited by ATP and NADH. Succinate dehydrogenase is also complex II of the ETC."],
+q5:["A firefighter is brought in after a house fire, confused and hypotensive. Arterial and venous blood are both bright red, and venous oxygen saturation is unusually high. Lactate is 12 mmol/L. Which treatment is most appropriate?",["Methylene blue","Hydroxocobalamin","Atropine","Naloxone","Dantrolene"],1,"Cyanide (from burning plastics) blocks complex IV, so tissues can't extract oxygen: high venous O2 and lactic acidosis. Hydroxocobalamin binds cyanide. Methylene blue treats methemoglobinemia; the others don't treat cyanide."],
+q6:["A 23-year-old woman takes a weight-loss product bought online and develops a temperature of 41°C, sweating and tachycardia. Oxygen consumption is high but ATP synthesis is impaired. What is the mechanism?",["Inhibition of complex IV","Uncoupling of oxidative phosphorylation","Inhibition of ATP synthase","Inhibition of complex I","Inhibition of glycolysis"],1,"2,4-dinitrophenol is an uncoupler: protons leak across the membrane, electron transport speeds up (more O2 used) but energy becomes heat rather than ATP. Complex IV or ATP synthase inhibitors reduce O2 consumption."],
+q7:["During a 3-day fast, which substrate can provide net carbon for gluconeogenesis?",["Palmitate (16-carbon fatty acid)","Glycerol from triglyceride breakdown","Acetyl-CoA","Leucine","Acetoacetate"],1,"Glycerol enters as dihydroxyacetone phosphate and gives net glucose. Even-chain fatty acids, acetyl-CoA, purely ketogenic leucine and ketone bodies can't, because acetyl-CoA can't be converted to pyruvate and its carbons are lost as CO2 in the TCA cycle."],
+q8:["Within seconds of starting a sprint, glycogen breakdown in skeletal muscle increases before any change in circulating hormones. What directly activates muscle glycogen phosphorylase?",["Glucagon","Calcium released from the sarcoplasmic reticulum","Insulin","Glucose-6-phosphate","Cortisol"],1,"Calcium released during contraction (via calmodulin) and AMP directly activate muscle phosphorylase, linking fuel release to contraction. Muscle has no glucagon receptors; insulin and glucose-6-P inhibit breakdown."],
+q9:["Glucagon binding to hepatocytes leads to which change in glycogen enzymes?",["Phosphorylation activates glycogen synthase","Phosphorylation activates glycogen phosphorylase and inactivates glycogen synthase","Dephosphorylation activates glycogen phosphorylase","Dephosphorylation inactivates glycogen synthase","No change in phosphorylation"],1,"Glucagon raises cAMP and activates protein kinase A, which phosphorylates both enzymes: phosphorylase is switched on and synthase switched off. Insulin reverses this via protein phosphatase 1."],
+q10:["A 25-year-old man of Mediterranean descent develops dark urine and jaundice 2 days after starting trimethoprim-sulfamethoxazole. The smear shows bite cells and Heinz bodies. Which product of the deficient pathway do his red cells lack?",["ATP","NADPH","2,3-BPG","Ribose-5-phosphate","NADH"],1,"G6PD deficiency: without NADPH from the pentose phosphate pathway, red cells can't keep glutathione reduced, so oxidant drugs damage hemoglobin and membranes. ATP shortage (pyruvate kinase deficiency) causes hemolysis without Heinz bodies."],
+q11:["A fasting patient has high levels of malonyl-CoA in the liver because of an experimental drug. Which pathway will be most directly inhibited?",["Fatty acid synthesis","β-oxidation of long-chain fatty acids","Ketone body use by muscle","Glycogen breakdown","Gluconeogenesis from lactate"],1,"Malonyl-CoA, the first intermediate of fatty acid synthesis, inhibits CPT-1, so long-chain fatty acids can't enter mitochondria for β-oxidation. This prevents the cell from making and burning fat simultaneously."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["2,3-BPG","Red cell molecule that lowers hemoglobin's oxygen affinity"],["Acetyl-CoA","Two-carbon unit feeding the TCA cycle, fat synthesis and ketones"],["ATP synthase","Membrane turbine using proton flow to make ATP"],["Bite cell","Red cell with a piece removed by the spleen, seen in G6PD deficiency"],["Cori cycle","Lactate from muscle and red cells recycled to glucose by the liver"],["Cyanide","Complex IV inhibitor preventing oxygen use"],["F-2,6-BP","Fructose-2,6-bisphosphate: insulin-driven switch favoring glycolysis"],["G6PD","Rate-limiting enzyme of the pentose phosphate pathway"],["Glucokinase","Low-affinity, high-capacity liver and β-cell enzyme; the glucose sensor"],["Gluconeogenesis","Making new glucose from lactate, amino acids, glycerol"],["Glycogen phosphorylase","Rate-limiting enzyme of glycogen breakdown"],["Heinz bodies","Clumps of oxidized hemoglobin in red cells"],["Hexokinase","High-affinity enzyme trapping glucose in most cells"],["Km","Substrate concentration at half-maximal enzyme speed; low Km = high affinity"],["Lipoic acid","PDH cofactor targeted by arsenic"],["NADPH","Electron carrier for synthesis and antioxidant defense"],["Oxidative phosphorylation","ATP made using the proton gradient from electron transport"],["PDH","Pyruvate dehydrogenase: pyruvate to acetyl-CoA"],["PFK-1","Phosphofructokinase-1: rate-limiting enzyme of glycolysis"],["Protein kinase A","cAMP-activated enzyme that phosphorylates metabolic enzymes"],["Uncoupler","Lets protons bypass ATP synthase, making heat instead of ATP"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

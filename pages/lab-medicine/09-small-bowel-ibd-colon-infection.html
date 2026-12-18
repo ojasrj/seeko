@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GI and abdominal infection revision</title>
+<meta name="claude:search" content="An illustrated revision guide to small bowel disease, inflammatory bowel disease, gastric acid, pancreatitis, malabsorption, nutrition, colorectal polyps and cancer, diverticular disease, obstruction, appendicitis, peritonitis, ascites, intra-abdominal infection and food poisoning. Readers work through plain-English explanations, labelled diagrams and clickable single-best-answer MCQs with explanations, with a running score. Like a textbook chapter crossed with a question bank.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.map{background:#fff;border-radius:18px;padding:10px}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Gut, bowel and abdominal infection: the Lab Med GI syllabus, explained from scratch</h1>
+<p>This page walks through every point in the small bowel, inflammatory bowel disease, GI biochemistry and nutrition, large bowel and peritoneum, intra-abdominal infection and gastroenteritis sections of the syllabus. Any word that might not be obvious is explained in grey brackets the first time it appears. There are single best answer questions after every topic: click an option to see whether you were right and why.</p>
+<p>Click any organ on the map to jump to it.</p>
+<div class="score" id="score">MCQs: 0 answered, 0 correct</div>
+</div>
+<div class="map">
+<svg viewBox="0 0 400 420" width="100%" role="img" aria-label="Map of the abdominal organs with links to each section">
+<path d="M200 8 L212 92" stroke="#b9a3ab" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M50 70 Q120 40 225 70 Q240 110 205 140 Q150 160 90 150 Q45 130 50 70Z" fill="#c98a76"/>
+<text x="95" y="108">Liver</text>
+<a href="#infection"><ellipse cx="185" cy="150" rx="18" ry="11" fill="#7fa66b"/><text x="135" y="178">Gallbladder</text></a>
+<a href="#acid"><path d="M212 88 Q300 70 318 120 Q325 165 280 172 Q245 172 238 140 Q228 110 212 100Z" fill="#e79aaf"/><text x="252" y="128">Stomach</text></a>
+<a href="#pancreas"><path d="M238 192 Q290 178 335 188 Q330 200 290 202 Q255 206 238 200Z" fill="#f0c36a"/><text x="292" y="222">Pancreas</text></a>
+<path d="M262 172 Q270 200 250 212 Q228 222 222 200" stroke="#e79aaf" stroke-width="12" fill="none" stroke-linecap="round"/>
+<a href="#polyps"><path d="M95 345 V235 H325 V350 Q325 372 290 372 H240 V408" stroke="#d26a8a" stroke-width="24" fill="none" stroke-linejoin="round"/><text x="335" y="290">Colon</text></a>
+<a href="#small-bowel"><path d="M140 255 q20 -16 40 0 t40 0 t40 0 t20 10 q-10 22 -40 14 t-40 0 t-40 0 t-30 16 q10 22 40 14 t40 0 t40 0" stroke="#f1b2c3" stroke-width="13" fill="none" stroke-linecap="round"/><text x="150" y="340">Small bowel</text></a>
+<a href="#appendix"><path d="M95 352 q2 22 18 30" stroke="#d26a8a" stroke-width="7" fill="none" stroke-linecap="round"/><text x="10" y="400">Appendix</text></a>
+<a href="#diverticular"><text x="250" y="400">Sigmoid</text></a>
+</svg>
+</div>
+</div>
+</header>
+
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll">
+<a href="#small-bowel">Small bowel</a><a href="#ibd">IBD</a><a href="#acid">Gastric acid</a><a href="#pancreas">Pancreatitis</a><a href="#malabsorption">Malabsorption</a><a href="#nutrition">Nutrition, TPN, refeeding</a><a href="#polyps">Polyps</a><a href="#crc">Colorectal cancer</a><a href="#diverticular">Diverticular</a><a href="#obstruction">Obstruction</a><a href="#appendix">Appendicitis</a><a href="#peritonitis">Peritonitis</a><a href="#ascites">Ascites</a><a href="#infection">Intra-abdominal sepsis</a><a href="#gastro">Gastroenteritis</a><a href="#glossary">Glossary</a>
+</div></nav>
+
+<main>
+
+<!-- ============ SMALL BOWEL ============ -->
+<section id="small-bowel">
+<h2>1. Small intestinal disease</h2>
+<p>The small intestine (duodenum, then jejunum, then ileum, about 6 m long) is where almost all nutrients are absorbed. To do that it needs a huge surface area, which it gets from <span class="t">villi</span> <span class="d">(finger-like projections of the lining, each about 1 mm tall)</span>. Between the villi are <span class="t">crypts</span> <span class="d">(little pits at the base where new lining cells are made and then migrate up the villus)</span>. Most small bowel diseases make sense once you ask: is the problem the lining, the blood supply, or the structure?</p>
+
+<h3>Coeliac disease</h3>
+<p><b>What it is:</b> an <span class="t">immune-mediated enteropathy</span> <span class="d">(disease of the intestine caused by the immune system)</span> triggered by <span class="t">gluten</span> <span class="d">(a protein in wheat, barley and rye; the toxic part is called gliadin)</span> in people who are genetically susceptible. It affects about 1 in 100 people in the UK, but most are undiagnosed.</p>
+
+<h4>Pathogenesis: how gluten damages the gut, step by step</h4>
+<div class="steps">
+<div><b>1. Gluten eaten</b>Gliadin is unusually hard to digest, so long fragments reach the lining intact.</div>
+<div><b>2. tTG modifies it</b>The enzyme <i>tissue transglutaminase</i> (tTG) <span class="d">(an enzyme in the gut wall)</span> deamidates gliadin, adding negative charges.</div>
+<div><b>3. HLA presents it</b>Modified gliadin binds tightly to <span class="t">HLA-DQ2 or DQ8</span> <span class="d">(immune "display" molecules; about 95% of patients carry DQ2)</span>.</div>
+<div><b>4. T cells attack</b>CD4 T cells react, release cytokines and drive B cells to make antibodies to tTG.</div>
+<div><b>5. Lining destroyed</b>Villi flatten, crypts lengthen, and lymphocytes pour into the lining.</div>
+</div>
+
+<figure>
+<svg viewBox="0 0 640 230" width="100%" role="img" aria-label="Normal small bowel lining with tall villi compared with coeliac lining that is flat with deep crypts and many lymphocytes">
+<text x="160" y="18" class="hd" text-anchor="middle">Normal</text>
+<text x="480" y="18" class="hd" text-anchor="middle">Coeliac disease</text>
+<g class="fp sr" stroke-width="1.5">
+<rect x="40" y="40" width="24" height="110" rx="12"/><rect x="85" y="40" width="24" height="110" rx="12"/><rect x="130" y="40" width="24" height="110" rx="12"/><rect x="175" y="40" width="24" height="110" rx="12"/><rect x="220" y="40" width="24" height="110" rx="12"/><rect x="265" y="40" width="24" height="110" rx="12"/>
+</g>
+<rect x="20" y="148" width="290" height="10" class="fr"/>
+<g class="fr"><rect x="70" y="158" width="9" height="30"/><rect x="115" y="158" width="9" height="30"/><rect x="160" y="158" width="9" height="30"/><rect x="205" y="158" width="9" height="30"/><rect x="250" y="158" width="9" height="30"/></g>
+<rect x="340" y="140" width="290" height="18" class="fp sr" stroke-width="1.5"/>
+<g class="fr"><rect x="365" y="158" width="11" height="58"/><rect x="405" y="158" width="11" height="58"/><rect x="445" y="158" width="11" height="58"/><rect x="485" y="158" width="11" height="58"/><rect x="525" y="158" width="11" height="58"/><rect x="565" y="158" width="11" height="58"/><rect x="600" y="158" width="11" height="58"/></g>
+<g class="ft"><circle cx="355" cy="149" r="3.5"/><circle cx="375" cy="146" r="3.5"/><circle cx="395" cy="151" r="3.5"/><circle cx="420" cy="147" r="3.5"/><circle cx="440" cy="151" r="3.5"/><circle cx="462" cy="146" r="3.5"/><circle cx="485" cy="150" r="3.5"/><circle cx="505" cy="147" r="3.5"/><circle cx="530" cy="151" r="3.5"/><circle cx="552" cy="146" r="3.5"/><circle cx="575" cy="150" r="3.5"/><circle cx="598" cy="147" r="3.5"/><circle cx="618" cy="151" r="3.5"/></g>
+<text x="480" y="112" text-anchor="middle">Villi gone: flat surface (villous atrophy)</text>
+<text x="480" y="130" text-anchor="middle" class="small">Teal dots: intraepithelial lymphocytes</text>
+<text x="160" y="214" text-anchor="middle" class="small">Short crypts under tall villi</text>
+<text x="480" y="230" text-anchor="middle" class="small">Long crypts (crypt hyperplasia)</text>
+</svg>
+<figcaption>The histological triad of coeliac disease: villous atrophy, crypt hyperplasia and raised intraepithelial lymphocytes. The severity is graded using the Marsh classification.</figcaption>
+</figure>
+
+<p><b>Histology terms:</b> <span class="t">villous atrophy</span> <span class="d">(villi shrink or disappear, so the surface goes flat)</span>, <span class="t">crypt hyperplasia</span> <span class="d">(crypts get longer as they try to replace lost cells faster)</span>, <span class="t">intraepithelial lymphocytes</span> <span class="d">(lymphocytes sitting among the surface lining cells; more than about 25 per 100 lining cells is abnormal)</span>. At endoscopy the duodenum can look abnormal: <span class="t">scalloping</span> <span class="d">(the circular folds look notched, like the edge of a scallop shell)</span>, loss of folds, a <span class="t">mosaic pattern</span> <span class="d">(cracked-paving look)</span>, and sometimes <span class="t">mucosal fissuring or furrowing</span> <span class="d">(fine grooves running along the lining)</span>. The endoscopy can also look normal, which is why biopsies are always taken.</p>
+
+<h4>Clinical features</h4>
+<div class="two">
+<div class="box"><h4>Gut</h4>Diarrhoea, <span class="t">steatorrhoea</span> <span class="d">(fatty, pale, bulky, foul-smelling stools that float and are hard to flush)</span>, bloating, abdominal pain, weight loss. Children: failure to thrive.</div>
+<div class="box"><h4>Outside the gut</h4>Iron deficiency anaemia (iron is absorbed in the duodenum, the worst-affected part), folate deficiency, osteoporosis (poor calcium and vitamin D absorption), fatigue, mouth ulcers, raised liver enzymes, <span class="t">dermatitis herpetiformis</span> <span class="d">(intensely itchy blistering rash on elbows, knees and buttocks, caused by IgA deposits in the skin)</span>.</div>
+</div>
+<p><b>Associations (who to test):</b> type 1 diabetes, autoimmune thyroid disease, Down syndrome, Turner syndrome, IgA deficiency, first-degree relatives, and anyone with unexplained iron deficiency or IBS-type symptoms.</p>
+<p><b>Complications:</b> <span class="t">hyposplenism</span> <span class="d">(the spleen works poorly, so patients need pneumococcal vaccination)</span>, <span class="t">enteropathy-associated T-cell lymphoma (EATL)</span> <span class="d">(a lymphoma arising from the inflamed gut lymphocytes)</span>, small bowel adenocarcinoma, osteoporosis, and <span class="t">refractory coeliac disease</span> <span class="d">(villous atrophy that persists despite a strict gluten-free diet)</span>.</p>
+
+<h4>Immunological testing: the key lab topic</h4>
+<div class="steps">
+<div><b>Step 1: still eating gluten?</b>The patient must eat gluten in more than one meal a day for at least 6 weeks before testing, or the antibodies fall and the test is falsely negative.</div>
+<div><b>Step 2: IgA tTG + total IgA</b>IgA anti-tTG is the first-line test. Always measure total IgA at the same time.</div>
+<div><b>Step 3: IgA deficient?</b>Selective IgA deficiency is more common in coeliac disease. If total IgA is low, IgA tests are meaningless, so use IgG-based tests (IgG DGP or IgG tTG).</div>
+<div><b>Step 4: EMA</b><span class="t">Endomysial antibody</span> <span class="d">(IgA antibody against the tissue around smooth muscle; its target is actually tTG)</span> is very specific and is used to confirm weakly positive tTG.</div>
+<div><b>Step 5: duodenal biopsy</b>Biopsies from the duodenal bulb and second part of the duodenum confirm the diagnosis in adults.</div>
+</div>
+<div class="pearl"><b>Pearl:</b> HLA-DQ2/DQ8 testing is useful only to <i>rule out</i> coeliac disease (negative predictive value close to 100%). Lots of healthy people carry DQ2, so a positive result means very little. Treatment is a lifelong strict gluten-free diet, and falling tTG levels show the patient is sticking to it.</div>
+
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+
+<h3>Other small bowel disease you should recognise</h3>
+<table class="stack"><thead><tr><th>Condition</th><th>What it is</th><th>Key clue</th></tr></thead><tbody>
+<tr><td>Whipple disease</td><td>Rare infection with <i>Tropheryma whipplei</i></td><td>Middle-aged man with malabsorption, joint pains and neurological signs; biopsy shows <span class="t">PAS-positive foamy macrophages</span> <span class="d">(immune cells stuffed with bacteria that stain magenta with periodic acid-Schiff)</span></td></tr>
+<tr><td>Small intestinal bacterial overgrowth (SIBO)</td><td>Too many colonic-type bacteria in the small bowel, usually where flow is slow (blind loops, strictures, diabetes)</td><td>Bloating, diarrhoea, B12 deficiency (bacteria eat B12) with high folate (bacteria make folate); hydrogen breath test</td></tr>
+<tr><td>Neuroendocrine tumour (carcinoid) of the ileum</td><td>Tumour of hormone-producing cells</td><td><span class="t">Carcinoid syndrome</span> <span class="d">(flushing, diarrhoea, wheeze, right heart valve disease)</span> appears only once there are liver metastases, because the liver normally breaks down the serotonin; urinary 5-HIAA is raised</td></tr>
+<tr><td>Tropical sprue</td><td>Villous atrophy after time in the tropics, probably infective</td><td>Malabsorption and folate deficiency in a returning traveller; coeliac serology negative</td></tr>
+</tbody></table>
+
+<h3>Vascular disorders and ischaemia</h3>
+<p><span class="t">Ischaemia</span> <span class="d">(not enough blood flow to meet a tissue's oxygen needs)</span> of the bowel happens when one of its three arteries, all branches of the aorta, is blocked or when blood pressure falls too low to perfuse it. Knowing which artery supplies which part explains where damage happens.</p>
+<figure>
+<svg viewBox="0 0 640 300" width="100%" role="img" aria-label="The aorta with its three gut arteries: coeliac trunk to the foregut, superior mesenteric artery to the midgut, inferior mesenteric artery to the hindgut, plus watershed areas">
+<rect x="70" y="10" width="34" height="280" rx="12" class="fr"/>
+<text x="87" y="300" text-anchor="middle" class="small">Aorta</text>
+<path d="M104 50 H200" class="sr" stroke-width="8" fill="none"/>
+<path d="M104 115 H200" class="sr" stroke-width="8" fill="none"/>
+<path d="M104 215 H200" class="sr" stroke-width="8" fill="none"/>
+<text x="212" y="46" class="hd">Coeliac trunk (T12) supplies the foregut</text>
+<text x="212" y="64" class="small">Oesophagus (lower), stomach, duodenum up to the ampulla, liver, gallbladder, pancreas, spleen</text>
+<text x="212" y="111" class="hd">Superior mesenteric artery, SMA (L1), supplies the midgut</text>
+<text x="212" y="129" class="small">Duodenum after the ampulla, jejunum, ileum, caecum, appendix, ascending colon,</text>
+<text x="212" y="145" class="small">first two-thirds of transverse colon. Emboli lodge here most: it leaves at a narrow angle.</text>
+<text x="212" y="211" class="hd">Inferior mesenteric artery, IMA (L3), supplies the hindgut</text>
+<text x="212" y="229" class="small">Last third of transverse colon, descending colon, sigmoid, upper rectum</text>
+<rect x="212" y="248" width="418" height="44" rx="8" class="ftb"/>
+<text x="222" y="266">Watershed areas (border zones between two arteries, most vulnerable to low flow):</text>
+<text x="222" y="284" class="small">Splenic flexure (Griffiths' point: SMA/IMA) and rectosigmoid (Sudeck's point: IMA/internal iliac)</text>
+</svg>
+</figure>
+
+<div class="two">
+<div class="box"><h4>Acute mesenteric ischaemia (small bowel, usually SMA)</h4>
+<p><b>Causes:</b> <span class="t">embolus</span> <span class="d">(a clot carried from elsewhere, classically from the left atrium in atrial fibrillation)</span> in about half; thrombosis on an atherosclerotic SMA; <span class="t">non-occlusive ischaemia</span> <span class="d">(arteries open but flow too low, e.g. shock, heart failure, vasopressor drugs)</span>; mesenteric venous thrombosis.</p>
+<p><b>Classic picture:</b> sudden severe abdominal pain that is <i>out of proportion to the examination</i> (the abdomen feels soft early on), in an older patient with AF. Then vomiting, bloody diarrhoea and, as the bowel dies, peritonitis and shock.</p>
+<p><b>Labs:</b> raised lactate and metabolic acidosis (dead tissue makes lactic acid), raised white cell count. A normal lactate does not exclude it early on. <b>Test of choice:</b> CT angiography. Untreated mortality is very high, so treatment (revascularisation, resection of dead bowel) is urgent.</p></div>
+<div class="box"><h4>Chronic mesenteric ischaemia</h4>
+<p>Atherosclerosis narrows two or more gut arteries. Pain comes 15 to 60 minutes after eating, when the gut needs more blood: <span class="t">intestinal angina</span> <span class="d">(gut pain from too little blood flow, like heart angina)</span>. Patients start to fear food, so they lose weight. Usually a smoker with vascular disease elsewhere.</p>
+<h4>Ischaemic colitis (large bowel)</h4>
+<p>The commonest form of gut ischaemia. Usually from low flow rather than a blockage, so it hits the watershed areas. Presents with crampy left-sided pain and bloody diarrhoea in an older person. CT may show <span class="t">thumbprinting</span> <span class="d">(rounded indentations of the bowel wall from swelling and bleeding under the lining)</span>. Most settle with supportive treatment.</p></div>
+</div>
+<p>Other vascular lesions: <span class="t">angiodysplasia</span> <span class="d">(fragile dilated vessels in the bowel wall, common in older people, cause of painless bleeding and iron deficiency; linked with aortic stenosis)</span>.</p>
+
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+
+<h3>Congenital anomalies: Meckel's diverticulum</h3>
+<p>A <span class="t">diverticulum</span> <span class="d">(an outpouching, or pocket, of the bowel wall)</span>. In the embryo, the gut is connected to the yolk sac by the <span class="t">vitello-intestinal (omphalomesenteric) duct</span> <span class="d">(a tube between the fetal gut and the yolk sac that should disappear by about week 7)</span>. If part of it persists, you get a pouch on the ileum: Meckel's diverticulum. It is a <span class="t">true diverticulum</span> <span class="d">(contains all layers of the bowel wall, unlike the "false" diverticula of the colon)</span>.</p>
+<div class="rule2">
+<div><b>2%</b>of the population</div><div><b>2 ft</b>(60 cm) from the ileocaecal valve</div><div><b>2 in</b>(5 cm) long</div><div><b>2 types</b>of ectopic tissue: gastric and pancreatic</div><div><b>Under 2</b>years old at presentation, typically</div><div><b>2 : 1</b>male to female</div>
+</div>
+<p><span class="t">Ectopic</span> <span class="d">(in the wrong place)</span> gastric lining makes acid, which ulcerates the neighbouring ileum. Hence the classic presentation: <b>painless, heavy rectal bleeding in a young child</b>, often maroon or brick red. Other presentations: obstruction, <span class="t">intussusception</span> <span class="d">(one segment of bowel telescopes into the next, like a collapsing telescope)</span>, <span class="t">volvulus</span> <span class="d">(a loop of bowel twists around its own blood supply)</span>, or inflammation that mimics appendicitis. Most cause no problems at all.</p>
+<p><b>Investigation:</b> <span class="t">technetium-99m pertechnetate scan ("Meckel's scan")</span> <span class="d">(a radioactive tracer that is taken up by gastric lining cells, so the pouch lights up away from the stomach)</span>.</p>
+<p>Other congenital anomalies to know: <b>malrotation with midgut volvulus</b> (bilious, i.e. green, vomiting in a newborn is a surgical emergency until proven otherwise), <b>duodenal atresia</b> <span class="d">(the duodenum is blocked from birth; "double bubble" on X-ray; associated with Down syndrome)</span>, and <b>Hirschsprung disease</b> <span class="d">(absent nerve cells in the wall of the distal colon, so it cannot relax; delayed passage of meconium, the first stool)</span>.</p>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<!-- ============ IBD ============ -->
+<section id="ibd" class="band">
+<h2>2. Inflammatory bowel disease</h2>
+<p><span class="t">Inflammatory bowel disease (IBD)</span> <span class="d">(chronic, relapsing inflammation of the gut not caused by infection)</span> has two main forms: <b>ulcerative colitis (UC)</b> and <b>Crohn's disease</b>. The cause is an abnormal immune response to gut bacteria in genetically susceptible people. Both usually start between 15 and 40. Don't confuse it with IBS (irritable bowel syndrome), which has symptoms but no inflammation.</p>
+
+<figure>
+<svg viewBox="0 0 640 330" width="100%" role="img" aria-label="Distribution of ulcerative colitis, continuous from the rectum, compared with Crohn's disease, patchy anywhere with terminal ileum involvement, and depth of inflammation in the wall">
+<text x="150" y="18" class="hd" text-anchor="middle">Ulcerative colitis</text>
+<text x="480" y="18" class="hd" text-anchor="middle">Crohn's disease</text>
+<path d="M50 200 V50 H260 V180 Q260 205 220 205 H180 V245" stroke="#c9b3bb" stroke-width="22" fill="none" stroke-linejoin="round"/>
+<path d="M180 245 V205 H220 Q260 205 260 180 V95" class="sr" stroke-width="22" fill="none" stroke-linejoin="round"/>
+<text x="150" y="130" text-anchor="middle" class="small">Continuous,</text><text x="150" y="146" text-anchor="middle" class="small">starts at rectum</text>
+<path d="M380 200 V50 H590 V180 Q590 205 550 205 H510 V245" stroke="#c9b3bb" stroke-width="22" fill="none" stroke-linejoin="round"/>
+<path d="M340 205 H380" stroke="#c9b3bb" stroke-width="14" fill="none"/>
+<path d="M345 205 H380 V180" class="sr" stroke-width="14" fill="none"/>
+<path d="M440 50 H480" class="sr" stroke-width="22" fill="none"/>
+<path d="M590 110 V140" class="sr" stroke-width="22" fill="none"/>
+<circle cx="510" cy="252" r="7" class="fr"/>
+<text x="345" y="235" class="small">Terminal ileum</text>
+<text x="485" y="130" text-anchor="middle" class="small">Skip lesions</text><text x="485" y="146" text-anchor="middle" class="small">mouth to anus</text>
+<text x="528" y="258" class="small">Perianal</text>
+<g>
+<text x="20" y="282" class="small">Mucosa</text><text x="20" y="298" class="small">Submucosa</text><text x="20" y="314" class="small">Muscle</text><text x="20" y="330" class="small">Serosa</text>
+<rect x="100" y="272" width="200" height="14" class="fr"/><rect x="100" y="288" width="200" height="14" class="fp"/><rect x="100" y="304" width="200" height="14" class="fp"/><rect x="100" y="320" width="200" height="10" class="fp"/>
+<rect x="430" y="272" width="200" height="14" class="fr"/><rect x="430" y="288" width="200" height="14" class="fr"/><rect x="430" y="304" width="200" height="14" class="fr"/><rect x="430" y="320" width="200" height="10" class="fr"/>
+<text x="345" y="300" class="small">Transmural</text><text x="345" y="316" class="small">(full thickness)</text>
+</g>
+</svg>
+<figcaption>UC: mucosa only, continuous, colon only. Crohn's: full thickness, patchy, anywhere from mouth to anus, terminal ileum most often.</figcaption>
+</figure>
+
+<div class="scroll"><table class="stack"><thead><tr><th>Feature</th><th>Ulcerative colitis</th><th>Crohn's disease</th></tr></thead><tbody>
+<tr><td>Where</td><td>Rectum always involved, spreading back continuously; colon only (apart from <span class="t">backwash ileitis</span> <span class="d">, mild inflammation of the last bit of ileum next to severe caecal disease</span>)</td><td>Anywhere from mouth to anus; terminal ileum and caecum commonest; rectum often spared; perianal disease</td></tr>
+<tr><td>Pattern</td><td>Continuous</td><td><span class="t">Skip lesions</span> <span class="d">(diseased patches with normal bowel between)</span></td></tr>
+<tr><td>Depth</td><td>Mucosa and superficial submucosa</td><td><span class="t">Transmural</span> <span class="d">(whole thickness of the wall)</span>, so fistulae, abscesses and strictures</td></tr>
+<tr><td>Histology</td><td><span class="t">Crypt abscesses</span> <span class="d">(neutrophils packed inside crypts)</span>, crypt distortion, <span class="t">goblet cell depletion</span> <span class="d">(loss of mucus-making cells)</span></td><td><span class="t">Non-caseating granulomas</span> <span class="d">(tight clusters of macrophages without central dead tissue; found in only about a third of biopsies)</span>, lymphoid aggregates, fissuring ulcers</td></tr>
+<tr><td>Macroscopic and imaging</td><td><span class="t">Pseudopolyps</span> <span class="d">(islands of surviving lining between ulcers)</span>; chronic disease gives a <span class="t">lead-pipe colon</span> <span class="d">(smooth tube with no haustra, the normal folds)</span></td><td><span class="t">Cobblestoning</span> <span class="d">(deep linear ulcers criss-crossing swollen lining)</span>, <span class="t">creeping fat</span> <span class="d">(fat from the mesentery wraps around the bowel)</span>, <span class="t">rose-thorn ulcers</span>, <span class="t">string sign</span> <span class="d">(narrowed ileum on contrast studies)</span></td></tr>
+<tr><td>Main symptoms</td><td>Bloody diarrhoea with mucus, urgency, <span class="t">tenesmus</span> <span class="d">(feeling of needing to pass stool even when the rectum is empty)</span></td><td>Abdominal pain (often right lower), diarrhoea (often non-bloody), weight loss, mouth ulcers, perianal fistulae</td></tr>
+<tr><td>Smoking</td><td>Protective (UC is commoner in ex-smokers)</td><td>Makes it worse</td></tr>
+<tr><td>Serology</td><td>p-ANCA often positive</td><td>ASCA <span class="d">(anti-Saccharomyces cerevisiae antibodies)</span> often positive</td></tr>
+<tr><td>Complications</td><td><span class="t">Toxic megacolon</span> <span class="d">(acutely dilated, inflamed colon that can perforate)</span>, colorectal cancer, primary sclerosing cholangitis</td><td><span class="t">Fistulae</span> <span class="d">(abnormal tunnels between bowel and another surface, e.g. skin, bladder, vagina)</span>, strictures causing obstruction, abscesses, malabsorption (B12, bile acids), gallstones, oxalate kidney stones</td></tr>
+<tr><td>Surgery</td><td>Removing the colon and rectum cures it</td><td>Not curative; recurs, often at the join</td></tr>
+</tbody></table></div>
+
+<div class="pearl"><b>Why Crohn's gives gallstones and kidney stones:</b> the terminal ileum reabsorbs bile acids. If it is diseased or removed, bile acids are lost, so bile becomes more likely to form cholesterol stones. In the colon, unabsorbed fat binds calcium, so oxalate is left free, absorbed, and forms calcium oxalate kidney stones. The terminal ileum is also where B12 is absorbed.</div>
+
+<h3>Extra-intestinal manifestations</h3>
+<p>These are effects of IBD outside the gut. A useful way to learn them is whether they follow the activity of the bowel disease.</p>
+<div class="two">
+<div class="box"><h4>Flare with gut activity</h4>
+<ul><li>Peripheral arthritis of large joints (knees, ankles)</li>
+<li><span class="t">Erythema nodosum</span> <span class="d">(tender red lumps on the shins from inflamed fat under the skin)</span></li>
+<li><span class="t">Episcleritis</span> <span class="d">(mild redness of the white of the eye, not painful to vision)</span></li>
+<li>Mouth ulcers</li></ul></div>
+<div class="box"><h4>Independent of gut activity</h4>
+<ul><li><span class="t">Uveitis</span> <span class="d">(inflammation inside the eye: painful red eye, blurred vision, photophobia; urgent)</span></li>
+<li>Axial spondyloarthritis and sacroiliitis <span class="d">(inflammation of the spine and pelvic joints)</span></li>
+<li><span class="t">Primary sclerosing cholangitis (PSC)</span> <span class="d">(inflammation and scarring of the bile ducts; strongly linked to UC; raised ALP)</span></li>
+<li><span class="t">Pyoderma gangrenosum</span> <span class="d">(rapidly enlarging painful ulcer with a purple overhanging edge)</span>, which does not reliably follow activity</li></ul></div>
+</div>
+<p>Also: anaemia (iron deficiency, B12, chronic disease), osteoporosis (steroids, malabsorption) and venous thromboembolism (IBD is pro-thrombotic, especially in flares, so inpatients need clot prophylaxis even if bleeding).</p>
+
+<h3>Tests for inflammation in the GI tract</h3>
+<p><span class="t">Faecal calprotectin</span> <span class="d">(a protein released by neutrophils; when neutrophils flood the bowel wall, it appears in the stool)</span> is the key test. It is measured in a stool sample and tells you whether there is inflammation in the bowel.</p>
+<ul>
+<li><b>Main use:</b> separating IBD from IBS in adults with lower GI symptoms when cancer is not suspected. A low result (commonly below about 50 µg/g) makes IBD very unlikely, avoiding colonoscopy.</li>
+<li><b>Also used</b> to monitor IBD activity and predict relapse.</li>
+<li><b>False positives:</b> NSAIDs, gastroenteritis, colorectal cancer, diverticulitis, polyps. It shows inflammation, not which disease.</li>
+</ul>
+<p>Blood tests support it: CRP and ESR (raised in flares, though CRP can stay normal in UC), low albumin (inflammation and protein loss), raised platelets, anaemia. Stool cultures and <i>C. difficile</i> testing are essential in a flare, to exclude infection before stronger immune suppression.</p>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+
+<!-- ============ ACID ============ -->
+<section id="acid" class="band">
+<h2>3. Control of gastric acid secretion</h2>
+<p>Stomach acid kills microbes, starts protein digestion (by activating pepsin) and helps absorb iron and B12. It is made by <span class="t">parietal cells</span> <span class="d">(cells in the body and fundus of the stomach that also make intrinsic factor, needed for B12 absorption)</span>. The final step is a pump, the <span class="t">H+/K+ ATPase (proton pump)</span> <span class="d">(swaps hydrogen ions into the stomach for potassium ions, using energy from ATP)</span>.</p>
+<figure>
+<svg viewBox="0 0 640 300" width="100%" role="img" aria-label="Parietal cell regulation: vagus nerve acetylcholine, gastrin from G cells and histamine from ECL cells stimulate acid; somatostatin from D cells inhibits">
+<g><rect x="20" y="20" width="160" height="44" rx="8" class="fp"/><text x="100" y="47" text-anchor="middle">Vagus nerve: ACh</text></g>
+<g><rect x="240" y="20" width="170" height="44" rx="8" class="fp"/><text x="325" y="47" text-anchor="middle">ECL cell: histamine</text></g>
+<g><rect x="20" y="163" width="160" height="44" rx="8" class="fp"/><text x="100" y="190" text-anchor="middle">G cell (antrum): gastrin</text></g>
+<g><rect x="20" y="240" width="160" height="44" rx="8" class="ftb"/><text x="100" y="267" text-anchor="middle">D cell: somatostatin</text></g>
+<rect x="230" y="120" width="220" height="130" rx="18" class="fc sr" stroke-width="2"/>
+<text x="340" y="172" text-anchor="middle" class="hd">Parietal cell</text>
+<text x="340" y="232" text-anchor="middle" class="small">PPIs (e.g. omeprazole) block the pump</text>
+<circle cx="265" cy="120" r="14" class="fr"/><text x="265" y="124" text-anchor="middle" style="fill:#fff;font-size:11px">M3</text>
+<circle cx="325" cy="120" r="14" class="fr"/><text x="325" y="124" text-anchor="middle" style="fill:#fff;font-size:11px">H2</text>
+<circle cx="230" cy="185" r="14" class="fr"/><text x="230" y="189" text-anchor="middle" style="fill:#fff;font-size:10px">CCK2</text>
+<circle cx="450" cy="185" r="14" class="ft"/><text x="450" y="189" text-anchor="middle" style="fill:#fff;font-size:10px">pump</text>
+<rect x="490" y="150" width="140" height="70" rx="10" class="fp"/><text x="560" y="180" text-anchor="middle">Stomach lumen</text><text x="560" y="198" text-anchor="middle" class="hd">HCl</text>
+<path d="M100 64 V95 H265 V104" class="sk" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M325 64 V104" class="sk" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M180 185 H214" class="sk" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M160 163 L235 70" class="sk" stroke-width="1.5" fill="none" marker-end="url(#ah)"/>
+<path d="M464 185 H486" class="st" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<path d="M100 240 V211" class="st" stroke-width="1.5" stroke-dasharray="4 3" fill="none" marker-end="url(#ah)"/>
+<path d="M180 262 L240 240" class="st" stroke-width="1.5" stroke-dasharray="4 3" fill="none" marker-end="url(#ah)"/>
+<text x="345" y="98" class="small">H2 blockers (famotidine) act here</text>
+<text x="200" y="300" class="small">Dashed teal = inhibition</text>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="context-stroke" stroke-width="1.6"/></marker></defs>
+</svg>
+<figcaption>Three stimulants (acetylcholine, gastrin, histamine) and one main brake (somatostatin). Histamine is the most important amplifier: gastrin works mainly by making ECL cells release histamine.</figcaption>
+</figure>
+<ul>
+<li><b>Acetylcholine (ACh)</b> from the vagus nerve acts on M3 receptors on parietal cells, and also stimulates ECL and G cells.</li>
+<li><b>Gastrin</b> is a hormone from <span class="t">G cells</span> <span class="d">(in the antrum, the lower part of the stomach)</span>, released in response to protein in food, stomach stretch and vagal input. It acts on CCK2 receptors on parietal cells and, more importantly, on ECL cells.</li>
+<li><b>Histamine</b> from <span class="t">ECL cells</span> <span class="d">(enterochromaffin-like cells, near parietal cells)</span> acts on H2 receptors. This is why H2 blockers work.</li>
+<li><b>Somatostatin</b> from <span class="t">D cells</span> is released when the stomach becomes very acidic (pH below about 3). It switches off G cells, ECL cells and parietal cells: a negative feedback loop.</li>
+</ul>
+<h4>The three phases of secretion</h4>
+<div class="steps">
+<div><b>Cephalic (~30%)</b>Seeing, smelling, thinking about food. Vagus nerve drives it.</div>
+<div><b>Gastric (~60%)</b>Food in the stomach: stretch and protein release gastrin.</div>
+<div><b>Intestinal (~10%)</b>Food reaching the duodenum. Mostly <i>inhibitory</i>: secretin, CCK and GIP slow acid and stomach emptying.</div>
+</div>
+<div class="pearl"><b>Clinical links:</b> <span class="t">Zollinger-Ellison syndrome</span> <span class="d">(a gastrin-secreting tumour, a gastrinoma, usually in the pancreas or duodenum; about a quarter are part of MEN1)</span> causes huge acid output, with multiple or unusual ulcers (e.g. in the jejunum) and diarrhoea, because acid inactivates pancreatic enzymes. <i>H. pylori</i> in the antrum reduces somatostatin, raising gastrin and acid, which causes duodenal ulcers. PPIs raise gastrin as a feedback response, so they must be stopped before a fasting gastrin test.</div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+
+<!-- ============ PANCREATITIS ============ -->
+<section id="pancreas" class="band">
+<h2>4. Pancreatitis</h2>
+<p>The pancreas has two jobs: <span class="t">exocrine</span> <span class="d">(making digestive enzymes and bicarbonate, released into the duodenum)</span> and <span class="t">endocrine</span> <span class="d">(making hormones, e.g. insulin and glucagon, released into the blood)</span>. Its enzymes are made as inactive precursors, e.g. <span class="t">trypsinogen</span> <span class="d">(the inactive form of trypsin, a protein-digesting enzyme)</span>, so they don't digest the pancreas itself.</p>
+
+<h3>Acute pancreatitis</h3>
+<div class="steps">
+<div><b>Trigger</b>Gallstone blocks the ampulla, or alcohol damages the acinar cells</div>
+<div><b>Early activation</b>Trypsinogen turns into trypsin <i>inside</i> the pancreas</div>
+<div><b>Autodigestion</b>Trypsin activates other enzymes; the pancreas starts digesting itself</div>
+<div><b>Inflammation</b>Swelling, leaky vessels, fluid shift into the abdomen</div>
+<div><b>Systemic effect</b>Can spread to <span class="t">SIRS</span> <span class="d">(body-wide inflammatory response)</span>, shock, ARDS and kidney failure</div>
+</div>
+<p><b>Causes</b> (mnemonic "I GET SMASHED"): Idiopathic, <b>Gallstones</b> (commonest in UK), <b>Ethanol</b> (alcohol), Trauma, Steroids, Mumps and other viruses, Autoimmune (IgG4), Scorpion venom, Hypertriglyceridaemia and hypercalcaemia, ERCP, Drugs (e.g. azathioprine, thiazides, sodium valproate).</p>
+<p><b>Clinical features:</b> severe constant epigastric pain radiating to the back, eased by leaning forward; vomiting; tachycardia and fever. Rare signs of haemorrhagic pancreatitis: <span class="t">Grey Turner's sign</span> <span class="d">(bruising of the flanks)</span> and <span class="t">Cullen's sign</span> <span class="d">(bruising around the umbilicus)</span>, from blood tracking through the tissues.</p>
+<p><b>Diagnosis needs 2 of 3:</b> typical pain; serum lipase or amylase more than 3 times the upper limit of normal; typical imaging findings. Lipase stays raised longer and is more specific. Amylase can be normal in alcoholic or late presentations and raised in other conditions (perforation, mesenteric ischaemia, salivary disease). <b>Amylase level does not show severity.</b></p>
+<p><b>Severity:</b> the modified Glasgow (Imrie) score at 48 hours ("PANCREAS": PaO2 low, Age over 55, Neutrophils (WCC) high, Calcium low, Renal (urea) high, Enzymes (LDH/AST) high, Albumin low, Sugar high); a score of 3 or more predicts severe disease. A CRP above 150 mg/L at 48 hours also suggests severe disease. Ultrasound looks for gallstones in everyone.</p>
+<div class="pearl"><b>Why calcium falls:</b> released lipase breaks down fat into fatty acids, which bind calcium and form chalky deposits: <span class="t">fat necrosis by saponification</span> <span class="d">(fat turned into "soap" with calcium)</span>. This is seen on histology as fat cells with pale ghost outlines and calcium deposits. Low calcium is a sign of severity.</div>
+<p><b>Complications:</b> <span class="t">pancreatic necrosis</span> <span class="d">(dead pancreatic tissue, which can become infected)</span>, <span class="t">pseudocyst</span> <span class="d">(a collection of pancreatic fluid walled off by fibrous tissue, not epithelium, forming after about 4 weeks)</span>, ARDS, AKI, hypocalcaemia, hyperglycaemia, splenic vein thrombosis.</p>
+
+<h3>Chronic pancreatitis</h3>
+<p>Repeated inflammation causes permanent scarring and loss of function. Causes: alcohol (main), smoking, cystic fibrosis, autoimmune, recurrent acute attacks. Features: recurrent pain, then <b>exocrine failure</b> (steatorrhoea, weight loss, fat-soluble vitamin deficiency) and <b>endocrine failure</b> (diabetes, called type 3c). CT shows <span class="t">pancreatic calcification</span> <span class="d">(chalky spots in the pancreas)</span>. Amylase and lipase are often normal because little gland is left. <b>Faecal elastase</b> <span class="d">(a pancreatic enzyme that survives passage through the gut; a low level means pancreatic insufficiency)</span> is the key lab test.</p>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+</section>
+
+<!-- ============ MALABSORPTION ============ -->
+<section id="malabsorption" class="band">
+<h2>5. Malabsorption</h2>
+<p><span class="t">Malabsorption</span> <span class="d">(the gut fails to take up nutrients properly)</span> can happen at three stages. Think of it like a factory: the raw material has to be broken down, carried in through the wall, then shipped out.</p>
+<div class="two">
+<div class="box"><h4>1. Luminal (digestion fails)</h4>Pancreatic insufficiency (chronic pancreatitis, cystic fibrosis, cancer); bile acid deficiency (biliary obstruction, ileal disease or resection); SIBO; Zollinger-Ellison (acid inactivates enzymes).</div>
+<div class="box"><h4>2. Mucosal (lining fails)</h4>Coeliac disease, Crohn's, tropical sprue, Whipple disease, Giardia, lactase deficiency, short bowel after resection.</div>
+<div class="box"><h4>3. Post-mucosal (transport out fails)</h4>Lymphatic obstruction: lymphoma, <span class="t">intestinal lymphangiectasia</span> <span class="d">(dilated gut lymph vessels that leak protein and fat)</span>.</div>
+</div>
+<h4>What gets absorbed where</h4>
+<table class="stack"><thead><tr><th>Site</th><th>Absorbs</th><th>So disease here causes</th></tr></thead><tbody>
+<tr><td>Duodenum and upper jejunum</td><td>Iron, folate, calcium</td><td>Iron and folate deficiency (coeliac)</td></tr>
+<tr><td>Jejunum</td><td>Most sugars, amino acids, fats</td><td>Weight loss, steatorrhoea</td></tr>
+<tr><td>Terminal ileum</td><td>Vitamin B12 (bound to intrinsic factor) and bile acids</td><td>B12 deficiency, bile acid diarrhoea, gallstones (Crohn's, resection)</td></tr>
+</tbody></table>
+<p><b>Clinical features:</b> diarrhoea, steatorrhoea, weight loss, bloating, plus signs of what is missing: anaemia (iron, folate, B12), bruising (vitamin K), bone pain and osteomalacia (vitamin D), night blindness (vitamin A), oedema (protein), neuropathy (B12). Vitamins A, D, E and K are <span class="t">fat-soluble</span> <span class="d">(need fat and bile to be absorbed)</span>, so they go missing whenever fat is malabsorbed.</p>
+<h4>Diagnosis</h4>
+<ul>
+<li><b>Bloods:</b> FBC, ferritin, folate, B12, albumin, calcium, vitamin D, clotting (PT is prolonged by vitamin K deficiency).</li>
+<li><b>Coeliac serology</b> (the commonest cause in the UK).</li>
+<li><b>Faecal elastase</b> for pancreatic insufficiency.</li>
+<li><b>SeHCAT scan</b> <span class="d">(a radiolabelled bile acid is swallowed; if less than about 15% remains after 7 days, bile acids are being lost)</span> for bile acid malabsorption.</li>
+<li><b>Hydrogen breath test</b> <span class="d">(bacteria ferment sugar and make hydrogen, which is breathed out)</span> for SIBO and lactose intolerance.</li>
+<li><b>Endoscopy with biopsy</b>, small bowel imaging (MRI, capsule endoscopy) for Crohn's.</li>
+</ul>
+<div class="mcq" data-q="q15"></div>
+</section>
+
+<!-- ============ NUTRITION ============ -->
+<section id="nutrition" class="band">
+<h2>6. Nutritional assessment, support, TPN and refeeding</h2>
+<h3>Nutritional assessment</h3>
+<p>About a third of patients admitted to hospital are at risk of malnutrition. In the UK, everyone admitted is screened with <span class="t">MUST</span> <span class="d">(Malnutrition Universal Screening Tool)</span>, which scores three things:</p>
+<div class="steps"><div><b>BMI</b>Under 20 scores 1, under 18.5 scores 2</div><div><b>Weight loss</b>Unplanned loss over 3 to 6 months: 5 to 10% scores 1, over 10% scores 2</div><div><b>Acute illness</b>No intake, or likely none, for more than 5 days scores 2</div><div><b>Total</b>0 low risk, 1 medium, 2 or more high: refer to a dietitian</div></div>
+<p>A full assessment also covers history (intake, appetite, swallowing), examination (muscle wasting, oedema, which can hide weight loss), and bloods. Albumin is a poor marker of nutrition: it falls fast in any inflammation because the liver switches to making acute-phase proteins.</p>
+<h3>Nutritional support: the hierarchy</h3>
+<p>Rule: <b>if the gut works, use it.</b> Enteral feeding keeps the gut lining healthy and is safer than feeding into a vein.</p>
+<div class="steps">
+<div><b>Oral</b>Food fortification, snacks, oral nutritional supplements ("sip feeds")</div>
+<div><b>Enteral tube</b><span class="t">NG tube</span> <span class="d">(nasogastric: nose to stomach; position checked by aspirate pH 5.5 or below, or chest X-ray)</span>; NJ tube <span class="d">(nose to jejunum, bypasses the stomach)</span>; long term: <span class="t">PEG</span> <span class="d">(percutaneous endoscopic gastrostomy: tube through the abdominal wall into the stomach)</span></div>
+<div><b>Parenteral</b>Nutrition straight into a vein, only when the gut cannot be used or cannot absorb enough (intestinal failure, obstruction, high-output fistula, severe short bowel)</div>
+</div>
+<h3>Complications of total parenteral nutrition (TPN)</h3>
+<p><span class="t">TPN</span> <span class="d">(total parenteral nutrition: all nutrients given intravenously, usually through a central venous catheter because the solution is so concentrated it damages small veins)</span>.</p>
+<div class="two">
+<div class="box"><h4>Line (catheter) complications</h4><ul><li>At insertion: pneumothorax, bleeding, arterial puncture, malposition</li><li><b>Catheter-related bloodstream infection</b>: the most important. Organisms: coagulase-negative staphylococci, <i>S. aureus</i>, Gram-negatives and <i>Candida</i> (yeasts love the glucose and fat). Suspect it with fever or rigors, especially when the line is flushed.</li><li>Line thrombosis, occlusion, air embolism</li></ul></div>
+<div class="box"><h4>Metabolic complications</h4><ul><li>Hyperglycaemia (high glucose load), hypoglycaemia if stopped suddenly</li><li>Electrolyte disturbances, including refeeding syndrome</li><li>Fluid overload</li><li><span class="t">Intestinal failure-associated liver disease</span> <span class="d">(fatty liver and cholestasis, i.e. bile flow problems, from long-term TPN)</span>, gallstones and biliary sludge (the gallbladder doesn't empty without food)</li><li>Gut mucosal atrophy, deficiencies of trace elements</li></ul></div>
+</div>
+<h3>Refeeding syndrome</h3>
+<p><b>What it is:</b> dangerous shifts of fluid and electrolytes when someone who has been starved starts eating or being fed again.</p>
+<div class="steps">
+<div><b>Starvation</b>Body switches to burning fat and protein; insulin is low; intracellular phosphate, potassium and magnesium are depleted, though blood levels can look normal</div>
+<div><b>Feeding starts</b>Carbohydrate causes a surge of insulin</div>
+<div><b>Shift into cells</b>Insulin drives glucose, phosphate, potassium and magnesium into cells; thiamine is used up in glucose metabolism</div>
+<div><b>Blood levels crash</b><b>Hypophosphataemia</b> (the hallmark), hypokalaemia, hypomagnesaemia, plus salt and water retention</div>
+<div><b>Organ failure</b>No phosphate means no ATP: heart failure, arrhythmia, breathing muscle weakness, confusion, seizures, <span class="t">rhabdomyolysis</span> <span class="d">(muscle breakdown)</span>; thiamine deficiency causes Wernicke's encephalopathy</div>
+</div>
+<p><b>High risk</b> (NICE), one or more of: BMI under 16; unintentional weight loss over 15% in 3 to 6 months; little or no intake for more than 10 days; low potassium, phosphate or magnesium before feeding. Or two or more of: BMI under 18.5; weight loss over 10%; little intake for more than 5 days; alcohol misuse or drugs such as insulin, chemotherapy, antacids or diuretics. Classic patients: anorexia nervosa, chronic alcohol use, cancer, older people after a long hospital stay with poor intake.</p>
+<div class="pearl"><b>Prevention:</b> start feeding slowly (no more than 10 kcal/kg/day in high-risk patients, 5 in extreme cases), give thiamine and other B vitamins before and during the first days, check and replace phosphate, potassium and magnesium daily, and increase feed gradually over 4 to 7 days.</div>
+<div class="mcq" data-q="q16"></div>
+<div class="mcq" data-q="q17"></div>
+</section>
+
+<!-- ============ POLYPS ============ -->
+<section id="polyps" class="band">
+<h2>7. Colonic polyps and polyposis syndromes</h2>
+<p>A <span class="t">polyp</span> <span class="d">(any lump projecting from the lining into the bowel lumen)</span> can be <span class="t">sessile</span> <span class="d">(flat-based)</span> or <span class="t">pedunculated</span> <span class="d">(on a stalk, like a mushroom)</span>. What matters is whether it is neoplastic, because most colorectal cancers start as polyps.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>What it is</th><th>Cancer risk</th></tr></thead><tbody>
+<tr><td>Hyperplastic</td><td>Small, usually in the rectosigmoid; serrated "saw-tooth" crypts</td><td>Very low</td></tr>
+<tr><td>Inflammatory (pseudopolyp)</td><td>Regrowing lining in IBD</td><td>None in itself</td></tr>
+<tr><td>Hamartomatous</td><td><span class="t">Hamartoma</span> <span class="d">(a disorganised overgrowth of tissue normally found in that place)</span>; e.g. juvenile polyps, Peutz-Jeghers polyps</td><td>Low alone; raised in the syndromes</td></tr>
+<tr><td><b>Adenoma</b></td><td><span class="t">Dysplastic</span> <span class="d">(cells look abnormal and disorganised, a pre-cancerous change)</span> glandular polyp. Tubular (commonest, lowest risk), tubulovillous, villous (highest risk; can secrete mucus and cause low potassium)</td><td>Rises with size over 1 cm, villous architecture and high-grade dysplasia</td></tr>
+<tr><td><b>Sessile serrated lesion</b></td><td>Flat serrated polyp, often in the right colon and easy to miss</td><td>Yes: the "serrated pathway" with BRAF mutations</td></tr>
+</tbody></table></div>
+<h3>Polyposis syndromes</h3>
+<div class="two">
+<div class="box"><h4>Familial adenomatous polyposis (FAP)</h4><p><b>Gene:</b> APC (germline), <span class="t">autosomal dominant</span> <span class="d">(one faulty copy from one parent is enough; 50% chance of passing it on)</span>. Hundreds to thousands of adenomas from the teens. Near 100% risk of colorectal cancer by about 40 without surgery, so prophylactic colectomy. Also duodenal adenomas, <span class="t">desmoid tumours</span> <span class="d">(locally aggressive fibrous tumours)</span>, osteomas, and <span class="t">CHRPE</span> <span class="d">(flat pigmented spots in the retina)</span>. Gardner syndrome is a variant with prominent bone and soft tissue tumours.</p></div>
+<div class="box"><h4>MUTYH-associated polyposis</h4><p><span class="t">Autosomal recessive</span> <span class="d">(you need two faulty copies, one from each parent)</span>; a DNA repair gene. Tens to hundreds of adenomas, lower-than-FAP risk but still high.</p></div>
+<div class="box"><h4>Peutz-Jeghers syndrome</h4><p>STK11 gene, autosomal dominant. Hamartomatous polyps through the small bowel (can cause intussusception) plus dark freckles on the lips, mouth and fingers. Raised risk of many cancers (GI, breast, pancreas, ovary).</p></div>
+<div class="box"><h4>Juvenile polyposis</h4><p>SMAD4 or BMPR1A. Many juvenile (hamartomatous) polyps; increased colorectal cancer risk. SMAD4 overlaps with hereditary haemorrhagic telangiectasia.</p></div>
+</div>
+<div class="warn"><b>Lynch syndrome is not a polyposis syndrome.</b> Patients have only a few polyps, but each one turns into cancer quickly. It is covered with colorectal cancer below.</div>
+</section>
+
+<!-- ============ CRC ============ -->
+<section id="crc" class="band">
+<h2>8. Colorectal carcinoma</h2>
+<p>The fourth commonest cancer in the UK and the second commonest cause of cancer death. Almost all are <span class="t">adenocarcinomas</span> <span class="d">(cancers of gland-forming cells)</span>. Risk factors: age, family history, FAP and Lynch syndrome, IBD (especially long-standing extensive UC), red and processed meat, low fibre, obesity, smoking, alcohol.</p>
+<h3>Molecular pathways: how a polyp becomes a cancer</h3>
+<h4>1. Chromosomal instability: the adenoma-carcinoma sequence (about 85%)</h4>
+<div class="steps">
+<div><b>Normal lining</b>&nbsp;</div>
+<div><b>APC lost</b>The "gatekeeper". APC normally destroys β-catenin; without it, β-catenin switches on growth genes (Wnt pathway). Early adenoma forms.</div>
+<div><b>KRAS activated</b>Growth signal stuck "on": the adenoma enlarges.</div>
+<div><b>SMAD4 / 18q lost</b>Late adenoma with high-grade dysplasia.</div>
+<div><b>TP53 lost</b>The "guardian of the genome" goes: invasive carcinoma.</div>
+</div>
+<p>This takes about 10 years, which is why removing adenomas at colonoscopy and screening prevent cancer.</p>
+<h4>2. Microsatellite instability, MSI (about 15%)</h4>
+<p><span class="t">Mismatch repair (MMR) genes</span> <span class="d">(MLH1, MSH2, MSH6, PMS2: they proofread and fix copying errors in DNA)</span> stop working. Errors build up, especially in <span class="t">microsatellites</span> <span class="d">(short repeated stretches of DNA, which become longer or shorter when MMR fails)</span>. Two routes: inherited (<b>Lynch syndrome</b>, germline MMR mutation) or sporadic (the MLH1 gene is switched off by <span class="t">promoter hypermethylation</span> <span class="d">(chemical tags silence the gene without mutating it)</span>, usually in older people via the serrated pathway, with BRAF V600E mutations). MSI-high cancers are often right-sided, mucinous, full of lymphocytes and have a better prognosis stage for stage.</p>
+<h3>Lynch syndrome (hereditary non-polyposis colorectal cancer)</h3>
+<p>Autosomal dominant germline mutation in an MMR gene. The commonest inherited cause of colorectal cancer (about 3%). Cancers occur young (often under 50), often in the right colon, and there is a high risk of <b>endometrial cancer</b> as well as ovarian, stomach, small bowel, urinary tract and pancreatic cancer. The classic family history clue is the <span class="t">Amsterdam criteria</span> <span class="d">("3-2-1": three relatives with a Lynch cancer, across two generations, one diagnosed under 50)</span>, but testing every tumour now catches far more.</p>
+<h3>Molecular testing in practice</h3>
+<figure>
+<div class="steps" style="margin:0">
+<div><b>Every new colorectal cancer</b>Tested for MMR deficiency: immunohistochemistry (IHC) <span class="d">(staining the tumour for the four MMR proteins; a missing stain means a faulty gene)</span> or MSI testing by PCR</div>
+<div><b>MMR intact</b>Lynch unlikely: stop</div>
+<div><b>MLH1 (and PMS2) lost</b>Test the tumour for BRAF V600E or MLH1 promoter methylation. Present means sporadic. Absent means refer for germline testing.</div>
+<div><b>MSH2 or MSH6 lost</b>Refer straight for germline testing: Lynch likely</div>
+</div>
+<figcaption>Why MLH1 loss needs an extra step: sporadic MLH1 methylation is common in older people and is not inherited.</figcaption>
+</figure>
+<table class="stack"><thead><tr><th>Test</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td>KRAS / NRAS (RAS)</td><td>In metastatic disease, RAS-mutant tumours do <b>not</b> respond to anti-EGFR antibodies (cetuximab, panitumumab), because the growth signal is switched on further down the pathway than EGFR. Only RAS wild-type tumours get them.</td></tr>
+<tr><td>BRAF V600E</td><td>Poor prognosis in metastatic disease; targeted treatment (encorafenib with cetuximab). Also helps separate sporadic MSI from Lynch.</td></tr>
+<tr><td>MMR / MSI</td><td>Screens for Lynch; MSI-high tumours respond very well to <span class="t">immune checkpoint inhibitors</span> <span class="d">(e.g. pembrolizumab: drugs that release the brakes on T cells)</span>, because their many mutations make them look foreign.</td></tr>
+</tbody></table>
+
+<h3>Presentation depends on site</h3>
+<div class="two">
+<div class="box"><h4>Right-sided (caecum, ascending colon)</h4>Wide bowel and liquid contents, so tumours grow large silently. <b>Iron deficiency anaemia</b> (occult bleeding), weight loss, right iliac fossa mass. Obstruction is late.</div>
+<div class="box"><h4>Left-sided (descending, sigmoid)</h4>Narrower bowel and formed stool. <b>Change in bowel habit</b>, dark red blood mixed with stool, colicky pain, obstruction. Classic "apple core" narrowing on contrast imaging.</div>
+<div class="box"><h4>Rectal</h4>Fresh red bleeding, tenesmus, mucus, a mass on rectal examination.</div>
+</div>
+<p><b>Staging:</b> TNM. Spread is direct, lymphatic, blood-borne (liver first via the portal vein, then lungs) and transcoelomic <span class="d">(across the abdominal cavity)</span>. <b>CEA</b> <span class="d">(carcinoembryonic antigen, a tumour marker)</span> is not for diagnosis or screening (it is raised in smokers, IBD, liver disease), but is useful to monitor for recurrence after surgery.</p>
+<h3>UK bowel cancer screening and FIT</h3>
+<p><span class="t">FIT</span> <span class="d">(faecal immunochemical test: uses antibodies to detect human haemoglobin in stool, so it isn't affected by diet, unlike the old guaiac test)</span>.</p>
+<ul>
+<li><b>Screening (no symptoms):</b> in England, a home FIT kit every 2 years from 50 to 74. A result above the programme threshold leads to colonoscopy (or CT colonography if colonoscopy isn't suitable). Programmes run by the NHS in each UK nation, with thresholds set by each programme.</li>
+<li><b>Symptomatic FIT:</b> in primary care, FIT is used to decide who needs an urgent suspected cancer referral: a result of 10 µg Hb/g or more triggers referral. Iron deficiency anaemia is a strong reason to investigate the bowel (see the anaemia section of the syllabus).</li>
+<li><b>Endoscopic assessment:</b> colonoscopy finds and removes polyps (<span class="t">polypectomy</span>) and biopsies cancers. Surveillance colonoscopy is offered to high-risk groups: Lynch (every 2 years), FAP (yearly from early teens), long-standing extensive IBD.</li>
+</ul>
+<div class="mcq" data-q="q18"></div>
+<div class="mcq" data-q="q19"></div>
+<div class="mcq" data-q="q20"></div>
+<div class="mcq" data-q="q21"></div>
+</section>
+
+<!-- ============ DIVERTICULAR ============ -->
+<section id="diverticular" class="band">
+<h2>9. Diverticular disease and diverticulitis</h2>
+<figure>
+<svg viewBox="0 0 640 230" width="100%" role="img" aria-label="Cross-section of the colon wall showing a diverticulum pushing mucosa out through a gap in the muscle where a blood vessel enters">
+<rect x="20" y="40" width="600" height="20" class="fp"/>
+<rect x="20" y="60" width="600" height="14" class="ftb"/>
+<rect x="20" y="74" width="260" height="34" class="fr"/><rect x="360" y="74" width="260" height="34" class="fr"/>
+<path d="M290 74 Q290 190 320 190 Q350 190 350 74" class="fp sr" stroke-width="2"/>
+<path d="M320 225 V160" stroke="#c0392b" stroke-width="3" fill="none"/>
+<text x="30" y="30">Lumen (inside of bowel)</text>
+<text x="30" y="55" class="small">Mucosa</text><text x="30" y="70" class="small">Submucosa</text><text x="30" y="95" style="fill:#fff" class="small">Muscle layer</text>
+<text x="370" y="150">Mucosa and submucosa herniate through the muscle</text>
+<text x="370" y="168" class="small">at the weak point where a vasa recta vessel enters</text>
+<text x="330" y="222" class="small">Vasa recta (artery): why diverticula bleed</text>
+</svg>
+<figcaption>Colonic diverticula are "false" (pulsion) diverticula: only mucosa and submucosa push out, not the muscle.</figcaption>
+</figure>
+<p><b>Terms:</b> <span class="t">diverticulosis</span> <span class="d">(diverticula are present, no symptoms; very common, most people over 70)</span>, <span class="t">diverticular disease</span> <span class="d">(diverticula causing symptoms, e.g. pain, altered bowel habit)</span>, <span class="t">diverticulitis</span> <span class="d">(a diverticulum is inflamed or infected)</span>.</p>
+<p><b>Pathophysiology:</b> a low-fibre Western diet gives small hard stools, so the colon has to squeeze harder. High pressure inside the lumen pushes the lining out through weak points in the wall where blood vessels (<span class="t">vasa recta</span>) pass through. The sigmoid colon is narrowest with the highest pressure, so it is affected most in Western populations. Diverticulitis happens when the neck is blocked (e.g. by faeces), causing inflammation and tiny perforations.</p>
+<p><b>Diverticulitis presentation:</b> left iliac fossa pain, fever, tenderness, raised WCC and CRP. Sometimes called "left-sided appendicitis". CT abdomen confirms it and shows complications. Uncomplicated cases may not need antibiotics; systemically unwell patients get them.</p>
+<p><b>Complications:</b> abscess, perforation with peritonitis, <span class="t">fistula</span> (commonest is colovesical, to the bladder: <span class="t">pneumaturia</span> <span class="d">(gas in the urine)</span>, <span class="t">faecaluria</span> <span class="d">(faeces in the urine)</span> and recurrent UTIs), stricture causing obstruction, and <b>painless heavy bleeding</b> (often from right-sided diverticula).</p>
+<div class="mcq" data-q="q22"></div>
+</section>
+
+<!-- ============ OBSTRUCTION ============ -->
+<section id="obstruction" class="band">
+<h2>10. Intestinal obstruction</h2>
+<p><span class="t">Intestinal obstruction</span> <span class="d">(contents cannot pass along the bowel)</span>. Four cardinal features: <b>colicky abdominal pain, vomiting, distension, and absolute constipation</b> <span class="d">(no stool and no flatus, i.e. wind)</span>. Bowel sounds are classically "tinkling" early and absent late.</p>
+<p><b>Mechanism:</b> the bowel above the block fills with fluid and gas and stretches. Fluid moves out of the circulation into the bowel ("third space" losses), so patients become dehydrated, with electrolyte imbalance. If the stretch is bad enough, blood flow to the wall fails: <span class="t">strangulation</span> <span class="d">(blood supply cut off, so bowel dies and can perforate)</span>. Warning signs: constant rather than colicky pain, fever, tachycardia, peritonism, raised lactate.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Feature</th><th>Small bowel obstruction</th><th>Large bowel obstruction</th></tr></thead><tbody>
+<tr><td>Commonest causes (UK)</td><td><b>Adhesions</b> <span class="d">(bands of scar tissue after previous surgery)</span>, then hernias, then tumours, Crohn's strictures, gallstone ileus</td><td><b>Colorectal cancer</b>, then volvulus, diverticular stricture</td></tr>
+<tr><td>Vomiting</td><td>Early, prominent, may be bilious</td><td>Late, may be faeculent <span class="d">(brown, smelling of faeces)</span></td></tr>
+<tr><td>Constipation</td><td>Late</td><td>Early</td></tr>
+<tr><td>Distension</td><td>Less</td><td>Marked</td></tr>
+<tr><td>X-ray</td><td>Central loops over 3 cm; <span class="t">valvulae conniventes</span> <span class="d">(small bowel folds that cross the full width)</span></td><td>Peripheral loops over 6 cm (caecum over 9 cm); <span class="t">haustra</span> <span class="d">(colon folds that only partly cross the width)</span></td></tr>
+</tbody></table></div>
+<p><b>Differential diagnosis: words that need explaining</b></p>
+<ul>
+<li><span class="t">Hernia</span> <span class="d">(bowel pushing through a weak spot in the abdominal wall, e.g. inguinal or femoral; a femoral hernia is the classic one to strangulate)</span>. Always examine the groins.</li>
+<li><span class="t">Sigmoid volvulus</span> <span class="d">(the sigmoid colon twists around its mesentery, making a closed loop; elderly, constipated or institutionalised patients; "coffee bean" sign on X-ray)</span>. Caecal volvulus is the right-sided version.</li>
+<li><span class="t">Gastric volvulus</span> <span class="d">(the stomach twists on itself, usually with a large hiatus hernia; causes retching without vomiting, severe epigastric pain and inability to pass an NG tube)</span>.</li>
+<li><span class="t">Intussusception</span> <span class="d">(one segment telescopes into the next; mostly children 6 to 18 months, with "redcurrant jelly" stool and a sausage-shaped mass; in adults there is usually a lead point such as a tumour)</span>.</li>
+<li><span class="t">Gallstone ileus</span> <span class="d">(a large gallstone erodes into the bowel and blocks the terminal ileum; gas in the biliary tree on imaging)</span>.</li>
+<li><span class="t">Pseudo-obstruction (Ogilvie syndrome)</span> <span class="d">(the colon dilates without any physical block, from failure of its nerves, often in very ill or post-operative elderly patients)</span>.</li>
+<li><span class="t">Paralytic ileus</span> <span class="d">(the whole bowel stops moving, e.g. after surgery, low potassium, opioids; no colicky pain, absent bowel sounds)</span>.</li>
+</ul>
+<div class="pearl"><b>Closed loop danger:</b> in large bowel obstruction with a competent <span class="t">ileocaecal valve</span> <span class="d">(valve that stops colonic contents flowing back into the ileum)</span>, gas cannot escape backwards, so the caecum (widest and thinnest part) can burst. A caecum over about 12 cm is a red flag.</div>
+<div class="mcq" data-q="q23"></div>
+</section>
+
+<!-- ============ APPENDIX ============ -->
+<section id="appendix" class="band">
+<h2>11. Appendicitis</h2>
+<p>The commonest surgical emergency, peaking in the teens and twenties. The appendix is a narrow blind-ended tube off the caecum.</p>
+<div class="steps">
+<div><b>Lumen blocked</b><span class="t">Faecolith</span> <span class="d">(hard pellet of stool)</span> or, in young people, <span class="t">lymphoid hyperplasia</span> <span class="d">(swollen immune tissue in the wall, e.g. after a viral infection)</span></div>
+<div><b>Pressure rises</b>Mucus keeps being made; the appendix swells</div>
+<div><b>Bacteria multiply</b>Gut organisms (E. coli, anaerobes such as <i>Bacteroides</i>) invade the wall</div>
+<div><b>Ischaemia</b>Pressure blocks venous then arterial flow: <span class="t">gangrene</span> <span class="d">(tissue death)</span></div>
+<div><b>Perforation</b>Usually after 24 to 72 hours: abscess or generalised peritonitis</div>
+</div>
+<figure>
+<svg viewBox="0 0 640 270" width="100%" role="img" aria-label="Abdomen showing pain starting around the umbilicus and moving to McBurney's point in the right iliac fossa">
+<rect x="60" y="20" width="250" height="230" rx="60" class="fc sm" stroke-width="1.5"/>
+<circle cx="185" cy="130" r="6" class="fi"/>
+<circle cx="185" cy="130" r="30" class="fr" opacity=".25"/>
+<circle cx="120" cy="190" r="16" class="fr"/>
+<path d="M170 145 L132 178" class="sr" stroke-width="3" fill="none" marker-end="url(#ah2)"/>
+<circle cx="78" cy="226" r="4" class="fi"/>
+<path d="M78 226 L185 130" class="sm" stroke-width="1" stroke-dasharray="4 4" fill="none"/>
+<text x="185" y="14" text-anchor="middle" class="small">Patient facing you: their right is on your left</text>
+<text x="340" y="110" class="hd">1. Starts around the umbilicus</text>
+<text x="340" y="128" class="small">Visceral pain: the appendix is midgut, felt at T10</text>
+<text x="340" y="146" class="small">as vague central pain</text>
+<text x="340" y="185" class="hd">2. Moves to the right iliac fossa</text>
+<text x="340" y="203" class="small">When inflammation reaches the parietal peritoneum,</text>
+<text x="340" y="221" class="small">pain becomes sharp and localised at McBurney's point:</text>
+<text x="340" y="239" class="small">one-third of the way from ASIS to umbilicus</text>
+<defs><marker id="ah2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="context-stroke" stroke-width="1.6"/></marker></defs>
+</svg>
+<figcaption><span class="t">Visceral peritoneum</span> covers the organs and reports pain vaguely to the midline. <span class="t">Parietal peritoneum</span> lines the abdominal wall and reports pain precisely to the spot. ASIS = anterior superior iliac spine, the bony point at the front of the hip.</figcaption>
+</figure>
+<p><b>Clinical features:</b> migrating pain, anorexia (loss of appetite: a hungry patient rarely has appendicitis), nausea, low-grade fever. Signs: tenderness and guarding at McBurney's point, <span class="t">Rovsing's sign</span> <span class="d">(pressing the left iliac fossa causes pain in the right)</span>, <span class="t">psoas sign</span> <span class="d">(pain on extending the right hip, from a retrocaecal appendix lying on the psoas muscle)</span>, <span class="t">obturator sign</span> <span class="d">(pain on internally rotating the flexed right hip, from a pelvic appendix)</span>.</p>
+<p><b>Investigations:</b> raised WCC (neutrophilia) and CRP; urinalysis (can show some white cells from a nearby inflamed appendix, so don't be falsely reassured into "UTI"); <b>pregnancy test in every woman of childbearing age</b> (ectopic pregnancy); ultrasound in children and pregnancy; CT in adults when unclear. Scores such as Alvarado help. Treatment is appendicectomy (or antibiotics in selected uncomplicated cases).</p>
+<p><b>Pathology:</b> diagnosis needs neutrophils infiltrating the <span class="t">muscularis propria</span> <span class="d">(the muscle layer of the wall)</span>. Every appendix is examined histologically, because a small <span class="t">neuroendocrine tumour</span> is occasionally found by chance.</p>
+<div class="mcq" data-q="q24"></div>
+</section>
+
+<!-- ============ PERITONITIS ============ -->
+<section id="peritonitis" class="band">
+<h2>12. Peritonitis</h2>
+<p><span class="t">Peritonitis</span> <span class="d">(inflammation of the peritoneum, the thin membrane that lines the abdominal cavity and covers the organs)</span>.</p>
+<div class="two">
+<div class="box"><h4>Primary: spontaneous bacterial peritonitis (SBP)</h4><p>Infection of ascitic fluid <b>without</b> any hole in the gut. Bacteria cross the gut wall into the blood and lymph (<span class="t">bacterial translocation</span>) in people with cirrhosis and ascites, whose immune defences are weak. Usually <b>one organism</b>: <i>E. coli</i>, <i>Klebsiella</i>, streptococci. Symptoms can be mild: fever, vague pain, worsening encephalopathy or kidney function. <b>Diagnosis:</b> ascitic neutrophil count above 250 cells/mm³. Treated with antibiotics (e.g. a third-generation cephalosporin, per local policy) plus IV albumin to protect the kidneys, and long-term antibiotic prophylaxis afterwards.</p></div>
+<div class="box"><h4>Secondary peritonitis</h4><p>Caused by a <b>breach in the gut</b> or an inflamed organ: perforated peptic ulcer, perforated appendix or diverticulum, anastomotic leak <span class="d">(a leak where two bowel ends were joined at surgery)</span>, ischaemic bowel. <b>Several organisms</b>: Enterobacterales, anaerobes (<i>Bacteroides fragilis</i>), enterococci. Perforated ulcer initially causes a chemical peritonitis from acid. Needs <b>surgery (source control)</b> plus antibiotics. Erect chest X-ray or CT shows <span class="t">pneumoperitoneum</span> <span class="d">(free gas under the diaphragm)</span>.</p></div>
+</div>
+<p><b>Generalised peritonitis signs:</b> patient lies very still (any movement hurts), rigid "board-like" abdomen, <span class="t">guarding</span> <span class="d">(abdominal muscles tense involuntarily when you press)</span>, <span class="t">rebound tenderness</span> <span class="d">(pain is worse when pressure is released)</span>, absent bowel sounds, sepsis. <b>Tertiary peritonitis</b> is persistent or recurrent infection after treatment, often in ICU, with resistant organisms or <i>Candida</i>.</p>
+<div class="mcq" data-q="q25"></div>
+</section>
+
+<!-- ============ ASCITES ============ -->
+<section id="ascites" class="band">
+<h2>13. Ascites</h2>
+<p><span class="t">Ascites</span> <span class="d">(abnormal collection of fluid in the peritoneal cavity)</span>. Signs: distension, shifting dullness <span class="d">(the dull note on percussion moves when the patient rolls over)</span>, fluid thrill. Cirrhosis causes about 75% of cases in the UK.</p>
+<h3>How it forms</h3>
+<div class="two">
+<div class="box"><h4>Portal hypertension (e.g. cirrhosis)</h4><ol><li>Scarred liver raises pressure in the portal vein and sinusoids, pushing fluid out.</li><li>Nitric oxide dilates the gut's blood vessels, so the body thinks blood volume is low (<span class="t">effective hypovolaemia</span>).</li><li>The kidneys respond by activating <span class="t">RAAS</span> <span class="d">(renin-angiotensin-aldosterone system)</span> and ADH, retaining salt and water.</li><li>Low albumin (the failing liver makes less) lowers <span class="t">oncotic pressure</span> <span class="d">(the "pull" that holds fluid in vessels)</span>.</li></ol> Hence treatment: salt restriction and spironolactone (blocks aldosterone).</div>
+<div class="box"><h4>Peritoneal disease and others</h4><ul><li><b>Malignancy</b>: <span class="t">peritoneal carcinomatosis</span> <span class="d">(cancer deposits all over the peritoneum, e.g. from ovary, stomach, colon, pancreas)</span> make leaky vessels and block lymph drainage</li><li><b>Infection</b>: TB peritonitis</li><li><b>Pancreatic</b> ascites (leak from the pancreatic duct)</li><li><b>Low albumin</b>: nephrotic syndrome, severe malnutrition</li><li><b>Chylous</b> <span class="d">(milky fluid rich in triglycerides from damaged lymph vessels, e.g. lymphoma)</span></li><li>Heart failure and Budd-Chiari <span class="d">(blocked hepatic veins)</span> raise pressure from above</li></ul></div>
+</div>
+<h3>Laboratory investigation: the diagnostic tap</h3>
+<p>A <span class="t">diagnostic paracentesis</span> <span class="d">(a needle into the abdomen to draw off fluid for testing)</span> is done in all new ascites and in anyone with ascites admitted to hospital (to rule out SBP).</p>
+<figure>
+<div class="steps" style="margin:0">
+<div><b>Calculate the SAAG</b>Serum-ascites albumin gradient = serum albumin minus ascitic albumin (same day)</div>
+<div><b>SAAG 11 g/L or more</b><b>Portal hypertension.</b> Then check ascitic total protein: under 25 g/L suggests cirrhosis; 25 or more suggests heart failure or Budd-Chiari (the liver sinusoids are still leaky to protein)</div>
+<div><b>SAAG under 11 g/L</b><b>Not portal hypertension:</b> peritoneal carcinomatosis, TB, pancreatitis, nephrotic syndrome</div>
+</div>
+<figcaption>The SAAG replaced the old exudate/transudate split because it predicts portal hypertension far more accurately.</figcaption>
+</figure>
+<p><b>Other ascitic tests:</b> cell count and differential (neutrophils above 250/mm³ means SBP; high lymphocytes suggest TB or malignancy), Gram stain and culture (inoculate blood culture bottles at the bedside to improve yield), cytology (malignant cells), amylase (pancreatic), triglycerides (chylous), and AFB/TB culture or adenosine deaminase if TB is suspected.</p>
+<div class="mcq" data-q="q26"></div>
+</section>
+
+<!-- ============ INTRA-ABDOMINAL INFECTION ============ -->
+<section id="infection" class="band">
+<h2>14. Intra-abdominal infection</h2>
+<h3>Aetiology: which organisms and why</h3>
+<p>The colon holds about 10<sup>11</sup> bacteria per gram of stool, mostly anaerobes. When the gut is breached, these flood out, so intra-abdominal sepsis is usually <span class="t">polymicrobial</span> <span class="d">(caused by several organisms together)</span>.</p>
+<div class="two">
+<div class="box"><h4>Enterobacterales (formerly Enterobacteriaceae)</h4><p>Gram-negative rods that live in the gut: <i>E. coli</i>, <i>Klebsiella</i>, <i>Proteus</i>, <i>Enterobacter</i>. Cause sepsis via <span class="t">endotoxin</span> <span class="d">(lipopolysaccharide in their outer membrane that triggers massive inflammation)</span>. Increasingly resistant: <span class="t">ESBL</span> <span class="d">(extended-spectrum beta-lactamase, enzymes that break down most penicillins and cephalosporins)</span> and carbapenemase producers.</p></div>
+<div class="box"><h4>Enterococcus</h4><p>Gram-positive cocci (<i>E. faecalis</i>, <i>E. faecium</i>). Tough gut survivors. <b>Naturally resistant to all cephalosporins</b>, so they are selected out in patients on these drugs. Amoxicillin covers <i>E. faecalis</i>; <i>E. faecium</i> is often resistant, and VRE <span class="d">(vancomycin-resistant enterococci)</span> are a hospital problem.</p></div>
+<div class="box"><h4>Anaerobes</h4><p><span class="t">Anaerobes</span> <span class="d">(bacteria that grow without oxygen)</span>, especially <i>Bacteroides fragilis</i>. They drive abscess formation and smell foul. Covered by metronidazole, co-amoxiclav, piperacillin-tazobactam and carbapenems.</p></div>
+</div>
+<h3>Key syndromes</h3>
+<figure>
+<svg viewBox="0 0 640 300" width="100%" role="img" aria-label="Biliary tree: stone in the cystic duct causes cholecystitis; stone in the common bile duct causes obstruction and cholangitis">
+<path d="M60 40 Q240 0 400 40 Q420 90 300 110 Q150 120 70 100 Z" fill="#c98a76" opacity=".85"/>
+<text x="230" y="60" text-anchor="middle" style="fill:#fff">Liver</text>
+<path d="M200 105 L230 140 M290 105 L250 140" stroke="#5c8a3a" stroke-width="6" fill="none"/>
+<path d="M240 140 V270" stroke="#5c8a3a" stroke-width="9" fill="none"/>
+<path d="M240 175 Q180 175 150 190" stroke="#5c8a3a" stroke-width="6" fill="none"/>
+<ellipse cx="120" cy="210" rx="42" ry="26" fill="#7fa66b"/>
+<text x="120" y="214" text-anchor="middle" style="fill:#fff" class="small">Gallbladder</text>
+<path d="M240 270 Q270 285 300 270" stroke="#f0c36a" stroke-width="10" fill="none"/>
+<path d="M150 275 Q200 300 240 270" stroke="#e79aaf" stroke-width="16" fill="none"/>
+<text x="150" y="298" class="small">Duodenum</text>
+<text x="300" y="262" class="small">Pancreatic duct</text>
+<circle cx="168" cy="186" r="8" class="fa"/><text x="140" y="165" class="hd">A</text>
+<circle cx="240" cy="235" r="8" class="fa"/><text x="255" y="240" class="hd">B</text>
+<text x="380" y="150" class="hd">A: stone in the cystic duct</text>
+<text x="380" y="168" class="small">Gallbladder can't drain: inflamed then</text>
+<text x="380" y="184" class="small">infected = acute cholecystitis</text>
+<text x="380" y="220" class="hd">B: stone in the common bile duct</text>
+<text x="380" y="238" class="small">Whole biliary tree blocked: jaundice; infected</text>
+<text x="380" y="254" class="small">stagnant bile = ascending cholangitis</text>
+<text x="380" y="270" class="small">Can also block the ampulla: pancreatitis</text>
+</svg>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Syndrome</th><th>What it is</th><th>Features</th><th>Key management</th></tr></thead><tbody>
+<tr><td>Biliary colic</td><td>Gallstone temporarily blocks the cystic duct; no infection</td><td>RUQ pain after fatty food, lasting under 6 hours, no fever, normal bloods</td><td>Analgesia, elective cholecystectomy</td></tr>
+<tr><td>Acute cholecystitis</td><td>Inflammation, then often infection, of the gallbladder (stone stuck in the cystic duct)</td><td>Constant RUQ pain, fever, raised WCC; <span class="t">Murphy's sign</span> <span class="d">(patient stops breathing in when you press under the right ribs, as the inflamed gallbladder hits your hand)</span>; ultrasound shows a thick wall and fluid around it. Usually not jaundiced.</td><td>Antibiotics, then cholecystectomy (often in the same admission)</td></tr>
+<tr><td>Ascending cholangitis</td><td>Infection of the bile ducts behind an obstruction (stone, stricture, tumour, blocked stent)</td><td><span class="t">Charcot's triad</span> <span class="d">(fever with rigors, jaundice, RUQ pain)</span>. Add confusion and hypotension for <span class="t">Reynolds' pentad</span> (severe). Raised bilirubin and ALP. Blood cultures often positive.</td><td>Urgent antibiotics and <b>biliary drainage</b>, usually <span class="t">ERCP</span> <span class="d">(endoscopic retrograde cholangiopancreatography: a camera into the duodenum to clear the bile duct)</span>. Can kill quickly.</td></tr>
+<tr><td>Pyogenic liver abscess</td><td>A pus collection in the liver</td><td>Fever, RUQ pain, raised ALP and CRP. Spread from bile ducts (commonest), portal vein from an abdominal source (appendicitis, diverticulitis), or bloodstream. Organisms: <i>Klebsiella pneumoniae</i> (hypervirulent strains, especially in people of East Asian origin, can spread to the eye), <i>Streptococcus anginosus</i> group, <i>E. coli</i>, anaerobes.</td><td>Ultrasound or CT, drainage plus prolonged antibiotics; look for the source (colonoscopy if <i>S. anginosus</i> or no cause). Consider <b>amoebic abscess</b> (<i>Entamoeba</i>) after travel.</td></tr>
+<tr><td>Appendicitis and diverticulitis</td><td>See sections 9 and 11</td><td>Can form abscesses: appendix mass, pericolic abscess</td><td>Drain and treat; surgery if perforated</td></tr>
+<tr><td>Peritonitis</td><td>Primary vs secondary: see section 12</td><td>&nbsp;</td><td>SBP: antibiotics only. Secondary: surgery plus antibiotics</td></tr>
+</tbody></table></div>
+<h3>Principles of management</h3>
+<div class="two">
+<div class="box"><h4>Source control</h4><p>Physically dealing with the source of infection: <b>drain</b> the pus (percutaneous drain, surgery), <b>remove</b> the infected organ (appendicectomy, cholecystectomy), <b>repair</b> or divert the leak (close a perforation, stoma), <b>decompress</b> the obstruction (ERCP for cholangitis). Antibiotics penetrate pus poorly and cannot sterilise a leaking bowel, so without source control they fail.</p></div>
+<div class="box"><h4>Empirical antimicrobial therapy</h4><p><span class="t">Empirical</span> <span class="d">(chosen to cover the likely organisms before culture results are known)</span>. Must cover Gram-negatives and anaerobes; enterococcal cover matters in healthcare-associated or severe infection. Examples (always follow local policy): <b>piperacillin-tazobactam</b>; <b>co-amoxiclav</b> (with or without gentamicin); <b>cephalosporin plus metronidazole</b> (no enterococcal cover); <b>amoxicillin + gentamicin + metronidazole</b>; carbapenem if ESBL risk. Take blood cultures and pus samples first, then "start smart, then focus" on culture results. Typical duration after good source control is short (around 4 to 7 days).</p></div>
+</div>
+<div class="pearl"><b>Pearl:</b> <i>Streptococcus anginosus</i> (milleri) group in a blood culture means "go and look for an abscess" (liver, brain, lung). <i>Streptococcus gallolyticus</i> (formerly <i>S. bovis</i>) bacteraemia or endocarditis means "look for colorectal cancer".</div>
+<div class="mcq" data-q="q27"></div>
+<div class="mcq" data-q="q28"></div>
+<div class="mcq" data-q="q29"></div>
+</section>
+
+<!-- ============ GASTROENTERITIS ============ -->
+<section id="gastro" class="band">
+<h2>15. Gastroenteritis, food poisoning and traveller's diarrhoea</h2>
+<p><span class="t">Gastroenteritis</span> <span class="d">(infection and inflammation of the stomach and intestine, giving vomiting and/or diarrhoea)</span>. The organism's <b>mechanism</b> predicts the clinical picture, so learn the three groups.</p>
+<div class="two">
+<div class="box" style="border-top:5px solid var(--amb)"><h4>1. Ingested pre-formed toxin</h4>The toxin is already in the food. Symptoms start within hours (1 to 6 h), mainly <b>vomiting</b>, no fever, short-lived. The organism doesn't need to grow in you. Antibiotics are pointless.</div>
+<div class="box" style="border-top:5px solid var(--teal)"><h4>2. Non-inflammatory (secretory), small bowel</h4>Organisms stick to the small bowel and release toxins or damage the villi. <b>Large-volume watery diarrhoea</b>, no blood, little fever, risk of dehydration. Stool has no white cells.</div>
+<div class="box" style="border-top:5px solid var(--rose)"><h4>3. Inflammatory (invasive), colon</h4>Organisms invade the colonic lining or make cell-killing toxins. <span class="t">Dysentery</span> <span class="d">(frequent small stools with blood and mucus, cramps, tenesmus, fever)</span>. White cells in the stool, raised calprotectin.</div>
+</div>
+<figure>
+<div class="tl" role="table" aria-label="Typical incubation periods">
+<div></div><div class="h">1 to 6 h</div><div class="h">6 to 24 h</div><div class="h">1 to 3 days</div><div class="h">3 to 7 days</div><div class="h">1 to 3 weeks</div>
+<div class="n">S. aureus</div><div class="b tox" style="grid-column:2/3">vomiting</div>
+<div class="n">B. cereus (emetic)</div><div class="b tox" style="grid-column:2/3">rice</div>
+<div class="n">C. botulinum</div><div class="b tox" style="grid-column:3/5">paralysis</div>
+<div class="n">C. perfringens</div><div class="b non" style="grid-column:3/4">watery</div>
+<div class="n">Norovirus</div><div class="b non" style="grid-column:3/5">vomiting</div>
+<div class="n">Salmonella</div><div class="b inf" style="grid-column:3/5">fever</div>
+<div class="n">Vibrio cholerae</div><div class="b non" style="grid-column:3/5">rice water</div>
+<div class="n">ETEC</div><div class="b non" style="grid-column:4/5">traveller</div>
+<div class="n">Shigella</div><div class="b inf" style="grid-column:4/5">dysentery</div>
+<div class="n">Rotavirus</div><div class="b non" style="grid-column:4/5">infants</div>
+<div class="n">Campylobacter</div><div class="b inf" style="grid-column:4/6">poultry</div>
+<div class="n">STEC O157</div><div class="b inf" style="grid-column:5/6">bloody, HUS</div>
+<div class="n">Giardia</div><div class="b non" style="grid-column:6/7">malabsorption</div>
+<div class="n">E. histolytica</div><div class="b inf" style="grid-column:6/7">weeks+</div>
+</div>
+<figcaption>Typical incubation periods. Amber = pre-formed toxin, teal = non-inflammatory, rose = inflammatory. Very short incubation (hours) almost always means a toxin that was already in the food.</figcaption>
+</figure>
+
+<h3>Viral gastroenteritis</h3>
+<div class="two">
+<div class="box"><h4>Norovirus ("winter vomiting bug")</h4><p>The commonest cause of gastroenteritis in adults and of hospital outbreaks. Sudden projectile vomiting and watery diarrhoea after 12 to 48 hours, lasting 1 to 3 days. Spreads very easily: tiny infectious dose, vomit aerosols, survives on surfaces, and <b>alcohol hand gel does not kill it</b> (wash with soap and water). Hospitals close affected bays; staff stay off until 48 hours symptom-free. Diagnosis: stool PCR. It damages villus tips, causing malabsorption and fluid loss.</p></div>
+<div class="box"><h4>Rotavirus</h4><p>The classic cause of severe watery diarrhoea and vomiting in infants and young children, with dehydration. Damages mature villus cells and makes a toxin-like protein (NSP4) that drives secretion. Now much rarer in the UK because of the <b>oral live rotavirus vaccine at 8 and 12 weeks</b>. Treatment: oral rehydration.</p></div>
+</div>
+
+<h3>Food poisoning organisms in the syllabus</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Organism</th><th>Mechanism</th><th>Source and clues</th><th>Notes</th></tr></thead><tbody>
+<tr><td><i>Staphylococcus aureus</i></td><td>Pre-formed <b>heat-stable</b> enterotoxin <span class="d">(reheating the food does not destroy it)</span></td><td>Food handled by a carrier then left warm: cream cakes, ham, custard, salads. Severe vomiting 1 to 6 h later.</td><td>Settles within 24 h; supportive only</td></tr>
+<tr><td><i>Clostridium botulinum</i></td><td>Pre-formed <b>neurotoxin</b> blocks acetylcholine release at nerve endings</td><td>Home-canned or preserved food (anaerobic, low acid), honey in infants, wound botulism in people who inject drugs</td><td><b>Descending symmetrical flaccid paralysis</b>: double vision, drooping eyelids, slurred speech, difficulty swallowing, then limbs and breathing. Patient is alert, no fever, normal sensation. Treat with antitoxin and ventilatory support; notify urgently.</td></tr>
+<tr><td><i>Salmonella</i> (non-typhoidal)</td><td>Invades the ileum and colon: inflammatory</td><td>Eggs, poultry, meat; also reptiles. 12 to 72 h. Fever, diarrhoea (sometimes bloody), cramps.</td><td>Usually self-limiting. Antibiotics only if severe, invasive, very young or old, or immunocompromised, because they prolong carriage. Can cause bacteraemia and infect aneurysms or bone (sickle cell: osteomyelitis).</td></tr>
+<tr><td><i>Campylobacter jejuni</i></td><td>Invasive: inflammatory</td><td>Commonest bacterial cause of gastroenteritis in the UK. Undercooked poultry, unpasteurised milk. 2 to 5 days. Prodrome of fever and aches, then cramps and diarrhoea, often bloody. Pain can mimic appendicitis.</td><td>Usually no antibiotics (macrolide if severe). Complications: <b>Guillain-Barré syndrome</b> <span class="d">(ascending paralysis from antibodies cross-reacting with nerves)</span>, reactive arthritis.</td></tr>
+</tbody></table></div>
+
+<h3>Traveller's diarrhoea</h3>
+<p>Diarrhoea in someone who has travelled, usually to a low- or middle-income country, from contaminated food or water. Most is mild and settles in 3 to 5 days.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Organism</th><th>Mechanism</th><th>Picture</th><th>Treatment</th></tr></thead><tbody>
+<tr><td><b>ETEC</b> <span class="d">(enterotoxigenic E. coli)</span></td><td>Toxins (heat-labile, like cholera toxin, raising cAMP; heat-stable, raising cGMP) make the small bowel secrete fluid</td><td><b>Commonest cause</b> of traveller's diarrhoea. Watery, no blood.</td><td>Fluids; azithromycin if severe</td></tr>
+<tr><td><b>STEC / EHEC O157</b> <span class="d">(Shiga toxin-producing E. coli)</span></td><td><span class="t">Shiga toxin</span> <span class="d">(kills cells and damages small blood vessels, especially in the kidney)</span></td><td>Undercooked beef burgers, petting farms, unwashed vegetables. Bloody diarrhoea, often no fever. Up to about 15% of children develop <span class="t">HUS</span> <span class="d">(haemolytic uraemic syndrome: haemolytic anaemia with fragmented red cells, low platelets and acute kidney injury)</span>.</td><td><b>Avoid antibiotics and antimotility drugs</b>: they increase toxin release and HUS risk. Supportive; monitor FBC and kidney function.</td></tr>
+<tr><td><i>Shigella</i></td><td>Invades colonic cells and spreads cell to cell; Shiga toxin</td><td>Very low infectious dose (10 to 100 organisms), so spreads person to person, including sexually among men who have sex with men. Dysentery with fever.</td><td>Antibiotics shorten illness and spread (resistance is common, so guided by sensitivities)</td></tr>
+<tr><td><i>Vibrio cholerae</i></td><td>Cholera toxin permanently switches on adenylate cyclase, raising cAMP, which opens <span class="t">CFTR</span> chloride channels, so salt and water pour into the bowel</td><td>Contaminated water in outbreaks and disasters. Painless <span class="t">"rice-water" stools</span> <span class="d">(watery, grey-white with flecks of mucus)</span>, up to litres per hour: rapid life-threatening dehydration.</td><td>Rehydration (oral rehydration solution works because glucose-sodium co-transport still functions); antibiotics (e.g. doxycycline, azithromycin) shorten it</td></tr>
+<tr><td><i>Entamoeba histolytica</i></td><td>Protozoan that invades the colon, making <span class="t">flask-shaped ulcers</span> <span class="d">(narrow neck, wide base under the lining)</span></td><td>Amoebic dysentery, often gradual over weeks. Can spread to the liver: <b>amoebic liver abscess</b> ("anchovy sauce" pus), sometimes months later.</td><td>Metronidazole, then a luminal agent (e.g. paromomycin) to clear cysts from the gut</td></tr>
+<tr><td><i>Giardia lamblia</i> (<i>intestinalis</i>)</td><td>Protozoan that coats the duodenum and jejunum, blocking absorption without invading</td><td>Contaminated water (streams, swimming pools). Starts 1 to 3 weeks after exposure, lasts weeks. Bloating, greasy foul stools, sulphurous ("eggy") burps, weight loss, lactose intolerance afterwards.</td><td>Stool antigen or PCR; metronidazole or tinidazole</td></tr>
+</tbody></table></div>
+
+<h3>Rationale for empirical and targeted antimicrobial therapy</h3>
+<ul>
+<li><b>Most gastroenteritis needs no antibiotics.</b> It is self-limiting, and the main risk is dehydration: give <span class="t">oral rehydration solution</span> <span class="d">(a precise mix of glucose and salts that uses glucose-sodium co-transport to pull water back in)</span>, or IV fluids if severe.</li>
+<li><b>Empirical antibiotics</b> (e.g. azithromycin, or ciprofloxacin depending on local resistance) are considered when the patient is septic, has severe dysentery, is immunocompromised, very old or very young, or has prosthetic valves or grafts at risk of seeding.</li>
+<li><b>Targeted therapy</b> once the organism is known: <i>Shigella</i>, cholera, <i>Giardia</i>, <i>Entamoeba</i>, <i>C. difficile</i>, invasive <i>Salmonella</i>.</li>
+<li><b>Avoid antibiotics</b> in STEC (HUS risk) and in uncomplicated non-typhoidal <i>Salmonella</i> (prolonged carriage).</li>
+<li><b>Avoid antimotility drugs</b> (loperamide) in bloody diarrhoea or fever.</li>
+<li><b>Investigate</b> (stool culture, PCR panel, ova cysts and parasites) when diarrhoea is bloody, severe, prolonged (over 7 days, or 2 weeks after travel), in outbreaks, after recent antibiotics (<i>C. difficile</i>), or in food handlers.</li>
+<li><b>Public health:</b> food poisoning and infectious bloody diarrhoea, HUS, botulism and cholera are notifiable to UKHSA. Food handlers and healthcare workers stay off work until 48 hours symptom-free.</li>
+</ul>
+<div class="mcq" data-q="q30"></div>
+<div class="mcq" data-q="q31"></div>
+<div class="mcq" data-q="q32"></div>
+<div class="mcq" data-q="q33"></div>
+<div class="mcq" data-q="q34"></div>
+</section>
+
+<!-- ============ GLOSSARY ============ -->
+<section id="glossary" class="band">
+<h2>Glossary</h2>
+<p>Quick definitions of the terms used above, in alphabetical order.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div>
+<p class="d" style="margin-top:24px">Content follows the Oxford Laboratory Medicine syllabus 2026 (section 10 and related infection sections) and current UK practice. Check doses and drug choices against your local trust guidelines and the BNF.</p>
+</section>
+</main>
+
+<script>
+{
+const Q={
+q1:["A 34-year-old woman has iron deficiency anaemia and bloating. She eats a normal diet. What is the best first-line test for coeliac disease?",["Duodenal biopsy","HLA-DQ2/DQ8 genotyping","IgA anti-tTG with total IgA","Faecal calprotectin","Hydrogen breath test"],2,"IgA tissue transglutaminase antibody is the first-line test, and total IgA must be checked alongside it because IgA deficiency gives a false negative. Biopsy confirms the diagnosis after positive serology. HLA typing only helps rule coeliac out."],
+q2:["A man's IgA tTG is negative, but his total IgA is undetectable. What next?",["Coeliac disease is excluded","Repeat IgA tTG in 6 weeks","Start a gluten-free diet","IgG-based serology (IgG DGP or tTG) and consider biopsy","Colonoscopy"],3,"With no IgA, any IgA antibody test will be negative whatever the truth. Selective IgA deficiency is commoner in coeliac disease, so use IgG-based tests and biopsy if suspicion remains. Never start a gluten-free diet before testing."],
+q3:["Which set of features on duodenal biopsy is characteristic of coeliac disease?",["Villous atrophy, crypt hyperplasia and raised intraepithelial lymphocytes","Crypt abscesses and goblet cell depletion","Non-caseating granulomas","Foamy PAS-positive macrophages","Flask-shaped ulcers"],0,"That triad defines coeliac disease (graded by the Marsh classification). Crypt abscesses suggest UC, granulomas Crohn's, PAS-positive macrophages Whipple disease, and flask-shaped ulcers amoebiasis."],
+q4:["A 78-year-old man with atrial fibrillation has sudden, severe abdominal pain. His abdomen is soft and only mildly tender. Lactate is 6 mmol/L. What is the most likely diagnosis?",["Acute pancreatitis","Acute mesenteric ischaemia from an SMA embolus","Ischaemic colitis","Biliary colic","Perforated duodenal ulcer"],1,"Pain out of proportion to the examination plus AF plus raised lactate is the classic picture. Clot from the left atrium lodges in the SMA, which leaves the aorta at a narrow angle. CT angiography is the test, and it needs urgent treatment."],
+q5:["A 72-year-old woman becomes hypotensive after cardiac surgery. The next day she has left-sided abdominal pain and bloody diarrhoea. Which part of the bowel is most likely affected?",["Terminal ileum","Rectum","Caecum","Duodenum","Splenic flexure"],4,"Low-flow ischaemic colitis affects watershed areas. The splenic flexure (Griffiths' point) sits between the SMA and IMA territories. The rectum has a dual blood supply so is usually spared."],
+q6:["A 2-year-old boy passes a large amount of painless, dark red blood rectally. He is otherwise well. Which investigation is most likely to show the cause?",["Technetium-99m pertechnetate scan","Barium enema","Abdominal X-ray","Stool culture","Upper GI endoscopy"],0,"This is Meckel's diverticulum until proven otherwise. Ectopic gastric lining in the pouch makes acid that ulcerates the ileum. Pertechnetate is taken up by gastric lining cells, so the pouch lights up."],
+q7:["A colectomy specimen shows patchy disease with normal bowel between, inflammation through the full thickness of the wall, and non-caseating granulomas. What is the diagnosis?",["Ulcerative colitis","Crohn's disease","Coeliac disease","Ischaemic colitis","Infectious colitis"],1,"Skip lesions, transmural inflammation and granulomas are the hallmarks of Crohn's disease. UC is continuous and limited to the mucosa."],
+q8:["A 30-year-old man with ulcerative colitis has itching, fatigue and an ALP three times the upper limit of normal. What is the most likely cause?",["Primary biliary cholangitis","Gallstones","Primary sclerosing cholangitis","Drug-induced hepatitis","Hepatitis C"],2,"PSC is strongly linked to UC (most PSC patients have IBD). It causes cholestasis (raised ALP, itch) and raises the risk of cholangiocarcinoma and colorectal cancer. Primary biliary cholangitis typically affects middle-aged women and is not associated with UC."],
+q9:["A 25-year-old woman has 3 months of bloating and alternating bowel habit, with no blood or weight loss. FBC, CRP and coeliac serology are normal. Faecal calprotectin is 20 µg/g. What is the best interpretation?",["Needs urgent colonoscopy","Start mesalazine","Repeat calprotectin with a CT scan in 2 weeks","Refer for capsule endoscopy","Functional cause (IBS) likely; IBD very unlikely"],4,"A low calprotectin has a high negative predictive value for IBD. With no red flags and normal bloods, IBS is the likely diagnosis and invasive tests can be avoided."],
+q10:["A man had his terminal ileum removed for Crohn's disease. Which deficiency is he most at risk of?",["Iron","Folate","Vitamin B12","Vitamin C","Thiamine"],2,"Vitamin B12 bound to intrinsic factor is absorbed only in the terminal ileum. He also needs lifelong B12 replacement and is at risk of bile acid diarrhoea and gallstones."],
+q11:["Which cell releases the main amplifying signal for acid secretion, acting on H2 receptors on parietal cells?",["G cell","D cell","Chief cell","Enterochromaffin-like (ECL) cell","Goblet cell"],3,"ECL cells release histamine, which acts on H2 receptors. Gastrin from G cells works mainly by stimulating ECL cells. D cells make somatostatin (inhibitory), and chief cells make pepsinogen."],
+q12:["A 45-year-old has multiple ulcers in the distal duodenum and jejunum, chronic diarrhoea, and a very high fasting gastrin off PPIs. What is the most likely diagnosis?",["Gastrinoma (Zollinger-Ellison syndrome)","Insulinoma","VIPoma","Carcinoid tumour","H. pylori infection"],0,"A gastrin-secreting tumour drives huge acid output, causing ulcers in unusual places. Diarrhoea occurs because acid inactivates pancreatic enzymes. Check calcium and family history for MEN1."],
+q13:["A 52-year-old woman has severe epigastric pain radiating to her back. Lipase is 6 times the upper limit of normal and ALT is 280 U/L. She drinks little alcohol. What is the most likely cause?",["Alcohol","Gallstones","Hypertriglyceridaemia","Post-ERCP","Mumps"],1,"Gallstones are the commonest cause of acute pancreatitis in the UK. A raised ALT (over about 3 times normal) in the first days strongly suggests a gallstone cause. Everyone needs an abdominal ultrasound."],
+q14:["In acute pancreatitis, which blood result is a marker of severity caused by fat saponification?",["Hypocalcaemia","Hyperkalaemia","Hyponatraemia","Hypermagnesaemia","Hypophosphataemia"],0,"Lipase releases fatty acids from fat, which bind calcium to form soaps (fat necrosis). Low calcium is one of the factors in the Glasgow severity score."],
+q15:["A man with chronic pancreatitis has pale, bulky, foul stools that are hard to flush. Which test best confirms the cause of his steatorrhoea?",["Faecal calprotectin","SeHCAT scan","Serum amylase","Faecal elastase","IgA anti-tTG"],3,"Low faecal elastase confirms exocrine pancreatic insufficiency. Serum amylase is often normal in chronic pancreatitis because little gland remains. Treatment is pancreatic enzyme replacement taken with meals."],
+q16:["A woman with anorexia nervosa (BMI 14) starts nasogastric feeding. On day 3 she becomes confused, weak and short of breath. Which electrolyte abnormality is most characteristic?",["Hypernatraemia","Hypercalcaemia","Hypophosphataemia","Hyperkalaemia","Hypermagnesaemia"],2,"Refeeding syndrome: the insulin surge drives phosphate into cells. Without phosphate there is no ATP, so heart, breathing muscles and brain fail. Prevent with slow feeding, thiamine and daily electrolyte replacement."],
+q17:["A patient on TPN through a central line develops fever and rigors that start whenever the line is flushed. What is the most likely cause?",["Refeeding syndrome","Catheter-related bloodstream infection","Pulmonary embolism","Hyperglycaemia","Drug reaction"],1,"Rigors on flushing push organisms from the colonised line into the blood. Take paired cultures from the line and a peripheral vein. Common causes are coagulase-negative staph, S. aureus, Gram-negatives and Candida."],
+q18:["A 16-year-old has hundreds of colonic adenomas and pigmented spots on the retina. Which gene is most likely mutated?",["MLH1","KRAS","STK11","BRCA2","APC"],4,"This is familial adenomatous polyposis: germline APC mutation, autosomal dominant. The retinal spots are CHRPE. Prophylactic colectomy is needed because cancer is almost inevitable."],
+q19:["A 74-year-old woman's colon cancer shows loss of MLH1 and PMS2 staining, and the tumour carries a BRAF V600E mutation. What does this mean?",["Lynch syndrome is confirmed","Probably sporadic (MLH1 methylation); germline testing not routinely needed","She has FAP","She has Peutz-Jeghers syndrome","She should receive anti-EGFR therapy"],1,"BRAF V600E with MLH1 loss points to sporadic MLH1 promoter hypermethylation via the serrated pathway, common in older people. If BRAF were wild type (and methylation absent), she would be referred for germline Lynch testing."],
+q20:["A man has metastatic colorectal cancer with a KRAS mutation. Which drug is unlikely to work?",["Cetuximab","Pembrolizumab","5-fluorouracil","Oxaliplatin","Bevacizumab"],0,"Cetuximab blocks EGFR, but a mutated KRAS sits further down the same pathway and stays switched on. Anti-EGFR drugs are only given for RAS wild-type tumours."],
+q21:["Which presentation is most typical of a caecal carcinoma?",["Tenesmus","Iron deficiency anaemia without bowel symptoms","Fresh red blood on the paper","Early large bowel obstruction","Pencil-thin stools"],1,"Right-sided cancers bleed slowly into wide, liquid-filled bowel, so the first sign is often iron deficiency anaemia. Any unexplained iron deficiency in a man or postmenopausal woman needs the bowel investigated."],
+q22:["A 67-year-old man with known diverticular disease has recurrent urinary infections and notices air bubbles when passing urine. What is the most likely diagnosis?",["Colovesical fistula","Simple cystitis","Bladder cancer","Crohn's disease","Appendicitis"],0,"Pneumaturia and recurrent mixed-organism UTIs suggest a fistula between the sigmoid colon and bladder. Diverticular disease is the commonest cause; colorectal cancer and Crohn's are others."],
+q23:["A 60-year-old woman who had a hysterectomy 10 years ago has colicky pain, early bilious vomiting and distension. X-ray shows central dilated loops with folds across the full width. What is the most likely cause?",["Hernia","Adhesions","Gallstone ileus","Colorectal tumour","Sigmoid volvulus"],1,"This is small bowel obstruction (valvulae conniventes cross the full width). Adhesions from previous surgery are the commonest cause in the UK. Always examine for hernias too."],
+q24:["Why does early appendicitis cause pain around the umbilicus?",["Irritation of the parietal peritoneum","Irritation of the psoas muscle","Referral from the diaphragm","Visceral pain from a midgut organ, felt at the T10 dermatome","Irritation of the ovary"],3,"Visceral afferents give vague, midline pain matched to the embryological origin: midgut organs refer to the umbilicus (T10). Pain moves to the RIF once the parietal peritoneum, which localises precisely, becomes inflamed."],
+q26:["A patient with new ascites has serum albumin 30 g/L, ascitic albumin 12 g/L and ascitic total protein 10 g/L. What is the most likely cause?",["Peritoneal carcinomatosis","TB peritonitis","Cirrhosis with portal hypertension","Pancreatic ascites","Nephrotic syndrome"],2,"SAAG = 30 minus 12 = 18 g/L, which is 11 or more, so portal hypertension. A low ascitic protein (under 25 g/L) points to cirrhosis rather than heart failure."],
+q25:["A man with cirrhosis and ascites has a low-grade fever and mild abdominal discomfort. Ascitic tap: neutrophils 420 cells/mm³, culture grows E. coli only. CT shows no free gas. What is the diagnosis?",["Secondary peritonitis","Spontaneous bacterial peritonitis","Tertiary peritonitis","TB peritonitis","Chylous ascites"],1,"Neutrophils above 250/mm³ with a single organism and no gut perforation is SBP. Treat with antibiotics and IV albumin. Several organisms, or free gas, would suggest secondary peritonitis and the need for surgery."],
+q27:["A 70-year-old has rigors, jaundice and right upper quadrant pain. Ultrasound shows a dilated common bile duct. What is the most likely diagnosis?",["Acute cholecystitis","Biliary colic","Ascending cholangitis","Hepatitis A","Acute pancreatitis"],2,"Charcot's triad (fever, jaundice, RUQ pain) with a dilated duct means cholangitis. It needs antibiotics and urgent biliary drainage (usually ERCP) for source control."],
+q28:["Blood cultures from a febrile patient grow Streptococcus anginosus (milleri) group. What should you do next?",["Treat as a contaminant","Look for an abscess, e.g. CT of the abdomen","Start antifungals","Look for meningitis","Give oral penicillin only"],1,"S. anginosus group organisms are notorious for forming abscesses (liver, brain, lung, abdomen). A positive blood culture should prompt imaging to find and drain the collection."],
+q29:["A patient with secondary peritonitis is treated with cefuroxime and metronidazole. Which organism is not covered?",["E. coli","Bacteroides fragilis","Klebsiella","Enterococcus faecalis","Proteus"],3,"Enterococci are naturally resistant to all cephalosporins. Metronidazole covers anaerobes like Bacteroides, and the cephalosporin covers most Enterobacterales. Add amoxicillin, or use a regimen such as piperacillin-tazobactam, if enterococcus matters."],
+q30:["Several guests at a party start vomiting violently 2 hours after eating cream cakes. What is the most likely cause?",["Campylobacter jejuni","Staphylococcus aureus enterotoxin","Salmonella enteritidis","Norovirus","Giardia lamblia"],1,"A very short incubation with vomiting means a toxin already in the food. S. aureus from a food handler makes a heat-stable enterotoxin in cream, ham and custard left at room temperature."],
+q31:["A man develops double vision, drooping eyelids and difficulty swallowing, then weakness spreading downwards to his arms. He is alert, afebrile and has normal sensation. He recently ate home-preserved vegetables. What is the most likely diagnosis?",["Guillain-Barré syndrome","Myasthenia gravis","Botulism","Brainstem stroke","Tetanus"],2,"Descending symmetrical flaccid paralysis starting in the cranial nerves, with normal sensation and no fever, is botulism. Botulinum toxin blocks acetylcholine release. Give antitoxin, watch breathing closely and notify urgently. Guillain-Barré typically ascends."],
+q32:["A 6-year-old has bloody diarrhoea 4 days after eating a barbecued burger. A week later she is pale, passing little urine and has low platelets with fragmented red cells on the blood film. What is the cause?",["ETEC","Campylobacter jejuni","Shigella sonnei","STEC O157 causing haemolytic uraemic syndrome","Norovirus"],3,"Shiga toxin from E. coli O157 damages small vessels, especially in the kidney: haemolytic anaemia, low platelets and AKI. Antibiotics and antimotility drugs should be avoided because they can make HUS more likely."],
+q33:["A backpacker who drank stream water has had 3 weeks of bloating, greasy foul-smelling stools and sulphurous burps, without blood. What is the most likely organism?",["Vibrio cholerae","ETEC","Entamoeba histolytica","Shigella","Giardia lamblia"],4,"Giardia coats the upper small bowel and causes malabsorption without invasion: bloating, steatorrhoea, eggy burps, symptoms lasting weeks. Diagnose with stool antigen or PCR; treat with metronidazole or tinidazole."],
+q34:["What causes the profuse rice-water diarrhoea of cholera?",["Invasion of the colonic lining","Toxin raising cAMP so CFTR chloride channels open","A pre-formed neurotoxin","Villous atrophy","Bile acid malabsorption"],1,"Cholera toxin permanently switches on adenylate cyclase. The rise in cAMP opens CFTR chloride channels, so chloride, sodium and water flood into the lumen. Oral rehydration works because glucose-sodium co-transport is unaffected."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q=Q[k];if(!q)return;
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Adenoma","Benign glandular tumour with dysplasia; precursor of most colorectal cancers"],["Anaerobe","Bacterium that grows without oxygen, e.g. Bacteroides fragilis"],["Ascites","Fluid in the peritoneal cavity"],["Cholangitis","Infection of the bile ducts behind a blockage"],["Cholecystitis","Inflammation of the gallbladder"],["Crypt abscess","Neutrophils collected inside an intestinal crypt; typical of UC"],["Crypt hyperplasia","Lengthened crypts making cells faster; seen in coeliac disease"],["Diverticulum","Outpouching of the bowel wall"],["Dysentery","Frequent small stools with blood and mucus, cramps and fever"],["Dysplasia","Abnormal, disorganised cells; a pre-cancerous change"],["Ectopic","Tissue in the wrong place, e.g. gastric lining in a Meckel's diverticulum"],["Empirical therapy","Treatment chosen to cover likely organisms before results are known"],["Fistula","Abnormal tunnel between two epithelial surfaces"],["Gastric volvulus","The stomach twists on itself; retching without vomiting, cannot pass an NG tube"],["Granuloma (non-caseating)","Tight cluster of macrophages without central dead tissue; Crohn's, sarcoidosis"],["Hamartoma","Disorganised overgrowth of tissue normally found in that place"],["HUS","Haemolytic uraemic syndrome: haemolytic anaemia, low platelets, acute kidney injury"],["Intussusception","Bowel telescoping into the next segment"],["Ischaemia","Blood supply too low for the tissue's needs"],["Malabsorption","Failure to absorb nutrients from the gut"],["Mucosal furrowing","Fine linear grooves along the lining seen at endoscopy (e.g. in coeliac or eosinophilic disease)"],["Pedunculated","On a stalk"],["Peritonitis","Inflammation of the peritoneal lining of the abdomen"],["Pneumaturia","Gas passed in the urine; suggests a bowel-bladder fistula"],["Pseudocyst","Walled-off fluid collection after pancreatitis, without an epithelial lining"],["Pseudopolyp","Island of surviving lining between ulcers in IBD"],["SAAG","Serum minus ascitic albumin; 11 g/L or more means portal hypertension"],["Saponification","Fatty acids binding calcium to form soap-like deposits (fat necrosis)"],["Scalloping","Notched appearance of the duodenal folds in coeliac disease"],["Sessile","Flat-based"],["Source control","Physically removing or draining the source of infection"],["Steatorrhoea","Pale, bulky, greasy, foul stools that float"],["Strangulation","Blood supply to obstructed bowel cut off"],["Tenesmus","Feeling of needing to pass stool despite an empty rectum"],["Thumbprinting","Rounded indentations of the bowel wall on imaging from oedema and bleeding; ischaemic colitis"],["Transmural","Involving the full thickness of the wall"],["Villous atrophy","Flattening of the small bowel villi"],["Volvulus","Bowel twisting around its own mesentery and blood supply"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Immunology revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to immunology: hypersensitivity types I to IV, anaphylaxis and tryptase, allergic asthma, rhinitis and contact dermatitis, organ-specific autoimmune diseases and their antibodies, vasculitis by vessel size, SLE, Sjögren, scleroderma and rheumatoid arthritis, primary and secondary immunodeficiency, complement deficiency, infection in immunocompromised and transplant patients, and vaccination. Reasoning boxes and clickable MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Immunology, reasoned from first principles</h1>
+<p>Section 6 of the Lab Med syllabus. Every disease here is an immune system doing too much (hypersensitivity, autoimmunity) or too little (immunodeficiency). Ask: <b>which arm of the immune system</b> is involved (antibody, T cells, phagocytes, complement), because that predicts the symptoms, the test and the infections.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#hypersensitivity">Hypersensitivity, allergy and anaphylaxis</a><a href="#autoimmune">Organ-specific autoimmune disease</a><a href="#vasculitis">Vasculitis</a><a href="#systemic">Systemic autoimmune disease</a><a href="#immunodeficiency">Immunodeficiency</a><a href="#immunocompromised">Infection in immunocompromised patients</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#hypersensitivity">Hypersensitivity, allergy and anaphylaxis</a><a href="#autoimmune">Organ-specific autoimmune disease</a><a href="#vasculitis">Vasculitis</a><a href="#systemic">Systemic autoimmune disease</a><a href="#immunodeficiency">Immunodeficiency</a><a href="#immunocompromised">Infection in immunocompromised patients</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="hypersensitivity">
+<h2>1. Hypersensitivity, allergy and anaphylaxis</h2>
+<p><span class="t">Hypersensitivity</span> <span class="d">(an immune response that causes tissue damage)</span>. The Gell and Coombs classification sorts it by mechanism:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Mechanism</th><th>Timing</th><th>Examples</th><th>Tests</th></tr></thead><tbody>
+<tr><td><b>I: immediate</b></td><td>Allergen cross-links <b>IgE</b> on mast cells, which release histamine, tryptase, leukotrienes</td><td>Minutes</td><td>Anaphylaxis, hay fever, allergic asthma, food allergy, urticaria</td><td>Specific IgE, skin prick test, tryptase</td></tr>
+<tr><td><b>II: antibody against cells or tissue</b></td><td>IgG or IgM binds antigens on cells or matrix, causing destruction (complement, phagocytes) or altering function (blocking or stimulating receptors)</td><td>Hours to days</td><td>AIHA, ITP, transfusion reactions, HDFN, Goodpasture, pemphigus, myasthenia gravis (blocking), Graves' (stimulating)</td><td>Specific autoantibodies, DAT</td></tr>
+<tr><td><b>III: immune complex</b></td><td>Antigen-antibody complexes lodge in vessel walls, kidney and joints, activate complement and attract neutrophils</td><td>Days to weeks</td><td>SLE, post-streptococcal GN, serum sickness, some vasculitis</td><td>Low complement, immune complexes on biopsy</td></tr>
+<tr><td><b>IV: delayed, T cell</b></td><td>Sensitised T cells release cytokines and recruit macrophages; no antibody</td><td>48 to 72 hours</td><td>Contact dermatitis, tuberculin reaction, granulomas, transplant rejection, type 1 diabetes</td><td>Patch test, IGRA</td></tr>
+</tbody></table></div>
+<h3>Anaphylaxis</h3>
+<p>A severe, life-threatening generalised hypersensitivity reaction: sudden <b>airway</b> problems (throat swelling, hoarse voice, stridor), <b>breathing</b> problems (wheeze, hypoxia) and/or <b>circulation</b> problems (hypotension, collapse), usually with skin and mucosal changes (urticaria, flushing, angioedema), though skin signs are absent in some. Triggers: food (nuts, shellfish), drugs (antibiotics, NSAIDs, anaesthetic agents), insect venom, latex.</p>
+<div class="why"><b>Reason it out: why adrenaline, and why IM.</b> Mast cell mediators dilate vessels and make them leak (shock, swelling) and constrict airways. Adrenaline reverses each: <b>α1</b> constricts vessels (raises BP, reduces oedema), <b>β1</b> strengthens the heart, <b>β2</b> opens airways and stops mast cells releasing more. Antihistamines and steroids are too slow and too narrow to save a life. IM into the thigh is absorbed quickly and safely, unlike IV boluses (risk of arrhythmia).</div>
+<div class="steps"><div><b>Call for help</b>Remove the trigger if possible; lie flat with legs raised (sitting if breathing is hard)</div><div><b>IM adrenaline</b>0.5 mg (0.5 mL of 1 mg/mL) in the anterolateral thigh for adults; repeat after 5 minutes if not improving</div><div><b>Support</b>High-flow oxygen, IV fluid bolus, airway management</div><div><b>Refractory</b>Adrenaline infusion with critical care</div><div><b>Afterwards</b>Observe, two adrenaline auto-injectors, allergy clinic referral</div></div>
+<p><b>Mast cell tryptase:</b> released with histamine but lasts longer, so it confirms that a reaction was mast cell-mediated. Take a sample as soon as possible after resuscitation starts, another at 1 to 2 hours (no later than 4), and a <b>baseline</b> at least 24 hours later. A <b>raised baseline</b> suggests <b>systemic mastocytosis</b>, a clonal mast cell disorder that causes severe anaphylaxis, classically to insect stings.</p>
+<h3>Allergic asthma, rhinitis and contact dermatitis</h3>
+<p><span class="t">Atopy</span> <span class="d">(an inherited tendency to make IgE against harmless environmental proteins, giving eczema, asthma, hay fever and food allergy)</span>. Helper T cells of the <b>Th2</b> type release IL-4 (switches B cells to IgE), IL-5 (recruits <b>eosinophils</b>) and IL-13 (mucus, airway twitchiness).</p>
+<div class="two">
+<div class="box"><h4>Allergic rhinitis and asthma (type I)</h4><p>House dust mite, pollen, animal dander, moulds. <b>Early phase</b> (minutes): mast cell mediators cause sneezing, itch, runny nose, bronchoconstriction. <b>Late phase</b> (hours): eosinophils and Th2 cells keep the airways inflamed and twitchy.</p><p><b>Tests:</b> skin prick test (a wheal means sensitisation), specific IgE (positive means sensitised, not necessarily allergic: interpret with history), total IgE, blood eosinophils, FeNO (exhaled nitric oxide: marker of eosinophilic airway inflammation). Oral food challenge is the gold standard for food allergy. Severe asthma can be treated with antibodies against IgE (omalizumab) or IL-5.</p></div>
+<div class="box"><h4>Allergic contact dermatitis (type IV)</h4><p>A small chemical (<span class="t">hapten</span> <span class="d">(a molecule too small to trigger immunity until it binds to skin proteins)</span>) such as <b>nickel</b>, fragrances, rubber chemicals, hair dye (PPD) or preservatives sensitises T cells. Re-exposure causes an itchy eczematous rash at the contact site after <b>48 to 72 hours</b>.</p><p><b>Patch testing:</b> allergens taped to the back, read at about 48 and 96 hours. Different from <b>irritant</b> contact dermatitis (direct non-immune damage from soaps and solvents; commonest occupational skin disease).</p></div>
+</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="autoimmune" class="band">
+<h2>2. Organ-specific autoimmune disease</h2>
+<div class="why"><b>Reason it out:</b> <span class="t">autoimmunity</span> <span class="d">(the immune system attacking self)</span> needs a breakdown of <b>tolerance</b>: genetic susceptibility (often HLA type) plus a trigger, such as an infection whose proteins resemble self (<b>molecular mimicry</b>), or tissue damage exposing hidden antigens. Some autoantibodies <b>cause</b> the disease (they bind a receptor or structural protein: Graves', myasthenia, pemphigus, anti-GBM); others are <b>markers</b> of a T cell attack (anti-TPO in Hashimoto's, AMA in PBC).</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Disease</th><th>Target and antibody</th><th>What the attack does</th></tr></thead><tbody>
+<tr><td>ITP</td><td>Platelet GPIIb/IIIa</td><td>Platelets coated and destroyed in spleen: bruising, petechiae</td></tr>
+<tr><td>Graves' disease</td><td><b>TSH receptor (stimulating, TRAb)</b></td><td>Thyroid permanently switched on: hyperthyroidism, eye disease</td></tr>
+<tr><td>Hashimoto's thyroiditis</td><td>Thyroid peroxidase (anti-TPO), thyroglobulin</td><td>T cells destroy the gland: hypothyroidism</td></tr>
+<tr><td>Type 1 diabetes</td><td>β cells (GAD, IA-2, ZnT8, insulin antibodies)</td><td>T cells destroy β cells: insulin deficiency</td></tr>
+<tr><td><b>Myasthenia gravis</b></td><td><b>Acetylcholine receptor</b> antibodies (or MuSK)</td><td>Fewer working receptors at the neuromuscular junction: <b>fatigable</b> weakness (worse with repeated use and through the day), ptosis, double vision, bulbar and breathing weakness. Thymus abnormal in many (thymoma in about 10%). EMG shows a decremental response</td></tr>
+<tr><td><b>Pemphigus vulgaris</b></td><td><b>Desmoglein 3</b> (and 1): the "rivets" holding keratinocytes together</td><td>Cells separate <b>within</b> the epidermis: fragile <b>flaccid</b> blisters that burst into erosions; <b>mouth ulcers</b> early; Nikolsky sign (skin shears with pressure). Immunofluorescence: IgG between cells ("chicken wire")</td></tr>
+<tr><td><b>Bullous pemphigoid</b></td><td><b>Hemidesmosome</b> proteins (BP180, BP230) anchoring the epidermis to the basement membrane</td><td>Split <b>below</b> the epidermis, so the roof is the whole thick epidermis: <b>tense</b> blisters that don't burst easily; itchy; elderly; mouth usually spared. Immunofluorescence: <b>linear</b> IgG and C3 along the basement membrane</td></tr>
+<tr><td>Autoimmune haemolytic anaemia</td><td>Red cell antigens (warm IgG, cold IgM)</td><td>Haemolysis; DAT positive</td></tr>
+<tr><td>Pernicious anaemia</td><td>Intrinsic factor, parietal cells</td><td>No intrinsic factor: B12 deficiency</td></tr>
+<tr><td><b>Anti-GBM disease (Goodpasture)</b></td><td>Type IV collagen (α3 chain) in glomerular and alveolar basement membranes</td><td>Rapidly progressive GN plus lung haemorrhage; linear IgG on kidney biopsy</td></tr>
+<tr><td>Addison's disease</td><td>21-hydroxylase</td><td>Adrenal cortex destroyed</td></tr>
+<tr><td><b>Autoimmune hepatitis</b></td><td>Type 1: ANA, anti-smooth muscle antibody. Type 2 (children): anti-LKM-1</td><td>Mostly young women; raised ALT and <b>IgG</b>; biopsy shows <b>interface hepatitis</b> with plasma cells. Responds to steroids and azathioprine</td></tr>
+<tr><td><b>Primary biliary cholangitis</b></td><td><b>Anti-mitochondrial antibody</b> (AMA, M2 type) in about 95%</td><td>Middle-aged women; T cells destroy small bile ducts inside the liver (granulomatous): itch, fatigue, <b>raised ALP</b>, raised IgM; ursodeoxycholic acid</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="vasculitis" class="band">
+<h2>3. Vasculitis</h2>
+<p><span class="t">Vasculitis</span> <span class="d">(inflammation of blood vessel walls)</span>. Inflamed vessels either <b>narrow or block</b> (tissue ischaemia, infarction) or <b>weaken</b> (aneurysms, bleeding). The vessel size predicts the clinical picture.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Size</th><th>Disease</th><th>Key features</th><th>Labs</th></tr></thead><tbody>
+<tr><td><b>Large</b> (aorta and branches)</td><td><b>Giant cell arteritis</b></td><td>Over 50; new headache, scalp tenderness, <b>jaw claudication</b>, visual loss (ischaemic optic neuropathy); often with polymyalgia rheumatica</td><td>Very high ESR and CRP; temporal artery ultrasound (halo sign) or biopsy (granulomatous inflammation with giant cells, skip lesions). <b>Start high-dose steroids immediately</b> to save vision; don't wait for biopsy</td></tr>
+<tr><td><b>Large</b> (aorta and branches)</td><td>Takayasu arteritis</td><td>Young women, often Asian; aorta and its branches: absent pulses, arm BP difference, claudication</td><td>Raised inflammatory markers; MR or CT angiography</td></tr>
+<tr><td><b>Medium</b> (muscular arteries)</td><td><b>Polyarteritis nodosa</b></td><td>Hypertension and renal infarcts (not GN), <span class="t">mononeuritis multiplex</span> <span class="d">(damage to several separate named nerves, e.g. foot drop)</span>, gut ischaemia, livedo, skin nodules; spares lungs; linked to hepatitis B</td><td><b>ANCA negative</b>; angiography shows microaneurysms</td></tr>
+<tr><td><b>Medium</b> (muscular arteries)</td><td>Kawasaki disease</td><td>Child under 5: fever 5 days or more, red eyes, red cracked lips and "strawberry" tongue, rash, red swollen hands and feet then peeling, neck node. <b>Coronary artery aneurysms</b></td><td>Raised CRP, platelets rise later; echo. IVIG and aspirin</td></tr>
+<tr><td><b>Small: ANCA-associated</b> (pauci-immune)</td><td><b>Granulomatosis with polyangiitis</b> (GPA)</td><td>Upper airway (chronic sinusitis, crusting, nosebleeds, saddle nose), lungs (nodules, cavities, haemorrhage), kidneys (rapidly progressive GN)</td><td><b>c-ANCA / PR3</b>; necrotising granulomas</td></tr>
+<tr><td><b>Small: ANCA-associated</b> (pauci-immune)</td><td>Microscopic polyangiitis; eosinophilic GPA</td><td>MPA: kidney and lung, no granulomas. EGPA: <b>asthma</b>, high eosinophils, neuropathy</td><td><b>p-ANCA / MPO</b></td></tr>
+<tr><td><b>Small: immune complex</b></td><td><b>IgA vasculitis</b> (Henoch-Schönlein purpura)</td><td>Child after an infection: <b>palpable purpura</b> on buttocks and legs, joint pain, abdominal pain (risk of intussusception), haematuria (IgA nephropathy)</td><td>Normal platelets (the purpura is from vessel inflammation, not low platelets); urinalysis</td></tr>
+<tr><td><b>Small: immune complex</b></td><td>Cryoglobulinaemic vasculitis</td><td>Purpura, arthralgia, neuropathy, GN; usually <b>hepatitis C</b></td><td>Cryoglobulins (proteins that precipitate in the cold), <b>low C4</b>, RF positive</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why "palpable" purpura means vasculitis.</b> Purpura from low platelets is flat (blood leaks out of intact vessels). In small vessel vasculitis, the vessel wall itself is inflamed and swollen with neutrophils and leaked fibrin, so the spots are raised. Biopsy shows <span class="t">leukocytoclastic vasculitis</span> <span class="d">(neutrophils in vessel walls breaking up, leaving "nuclear dust", with fibrinoid necrosis)</span>.</div>
+<p><b>Lab approach:</b> ESR and CRP; <b>urinalysis for blood and protein in every suspected vasculitis</b> (kidney involvement can be silent and is what kills); creatinine; ANCA by immunofluorescence plus PR3 and MPO ELISA; complement (low in immune complex disease); cryoglobulins; hepatitis B and C; anti-GBM; ANA; tissue biopsy for definitive diagnosis.</p>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="systemic" class="band">
+<h2>4. Systemic autoimmune disease</h2>
+<h3>Systemic lupus erythematosus (SLE)</h3>
+<div class="why"><b>Reason it out:</b> SLE is driven by antibodies against the <b>contents of cell nuclei</b> (DNA, histones, ribonucleoproteins). Normally dying cells are cleared quietly, partly by early complement proteins (C1q, C2, C4). If clearance fails (inherited early complement deficiency is a strong risk factor), nuclear material is exposed, antibodies form, and <b>immune complexes</b> deposit in kidneys, skin, joints and serosa, consuming complement (so C3 and C4 fall in flares). Antibodies against blood cells add type II damage. Sunlight damages skin cells, releasing more nuclear antigen: photosensitivity.</div>
+<ul>
+<li><b>Who:</b> young women (about 9:1), more common and more severe in people of African, Caribbean and Asian descent.</li>
+<li><b>Features:</b> <span class="t">malar rash</span> <span class="d">(butterfly rash over cheeks and nose, sparing the nasolabial folds)</span>, photosensitivity, discoid lesions, mouth ulcers, hair loss, <b>non-erosive</b> arthritis, serositis (pleurisy, pericarditis), <b>lupus nephritis</b>, cytopenias (haemolytic anaemia, lymphopenia, thrombocytopenia), neuropsychiatric (seizures, psychosis), Raynaud's, antiphospholipid syndrome.</li>
+<li><b>Antibodies:</b> <b>ANA</b> in about 95% (sensitive, so a negative ANA makes SLE unlikely, but many healthy people are positive); <b>anti-dsDNA</b> (specific; levels rise with activity, especially nephritis); <b>anti-Sm</b> (highly specific, less common); anti-Ro (neonatal lupus and <b>congenital heart block</b> in babies of anti-Ro positive mothers); antiphospholipid antibodies.</li>
+<li><b>Activity:</b> low C3 and C4 and rising anti-dsDNA in flares; <b>high ESR with normal CRP</b> (a high CRP suggests infection or serositis instead).</li>
+<li><b>Drug-induced lupus</b> (hydralazine, procainamide, isoniazid, minocycline, anti-TNF): anti-histone antibodies; usually skin, joints and serositis, rarely kidney or brain; resolves on stopping the drug.</li>
+</ul>
+<p><b>Mixed connective tissue disease:</b> overlap of SLE, scleroderma and myositis features, with high-titre <b>anti-U1 RNP</b>; Raynaud's and puffy swollen hands are typical.</p>
+<div class="two">
+<div class="box"><h4>Sjögren syndrome</h4><p>Lymphocytes infiltrate and destroy the <b>exocrine glands</b> (tear and salivary glands): dry eyes (Schirmer test), dry mouth, dental decay, parotid swelling. Extraglandular: joint pain, fatigue, distal RTA, interstitial lung disease, neuropathy, vasculitis.</p><p><b>Labs:</b> <b>anti-Ro (SSA)</b> and anti-La (SSB), positive RF, high IgG. Lip biopsy shows focal lymphocytic sialadenitis. Can be primary or secondary (with RA, SLE).</p><p>Chronic B cell stimulation raises the risk of <b>MALT lymphoma</b> (persistent gland swelling, low C4 and cryoglobulins are warning signs).</p></div>
+<div class="box"><h4>Scleroderma (systemic sclerosis)</h4><p>Three processes: <b>small vessel damage</b> (Raynaud's, digital ulcers, pulmonary hypertension, renal crisis), <b>autoimmunity</b>, and <b>fibrosis</b> (fibroblasts overproduce collagen in skin and organs).</p><p><b>Limited cutaneous</b> (skin of hands, forearms, face): <b>CREST</b> (Calcinosis, Raynaud's, oEsophageal dysmotility, Sclerodactyly, Telangiectasia); <b>anti-centromere</b> antibodies; later pulmonary arterial hypertension.</p><p><b>Diffuse cutaneous</b> (trunk and upper arms, rapid): <b>anti-Scl-70</b> (topoisomerase I): interstitial lung disease; <b>anti-RNA polymerase III</b>: <span class="t">scleroderma renal crisis</span> <span class="d">(sudden malignant hypertension and AKI; treated with ACE inhibitors; high-dose steroids can trigger it)</span>.</p></div>
+</div>
+<h3>Rheumatoid arthritis</h3>
+<p>An autoimmune inflammation of the <span class="t">synovium</span> <span class="d">(the lining of joints)</span>. The synovium thickens into <span class="t">pannus</span> <span class="d">(invasive inflamed tissue)</span> that erodes cartilage and bone at the joint margins.</p>
+<ul><li><b>Features:</b> symmetrical inflammatory arthritis of small joints (MCPs, PIPs, wrists, MTPs), morning stiffness over an hour, swelling; later ulnar deviation, swan neck and boutonnière deformities; cervical spine (atlantoaxial) instability.</li><li><b>Outside joints:</b> rheumatoid nodules, interstitial lung disease, pleural effusions, scleritis, secondary Sjögren's, vasculitis, anaemia of chronic disease, <span class="t">Felty syndrome</span> <span class="d">(RA with splenomegaly and neutropenia)</span>, AA amyloidosis, increased cardiovascular risk.</li><li><b>Antibodies:</b> <b>rheumatoid factor</b> (IgM against the Fc part of IgG; about 70% sensitive but not specific: also in Sjögren's, hepatitis C, infections, older people) and <b>anti-CCP</b> <span class="d">(anti-cyclic citrullinated peptide: antibodies against proteins modified by citrullination, which smoking promotes in the lungs)</span>, about 95% specific and predicting erosive disease. HLA-DR4 "shared epitope" and smoking are major risk factors.</li><li><b>Other:</b> raised ESR and CRP; X-rays show periarticular osteopenia, joint space narrowing and marginal erosions; ultrasound shows synovitis. Early DMARDs (methotrexate) prevent damage.</li></ul>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="immunodeficiency" class="band">
+<h2>5. Immunodeficiency</h2>
+<div class="why"><b>Reason it out: the missing arm predicts the infections.</b> <b>Antibodies</b> coat bacteria with sugar capsules so phagocytes can eat them, so antibody deficiency gives recurrent chest and sinus infections with <b>encapsulated bacteria</b> (pneumococcus, <i>H. influenzae</i>), plus enteroviruses and <i>Giardia</i>. <b>T cells</b> control organisms living <i>inside</i> cells, so T cell deficiency gives viruses, fungi (<i>Candida</i>, <i>Pneumocystis</i>), mycobacteria and failure to thrive. <b>Phagocytes</b> kill bacteria and fungi in tissues: deep abscesses. <b>Complement</b>: early components clear immune complexes (lupus-like disease); late components punch holes in <i>Neisseria</i>.</div>
+<h3>Antibody deficiency</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Condition</th><th>Mechanism</th><th>Features and labs</th></tr></thead><tbody>
+<tr><td><b>X-linked agammaglobulinaemia (Bruton)</b></td><td>BTK mutation: B cells can't mature beyond the pre-B stage</td><td>Boys from about 6 months (when the mother's IgG, passed across the placenta, runs out); recurrent bacterial chest, ear and sinus infections, enteroviral meningoencephalitis. <b>Absent B cells</b> (CD19), very low IgG, IgA and IgM, tiny tonsils and lymph nodes. Lifelong immunoglobulin replacement</td></tr>
+<tr><td><b>Common variable immunodeficiency (CVID)</b></td><td>B cells present but can't mature into antibody-making plasma cells</td><td>The commonest symptomatic primary immunodeficiency; usually presents age 20 to 40 with recurrent chest infections and bronchiectasis. Low IgG with low IgA and/or IgM and <b>poor responses to vaccines</b>. Also autoimmunity (ITP, AIHA), granulomas, GI disease and lymphoma</td></tr>
+<tr><td>Selective IgA deficiency</td><td>Low IgA only</td><td>The commonest; mostly asymptomatic; linked to coeliac disease (and false-negative IgA tTG); risk of anaphylaxis to blood products if anti-IgA antibodies are present</td></tr>
+<tr><td><b>Secondary causes</b></td><td>&nbsp;</td><td><b>Prematurity</b> (most maternal IgG crosses in the third trimester); <b>antibody loss</b> (nephrotic syndrome, protein-losing enteropathy, burns); <b>splenectomy</b> (loss of the spleen's filtering and its marginal zone B cells, which respond to capsule sugars); <b>malignancy</b> (CLL, myeloma); <b>iatrogenic</b> (rituximab, chemotherapy, some antiepileptics)</td></tr>
+</tbody></table></div>
+<h3>Cellular (T cell) deficiency</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Condition</th><th>Mechanism</th><th>Features</th></tr></thead><tbody>
+<tr><td><b>Severe combined immunodeficiency (SCID)</b></td><td>No functional T cells (and so no useful B cell responses either). Commonest form: X-linked mutation in the IL-2 receptor common gamma chain; also adenosine deaminase deficiency</td><td>Infants with severe recurrent infections, PCP, persistent thrush, chronic diarrhoea, failure to thrive. <b>Live vaccines (BCG, rotavirus) can cause disseminated infection</b>; transfuse only irradiated blood. Very low lymphocyte count is a clue. A paediatric emergency: stem cell transplant cures. Newborn screening by counting TRECs (by-products of new T cell formation) is used in some countries</td></tr>
+<tr><td><b>22q11 deletion (DiGeorge) syndrome</b></td><td>Faulty development of the 3rd and 4th pharyngeal pouches: small or absent <b>thymus</b> (fewer T cells) and <b>parathyroids</b></td><td>Neonatal <b>hypocalcaemia</b> (seizures), conotruncal heart defects (tetralogy of Fallot, interrupted aortic arch), cleft palate, characteristic face, learning difficulties, psychiatric illness later. Immune defect varies. Diagnosed by FISH or microarray</td></tr>
+<tr><td><b>CD40 ligand deficiency</b> (X-linked hyper-IgM syndrome)</td><td>T cells can't signal B cells (via CD40L-CD40) to switch antibody class</td><td>Normal or high IgM, very low IgG, IgA and IgE. Infections of both antibody and T cell type: PCP, <i>Cryptosporidium</i> (chronic diarrhoea, sclerosing cholangitis)</td></tr>
+<tr><td><b>Secondary</b></td><td>&nbsp;</td><td>Ageing, <b>malnutrition</b> (commonest cause worldwide), iatrogenic (steroids, calcineurin inhibitors, chemotherapy), malignancy (Hodgkin, other lymphomas), <b>HIV</b></td></tr>
+</tbody></table></div>
+<h3>Phagocyte and complement deficiency</h3>
+<div class="two">
+<div class="box"><h4>Chronic granulomatous disease (CGD)</h4><p>Defective <b>NADPH oxidase</b>: neutrophils can eat bacteria but can't make the oxidative burst that kills them. Organisms that make <b>catalase</b> destroy the little hydrogen peroxide they make themselves, so they survive: <i>S. aureus</i>, <i>Aspergillus</i>, <i>Serratia</i>, <i>Burkholderia</i>, <i>Nocardia</i>. Deep abscesses (liver, lung, lymph nodes, bone) and granulomas. Mostly X-linked boys. Test: <b>DHR flow cytometry</b> (dihydrorhodamine fails to fluoresce). Prophylactic co-trimoxazole and itraconazole; stem cell transplant.</p></div>
+<div class="box"><h4>Leucocyte adhesion deficiency</h4><p>Missing integrin (CD18) means neutrophils can't stick to vessel walls and leave the blood. So: <b>very high blood neutrophils but no pus</b> at infection sites, <b>delayed umbilical cord separation</b>, severe gum disease, poor wound healing.</p></div>
+<div class="box"><h4>C1 esterase inhibitor deficiency (hereditary angioedema)</h4><p>C1 inhibitor normally restrains both complement and the contact system that makes <b>bradykinin</b>. Without it, bradykinin causes recurrent <b>non-itchy swelling without urticaria</b> (face, limbs, gut, larynx), lasting days, triggered by trauma, dental work, stress, oestrogen; ACE inhibitors (which stop bradykinin breakdown) worsen it. <b>Low C4</b> even between attacks (constantly consumed), low C1 inhibitor level or function. <b>Doesn't respond to adrenaline, antihistamines or steroids</b> (not histamine-driven): treat with C1 inhibitor concentrate or icatibant (bradykinin receptor blocker).</p></div>
+<div class="box"><h4>Classical, alternative and terminal pathway defects</h4><ul><li><b>Early classical</b> (C1q, C2, C4): poor clearance of immune complexes and dead cells: <b>SLE-like disease</b>, plus encapsulated infections.</li><li><b>Alternative</b> (properdin, factors D, B): Neisserial infections.</li><li><b>Terminal</b> (C5 to C9: the <b>membrane attack complex</b>): recurrent <b><i>Neisseria</i></b> infection (thin-walled bacteria that are especially vulnerable to MAC); vaccinate. Patients on eculizumab (blocks C5) have the same risk.</li></ul><p><b>Tests:</b> CH50 (classical pathway function), AP50 (alternative), individual components.</p></div>
+</div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+</section>
+
+<section id="immunocompromised" class="band">
+<h2>6. Infection in immunocompromised patients</h2>
+<table class="stack"><thead><tr><th>Mechanism</th><th>Typical infections</th><th>Notes</th></tr></thead><tbody>
+<tr><td><b>Neutropenia</b> (chemotherapy, marrow failure)</td><td>Gram-negative bacteria including <i>Pseudomonas</i>, Gram-positives from lines and mucositis, then fungi (<i>Candida</i>, <i>Aspergillus</i>) if prolonged</td><td><b>Neutropenic sepsis</b> (neutrophils under 0.5 with fever or sepsis signs): broad-spectrum IV antibiotics (e.g. piperacillin-tazobactam) within 1 hour. Few signs of inflammation because there are no neutrophils to make pus</td></tr>
+<tr><td><b>Asplenia / hyposplenism</b> (splenectomy, sickle cell, coeliac)</td><td><b>Encapsulated bacteria</b>: <i>S. pneumoniae</i>, <i>H. influenzae</i> type b, <i>N. meningitidis</i>; also <i>Capnocytophaga</i> (dog bites), severe malaria and babesiosis</td><td><span class="t">OPSI</span> <span class="d">(overwhelming post-splenectomy infection: rapidly fatal sepsis)</span>. <span class="t">Howell-Jolly bodies</span> <span class="d">(nuclear remnants in red cells, normally removed by the spleen)</span> on the film. Vaccines, lifelong penicillin, standby antibiotics, an alert card</td></tr>
+<tr><td><b>B cell / antibody defects</b> (rituximab, CLL, myeloma, CVID)</td><td>Encapsulated bacteria, enteroviruses, <i>Giardia</i></td><td>Immunoglobulin replacement if recurrent infections and low IgG</td></tr>
+<tr><td><b>T cell defects</b> (high-dose steroids, calcineurin inhibitors, HIV, lymphoma, transplant)</td><td>PCP, CMV, HSV/VZV, <i>Candida</i>, <i>Cryptococcus</i>, TB, <i>Listeria</i>, <i>Toxoplasma</i>, <i>Nocardia</i></td><td>Prophylaxis according to risk</td></tr>
+</tbody></table>
+<h3>Transplant: infections follow a timeline</h3>
+<div class="two">
+<div class="box"><h4>Stem cell (bone marrow) transplant</h4><ul><li><b>Before engraftment (0 to 30 days):</b> neutropenia and mucositis: bacteria, <i>Candida</i>, <i>Aspergillus</i>, HSV reactivation</li><li><b>Early after engraftment (30 to 100 days):</b> T cells still weak, plus graft-versus-host disease and its treatment: <b>CMV</b>, PCP, adenovirus, <i>Aspergillus</i></li><li><b>Late (over 100 days):</b> encapsulated bacteria (especially with chronic GvHD, which causes functional hyposplenism), VZV</li></ul></div>
+<div class="box"><h4>Solid organ transplant</h4><ul><li><b>First month:</b> surgical and hospital infections (wound, line, urine, pneumonia), <i>Candida</i>, infections carried in the donor organ</li><li><b>1 to 6 months:</b> peak immunosuppression: opportunistic infections: <b>CMV</b>, PCP, <i>Toxoplasma</i>, <i>Listeria</i>, <i>Nocardia</i>, BK virus (kidney), EBV-driven post-transplant lymphoproliferative disorder</li><li><b>Over 6 months:</b> mostly ordinary community infections, plus late CMV and PTLD</li></ul></div>
+</div>
+<p><b>Prevention and prophylaxis:</b> co-trimoxazole (PCP, <i>Toxoplasma</i>, <i>Nocardia</i>); aciclovir (HSV, VZV); CMV prophylaxis (valganciclovir, letermovir) or regular PCR monitoring with early treatment; antifungals (fluconazole, posaconazole); CMV-matched or CMV-safe and irradiated blood products; screening donor and recipient (CMV, EBV, HIV, hepatitis, TB, toxoplasma); vaccination before transplant.</p>
+<h3>Vaccination in immunocompromised patients</h3>
+<ul>
+<li><b>Inactivated vaccines</b> (influenza, pneumococcal, Hib, meningococcal, hepatitis B, COVID-19) are safe but may work less well: give them, ideally at least 2 weeks <b>before</b> immunosuppression starts.</li>
+<li><b>Live vaccines are contraindicated</b> in significant immunosuppression (high-dose steroids, chemotherapy, biologics, transplant, HIV with low CD4, primary T cell defects): MMR, varicella, yellow fever, BCG, oral typhoid, live intranasal flu, rotavirus. They can cause disease from the vaccine strain.</li>
+<li><b>Asplenia:</b> pneumococcal, Hib, MenB and MenACWY vaccines, plus annual influenza; ideally 2 weeks before elective splenectomy (or 2 weeks after an emergency one); lifelong penicillin prophylaxis.</li>
+<li><b>Household contacts</b> should be fully vaccinated (including MMR, varicella and influenza) to protect the patient ("cocooning").</li>
+</ul>
+<div class="mcq" data-q="q14"></div>
+<div class="mcq" data-q="q15"></div>
+<div class="mcq" data-q="q16"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["During surgery, a patient develops hypotension, wheeze and widespread urticaria after an antibiotic. What is the first drug to give?",["IV chlorphenamine","IV hydrocortisone","IM adrenaline 0.5 mg","Nebulised salbutamol","IV furosemide"],2,"Anaphylaxis needs IM adrenaline first: α1 raises BP and reduces swelling, β1 supports the heart, β2 opens airways and stabilises mast cells. Antihistamines and steroids don't treat the life-threatening features."],
+q2:["A hairdresser has an itchy eczematous rash on her hands that flares 2 days after using hair dye. Which test is most appropriate?",["Skin prick test","Specific IgE","Patch testing","Serum tryptase","IGRA"],2,"This is allergic contact dermatitis, a type IV T cell reaction (often to PPD in hair dye). Patch tests are read at about 48 and 96 hours. Skin prick and IgE tests are for type I allergy."],
+q3:["An 80-year-old has tense, itchy blisters on her trunk and limbs; her mouth is spared. Direct immunofluorescence shows linear IgG and C3 along the basement membrane. What is the diagnosis?",["Pemphigus vulgaris","Bullous pemphigoid","Dermatitis herpetiformis","Stevens-Johnson syndrome","Bullous impetigo"],1,"Antibodies against hemidesmosome proteins split the skin below the epidermis, so the blister roof is thick and tense. Pemphigus splits within the epidermis, giving flaccid blisters, mouth erosions and intercellular IgG."],
+q4:["A 50-year-old woman has itch, fatigue and an ALP three times normal with normal bilirubin. Which antibody best supports the most likely diagnosis?",["Anti-smooth muscle","Anti-mitochondrial antibody (M2)","Anti-LKM-1","p-ANCA","Anti-TPO"],1,"Primary biliary cholangitis: middle-aged women, cholestatic LFTs, itch. AMA is present in about 95%. Anti-smooth muscle and ANA suggest autoimmune hepatitis type 1."],
+q5:["A 72-year-old has a new headache, scalp tenderness and pain chewing. ESR is 95. What is the most important immediate step?",["Arrange temporal artery biopsy before any treatment","Start high-dose steroids immediately, then arrange ultrasound or biopsy","Start NSAIDs","CT head and review in a week","Check ANCA first"],1,"Giant cell arteritis can cause sudden irreversible blindness. Start steroids at once; biopsy findings persist for some days after starting treatment."],
+q6:["A 45-year-old has chronic sinusitis with bloody crusts, cavitating lung nodules and red cell casts in urine. Which test is most likely positive?",["p-ANCA (MPO)","c-ANCA (PR3)","Anti-GBM","ANA with anti-dsDNA","Cryoglobulins"],1,"Upper airway, lung and kidney involvement with granulomas suggest granulomatosis with polyangiitis, typically c-ANCA/PR3 positive."],
+q7:["A woman with SLE has a flare with rising creatinine and proteinuria. Which pattern would you expect?",["High C3 and C4, falling anti-dsDNA","Low C3 and C4, rising anti-dsDNA","Normal complement and positive anti-centromere","High CRP and normal ESR","Positive anti-CCP"],1,"Lupus nephritis is immune complex-mediated: complement is consumed (C3, C4 fall) and anti-dsDNA levels track activity. A raised CRP suggests infection or serositis instead."],
+q8:["A woman with dry eyes and mouth and anti-Ro antibodies develops persistent parotid swelling, low C4 and cryoglobulins. What is the main concern?",["Mumps","MALT lymphoma","Sarcoidosis","Salivary stones","Pleomorphic adenoma"],1,"Sjögren syndrome carries a much higher risk of MALT lymphoma from chronic B cell stimulation. Persistent gland swelling, low C4 and cryoglobulins are warning signs."],
+q9:["A patient with diffuse cutaneous systemic sclerosis and anti-RNA polymerase III antibodies is started on high-dose prednisolone. A week later BP is 210/120 with rising creatinine. What is the treatment?",["Increase steroids","ACE inhibitor","Furosemide","Plasma exchange","β-blocker only"],1,"Scleroderma renal crisis (triggered by high-dose steroids, linked to anti-RNA polymerase III) is treated with ACE inhibitors, which have transformed survival."],
+q10:["A 9-month-old boy has recurrent pneumococcal pneumonia and otitis. He has almost no tonsillar tissue, no CD19 B cells and very low IgG, IgA and IgM. What is the diagnosis?",["CVID","X-linked agammaglobulinaemia","SCID","DiGeorge syndrome","Selective IgA deficiency"],1,"BTK mutation stops B cells maturing: absent B cells and all antibody classes. Infections start after about 6 months as maternal IgG wanes. CVID has B cells present and usually presents in adults."],
+q11:["A newborn has seizures from hypocalcaemia, tetralogy of Fallot and a cleft palate. Which immune problem is expected?",["Absent B cells","Reduced T cells from thymic hypoplasia","Neutrophil killing defect","C1 inhibitor deficiency","Terminal complement deficiency"],1,"22q11 deletion (DiGeorge) affects the 3rd and 4th pharyngeal pouches: thymus (T cells) and parathyroids (calcium), with conotruncal heart defects."],
+q12:["A boy has recurrent S. aureus liver abscesses and Aspergillus pneumonia. Which test is most useful?",["CD19 count","DHR flow cytometry (neutrophil oxidative burst)","CH50","IgG subclasses","CD4 count"],1,"Chronic granulomatous disease: NADPH oxidase defect means no oxidative burst, so catalase-positive organisms (S. aureus, Aspergillus) can't be killed. DHR testing shows absent burst."],
+q13:["A woman has recurrent painless swelling of her lips and hands and episodes of abdominal pain, never with hives. Adrenaline and antihistamines don't help. C4 is low between attacks. What is the diagnosis?",["Idiopathic urticaria","Hereditary angioedema (C1 inhibitor deficiency)","Anaphylaxis","ACE inhibitor allergy","Systemic mastocytosis"],1,"Bradykinin-mediated angioedema from C1 inhibitor deficiency causes swelling without urticaria and doesn't respond to histamine-directed treatment. Low C4 reflects constant complement consumption."],
+q14:["A man had a splenectomy after trauma. Which organism poses the greatest risk of overwhelming infection?",["Pseudomonas aeruginosa","Streptococcus pneumoniae","Candida albicans","CMV","Pneumocystis jirovecii"],1,"Without a spleen, encapsulated bacteria (pneumococcus most of all, plus Hib and meningococcus) can cause rapidly fatal sepsis. Vaccination and lifelong penicillin reduce the risk."],
+q15:["Three months after a kidney transplant, a patient has fever, leucopenia and hepatitis. Which infection is most likely?",["Surgical wound infection","Cytomegalovirus","Community-acquired pneumococcal pneumonia","Clostridium difficile","Norovirus"],1,"Months 1 to 6 after solid organ transplant are the peak of opportunistic infection, and CMV is the commonest: fever, leucopenia, hepatitis, colitis or pneumonitis. Check CMV PCR."],
+q16:["A patient on 40 mg prednisolone daily and methotrexate is travelling to an area needing yellow fever vaccination. What is correct?",["Give the vaccine as normal","Yellow fever is a live vaccine and is contraindicated during significant immunosuppression","Give double dose","Give the inactivated form","Give immunoglobulin instead"],1,"Live vaccines can cause disease in immunosuppressed people. An exemption certificate and advice on mosquito avoidance (or not travelling) is needed instead."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Anaphylaxis","Severe generalised hypersensitivity affecting airway, breathing or circulation"],["ANCA","Antibodies against neutrophil enzymes (PR3, MPO) in small vessel vasculitis"],["Anti-CCP","Antibodies against citrullinated peptides; specific for RA"],["Atopy","Inherited tendency to make IgE against environmental proteins"],["CH50","Test of classical complement pathway function"],["Hapten","Small molecule that becomes immunogenic when bound to protein"],["Howell-Jolly body","Nuclear remnant in red cells, showing hyposplenism"],["Leukocytoclastic vasculitis","Neutrophil-rich small vessel inflammation with nuclear dust"],["Membrane attack complex","C5 to C9 complex that punches holes in microbes"],["Molecular mimicry","Microbial antigens resembling self, triggering autoimmunity"],["Pannus","Inflamed invasive synovium eroding joints in RA"],["Patch test","Test for type IV contact allergy read at 48 to 96 hours"],["Tryptase","Mast cell enzyme confirming anaphylaxis; raised baseline in mastocytosis"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

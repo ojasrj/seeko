@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bone and joints revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to bone and joint pathology: osteoarthritis, gout and pseudogout, rheumatoid arthritis, seronegative spondyloarthropathies, reactive arthritis, joint fluid analysis, bone metastases, osteoid osteoma, osteosarcoma, chondroma, osteochondroma, chondrosarcoma, Ewing sarcoma, septic arthritis, prosthetic joint infection, osteomyelitis, diabetic foot infection, calcium and phosphate homeostasis, hyperparathyroidism, osteoporosis, osteomalacia, vitamin D deficiency and Paget's disease. Reasoning boxes and clickable MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Bone and joints, reasoned from first principles</h1>
+<p>Section 14 of the Lab Med syllabus. Bone is living tissue constantly being <b>removed by osteoclasts</b> and <b>rebuilt by osteoblasts</b>, controlled by PTH and vitamin D. Ask whether a problem is <b>too little bone</b>, <b>poorly mineralised bone</b>, <b>chaotic remodelling</b>, <b>infection</b> or <b>tumour</b>: the calcium, phosphate, ALP and PTH pattern usually tells you which.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#arthritis">Arthritis</a><a href="#bone-tumours">Bone and musculoskeletal tumours</a><a href="#bone-infection">Bone and joint infection</a><a href="#calcium">Calcium and phosphate homeostasis</a><a href="#metabolic-bone">Metabolic bone disease</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#arthritis">Arthritis</a><a href="#bone-tumours">Bone and musculoskeletal tumours</a><a href="#bone-infection">Bone and joint infection</a><a href="#calcium">Calcium and phosphate homeostasis</a><a href="#metabolic-bone">Metabolic bone disease</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="arthritis">
+<h2>1. Arthritis</h2>
+<div class="two">
+<div class="box"><h4>Osteoarthritis</h4><p>"Wear and repair": cartilage breaks down faster than chondrocytes can repair it (age, obesity, joint injury, malalignment, genetics). Bone underneath responds: X-ray shows <b>LOSS</b>: <b>L</b>oss of joint space, <b>O</b>steophytes, <b>S</b>ubchondral sclerosis, <b>S</b>ubchondral cysts.</p><p>Knees, hips, hands (DIP: <span class="t">Heberden's nodes</span>; PIP: Bouchard's nodes; thumb base), spine. Pain worse with use, short morning stiffness (under 30 minutes), crepitus. <b>Bloods normal</b>; joint fluid non-inflammatory.</p></div>
+<div class="box"><h4>Rheumatoid arthritis</h4><p>Autoimmune synovitis: symmetrical small joint polyarthritis, morning stiffness over an hour, erosions from <b>pannus</b>; RF and <b>anti-CCP</b> (specific); raised ESR and CRP. Details on the immunology page.</p></div>
+</div>
+<h3>Crystal arthropathies</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Feature</th><th>Gout</th><th>Pseudogout (CPPD)</th></tr></thead><tbody>
+<tr><td>Crystal</td><td>Monosodium urate</td><td>Calcium pyrophosphate</td></tr>
+<tr><td>Why crystals form</td><td>High urate from <b>under-excretion</b> (CKD, thiazide and loop diuretics, alcohol, low-dose aspirin) or <b>over-production</b> (purine-rich food, high cell turnover: tumour lysis, myeloproliferative disease). Urate is least soluble in cool, acidic places: the big toe</td><td>Ageing cartilage; associations in younger people: <b>haemochromatosis</b>, hyperparathyroidism, low magnesium, hypophosphatasia</td></tr>
+<tr><td>Typical joint</td><td>First MTP (<span class="t">podagra</span>), ankle, knee; tophi in chronic gout</td><td>Knee, wrist; older people</td></tr>
+<tr><td>Microscopy (polarised light)</td><td><b>Needle-shaped, negatively birefringent</b></td><td><b>Rhomboid, weakly positively birefringent</b></td></tr>
+<tr><td>X-ray</td><td>Punched-out erosions with overhanging edges (chronic)</td><td><span class="t">Chondrocalcinosis</span> <span class="d">(calcium lines within cartilage)</span></td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why a gout attack is so violent.</b> Neutrophils and macrophages swallow urate crystals, which activate the <b>NLRP3 inflammasome</b> to release IL-1β, recruiting more neutrophils in a vicious circle. Hence an exquisitely hot, red, swollen joint, often overnight. <b>Serum urate can be normal during an attack</b> (urate falls as it crystallises and with inflammation), so recheck later. Treat attacks with NSAIDs, colchicine (blocks neutrophil movement) or steroids; long-term with <b>allopurinol</b> (blocks xanthine oxidase, which makes urate), aiming for urate under 360 µmol/L.</div>
+<h3>Seronegative spondyloarthropathies</h3>
+<p>A family of inflammatory arthritides that are <b>RF negative</b> ("seronegative"), linked to <b>HLA-B27</b>, and share: <span class="t">enthesitis</span> <span class="d">(inflammation where tendons and ligaments attach to bone, e.g. Achilles, plantar fascia)</span>, spine and sacroiliac involvement, asymmetrical large-joint arthritis, <span class="t">dactylitis</span> <span class="d">("sausage" finger or toe)</span>, and anterior uveitis.</p>
+<div class="two">
+<div class="box"><h4>Ankylosing spondylitis</h4>Young men; <b>inflammatory back pain</b> (worse with rest and in the morning, better with exercise), reduced spinal movement and chest expansion; X-ray sacroiliitis, eventually fused <b>"bamboo spine"</b> (syndesmophytes); uveitis, aortic regurgitation, apical lung fibrosis.</div>
+<div class="box"><h4>Psoriatic arthritis</h4>In up to about a third of people with psoriasis: <b>DIP joints</b>, nail pitting and onycholysis, dactylitis, asymmetric oligoarthritis, spondylitis; severe form <b>arthritis mutilans</b> (pencil-in-cup X-ray).</div>
+<div class="box"><h4>Enteropathic</h4>With IBD; peripheral arthritis follows bowel activity, spinal disease doesn't.</div>
+</div>
+<h3>Reactive arthritis</h3>
+<p>A <b>sterile</b> inflammatory arthritis <b>1 to 4 weeks after an infection</b> elsewhere: gut (<i>Salmonella</i>, <i>Shigella</i>, <i>Campylobacter</i>, <i>Yersinia</i>) or genital (<b><i>Chlamydia</i></b>). Bacterial antigens reach the joint and trigger an immune response in HLA-B27-positive people, but no live organisms are there. Asymmetric lower limb arthritis, enthesitis, plus conjunctivitis or uveitis and urethritis; skin and genital lesions. Joint fluid is inflammatory but culture negative. Test for chlamydia; NSAIDs.</p>
+<h3>Joint fluid analysis</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Appearance</th><th>White cells (per mm³)</th><th>Examples</th></tr></thead><tbody>
+<tr><td>Normal</td><td>Clear, viscous</td><td>Under 200</td><td>&nbsp;</td></tr>
+<tr><td>Non-inflammatory</td><td>Clear yellow</td><td>Under 2,000</td><td>Osteoarthritis, trauma</td></tr>
+<tr><td>Inflammatory</td><td>Cloudy</td><td>2,000 to 50,000, mainly neutrophils</td><td>RA, gout, pseudogout, reactive, psoriatic</td></tr>
+<tr><td><b>Septic</b></td><td>Turbid, purulent</td><td>Usually over 50,000, over 90% neutrophils; low glucose</td><td>Bacterial infection: Gram stain and culture</td></tr>
+</tbody></table></div>
+<div class="warn"><b>A hot swollen joint is septic until proven otherwise.</b> Aspirate before antibiotics. Finding crystals does <b>not</b> exclude infection: the two can coexist.</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="bone-tumours" class="band">
+<h2>2. Bone and musculoskeletal tumours</h2>
+<h3>Metastases: the commonest malignant bone tumour in adults</h3>
+<p>Primary sites (mnemonic "BLT with a Kosher Pickle"): <b>B</b>reast, <b>L</b>ung, <b>T</b>hyroid, <b>K</b>idney, <b>P</b>rostate. Tumour cells lodge in the red marrow of the spine, pelvis, ribs, skull and proximal long bones.</p>
+<div class="two">
+<div class="box"><h4>Lytic (bone destroyed)</h4>Kidney, thyroid, lung, myeloma, most breast. Pathological fractures, hypercalcaemia.</div>
+<div class="box"><h4>Sclerotic (bone built)</h4><b>Prostate</b>, some breast. Osteoblasts stimulated: <b>ALP very high</b>.</div>
+</div>
+<p><b>Clinical:</b> bone pain (worse at night), pathological fracture, <b>spinal cord compression</b> (back pain with leg weakness, sensory level, bladder or bowel dysfunction: emergency MRI of the whole spine, dexamethasone, radiotherapy or surgery), hypercalcaemia, marrow failure. <b>Labs:</b> raised calcium with <b>suppressed PTH</b>, raised ALP (not in myeloma), PSA in men, myeloma screen; isotope bone scan is "hot" except in myeloma.</p>
+<h3>Primary bone tumours: age and site predict the diagnosis</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Tumour</th><th>Who and where</th><th>Pathology and features</th></tr></thead><tbody>
+<tr><td><b>Osteoma</b> (benign, bone-forming)</td><td>Skull and facial bones, sinuses</td><td>Dense mature bone; multiple in Gardner syndrome (FAP variant)</td></tr>
+<tr><td><b>Osteoid osteoma</b> (benign, bone-forming)</td><td>Young men; cortex of long bones (femur, tibia); under 2 cm</td><td>A small <span class="t">nidus</span> <span class="d">(central core of woven bone)</span> with a ring of thick sclerotic bone. <b>Night pain relieved by NSAIDs</b>, because the nidus makes prostaglandins. Radiofrequency ablation</td></tr>
+<tr><td><b>Osteosarcoma</b> (malignant, bone-forming)</td><td>The commonest primary malignant bone tumour. <b>Teenagers</b> (growth spurt) at the <b>metaphysis around the knee</b> (distal femur, proximal tibia) and proximal humerus; second peak in older people with Paget's disease or previous radiotherapy</td><td>Malignant cells making <span class="t">osteoid</span> <span class="d">(unmineralised bone matrix)</span>. X-ray: destructive lesion, <span class="t">Codman triangle</span> (lifted periosteum) and "sunburst" spicules. Raised ALP. Risks: RB1 (survivors of hereditary retinoblastoma), TP53 (Li-Fraumeni). Spreads to lungs. Chemotherapy plus surgery</td></tr>
+<tr><td><b>Chondroma (enchondroma)</b> (benign, cartilage)</td><td>Inside the medullary cavity of small bones of the hands and feet</td><td>Mature hyaline cartilage. Multiple in Ollier disease and Maffucci syndrome (with haemangiomas): raised chondrosarcoma risk</td></tr>
+<tr><td><b>Osteochondroma</b> (benign, cartilage)</td><td>The commonest benign bone tumour; adolescents; metaphysis of long bones, pointing away from the joint</td><td>A bony stalk with a cartilage cap (an outgrowth from the growth plate). Multiple in hereditary multiple exostoses (EXT1/EXT2). A cap over 2 cm in an adult suggests malignant change</td></tr>
+<tr><td><b>Chondrosarcoma</b> (malignant, cartilage)</td><td>Adults aged 40 to 70; <b>pelvis</b>, proximal femur, shoulder girdle</td><td>Malignant cartilage; usually slow-growing; IDH1/2 mutations. <b>Resistant to chemotherapy and radiotherapy</b> (poorly vascular, slow dividing), so surgery is key</td></tr>
+<tr><td><b>Ewing sarcoma</b> (malignant)</td><td>Children and teenagers; <b>diaphysis</b> (shaft) of long bones and the pelvis</td><td><b>Small round blue cells</b>, CD99 positive, <b>t(11;22)</b> EWSR1-FLI1 fusion. X-ray: "onion-skin" periosteal layering. Fever, raised ESR and white count can mimic osteomyelitis. Sensitive to chemo and radiotherapy</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="bone-infection" class="band">
+<h2>3. Bone and joint infection</h2>
+<h3>Septic arthritis of native joints</h3>
+<p>Bacteria reach the joint through the blood (most), by direct inoculation (injection, trauma) or from adjacent infection. Neutrophil enzymes destroy cartilage within days, so it's an emergency.</p>
+<ul><li><b>Organisms:</b> <b><i>S. aureus</i></b> (commonest), streptococci, Gram-negatives (elderly, injecting drug use, immunocompromised), <b><i>Neisseria gonorrhoeae</i></b> (young sexually active adults: migratory joint pains, tenosynovitis, pustular skin spots; joint culture often negative, so culture throat, cervix, urethra and rectum too), <i>Kingella kingae</i> (children under 4), <i>Salmonella</i> (sickle cell).</li><li><b>Risk factors:</b> existing joint disease (RA, OA), prosthesis, diabetes, immunosuppression, injecting drug use, skin infection, older age.</li><li><b>Features:</b> hot, swollen, tender joint with markedly painful, restricted movement; fever (may be absent in the elderly).</li></ul>
+<div class="steps"><div><b>Aspirate first</b>Gram stain, culture, cell count, crystals</div><div><b>Blood cultures</b>Positive in about half</div><div><b>Bloods</b>WCC, CRP, ESR, renal function</div><div><b>Empirical IV antibiotics</b>Flucloxacillin for <i>S. aureus</i>; add or use ceftriaxone if gonococcal or Gram-negative risk; vancomycin or teicoplanin if MRSA risk</div><div><b>Source control</b>Joint washout (arthroscopic or open) or repeated aspiration; total about 4 to 6 weeks of antibiotics; early physiotherapy</div></div>
+<h3>Prosthetic joint infection</h3>
+<div class="why"><b>Reason it out: biofilm.</b> Bacteria stick to the implant and surround themselves with a slimy matrix. Inside, they grow very slowly and are shielded from antibiotics and neutrophils, so they survive doses that would kill free-floating bacteria. That's why prosthetic infections are hard to cure without removing or thoroughly debriding the implant, and why <b>rifampicin</b> (good against staphylococci in biofilm) is often added.</div>
+<ul><li><b>Early</b> (under 3 months): virulent organisms from surgery (<i>S. aureus</i>, Gram-negatives): wound problems, fever. <b>Delayed</b> (3 to 24 months): low-virulence organisms (coagulase-negative staph, <i>Cutibacterium</i>): persistent pain, loosening. <b>Late</b>: blood-borne seeding from elsewhere.</li><li><b>Diagnosis:</b> joint aspiration; at least 5 separate deep tissue samples at surgery (with prolonged incubation for slow growers); sonication of the removed implant; inflammatory markers; imaging.</li><li><b>Treatment:</b> <b>DAIR</b> (debridement, antibiotics and implant retention) if early with a stable implant; otherwise one- or two-stage revision; long antibiotic courses.</li></ul>
+<h3>Osteomyelitis</h3>
+<div class="two">
+<div class="box"><h4>Acute</h4><p><b>Children:</b> blood-borne, to the <b>metaphysis</b> of long bones (slow, looping blood flow lets bacteria settle). <i>S. aureus</i> mostly; <i>Kingella</i> in young children; <i>Salmonella</i> in sickle cell.</p><p><b>Adults:</b> <b>vertebral osteomyelitis and discitis</b> (blood-borne from UTI, endocarditis, injecting drug use, lines); spread from nearby (diabetic foot, pressure sores); after fractures or surgery.</p></div>
+<div class="box"><h4>Chronic</h4><p>Pus raises pressure inside the bone, cutting off blood supply, so a piece of bone dies: a <span class="t">sequestrum</span> <span class="d">(dead bone fragment)</span>. The periosteum lays down new bone around it: the <span class="t">involucrum</span>. Bacteria live on the dead bone in biofilm, out of reach of antibiotics, with draining sinuses. Needs <b>surgical debridement</b> plus prolonged antibiotics. Rare complication: squamous carcinoma in a sinus tract.</p></div>
+</div>
+<p><b>Investigations:</b> raised CRP and ESR, blood cultures; X-ray changes take 10 to 14 days to appear; <b>MRI</b> is the best imaging; <b>bone biopsy for culture</b> (ideally before antibiotics if the patient is stable). Treatment usually about 6 weeks.</p>
+<h3>Diabetic foot infection</h3>
+<div class="why"><b>Reason it out: three problems combine.</b> <b>Neuropathy</b> (injuries aren't felt; deformity such as Charcot foot concentrates pressure), <b>ischaemia</b> (peripheral arterial disease: poor healing and poor antibiotic delivery), and <b>impaired immunity</b> (high glucose impairs neutrophils). A painless ulcer forms, becomes infected, and can spread to bone.</div>
+<table class="stack"><thead><tr><th>Severity</th><th>Features</th><th>Likely organisms</th></tr></thead><tbody>
+<tr><td><b>Mild</b></td><td>Superficial, cellulitis under 2 cm around the ulcer</td><td><i>S. aureus</i>, β-haemolytic streptococci</td></tr>
+<tr><td><b>Moderate</b></td><td>Deeper tissues, cellulitis over 2 cm, abscess, <b>osteomyelitis</b></td><td>Often polymicrobial in chronic or previously treated wounds</td></tr>
+<tr><td><b>Severe</b></td><td>Systemic signs or sepsis</td><td>Polymicrobial: <i>S. aureus</i>, <b>Enterobacterales</b>, anaerobes (necrosis, ischaemia), <b><i>Pseudomonas</i></b> (wet, macerated wounds)</td></tr>
+</tbody></table>
+<p><b>Assessment:</b> probe-to-bone test, X-ray, MRI; send <b>deep tissue or bone samples</b> after debridement (superficial swabs just grow colonisers).</p>
+<p><b>Management:</b> <b>empirical antibiotics</b> matched to severity (e.g. oral flucloxacillin or doxycycline for mild; IV broad-spectrum such as co-amoxiclav or piperacillin-tazobactam, plus MRSA cover if needed, for moderate to severe), narrowed to culture results; <b>source control</b> (debridement, drainage, amputation if needed); <b>offloading</b> and pressure relief (special footwear, casts); <b>vascular assessment</b> and revascularisation; <b>tight glucose control</b>; all through a multidisciplinary diabetic foot team.</p>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="calcium" class="band">
+<h2>4. Calcium and phosphate homeostasis</h2>
+<p><b>Functions of calcium:</b> bone mineral (99% of body calcium), nerve and muscle excitability, muscle contraction, clotting (factor IV), hormone and neurotransmitter release, intracellular signalling.</p>
+<p><b>In plasma:</b> about 45% is <b>ionised</b> (the active form), 45% bound to <b>albumin</b>, 10% complexed. So labs report an <b>adjusted calcium</b> for albumin (roughly: add 0.02 mmol/L for every g/L albumin below 40). <b>Alkalosis</b> makes albumin bind more calcium, lowering the ionised fraction: tingling with hyperventilation.</p>
+<div class="why"><b>Reason it out: why low calcium makes nerves twitchy.</b> Extracellular calcium sits on sodium channels and makes them harder to open. When ionised calcium falls, nerves fire too easily: tingling, cramps, tetany, seizures. When calcium is high, nerves and muscles become sluggish: weakness, constipation, confusion.</div>
+<h3>The controllers</h3>
+<div class="two">
+<div class="box"><h4>PTH</h4><p>Parathyroid cells sense calcium through the <b>calcium-sensing receptor</b>. Low calcium releases PTH, which:</p><ul><li><b>Bone:</b> stimulates osteoblasts to signal osteoclasts (RANKL), releasing calcium and phosphate</li><li><b>Kidney:</b> increases calcium reabsorption, <b>decreases phosphate reabsorption</b> (phosphate falls), activates <b>1α-hydroxylase</b> to make calcitriol</li></ul></div>
+<div class="box"><h4>Vitamin D</h4><p>Made in skin by UVB (or from diet) as cholecalciferol, then <b>25-hydroxylated in the liver</b> (25(OH)D: the storage form, measured to assess vitamin D status), then <b>1α-hydroxylated in the kidney</b> to active <b>calcitriol</b>, which increases gut absorption of calcium and phosphate.</p><p><b>FGF23</b> (from bone) increases phosphate excretion and reduces calcitriol. Calcitonin plays a minor role in humans.</p></div>
+</div>
+<h3>Hypercalcaemia</h3>
+<p><b>Features</b> ("bones, stones, groans, moans and thrones"): bone pain, kidney stones, abdominal pain, constipation, nausea, pancreatitis, peptic ulcers, low mood, confusion, <b>polyuria and thirst</b> (high calcium blocks ADH action in the kidney), dehydration, short QT.</p>
+<div class="two">
+<div class="box"><h4>PTH raised or inappropriately normal</h4><ul><li><b>Primary hyperparathyroidism</b> (adenoma about 85%; hyperplasia in MEN; rarely carcinoma)</li><li>Tertiary hyperparathyroidism (CKD)</li><li><span class="t">Familial hypocalciuric hypercalcaemia</span> <span class="d">(an inherited, less sensitive calcium-sensing receptor sets calcium slightly high; harmless; very low urine calcium; don't operate)</span></li><li>Lithium</li></ul></div>
+<div class="box"><h4>PTH suppressed</h4><ul><li><b>Malignancy</b>: PTHrP (squamous cancers, breast, kidney), bone metastases, myeloma, lymphoma making calcitriol</li><li>Vitamin D excess, granulomas (sarcoidosis, TB)</li><li>Thyrotoxicosis, thiazides, milk-alkali syndrome, immobilisation, Addison's</li></ul></div>
+</div>
+<p>Primary hyperparathyroidism and malignancy cause about 90%. <b>Investigation:</b> repeat adjusted calcium, <b>PTH</b> (the key split), phosphate, ALP, renal function, vitamin D, urine calcium (for FHH), myeloma screen, PTHrP, chest X-ray, ACE. <b>Acute treatment:</b> IV saline, then bisphosphonate, and treat the cause.</p>
+<h3>Hypocalcaemia</h3>
+<p><b>Features:</b> tingling around the mouth and in fingers, cramps, <b>tetany</b>, carpopedal spasm, <span class="t">Trousseau's sign</span> <span class="d">(hand spasm when a BP cuff is inflated)</span>, <span class="t">Chvostek's sign</span> <span class="d">(facial twitch when the facial nerve is tapped)</span>, seizures, prolonged QT, laryngospasm.</p>
+<div class="two">
+<div class="box"><h4>PTH low (hypoparathyroidism)</h4>After thyroid or parathyroid surgery (commonest; plus "hungry bones" after parathyroidectomy), autoimmune, DiGeorge (22q11), infiltration, <b>low magnesium</b> (magnesium is needed to release PTH and for PTH to act).</div>
+<div class="box"><h4>PTH high (appropriate response)</h4><b>Vitamin D deficiency</b>, CKD, <span class="t">pseudohypoparathyroidism</span> <span class="d">(tissues don't respond to PTH; short 4th and 5th metacarpals)</span>, acute pancreatitis, rhabdomyolysis and tumour lysis (phosphate binds calcium), massive transfusion (citrate binds calcium), bisphosphonates and denosumab, sepsis. Exclude EDTA contamination.</div>
+</div>
+<h3>Phosphate</h3>
+<div class="two">
+<div class="box"><h4>Hyperphosphataemia</h4><p><b>CKD</b> (commonest), tumour lysis, rhabdomyolysis, hypoparathyroidism, phosphate enemas, acidosis.</p><p>Consequences: binds calcium (hypocalcaemia), vascular calcification, drives secondary hyperparathyroidism.</p></div>
+<div class="box"><h4>Hypophosphataemia</h4><p><b>Refeeding</b>, alcohol, DKA treatment, respiratory alkalosis, vitamin D deficiency, hyperparathyroidism, Fanconi syndrome, excess FGF23 (X-linked hypophosphataemic rickets, tumour-induced osteomalacia, some IV iron preparations).</p><p>Consequences: no ATP: weakness, respiratory failure, rhabdomyolysis, haemolysis, confusion; long-term osteomalacia.</p></div>
+</div>
+<h3>Hyperparathyroidism and hypoparathyroidism</h3>
+<table class="stack"><thead><tr><th>Type</th><th>Calcium</th><th>Phosphate</th><th>PTH</th><th>Cause</th></tr></thead><tbody>
+<tr><td><b>Primary</b> hyperparathyroidism</td><td>High</td><td>Low</td><td>High or inappropriately normal</td><td>Adenoma, hyperplasia (MEN1, MEN2A). Often found on routine bloods; osteoporosis, stones; severe: <span class="t">osteitis fibrosa cystica</span> <span class="d">(bone resorption with "brown tumours", subperiosteal erosion of finger bones, "salt and pepper" skull)</span>. Localise with sestamibi scan or ultrasound; parathyroidectomy if symptomatic, high calcium, stones, osteoporosis, young or reduced eGFR</td></tr>
+<tr><td><b>Secondary</b></td><td>Low or normal</td><td>High in CKD, low in vitamin D deficiency</td><td>High (appropriate)</td><td>Vitamin D deficiency, CKD</td></tr>
+<tr><td><b>Tertiary</b></td><td>High</td><td>High (CKD)</td><td>Very high</td><td>Glands become autonomous after long secondary stimulation</td></tr>
+<tr><td><b>Hypoparathyroidism</b></td><td>Low</td><td>High</td><td>Low</td><td>Post-surgical, autoimmune (including autoimmune polyglandular syndrome type 1 with candidiasis and Addison's), DiGeorge. Treated with calcium and alfacalcidol</td></tr>
+</tbody></table>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+
+<section id="metabolic-bone" class="band">
+<h2>5. Metabolic bone disease</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Disease</th><th>What's wrong with the bone</th><th>Causes and features</th></tr></thead><tbody>
+<tr><td><b>Osteoporosis</b></td><td><b>Too little bone</b>, normally mineralised: thin, fragile trabeculae. DEXA T-score −2.5 or below</td><td>After menopause (no oestrogen to restrain osteoclasts), age, <b>steroids</b> (commonest secondary cause), hypogonadism, hyperthyroidism, hyperparathyroidism, alcohol, smoking, low BMI, RA, malabsorption (coeliac), CKD, aromatase inhibitors, immobility, myeloma. <b>Fragility fractures</b> (vertebra, hip, wrist). <b>Bloods are normal</b>: if not, look for another cause. FRAX predicts risk. Bisphosphonates, denosumab (anti-RANKL), HRT, anabolic drugs (teriparatide, romosozumab), calcium and vitamin D</td></tr>
+<tr><td><b>Osteomalacia</b> (adults) / <b>rickets</b> (children)</td><td><b>Poorly mineralised bone</b>: plenty of osteoid but not enough calcium phosphate to harden it</td><td><b>Vitamin D deficiency</b> (little sun, dark skin, covering clothes, housebound, malabsorption, liver or kidney disease, enzyme-inducing anticonvulsants) or <b>phosphate</b> deficiency (X-linked hypophosphataemia, tumour-induced osteomalacia, Fanconi). Bone pain, <b>proximal myopathy</b> (waddling gait), fractures, <span class="t">Looser zones</span> <span class="d">(pseudofractures)</span>. Rickets: bowed legs, swollen wrists, "rachitic rosary" on the ribs, delayed walking, hypocalcaemic seizures</td></tr>
+<tr><td><b>Vitamin D deficiency</b></td><td>Leads to osteomalacia or rickets</td><td>25(OH)D under 25 nmol/L is deficient (25 to 50 insufficient). Secondary hyperparathyroidism. Treated with colecalciferol</td></tr>
+<tr><td><b>Paget's disease of bone</b></td><td><b>Chaotic remodelling</b>: overactive, giant osteoclasts resorb bone, then osteoblasts rebuild it fast and disorganised: thick but weak, very vascular bone with a <b>mosaic</b> pattern</td><td>Older people, especially of British descent (genetic factors such as SQSTM1, possibly a viral trigger). Pelvis, skull, spine, femur, tibia. Often found by chance from an <b>isolated very high ALP</b>. Bone pain, deformity (bowed tibia, enlarging skull), fractures, <b>deafness</b> (nerve compression and ossicle involvement), nerve compression, rarely heart failure (high blood flow) or osteosarcoma. X-ray: thick cortex, "cotton wool" skull; hot on bone scan. Bisphosphonates for pain</td></tr>
+</tbody></table></div>
+<h3>Bone metastases</h3>
+<p>See section 2: bone pain, pathological fracture, cord compression, hypercalcaemia with suppressed PTH; usual primaries breast, lung, prostate, kidney, thyroid.</p>
+<h3>Interpreting bone biochemistry</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Condition</th><th>Calcium</th><th>Phosphate</th><th>ALP</th><th>PTH</th></tr></thead><tbody>
+<tr><td>Osteoporosis</td><td>Normal</td><td>Normal</td><td>Normal</td><td>Normal</td></tr>
+<tr><td>Osteomalacia / vitamin D deficiency</td><td>Low or normal</td><td>Low</td><td>High</td><td>High</td></tr>
+<tr><td>Primary hyperparathyroidism</td><td>High</td><td>Low</td><td>Normal or high</td><td>High</td></tr>
+<tr><td>Hypoparathyroidism</td><td>Low</td><td>High</td><td>Normal</td><td>Low</td></tr>
+<tr><td>CKD mineral bone disorder</td><td>Low or normal</td><td>High</td><td>High</td><td>High</td></tr>
+<tr><td>Paget's disease</td><td>Normal</td><td>Normal</td><td><b>Very high</b></td><td>Normal</td></tr>
+<tr><td>Bone metastases (lytic or sclerotic)</td><td>High or normal</td><td>Variable</td><td>High</td><td>Low</td></tr>
+<tr><td>Myeloma</td><td>High</td><td>Normal</td><td><b>Normal</b></td><td>Low</td></tr>
+<tr><td>Familial hypocalciuric hypercalcaemia</td><td>High</td><td>Normal</td><td>Normal</td><td>Normal or high; <b>urine calcium low</b></td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+<div class="mcq" data-q="q15"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 55-year-old man on bendroflumethiazide wakes with a red, hot, extremely painful first MTP joint. Serum urate is normal. Aspiration shows needle-shaped negatively birefringent crystals. What explains the normal urate?",["Gout is excluded","Urate often falls during an acute attack as it crystallises and with inflammation","The crystals are calcium pyrophosphate","Thiazides lower urate","Lab error"],1,"A normal urate during an attack doesn't exclude gout. The crystals are diagnostic. Thiazides raise urate by reducing its excretion. Recheck urate a few weeks after the attack."],
+q2:["A 45-year-old with a swollen knee has rhomboid weakly positively birefringent crystals in joint fluid and chondrocalcinosis on X-ray. What should be checked?",["Rheumatoid factor","Ferritin and transferrin saturation, calcium and magnesium","HLA-B27","Anti-CCP","ASO titre"],1,"Pseudogout in a younger patient suggests an underlying cause: haemochromatosis, hyperparathyroidism or hypomagnesaemia."],
+q3:["Three weeks after a bout of Campylobacter diarrhoea, a 28-year-old develops a swollen knee and ankle, heel pain and red eyes. Joint fluid is inflammatory but culture negative. What is the diagnosis?",["Septic arthritis","Reactive arthritis","Gout","Rheumatoid arthritis","Lyme disease"],1,"Reactive arthritis is a sterile, HLA-B27-associated inflammatory arthritis 1 to 4 weeks after GI or genital infection, with enthesitis and eye inflammation."],
+q4:["A 15-year-old boy has knee pain and swelling. X-ray of the distal femoral metaphysis shows a destructive lesion with a Codman triangle and sunburst pattern. ALP is raised. What is the diagnosis?",["Ewing sarcoma","Osteosarcoma","Osteoid osteoma","Chondrosarcoma","Osteochondroma"],1,"Osteosarcoma: teenage growth spurt, metaphysis around the knee, malignant osteoid formation, periosteal elevation (Codman triangle) and sunburst spicules."],
+q5:["A 19-year-old man has night pain in his tibia that is dramatically relieved by ibuprofen. X-ray shows a small lucent nidus with dense surrounding sclerosis. Why does ibuprofen help?",["It reduces inflammation from infection","The nidus produces prostaglandins, which NSAIDs block","It shrinks the tumour","It lowers calcium","It's a placebo effect"],1,"Osteoid osteoma's nidus makes large amounts of prostaglandins, causing night pain that responds strikingly to NSAIDs."],
+q6:["A 22-year-old sexually active woman has migratory joint pain, then a hot swollen wrist with tenosynovitis and a few pustules on her hands. Joint fluid Gram stain is negative. Which samples are most likely to identify the cause?",["Repeat joint fluid culture only","NAAT and culture from cervix, urethra, throat and rectum","Skin scraping for fungi","Blood film","Stool culture"],1,"Disseminated gonococcal infection: joint culture is often negative, but mucosal sites usually yield N. gonorrhoeae. Treat with ceftriaxone."],
+q7:["Why is a prosthetic joint infection with coagulase-negative staph hard to cure with antibiotics alone?",["CoNS are always resistant to all antibiotics","Bacteria in biofilm on the implant grow slowly and are shielded from antibiotics and immune cells","CoNS produce toxins that destroy bone","The implant inactivates antibiotics","CoNS can't be cultured"],1,"Biofilm bacteria tolerate much higher antibiotic levels and evade neutrophils. Debridement, implant exchange and biofilm-active drugs such as rifampicin are often needed."],
+q8:["A diabetic man has a deep foot ulcer; a sterile probe touches bone. What is the best sample to guide antibiotics?",["Superficial wound swab","Deep tissue or bone biopsy after debridement","Blood cultures only","Urine culture","Nasal MRSA swab"],1,"Superficial swabs grow colonising organisms that don't reflect infection. Deep tissue or bone samples identify the true pathogens. Probing to bone strongly suggests osteomyelitis."],
+q9:["A 60-year-old woman has adjusted calcium 2.85 mmol/L, phosphate 0.7 mmol/L and PTH at the upper end of normal. What is the most likely diagnosis?",["Malignancy with PTHrP","Primary hyperparathyroidism","Vitamin D deficiency","Sarcoidosis","Hypoparathyroidism"],1,"High calcium should suppress PTH. A normal PTH with hypercalcaemia is inappropriate and points to primary hyperparathyroidism; low phosphate fits PTH's phosphaturic action."],
+q10:["A smoker with weight loss has calcium 3.4 mmol/L and an undetectable PTH. A lung mass is found. Which mechanism is most likely?",["Primary hyperparathyroidism","PTHrP secretion by squamous cell carcinoma","Vitamin D deficiency","Familial hypocalciuric hypercalcaemia","Hypoparathyroidism"],1,"Suppressed PTH means the calcium comes from elsewhere. Squamous cell lung cancer can secrete PTHrP, which acts on PTH receptors (humoral hypercalcaemia of malignancy)."],
+q11:["After a total thyroidectomy, a woman develops tingling around her mouth and a twitching face when her cheek is tapped. Which result do you expect?",["High calcium, low PTH","Low calcium, low PTH, high phosphate","Low calcium, high PTH, low phosphate","Normal calcium","High phosphate, high PTH"],1,"Parathyroid damage or removal causes hypoparathyroidism: low PTH, low calcium, high phosphate (PTH normally increases phosphate excretion). Chvostek's sign reflects neuromuscular irritability."],
+q12:["A patient's calcium stays low despite IV calcium. He drinks heavily and takes a PPI. Which test should be checked?",["Vitamin B12","Magnesium","Ferritin","PSA","Amylase"],1,"Low magnesium prevents PTH release and causes PTH resistance, so hypocalcaemia won't correct until magnesium is replaced. Alcohol and PPIs are common causes."],
+q13:["A 30-year-old woman who wears full body covering has bone pain and a waddling gait. Calcium is low-normal, phosphate low, ALP high and PTH high. What is the diagnosis?",["Osteoporosis","Osteomalacia from vitamin D deficiency","Paget's disease","Primary hyperparathyroidism","Myeloma"],1,"Poor mineralisation from vitamin D deficiency: bone pain, proximal myopathy, low phosphate and calcium, high ALP and secondary hyperparathyroidism."],
+q14:["A 75-year-old man has an isolated ALP of 650 U/L with normal calcium, phosphate, GGT and PTH. His hat size has increased. What is the likely diagnosis?",["Bone metastases","Paget's disease of bone","Osteomalacia","Liver disease","Primary hyperparathyroidism"],1,"Disorganised, fast bone turnover in Paget's raises bone ALP alone, with normal calcium and PTH. Normal GGT shows the ALP is from bone. Skull enlargement is typical."],
+q15:["A 68-year-old woman with a hip fracture after a minor fall has normal calcium, phosphate, ALP and PTH. DEXA T-score is −3.1. What is the diagnosis and most appropriate drug?",["Osteomalacia; vitamin D alone","Osteoporosis; a bisphosphonate (with calcium and vitamin D)","Paget's disease; zoledronate only","Hyperparathyroidism; parathyroidectomy","Myeloma; chemotherapy"],1,"Osteoporosis is a loss of normally mineralised bone, so biochemistry is normal. Bisphosphonates inhibit osteoclasts and reduce fracture risk; check vitamin D first."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Chondrocalcinosis","Calcium deposits in cartilage on X-ray"],["Codman triangle","Lifted periosteum at a tumour's edge"],["Dactylitis","Sausage-shaped swelling of a whole digit"],["DAIR","Debridement, antibiotics and implant retention"],["Enthesitis","Inflammation where tendons or ligaments insert into bone"],["Involucrum","New periosteal bone around dead bone in osteomyelitis"],["Looser zone","Pseudofracture in osteomalacia"],["Nidus","Central core of an osteoid osteoma"],["Osteitis fibrosa cystica","Severe bone resorption from hyperparathyroidism"],["Osteoid","Unmineralised bone matrix"],["Podagra","Gout of the first MTP joint"],["Sequestrum","Fragment of dead bone in chronic osteomyelitis"],["T-score","DEXA bone density compared with a young adult; −2.5 or lower is osteoporosis"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Respiratory revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to respiratory pathology: upper and lower respiratory infection, influenza and RSV, community-acquired pneumonia organisms and CURB-65, hospital-acquired and aspiration pneumonia, pleural effusion and Light's criteria, vaccination, empyema and ARDS, asthma, COPD, bronchiectasis, cystic fibrosis, alpha-1 antitrypsin deficiency, interstitial lung disease, pneumoconiosis, sarcoidosis, tuberculosis diagnosis and treatment, BCG, lung cancer types, mesothelioma, paraneoplastic syndromes and molecular testing. Reasoning boxes and clickable MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Respiratory disease, reasoned from first principles</h1>
+<p>Section 8 of the Lab Med syllabus. The lung's job is to bring air and blood together across a very thin barrier. Diseases <b>block the airways</b> (obstructive), <b>stiffen or scar the tissue</b> (restrictive), <b>fill the air spaces</b> (pneumonia, oedema), or <b>grow tumours</b>. Each pattern has a matching spirometry, imaging and lab picture.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#resp-infection">Respiratory infection</a><a href="#airways">Airways disease</a><a href="#ild">Interstitial lung disease</a><a href="#tb">Mycobacterial infection</a><a href="#lung-tumours">Lung and pleural tumours</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#resp-infection">Respiratory infection</a><a href="#airways">Airways disease</a><a href="#ild">Interstitial lung disease</a><a href="#tb">Mycobacterial infection</a><a href="#lung-tumours">Lung and pleural tumours</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="resp-infection">
+<h2>1. Respiratory infection</h2>
+<p><b>Upper respiratory tract infection</b> affects the nose, sinuses, pharynx and larynx (above the vocal cords): colds, sinusitis, pharyngitis, otitis. <b>Lower respiratory tract infection</b> affects the trachea, bronchi and lung tissue: bronchitis, bronchiolitis, pneumonia.</p>
+<div class="two">
+<div class="box"><h4>Influenza</h4><p>An RNA virus whose surface proteins <b>haemagglutinin</b> (lets it bind and enter cells) and <b>neuraminidase</b> (releases new virus from cells; blocked by oseltamivir) define its subtypes. <span class="t">Antigenic drift</span> <span class="d">(small mutations each year, so seasonal epidemics and a new vaccine annually)</span>; <span class="t">antigenic shift</span> <span class="d">(influenza A swaps whole gene segments with animal strains, making a new subtype the population has no immunity to: pandemics)</span>.</p><p>Abrupt fever, myalgia, headache, cough. Complications: <b>secondary bacterial pneumonia</b> (<i>S. aureus</i>, pneumococcus), myocarditis, encephalitis. PCR diagnosis; oseltamivir for high-risk or hospitalised patients.</p></div>
+<div class="box"><h4>RSV</h4><p>Respiratory syncytial virus: the commonest cause of <b>bronchiolitis</b> in infants (under 1): cough, wheeze, fine crackles, poor feeding, apnoea in young babies. Also significant illness in older adults. Supportive care (oxygen, feeding). Prevention: maternal RSV vaccination in pregnancy and vaccination of older adults; long-acting monoclonal antibody for high-risk infants.</p></div>
+</div>
+<h3>Community-acquired pneumonia (CAP)</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Organism</th><th>Clues</th><th>Diagnosis and treatment notes</th></tr></thead><tbody>
+<tr><td><b><i>Streptococcus pneumoniae</i></b></td><td>The commonest cause. Sudden fever, rigors, pleuritic pain, rusty sputum, lobar consolidation; can cause bacteraemia, meningitis</td><td>Blood cultures, <b>urinary pneumococcal antigen</b>. Amoxicillin (or penicillin)</td></tr>
+<tr><td><i>Haemophilus influenzae</i></td><td>COPD exacerbations and pneumonia</td><td>Sputum culture; amoxicillin (some β-lactamase producers: co-amoxiclav, doxycycline)</td></tr>
+<tr><td><i>Klebsiella pneumoniae</i></td><td>Alcohol excess, diabetes, aspiration; upper lobe consolidation, cavitation, "redcurrant jelly" sputum</td><td>Gram-negative; often resistant to amoxicillin</td></tr>
+<tr><td><b><i>Mycoplasma pneumoniae</i></b></td><td>Young adults, epidemics every few years; gradual onset, dry cough, headache; X-ray looks worse than patient. Extra-pulmonary: <b>cold AIHA</b>, erythema multiforme, SJS, encephalitis</td><td><b>No cell wall, so β-lactams don't work</b>: macrolide or doxycycline. PCR</td></tr>
+<tr><td><b><i>Legionella pneumophila</i></b></td><td>Grows in warm water systems (air conditioning, cooling towers, hotel showers, spas); travel; severe pneumonia with <b>confusion</b>, diarrhoea, <b>hyponatraemia</b>, deranged LFTs</td><td><b>Urinary antigen</b> (serogroup 1), PCR, culture. Macrolide or quinolone (intracellular, so β-lactams don't reach it). Notifiable: the source is investigated</td></tr>
+<tr><td>Influenza</td><td>Seasonal; viral pneumonia or secondary bacterial</td><td>PCR; antivirals</td></tr>
+<tr><td>SARS-CoV-2</td><td>Enters cells via ACE2; viral pneumonitis with hypoxia; thrombosis</td><td>PCR or antigen tests; dexamethasone if needing oxygen; vaccination</td></tr>
+</tbody></table></div>
+<h4>CURB-65 and empirical treatment</h4>
+<div class="steps"><div><b>C</b>New Confusion</div><div><b>U</b>Urea over 7 mmol/L</div><div><b>R</b>Respiratory rate 30 or more</div><div><b>B</b>BP: systolic under 90 or diastolic 60 or less</div><div><b>65</b>Age 65 or older</div></div>
+<table class="stack"><thead><tr><th>Score</th><th>Severity</th><th>Typical empirical treatment (local policy)</th></tr></thead><tbody>
+<tr><td>0 to 1</td><td>Low: usually home</td><td>Amoxicillin (covers pneumococcus)</td></tr>
+<tr><td>2</td><td>Moderate: hospital</td><td>Amoxicillin plus a macrolide (adds cover for atypicals)</td></tr>
+<tr><td>3 to 5</td><td>High: consider ICU</td><td>Co-amoxiclav (IV) plus a macrolide</td></tr>
+</tbody></table>
+<div class="why"><b>Reason it out:</b> pneumococcus is always the commonest and most lethal cause, so every regimen covers it. Atypical organisms (Mycoplasma, Legionella, Chlamydophila) have no cell wall or live inside cells, so a β-lactam alone misses them; in sicker patients, where missing Legionella could be fatal, a macrolide is added.</div>
+<h3>Hospital-acquired, ventilator-associated and aspiration pneumonia</h3>
+<ul>
+<li><b>Hospital-acquired pneumonia</b> (starting 48 hours or more after admission): hospital organisms colonise the mouth and throat: <b>Enterobacterales</b>, <b><i>Pseudomonas</i></b>, <b><i>S. aureus</i></b> (including MRSA). Broader antibiotics per local policy.</li>
+<li><b>Ventilator-associated pneumonia</b>: the tube bypasses the throat's defences, secretions pool above the cuff and leak down, and biofilm forms on the tube: <i>Pseudomonas</i>, <i>Acinetobacter</i>, MRSA.</li>
+<li><b>Aspiration pneumonia</b>: impaired swallowing or consciousness (stroke, alcohol, seizures, sedation, dementia). Usually the <b>right lower lobe</b> (the right main bronchus is wider and more vertical), or posterior segments if lying down. Mouth flora (streptococci, anaerobes) and Gram-negatives; can form an abscess. Distinguish from <span class="t">chemical pneumonitis</span> <span class="d">(lung injury from inhaled stomach acid, which may not need antibiotics)</span>.</li>
+</ul>
+<h3>Pleural effusion: transudate or exudate</h3>
+<div class="why"><b>Reason it out:</b> fluid normally seeps into the pleural space and is drained by lymphatics. A <b>transudate</b> forms when pressures are wrong but the pleura is healthy: high capillary pressure (heart failure) or low oncotic pressure (low albumin), so the fluid is protein-poor. An <b>exudate</b> forms when the pleura is inflamed and leaky, or lymphatic drainage is blocked (infection, cancer), so the fluid is protein-rich and has high LDH.</div>
+<p><b>Light's criteria:</b> an <b>exudate</b> if any one is true: pleural protein / serum protein over 0.5; pleural LDH / serum LDH over 0.6; pleural LDH over two-thirds of the upper limit of normal for serum.</p>
+<div class="two">
+<div class="box"><h4>Transudates</h4>Heart failure (commonest, often bilateral), cirrhosis (fluid passes through the diaphragm from ascites), nephrotic syndrome, hypoalbuminaemia, hypothyroidism, peritoneal dialysis, Meigs syndrome.</div>
+<div class="box"><h4>Exudates</h4>Parapneumonic effusion and empyema, <b>malignancy</b> (lung, breast, mesothelioma, lymphoma, ovary), <b>TB</b>, PE, rheumatoid arthritis, SLE, pancreatitis, asbestos, drugs.</div>
+</div>
+<p><b>Investigation:</b> chest X-ray and ultrasound; diagnostic tap for appearance (pus, blood, milky), protein, LDH, glucose, <b>pH</b>, cell count, Gram stain and culture, cytology, AFB, and amylase or triglycerides if indicated. <b>Low glucose</b>: empyema, rheumatoid, TB, malignancy. <b>Lymphocyte-rich</b>: TB, malignancy, lymphoma. Pleural biopsy for TB and mesothelioma.</p>
+<h3>Vaccination against respiratory pathogens</h3>
+<ul>
+<li><b>Influenza:</b> annual (the strains change). Inactivated injection for adults aged 65 and over, at-risk groups, pregnant women and health workers; live attenuated nasal spray for children.</li>
+<li><b>COVID-19:</b> seasonal boosters for older and vulnerable people.</li>
+<li><b>Pneumococcus:</b> <b>conjugate</b> vaccine in infancy (the capsule sugar is linked to a protein so infants' T cells help make lasting memory, and it reduces nasal carriage, protecting others: herd immunity). Adults aged 65 and over and at-risk groups (asplenia, chronic disease, immunosuppression) are also vaccinated.</li>
+<li>Plus RSV, pertussis (in pregnancy) and Hib in the childhood schedule.</li>
+</ul>
+<h3>Complications of respiratory infection</h3>
+<div class="two">
+<div class="box"><h4>Short term</h4><ul><li><b>Parapneumonic effusion</b>: simple (sterile, resolves) can become <b>complicated</b> (bacteria invade, glucose falls, <b>pH under 7.2</b>) and then <span class="t">empyema</span> <span class="d">(frank pus in the pleural space)</span>: needs chest drain</li><li>Lung abscess (aspiration, <i>S. aureus</i>, <i>Klebsiella</i>)</li><li><span class="t">ARDS</span> <span class="d">(acute respiratory distress syndrome: leaky lung capillaries from widespread inflammation; bilateral infiltrates, severe hypoxia, not cardiac; histology: diffuse alveolar damage with hyaline membranes)</span>. Pneumonia and sepsis are the commonest causes</li></ul></div>
+<div class="box"><h4>Long term</h4><ul><li><b>Bronchiectasis</b> after severe childhood infections (measles, whooping cough, TB, severe pneumonia) damage airway walls</li><li>Post-infective fibrosis, persistent symptoms after COVID-19</li></ul></div>
+</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="airways" class="band">
+<h2>2. Airways disease</h2>
+<p>Obstructive diseases narrow the airways, so air can't get <b>out</b> quickly: spirometry shows <b>FEV1/FVC under 0.7</b>.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Disease</th><th>Mechanism</th><th>Clinical and pathology</th></tr></thead><tbody>
+<tr><td><b>Asthma</b></td><td>Chronic airway inflammation (usually eosinophilic, Th2), with <span class="t">bronchial hyperresponsiveness</span> <span class="d">(airways overreact to triggers)</span>. Obstruction from smooth muscle spasm, swollen mucosa and mucus plugs is <b>variable and reversible</b>. Over time, <span class="t">remodelling</span>: thick smooth muscle, fibrosis under the lining, more mucus cells</td><td>Episodic wheeze, breathlessness, night-time cough; triggers (allergens, exercise, cold, viruses, NSAIDs). Tests: spirometry with bronchodilator reversibility, peak flow variability, FeNO, blood eosinophils. Pathology: mucus plugs with Curschmann spirals and Charcot-Leyden crystals (from eosinophils)</td></tr>
+<tr><td><b>COPD</b></td><td>Smoking (and biomass smoke) recruits neutrophils and macrophages that release proteases (elastase), overwhelming the lung's antiproteases. <b>Chronic bronchitis</b>: mucous gland enlargement and productive cough. <b>Emphysema</b>: destruction of alveolar walls beyond the terminal bronchioles, so the lung loses its <b>elastic recoil</b> and small airways collapse on breathing out (air trapping, hyperinflation)</td><td>Chronic cough, sputum, breathlessness, exacerbations (viruses, <i>H. influenzae</i>, <i>Moraxella</i>, pneumococcus). Obstruction not fully reversible. <b>Centriacinar</b> emphysema (upper lobes, smokers) vs <b>panacinar</b> (lower lobes, alpha-1 antitrypsin deficiency). Complications: type 2 respiratory failure, cor pulmonale, lung cancer</td></tr>
+<tr><td><b>Bronchiectasis</b></td><td>Permanent widening of bronchi from a vicious cycle: infection causes inflammation, which damages the wall and the mucus clearance system, which allows more infection</td><td>Daily copious purulent sputum, recurrent infections, haemoptysis, coarse crackles, clubbing. HRCT: bronchus wider than its neighbouring artery (<b>signet ring sign</b>). Causes: post-infective, <b>CF</b>, <span class="t">primary ciliary dyskinesia</span> <span class="d">(cilia can't beat: sinusitis, infertility, and situs inversus in Kartagener syndrome)</span>, antibody deficiency (CVID), ABPA, aspiration, obstruction, RA, IBD. Sputum: <i>H. influenzae</i>, <i>Pseudomonas</i></td></tr>
+</tbody></table></div>
+<h3>Genetic disorders</h3>
+<div class="two">
+<div class="box"><h4>Cystic fibrosis</h4><p>Autosomal recessive mutations in <b>CFTR</b>, a chloride channel on epithelial surfaces (commonest: F508del, which misfolds so the protein is destroyed). About 1 in 2,500 births in white Europeans.</p><p><b>Reason it out:</b> without CFTR, less chloride and water are secreted onto surfaces (and more sodium absorbed in airways), so secretions become <b>thick and dehydrated</b>. Every organ with a duct clogs: <b>lungs</b> (poor mucus clearance, chronic infection with <i>S. aureus</i>, <i>H. influenzae</i>, then mucoid <i>Pseudomonas</i>, <i>Burkholderia cepacia</i>, non-tuberculous mycobacteria; bronchiectasis), <b>pancreas</b> (exocrine failure, malabsorption, CF-related diabetes), <b>gut</b> (meconium ileus in newborns), <b>liver</b>, <b>vas deferens</b> (absent: male infertility). Sweat glands can't reabsorb chloride, so sweat is salty.</p><p><b>Diagnosis:</b> newborn heel-prick (high immunoreactive trypsinogen), then gene testing, confirmed by <b>sweat chloride</b> 60 mmol/L or more. <b>CFTR modulators</b> (elexacaftor-tezacaftor-ivacaftor) help the faulty protein fold and open.</p></div>
+<div class="box"><h4>Alpha-1 antitrypsin deficiency</h4><p>AAT is made by the liver and protects the lung from <b>neutrophil elastase</b>. Mutations (commonest severe genotype PiZZ) make a misfolded protein that gets stuck in liver cells.</p><p><b>Reason it out:</b> two problems from one defect. <b>Lung</b>: too little AAT reaches the lung, so elastase destroys alveoli: <b>panacinar emphysema in the lower lobes</b> at a young age (under 45), much worse with smoking. <b>Liver</b>: stuck Z protein damages hepatocytes (<b>PAS-positive, diastase-resistant globules</b>): neonatal cholestasis, cirrhosis, hepatocellular carcinoma.</p><p><b>Tests:</b> low serum AAT (it's an acute phase protein, so inflammation can mask deficiency), then phenotype or genotype. No smoking; family testing.</p></div>
+</div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="ild" class="band">
+<h2>3. Interstitial lung disease</h2>
+<p><span class="t">Interstitial lung disease</span> <span class="d">(inflammation and/or scarring of the tissue around the alveoli)</span>. The lung becomes stiff and the barrier thick, so: <b>restrictive</b> spirometry (FVC reduced, FEV1/FVC normal or high), reduced gas transfer (TLCO), breathlessness, dry cough, fine inspiratory crackles.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Disease</th><th>Cause and mechanism</th><th>Features</th></tr></thead><tbody>
+<tr><td><b>Idiopathic pulmonary fibrosis</b></td><td>Repeated injury to the alveolar lining (age, smoking, genes, reflux) with faulty repair: fibroblasts gather in <b>fibroblast foci</b> and lay down scar. Pattern: <span class="t">usual interstitial pneumonia (UIP)</span> <span class="d">(patchy scarring under the pleura at the lung bases, with areas of different ages and cystic honeycombing)</span></td><td>Older men, ex-smokers; progressive breathlessness, "Velcro" crackles at the bases, clubbing. HRCT diagnostic. Antifibrotic drugs (pirfenidone, nintedanib) slow it; median survival about 3 to 5 years</td></tr>
+<tr><td><b>Hypersensitivity pneumonitis</b> (extrinsic allergic alveolitis)</td><td>Type III and IV reaction to inhaled <b>organic</b> antigens: birds (bird fancier's lung), mouldy hay (farmer's lung), mould, hot tubs</td><td>Acute: fever, cough and breathlessness 4 to 8 hours after exposure. Chronic: fibrosis, mid and upper zones. Poorly formed granulomas around small airways; lymphocytes in lavage fluid; specific IgG (precipitins). Avoid the antigen</td></tr>
+<tr><td><b>Non-specific interstitial pneumonia (NSIP)</b></td><td>Uniform inflammation and fibrosis, all the same age</td><td>Often with connective tissue disease (scleroderma, myositis) or drugs; better prognosis than IPF</td></tr>
+<tr><td><b>Asbestosis</b></td><td>Inhaled asbestos fibres (amphiboles, e.g. crocidolite, worst) can't be cleared; macrophages trying to engulf them release scarring signals</td><td>Lower lobe fibrosis decades after exposure; <span class="t">asbestos bodies</span> <span class="d">(fibres coated in iron and protein: golden-brown beaded rods, Perls-positive)</span>. Other asbestos effects: pleural plaques (commonest, benign, calcified), pleural thickening, benign effusions, <b>mesothelioma</b>, <b>lung cancer</b> (multiplied risk with smoking)</td></tr>
+<tr><td><b>Pneumoconioses</b></td><td>Inorganic dusts small enough (about 1 to 5 µm) to reach the alveoli. Coal (coal worker's pneumoconiosis, progressive massive fibrosis), <b>silica</b> (toxic to macrophages, so they die and release fibrogenic signals), beryllium (sarcoid-like granulomas)</td><td>Silicosis: upper lobe nodules, <b>eggshell calcification</b> of hilar nodes, raised <b>TB risk</b> (damaged macrophages can't kill mycobacteria). Occupational disease: compensation and coroner referral at death</td></tr>
+<tr><td><b>Sarcoidosis</b></td><td>Multisystem <b>non-caseating granulomas</b> from an exaggerated Th1 response to an unknown trigger</td><td>Young adults, more common in Black people; <b>bilateral hilar lymphadenopathy</b>, lung nodules and upper zone fibrosis. <span class="t">Löfgren syndrome</span> <span class="d">(hilar nodes, erythema nodosum, ankle arthritis, fever: good prognosis)</span>. Skin (lupus pernio), eyes (uveitis), heart (heart block, sudden death), nerves, kidneys. Labs: <b>hypercalcaemia</b> (granuloma macrophages make active vitamin D), raised ACE (made by granulomas), lymphopenia, high immunoglobulins; high CD4:CD8 in lavage. Biopsy (often EBUS of nodes) and exclusion of TB, lymphoma and fungi. Many resolve; steroids if organs threatened</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="tb" class="band">
+<h2>4. Mycobacterial infection</h2>
+<p><i>Mycobacterium tuberculosis</i>: a slow-growing (divides about every 18 hours), aerobic, acid-fast bacillus with a waxy mycolic acid wall. Spread by <b>airborne droplet nuclei</b> from people with active pulmonary disease, especially smear-positive and cavitary.</p>
+<h3>Pathogenesis: latent vs active</h3>
+<div class="steps">
+<div><b>Inhaled</b>Alveolar macrophages engulf the bacilli but can't kill them (TB blocks the phagosome fusing with lysosomes)</div>
+<div><b>Primary infection</b>A small subpleural lesion plus infected hilar node (the <span class="t">Ghon complex</span>)</div>
+<div><b>T cells arrive</b>Th1 cells release interferon-γ, activating macrophages to form a <b>caseating granuloma</b> that walls off the bacilli</div>
+<div><b>Latent infection</b>Live bacilli held in check: no symptoms, not infectious, normal CXR, IGRA/TST positive. About 5 to 10% reactivate over a lifetime (half in the first 2 years)</div>
+<div><b>Active disease</b>Reactivation when immunity falls, usually at the <b>lung apices</b> (most oxygen): caseous tissue liquefies and is coughed out, leaving a <b>cavity</b> full of bacilli: highly infectious</div>
+</div>
+<p><b>Reactivation risks:</b> HIV (the biggest), recent infection, young children, anti-TNF drugs, steroids, transplant, diabetes, CKD, malnutrition, alcohol, silicosis. Young children and immunocompromised people can progress straight to disseminated disease.</p>
+<div class="two">
+<div class="box"><h4>Pulmonary TB</h4>Cough over 3 weeks, haemoptysis, fever, <b>night sweats</b>, weight loss; CXR upper lobe consolidation and cavities, effusion, hilar nodes.</div>
+<div class="box"><h4>Extrapulmonary TB</h4>Lymph nodes (commonest; neck), pleura, spine (<span class="t">Pott's disease</span> <span class="d">(vertebral collapse, gibbus, cord compression)</span>), genitourinary (sterile pyuria), abdomen, pericardium, <b>miliary</b> (blood-borne spread: tiny millet-seed nodules throughout the lungs), and <b>TB meningitis</b> (subacute; thick exudate at the brain base causes cranial nerve palsies, hydrocephalus and strokes; CSF lymphocytes, very high protein, low glucose; treated for 12 months with steroids).</div>
+</div>
+<h3>Diagnosis</h3>
+<div class="two">
+<div class="box"><h4>Latent infection: immunodiagnostics</h4><ul><li><b>Tuberculin skin test (Mantoux):</b> purified protein injected into the skin; induration read at 48 to 72 hours (a type IV reaction). False positives after BCG and non-tuberculous mycobacteria; false negatives in immunosuppression, miliary TB and sarcoidosis.</li><li><b>IGRA:</b> T cells release interferon-γ in response to TB-specific antigens not in BCG.</li><li>Neither test separates latent from active disease.</li></ul></div>
+<div class="box"><h4>Active disease</h4><ul><li><b>Sputum</b>: three samples (including one early morning; induced sputum or bronchoscopy if needed). <b>Smear</b> (ZN or auramine): fast but only moderately sensitive (needs thousands of bacilli per mL); positive smear means highly infectious.</li><li><b>Culture</b>: the gold standard; liquid culture takes 1 to 6 weeks; allows drug sensitivity testing.</li><li><b>Nucleic acid test (Xpert MTB/RIF)</b>: detects TB DNA and <b>rifampicin resistance</b> (rpoB mutations) within 2 hours.</li><li><b>Whole genome sequencing</b> of cultured isolates: species, full resistance profile, and links between cases for outbreak investigation.</li><li>Histology (caseating granulomas, AFB) and radiology.</li></ul></div>
+</div>
+<h3>Treatment principles</h3>
+<div class="why"><b>Reason it out: why several drugs, and why so long.</b> A cavity holds billions of bacilli. Resistance mutations arise at random (about 1 in 10<sup>6</sup> to 10<sup>8</sup> for each drug), so any single drug would leave resistant mutants to take over. Using <b>several drugs at once</b> means a bacillus would need several simultaneous mutations. <b>Duration</b> is long because some bacilli grow very slowly or sit dormant inside granulomas and caseous material, and drugs only kill them slowly (the sterilising phase).</div>
+<ul>
+<li><b>Standard drug-sensitive pulmonary TB:</b> 2 months of rifampicin, isoniazid, pyrazinamide and ethambutol, then 4 months of rifampicin and isoniazid (6 months total). <b>TB meningitis:</b> 12 months plus steroids.</li>
+<li><b>Side effects:</b> rifampicin (orange urine and tears, enzyme induction: makes contraceptives and warfarin fail, hepatitis); isoniazid (peripheral neuropathy, prevented with <b>pyridoxine</b>; hepatitis); pyrazinamide (hepatitis, gout); ethambutol (<b>optic neuritis</b>: check visual acuity and colour vision). Monitor LFTs; directly observed therapy if adherence is uncertain.</li>
+<li><b>Latent TB treatment:</b> 3 months of rifampicin plus isoniazid, or 6 months of isoniazid, to prevent reactivation in those at risk.</li>
+<li><b>Drug resistance:</b> <b>MDR-TB</b> = resistant to rifampicin and isoniazid; XDR-TB adds resistance to fluoroquinolones and other key second-line drugs. Risk: previous treatment, contact with drug-resistant TB, origin from high-burden settings. Needs specialist regimens (newer combinations such as bedaquiline, pretomanid, linezolid and moxifloxacin).</li>
+<li><b>Infection control and public health:</b> smear-positive pulmonary TB needs a negative-pressure side room and FFP3 masks until about 2 weeks of effective treatment with clinical improvement (longer for MDR). TB is <b>notifiable</b>; contacts are traced and screened (IGRA, CXR).</li>
+</ul>
+<h3>BCG vaccine</h3>
+<p>A live attenuated strain of <i>Mycobacterium bovis</i>, given intradermally. It primes T cells, protecting young children well against <b>severe disseminated forms</b> (miliary TB, TB meningitis) but giving variable protection against adult pulmonary TB. In the UK it's targeted: infants in high-incidence areas or with a parent or grandparent from a high-incidence country, and some at-risk unvaccinated children and workers. <b>Contraindications:</b> immunosuppression (HIV, SCID, high-dose steroids or biologics: risk of disseminated BCG), pregnancy, previous TB or a positive skin test.</p>
+<p><b>Non-tuberculous mycobacteria</b> (e.g. <i>M. avium</i> complex, <i>M. kansasii</i>, <i>M. abscessus</i>) live in soil and water and usually aren't spread person to person. They infect damaged lungs (COPD, bronchiectasis, CF), thin older women, and disseminate in advanced HIV. Diagnosis needs repeated positive cultures with compatible clinical and radiological findings.</p>
+<h3>Granulomatous disease in the lung: differential</h3>
+<p>Infection (TB, NTM, fungi such as <i>Histoplasma</i>, <i>Cryptococcus</i>, <i>Aspergillus</i>), sarcoidosis, hypersensitivity pneumonitis, berylliosis, GPA (necrotising granulomas with vasculitis), aspiration of foreign material, drugs (e.g. methotrexate), and Crohn's disease rarely. Always exclude TB before treating presumed sarcoidosis with steroids.</p>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+</section>
+
+<section id="lung-tumours" class="band">
+<h2>5. Lung and pleural tumours</h2>
+<p>Lung cancer causes more cancer deaths than any other. About 85% of cases are linked to <b>smoking</b>; others: radon, asbestos, air pollution, occupational carcinogens.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Share</th><th>Location and pathology</th><th>Associations</th></tr></thead><tbody>
+<tr><td><b>Adenocarcinoma</b></td><td>Commonest</td><td>Peripheral; gland formation, mucin; TTF-1 and napsin A positive; precursor: atypical adenomatous hyperplasia then adenocarcinoma in situ</td><td>Most common type in <b>never-smokers</b>, women and East Asian patients; actionable mutations (EGFR, ALK, ROS1); hypertrophic pulmonary osteoarthropathy</td></tr>
+<tr><td><b>Squamous cell carcinoma</b></td><td>About a quarter</td><td>Central (main bronchi); keratin pearls, intercellular bridges; p40/p63 positive; may cavitate</td><td>Strongly smoking-related; <b>hypercalcaemia</b> from PTHrP</td></tr>
+<tr><td>Large cell carcinoma</td><td>Small</td><td>Undifferentiated: diagnosis of exclusion</td><td>&nbsp;</td></tr>
+<tr><td><b>Small cell carcinoma</b></td><td>About 15%</td><td>Central; a high-grade <b>neuroendocrine</b> tumour: small cells with little cytoplasm, nuclear moulding, "salt and pepper" chromatin, crush artefact; neuroendocrine markers (synaptophysin, chromogranin, CD56)</td><td>Almost always heavy smokers; grows fast and spreads early (usually extensive at diagnosis); responds to chemo at first but relapses. Paraneoplastic: <b>SIADH</b>, <b>ectopic ACTH</b>, <b>Lambert-Eaton syndrome</b> <span class="d">(antibodies against nerve-terminal calcium channels: proximal weakness that improves briefly with repeated effort, autonomic symptoms)</span>, cerebellar degeneration, anti-Hu encephalitis</td></tr>
+</tbody></table></div>
+<h3>Mesothelioma</h3>
+<p>A malignant tumour of the <span class="t">mesothelium</span> <span class="d">(the lining cells of pleura and peritoneum)</span>, caused by <b>asbestos</b>, with a 20 to 50 year latency. The tumour sheets around and encases the lung. Presents with chest wall pain, breathlessness, a (often bloodstained) pleural effusion, weight loss. Histology: epithelioid, sarcomatoid or biphasic; positive for calretinin, WT1 and D2-40; loss of BAP1. Poor prognosis. An industrial disease: compensation, and coroner referral after death.</p>
+<h3>Local and paraneoplastic effects</h3>
+<div class="two">
+<div class="box"><h4>Local spread</h4><ul><li><span class="t">Pancoast tumour</span> <span class="d">(at the lung apex)</span>: invades the sympathetic chain (Horner's syndrome: small pupil, droopy eyelid, no sweating) and the T1 root of the brachial plexus (arm and hand pain, wasting)</li><li>Superior vena cava obstruction (swollen face and arms, dilated chest veins)</li><li>Recurrent laryngeal nerve (hoarseness, usually left)</li><li>Phrenic nerve (raised hemidiaphragm)</li><li>Pleural effusion, pericardial effusion</li></ul></div>
+<div class="box"><h4>Paraneoplastic syndromes</h4><ul><li><b>Endocrine:</b> PTHrP hypercalcaemia (squamous), SIADH and ACTH (small cell), gynaecomastia (hCG)</li><li><b>Neurological:</b> Lambert-Eaton, cerebellar degeneration, encephalitis (small cell)</li><li><b>Haematological:</b> hypercoagulability, <span class="t">Trousseau syndrome</span> <span class="d">(migratory superficial thrombophlebitis)</span></li><li><b>Skin and bone:</b> clubbing, <b>hypertrophic pulmonary osteoarthropathy</b> (painful periostitis of long bones, mostly adenocarcinoma), dermatomyositis, acanthosis nigricans</li></ul></div>
+</div>
+<h3>Malignant pleural effusion</h3>
+<p>Pleural effusion can be the first sign of lung cancer or mesothelioma, or of spread from <b>non-respiratory</b> cancers: breast (commonest secondary), lymphoma, ovary, stomach. Usually an <b>exudate</b>, often bloodstained, lymphocyte-rich; cytology finds malignant cells in about 60%; pleural biopsy if negative. Recurrent effusions: <span class="t">pleurodesis</span> <span class="d">(sticking the pleural layers together)</span> or an indwelling catheter.</p>
+<h3>Molecular testing in non-small cell lung cancer</h3>
+<div class="why"><b>Reason it out:</b> some lung adenocarcinomas are driven by a single switched-on growth signal (an <b>oncogene addiction</b>). Blocking that one switch with a targeted drug shrinks the tumour dramatically, often better than chemotherapy. So every advanced non-squamous NSCLC (and some squamous) is tested, usually with an NGS panel on biopsy, cytology or blood (circulating tumour DNA).</div>
+<table class="stack"><thead><tr><th>Marker</th><th>Meaning</th><th>Treatment</th></tr></thead><tbody>
+<tr><td><b>EGFR</b> mutation (exon 19 deletion, L858R)</td><td>Commoner in never-smokers, women, East Asian patients</td><td>EGFR tyrosine kinase inhibitor (osimertinib)</td></tr>
+<tr><td><b>ALK</b> rearrangement (e.g. EML4-ALK fusion)</td><td>Younger never-smokers</td><td>ALK inhibitor (alectinib)</td></tr>
+<tr><td><b>ROS1</b> rearrangement</td><td>Similar population</td><td>ROS1 inhibitor (crizotinib, entrectinib)</td></tr>
+<tr><td>Others: KRAS G12C, BRAF V600E, MET, RET, NTRK</td><td>&nbsp;</td><td>Specific targeted drugs</td></tr>
+<tr><td><b>PD-L1</b> (immunohistochemistry)</td><td>Tumour cells display PD-L1 to switch off attacking T cells; the percentage of positive tumour cells is scored</td><td>Immune checkpoint inhibitors (e.g. pembrolizumab) release the brake; high PD-L1 (50% or more) predicts better response</td></tr>
+</tbody></table>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 22-year-old student has a 2-week dry cough, headache and fever. CXR shows patchy bilateral shadowing, and he has a mild haemolytic anaemia with a positive DAT for C3. He hasn't improved on amoxicillin. What is the likely organism and treatment?",["Streptococcus pneumoniae: higher-dose amoxicillin","Mycoplasma pneumoniae: a macrolide or doxycycline","Legionella: flucloxacillin","Staphylococcus aureus: vancomycin","Influenza: oseltamivir"],1,"Mycoplasma lacks a cell wall, so β-lactams don't work. It causes cold agglutinin haemolysis (IgM, C3 on the DAT) and affects young adults."],
+q2:["A 70-year-old returning from a hotel abroad has severe pneumonia, confusion, diarrhoea and Na 126 mmol/L. Which test is most useful?",["Sputum Gram stain","Legionella urinary antigen","Pneumococcal serology","Sweat test","IGRA"],1,"Legionella (from warm water systems, often travel-associated) causes severe pneumonia with confusion, GI symptoms, hyponatraemia and deranged LFTs. Urinary antigen detects serogroup 1. It's notifiable."],
+q3:["A pleural fluid sample from a patient with pneumonia has pH 7.05, glucose 1.2 mmol/L and turbid fluid. What does this mean?",["Simple parapneumonic effusion: antibiotics alone","Complicated parapneumonic effusion or empyema: needs chest drainage","Transudate from heart failure","Malignant effusion","Chylothorax"],1,"Bacteria and neutrophils in the pleural space consume glucose and produce acid. pH under 7.2 means a complicated effusion or empyema that won't resolve without drainage."],
+q4:["A 38-year-old never-smoker has emphysema mainly in both lower lobes and raised liver enzymes. What is the most likely diagnosis?",["Smoking-related centriacinar emphysema","Alpha-1 antitrypsin deficiency","Cystic fibrosis","Asthma","Bronchiectasis"],1,"Without AAT, neutrophil elastase destroys alveoli, giving panacinar emphysema in the lower lobes at a young age. Misfolded Z protein trapped in hepatocytes causes liver disease."],
+q5:["A child has recurrent chest infections, bulky greasy stools and poor weight gain; his sweat chloride is 98 mmol/L. Why are his lungs infected?",["Absent cilia","Thick, dehydrated airway mucus from defective CFTR chloride secretion, impairing clearance","Antibody deficiency","Alveolar wall destruction","Aspiration"],1,"CFTR dysfunction reduces chloride and water secretion, making airway surface liquid thick so cilia can't clear mucus. Chronic infection follows (S. aureus, H. influenzae, Pseudomonas)."],
+q6:["A pigeon breeder develops fever, cough and breathlessness 6 hours after cleaning his lofts, repeatedly. What is the likely diagnosis?",["Asthma","Hypersensitivity pneumonitis","Psittacosis","Sarcoidosis","Asbestosis"],1,"Hypersensitivity pneumonitis (bird fancier's lung) is a type III and IV reaction to inhaled bird proteins, with symptoms hours after exposure. Avoiding the antigen is key."],
+q7:["A 30-year-old Black woman has bilateral hilar lymphadenopathy, erythema nodosum, ankle swelling and fever. Calcium is 2.8 mmol/L. Why is calcium raised?",["PTHrP secretion","Granuloma macrophages make active vitamin D (calcitriol)","Primary hyperparathyroidism","Bone metastases","Milk-alkali syndrome"],1,"Activated macrophages in sarcoid granulomas express 1α-hydroxylase, making calcitriol independent of PTH, which increases gut calcium absorption. This presentation is Löfgren syndrome, which has a good prognosis."],
+q8:["A man from India has a 6-week cough, night sweats, weight loss and a right upper lobe cavity. Which test gives the fastest confirmation and detects rifampicin resistance?",["TB culture","Sputum smear only","Xpert MTB/RIF nucleic acid test","IGRA","Tuberculin skin test"],2,"Xpert MTB/RIF detects M. tuberculosis DNA and rpoB mutations (rifampicin resistance) within about 2 hours. Culture is the gold standard but takes weeks; IGRA and TST don't confirm active disease."],
+q9:["Why is TB treated with four drugs initially rather than one?",["Single drugs don't reach the lung","Large bacterial populations contain random mutants resistant to any one drug; combinations prevent resistant mutants taking over","It shortens treatment to 2 weeks","Each drug kills a different species","To reduce side effects"],1,"Resistance mutations arise spontaneously at a set rate, so a cavity with billions of bacilli contains resistant mutants to each drug. A combination means a bacillus would need several simultaneous mutations to survive."],
+q10:["A patient on TB treatment notices tingling in his feet. Which drug is responsible and how is it prevented?",["Rifampicin; vitamin K","Isoniazid; pyridoxine (vitamin B6)","Ethambutol; vitamin A","Pyrazinamide; allopurinol","Rifampicin; folic acid"],1,"Isoniazid interferes with pyridoxine metabolism, causing peripheral neuropathy, especially in malnutrition, alcohol use, diabetes, HIV and pregnancy. Pyridoxine is given routinely to at-risk patients."],
+q11:["Which person should not receive BCG?",["A healthy infant born in a high-incidence area","A baby whose grandmother was born in a high-incidence country","A 25-year-old with HIV","An unvaccinated health worker with a negative skin test","A child under 16 from a high-incidence country with a negative test"],2,"BCG is live attenuated; in immunosuppression (HIV, SCID, high-dose steroids or biologics) it can cause disseminated infection."],
+q12:["A 75-year-old heavy smoker has a central lung mass, Na 121 with concentrated urine, and proximal weakness that briefly improves on repeated effort. What is the likely tumour type?",["Adenocarcinoma","Squamous cell carcinoma","Small cell carcinoma","Mesothelioma","Carcinoid tumour"],2,"Small cell carcinoma is neuroendocrine: it can secrete ADH (SIADH) and trigger antibodies against nerve-terminal calcium channels (Lambert-Eaton syndrome). Central location and heavy smoking fit."],
+q13:["A 50-year-old never-smoker woman has metastatic lung adenocarcinoma. Which result would most change first-line treatment?",["TTF-1 positivity","An EGFR exon 19 deletion","p40 positivity","Raised CEA","Synaptophysin positivity"],1,"An activating EGFR mutation (commoner in never-smokers, women and East Asian patients) predicts dramatic response to EGFR tyrosine kinase inhibitors such as osimertinib."],
+q14:["A retired shipyard worker has chest wall pain and a bloodstained pleural effusion. Biopsy shows a tumour encasing the lung, positive for calretinin and WT1 with BAP1 loss. What is the diagnosis and which process follows death?",["Squamous carcinoma; routine certification","Mesothelioma; coroner referral as an industrial disease","Adenocarcinoma; medical examiner only","Lymphoma; routine certification","Sarcoma; routine certification"],1,"Asbestos exposure decades earlier causes mesothelioma (calretinin and WT1 positive). It's an industrial disease, so death must be referred to the coroner."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Antigenic drift","Small yearly mutations in influenza surface proteins"],["Antigenic shift","Gene segment swapping creating a new influenza A subtype"],["ARDS","Leaky-capillary lung injury causing bilateral infiltrates and hypoxia"],["Asbestos body","Iron-coated asbestos fibre seen in lung tissue"],["Bronchiectasis","Permanent dilatation of bronchi"],["CURB-65","Pneumonia severity score"],["Emphysema","Destruction of alveolar walls with loss of elastic recoil"],["Empyema","Pus in the pleural space"],["Ghon complex","Primary TB lesion plus infected hilar node"],["Light's criteria","Rules separating exudates from transudates"],["Miliary TB","Blood-borne TB with tiny nodules throughout the lungs"],["Pancoast tumour","Apical lung tumour causing Horner's and arm symptoms"],["Pleurodesis","Sticking pleural layers together to stop recurrent effusion"],["UIP","Patchy subpleural fibrosis with honeycombing, typical of IPF"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

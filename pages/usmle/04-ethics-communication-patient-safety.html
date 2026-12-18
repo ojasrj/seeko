@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social sciences revision: ethics, communication, safety (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to the social sciences: ethical principles, patient-centered communication, breaking bad news (SPIKES), interpreters, informed consent, decision-making capacity, surrogate decision makers, minors and emancipation, confidentiality and HIPAA, duty to warn, abuse reporting, advance directives, DNR, brain death, organ donation, hospice and palliative care, medical errors and disclosure, impaired physicians, malpractice, patient safety, Swiss cheese model, root cause analysis, quality improvement, PDSA, cognitive biases, Medicare, Medicaid, EMTALA and US health care financing. Diagrams, a glossary and clickable vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Ethics, communication and safety, reasoned from first principles</h1>
+<p>The Social Sciences section of the USMLE Step 1 outline, in US law and practice. These questions look like guesswork, but almost every "best response" follows from a few rules: <b>respect a capable patient's choices</b>, <b>act in the best interest of those who can't choose</b>, <b>be honest</b>, <b>keep confidences unless someone is at serious risk</b>, and <b>fix systems rather than blame people</b>.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#principles">The four principles, and how to answer "best response" questions</a><a href="#communication">Communication</a><a href="#consent">Consent and decision-making capacity</a><a href="#confidentiality">Confidentiality and its limits</a><a href="#endoflife">Death, dying and palliative care</a><a href="#professional">Professional conduct and the law</a><a href="#safety">Patient safety</a><a href="#quality">Quality improvement</a><a href="#system">The US health care system</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#principles">The four principles, and how to answer "best response" questions</a><a href="#communication">Communication</a><a href="#consent">Consent and decision-making capacity</a><a href="#confidentiality">Confidentiality and its limits</a><a href="#endoflife">Death, dying and palliative care</a><a href="#professional">Professional conduct and the law</a><a href="#safety">Patient safety</a><a href="#quality">Quality improvement</a><a href="#system">The US health care system</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<style>.rule2 b{font-size:clamp(20px,5.5vw,30px);overflow-wrap:anywhere}</style>
+<section id="principles">
+<h2>1. The four principles, and how to answer "best response" questions</h2>
+<div class="rule2"><div><b>Autonomy</b>A capable adult decides what happens to their body, even if you disagree</div><div><b>Beneficence</b>Act in the patient's best interest</div><div><b>Nonmaleficence</b>"First, do no harm": weigh harms against benefits</div><div><b>Justice</b>Treat people fairly; distribute resources equitably</div></div>
+<div class="why"><b>Reason it out: when principles clash.</b> In a <b>capable adult</b>, autonomy almost always wins: they can refuse even life-saving treatment. Beneficence takes over when a patient <b>can't</b> decide (unconscious, lacking capacity, a child), and then you act on what the patient would have wanted or, if that's unknown, their best interests. Justice shapes policy (who gets an organ) rather than bedside choices.</div>
+<h3>A strategy that solves most ethics vignettes</h3>
+<div class="steps"><div><b>Talk before acting</b>Pick the answer that explores, explains or asks over one that orders, refers away or reports straight off</div><div><b>Open-ended first</b>"What concerns you most?" beats a yes/no question or a lecture</div><div><b>Feelings before facts</b>Acknowledge emotion ("This must be frightening") before giving information</div><div><b>Never abandon, never deceive</b>No false reassurance, no lying, no withholding what the patient wants to know</div><div><b>Patient first</b>Speak to the patient, not the family, unless the patient can't or asks you to</div></div>
+<div class="warn"><b>Exceptions that override "talk first":</b> an emergency, a risk of serious harm to someone else, or suspected child abuse. Then you act (treat, warn, report) and explain afterwards.</div>
+</section>
+
+<section id="communication" class="band">
+<h2>2. Communication</h2>
+<h3>Patient-centered interviewing</h3>
+<p>Start with <b>open-ended</b> questions to let the patient tell their story, then narrow with focused questions. Use <span class="t">facilitation</span> <span class="d">(nodding, "go on", silence)</span>, <span class="t">reflection</span> <span class="d">(repeating back what you heard)</span>, and <b>summarizing</b> to check understanding. Avoid jargon, leading questions and interrupting. Ask about the patient's own ideas, concerns and expectations, and what the illness means for their life.</p>
+<p><b>Responding to emotion (NURSE):</b> <b>N</b>ame it ("You seem worried"), <b>U</b>nderstand it, <b>R</b>espect the person, <b>S</b>upport ("I'll be with you through this"), <b>E</b>xplore further ("Tell me more about…").</p>
+
+<h3>Breaking bad news: SPIKES</h3>
+<div class="steps"><div><b>S: Setting</b>Private room, sit down, support person if wanted, no interruptions</div><div><b>P: Perception</b>"What do you understand so far about your scans?"</div><div><b>I: Invitation</b>"How much detail would you like?"</div><div><b>K: Knowledge</b>Warning shot ("I'm afraid I have bad news"), then plain words, small chunks</div><div><b>E: Emotions</b>Pause; acknowledge and respond with empathy</div><div><b>S: Strategy and summary</b>Plan next steps together; check understanding</div></div>
+<div class="why"><b>Reason it out:</b> starting with what the patient already knows (Perception) tells you where to begin, and corrects misunderstandings before they're compounded. A patient who doesn't want to know everything has the autonomy to say so; you then ask whom they'd like you to talk to instead.</div>
+
+<h3>Interpreters, health literacy and culture</h3>
+<ul>
+<li>Use a <b>professional medical interpreter</b> (in person, phone or video) for patients with limited English proficiency. Federal law requires language access in facilities receiving federal funds. <b>Avoid family members</b>, especially children: they may filter information, lack medical vocabulary, and it breaches the patient's privacy. Speak to the <b>patient</b>, not the interpreter.</li>
+<li><span class="t">Health literacy</span> <span class="d">(the ability to get, understand and use health information)</span> is low in a large share of US adults, and it isn't visible. Use plain language, show rather than tell, and use <span class="t">teach-back</span> <span class="d">(asking the patient to explain the plan in their own words)</span>. <b>Numeracy</b> matters too: "1 in 100" is clearer than "1%".</li>
+<li><b>Cultural humility</b>: ask about the patient's beliefs and preferences rather than assuming them from their background. Accommodate traditional remedies when they're safe; negotiate when they're not.</li>
+</ul>
+
+<h3>Difficult situations</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Situation</th><th>Best approach</th></tr></thead><tbody>
+<tr><td data-l="Situation"><b>Angry patient</b> (long wait, perceived mistake)</td><td data-l="Approach">Acknowledge the anger and apologize for the experience; don't become defensive or blame colleagues</td></tr>
+<tr><td data-l="Situation"><b>Nonadherence</b></td><td data-l="Approach">Ask non-judgmentally why (cost, side effects, beliefs, complexity); simplify the regimen; involve the patient in the plan</td></tr>
+<tr><td data-l="Situation"><b>Patient requests an inappropriate treatment</b> (antibiotics for a cold, an unnecessary MRI)</td><td data-l="Approach">Explore what they're worried about and explain why it wouldn't help; you're not obliged to provide care that isn't indicated</td></tr>
+<tr><td data-l="Situation"><b>Seductive or flirtatious patient</b></td><td data-l="Approach">Set clear boundaries, use a chaperone; transfer care only if boundaries can't be kept</td></tr>
+<tr><td data-l="Situation"><b>Patient wants to try an alternative therapy</b></td><td data-l="Approach">Ask what they hope it will do; discuss evidence and interactions; respect the choice if it's not harmful</td></tr>
+<tr><td data-l="Situation"><b>Patient asks your opinion</b> ("What would you do?")</td><td data-l="Approach">Explore their values and help them reach their own decision; you can share a recommendation but shouldn't impose it</td></tr>
+<tr><td data-l="Situation"><b>Family asks you to withhold a diagnosis</b> from the patient</td><td data-l="Approach">Explore their concerns, but the patient has a right to know; ask the patient how much they want to know</td></tr>
+</tbody></table></div>
+<p><b>Motivational interviewing</b> helps patients move through the stages of change by drawing out <b>their own</b> reasons to change: open questions, affirmations, reflective listening, summaries, and rolling with resistance rather than arguing.</p>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="consent" class="band">
+<h2>3. Consent and decision-making capacity</h2>
+<p><b>Informed consent</b> needs a capable patient who makes a <b>voluntary</b> decision after disclosure of the <b>diagnosis</b>, the <b>proposed treatment</b>, its <b>risks and benefits</b>, <b>alternatives</b> (including doing nothing) and their risks. Consent can be withdrawn at any time. The physician performing the procedure is responsible for obtaining it.</p>
+<p><b>Exceptions:</b> an <b>emergency</b> where delay would cause serious harm and no surrogate is available (implied consent); a patient who waives their right to information; and, very rarely, <span class="t">therapeutic privilege</span> <span class="d">(withholding information because disclosure itself would cause severe harm; almost never the right answer on Step 1)</span>.</p>
+<h3>Capacity</h3>
+<p><b>Capacity</b> is a clinical judgment, made by any physician, about a <b>specific decision at a specific time</b>. <b>Competence</b> is a legal status decided by a court. A patient with dementia, psychiatric illness or intoxication may still have capacity for a given decision; a patient without a diagnosis may lack it.</p>
+<div class="steps"><div><b>Communicate</b>Can state a clear, consistent choice</div><div><b>Understand</b>Can explain the information in their own words</div><div><b>Appreciate</b>Recognizes how it applies to their own situation</div><div><b>Reason</b>Can weigh options in line with their values</div></div>
+<div class="why"><b>Reason it out:</b> capacity is about <b>how</b> a decision is made, not <b>what</b> is decided. A patient can make a choice you think is unwise (refusing surgery) and still have full capacity. The more serious the consequences, the more carefully capacity should be checked, but disagreeing with the doctor is never evidence of incapacity by itself.</div>
+<p><b>Informed refusal</b>: a capable adult can refuse any treatment, including life-saving treatment and blood transfusion (e.g. an adult Jehovah's Witness). Document the discussion, make sure they understand the consequences, and keep offering care.</p>
+
+<h3>When the patient can't decide: who speaks for them?</h3>
+<figure>
+<svg viewBox="0 0 660 300" width="100%" role="img" aria-label="Order of decision makers for a patient without capacity">
+<g><rect x="40" y="10" width="580" height="40" rx="10" class="fr"/><text x="56" y="36" class="hd" style="fill:#fff">1. Advance directive (the patient's own written wishes)</text>
+<rect x="70" y="58" width="520" height="40" rx="10" class="fr" opacity=".85"/><text x="86" y="84" class="hd" style="fill:#fff">2. Health care proxy (durable power of attorney for health care)</text>
+<rect x="100" y="106" width="460" height="40" rx="10" class="fp"/><text x="116" y="132" class="hd">3. Spouse (or legal partner)</text>
+<rect x="120" y="154" width="420" height="40" rx="10" class="fp"/><text x="136" y="180" class="hd">4. Adult children</text>
+<rect x="140" y="202" width="380" height="40" rx="10" class="fp"/><text x="156" y="228" class="hd">5. Parents</text>
+<rect x="160" y="250" width="340" height="40" rx="10" class="fp"/><text x="176" y="276" class="hd">6. Adult siblings, then other relatives</text></g>
+</svg>
+<figcaption>The typical US order (exact rules vary by state). If no one is available and it's not an emergency, a court may appoint a guardian.</figcaption>
+</figure>
+<p>Surrogates use <b>substituted judgment</b>: deciding as the <b>patient</b> would have, based on their known values, not what the surrogate would want for themselves. Only if the patient's wishes are unknown do they decide by <b>best interests</b>. A patient's previously expressed wishes outrank the family's current preferences.</p>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+
+<h3>Minors</h3>
+<p>People under 18 generally need a parent's or guardian's consent. Exceptions:</p>
+<ul>
+<li><b>Emergencies</b>: treat without waiting for consent.</li>
+<li><b>Sensitive services</b> a minor can usually consent to alone: <b>contraception</b>, <b>STI testing and treatment</b>, <b>prenatal care</b>, and often substance use and mental health treatment (details vary by state). Rules on <b>abortion</b> vary widely by state, many requiring parental involvement or a judicial bypass.</li>
+<li><span class="t">Emancipated minors</span> <span class="d">(legally treated as adults)</span>: married, in the military, financially independent and living apart, or by court order. In many states, a minor who is a parent can consent for their own child.</li>
+</ul>
+<div class="why"><b>Reason it out: why sensitive services are exempt.</b> If teenagers had to tell their parents to get contraception or STI treatment, many would simply go without, causing pregnancies and spreading infection. The law trades some parental authority for public health benefit. Encourage, but don't require, involving a parent.</div>
+<p><b>Parents refusing life-saving treatment for a child</b> (e.g. Jehovah's Witness parents refusing a transfusion for a bleeding child): in an emergency, <b>treat</b>; otherwise seek a court order. Parents can't refuse necessary treatment for a child on religious grounds, though an adult can refuse it for themselves.</p>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="confidentiality" class="band">
+<h2>4. Confidentiality and its limits</h2>
+<p>Confidentiality builds the trust patients need to tell you the truth. <b>HIPAA</b> protects identifiable health information: share only with those directly involved in care, or with the patient's permission, and only the minimum necessary. Patients have the right to see and get copies of their records. Discussing a patient in a hallway or elevator, or with their family without permission, is a breach.</p>
+<h3>When you must break it</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Situation</th><th>What to do</th></tr></thead><tbody>
+<tr><td data-l="Situation"><b>Credible threat to harm an identifiable person</b></td><td data-l="Do"><b>Duty to warn and protect</b> (from the <span class="t">Tarasoff</span> <span class="d">(California court case establishing it)</span> decision): notify the potential victim and/or police, consider hospitalization</td></tr>
+<tr><td data-l="Situation"><b>Suicidal patient</b></td><td data-l="Do">Share what's needed to keep them safe; involuntary hold if at imminent risk</td></tr>
+<tr><td data-l="Situation"><b>Reportable infectious diseases</b></td><td data-l="Do">Report to the health department (no consent needed)</td></tr>
+<tr><td data-l="Situation"><b>Child abuse or neglect (suspected)</b></td><td data-l="Do"><b>Mandatory report</b> to child protective services; you need only <b>reasonable suspicion</b>, not proof</td></tr>
+<tr><td data-l="Situation"><b>Elder abuse</b></td><td data-l="Do">Mandatory report to adult protective services in most states</td></tr>
+<tr><td data-l="Situation"><b>Intimate partner violence</b> (competent adult)</td><td data-l="Do">Generally <b>not</b> mandatory to report (except some injuries, e.g. gunshot wounds, in many states). Ask privately, document, give resources and a safety plan, respect the patient's choice</td></tr>
+<tr><td data-l="Situation"><b>Gunshot and stab wounds</b></td><td data-l="Do">Reportable to police in most states</td></tr>
+<tr><td data-l="Situation"><b>Unsafe driver</b> (seizures, dementia)</td><td data-l="Do">Advise not to drive; reporting rules vary by state, some mandate it</td></tr>
+<tr><td data-l="Situation"><b>HIV-positive patient who won't tell a partner</b></td><td data-l="Do">Counsel and encourage disclosure; if they still refuse, the health department can notify partners anonymously (state rules vary on physician notification)</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Screening for abuse:</b> always interview a possible victim <b>alone</b>, away from a partner or caregiver. Clues to child abuse: injury not matching the story, delay in seeking care, posterior rib fractures, spiral fractures in a non-walking child, bruises on padded areas, retinal hemorrhages with subdural hematoma (abusive head trauma), patterned burns. Clues to elder abuse: unexplained bruises, poor hygiene, malnutrition, a caregiver who answers for the patient.</div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="endoflife" class="band">
+<h2>5. Death, dying and palliative care</h2>
+<div class="two">
+<div class="box"><h4>Advance directives</h4><b>Living will</b>: written instructions about treatments the patient would or wouldn't want (ventilation, feeding tubes) if they can't decide. <b>Health care proxy</b> (durable power of attorney for health care): a named person to decide for them; more flexible because they can respond to situations nobody anticipated. <b>POLST</b> <span class="d">(physician orders for life-sustaining treatment)</span>: portable medical orders for seriously ill patients that travel with them.</div>
+<div class="box"><h4>DNR and DNI</h4>A <b>do-not-resuscitate</b> order means no CPR if the heart stops; <b>do-not-intubate</b> means no breathing tube. Neither means "do not treat": antibiotics, fluids, surgery and ICU care can all continue. An oral advance directive given while capable is valid, but written is clearer.</div>
+</div>
+<div class="why"><b>Reason it out: withholding vs withdrawing.</b> Ethically and legally, stopping a treatment (turning off a ventilator) is the same as never starting it, if a capable patient or valid surrogate refuses it. If withdrawal were harder than withholding, doctors might avoid trying treatments that could help. <b>Artificial nutrition and hydration</b> are medical treatments too and can be declined.</div>
+<ul>
+<li><b>Palliative care</b>: specialist relief of symptoms and support at <b>any</b> stage of serious illness, alongside curative treatment.</li>
+<li><b>Hospice</b>: comfort-focused care when life expectancy is about <b>6 months or less</b> and the patient chooses to stop curative treatment. Covered by Medicare. Usually at home.</li>
+<li><b>Principle of double effect</b>: giving opioids or sedatives to relieve pain or breathlessness is ethical even if it might hasten death, because the <b>intent</b> is relief of suffering. Fear of addiction or respiratory depression shouldn't stop adequate pain control in the dying.</li>
+<li><b>Physician-assisted death</b> (prescribing a lethal medication the patient takes themselves) is legal in some US states under strict criteria. <b>Euthanasia</b> (the physician administers it) is illegal throughout the US.</li>
+<li><b>Medical futility</b>: physicians aren't obliged to provide treatment that can't achieve its goal, though disputes usually go to an ethics committee.</li>
+</ul>
+<h3>Brain death and organ donation</h3>
+<p><b>Brain death</b> is irreversible loss of all brain function, <b>including the brainstem</b>: coma, absent brainstem reflexes (pupils, corneal, gag, cough, oculocephalic) and <b>apnea</b> (no breathing effort despite a high CO2). It must be confirmed with no confounders (hypothermia, sedatives, metabolic disturbance). A brain-dead patient is <b>legally dead</b>; the ventilator keeps organs perfused but isn't keeping a person alive. Contrast a <b>persistent vegetative state</b>, in which the brainstem works (breathing, sleep-wake cycles) but awareness is absent: the patient is alive.</p>
+<p><b>Organ donation</b>: the <b>organ procurement organization (OPO)</b>, not the treating team, approaches the family, to avoid any conflict of interest. Hospitals must notify the OPO of imminent deaths. A patient's registered decision to donate is legally binding, though in practice families are consulted.</p>
+<h3>Grief</h3>
+<p>The Kübler-Ross stages of dying (<b>denial, anger, bargaining, depression, acceptance</b>) describe common reactions; they don't occur in a fixed order and patients can move back and forth. Support families before and after death, and give the family time with the body.</p>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+
+<section id="professional" class="band">
+<h2>6. Professional conduct and the law</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Situation</th><th>Rule</th></tr></thead><tbody>
+<tr><td data-l="Situation"><b>Your own error</b></td><td data-l="Rule"><b>Disclose</b> to the patient honestly and promptly, apologize, explain what will be done, and report it through the institution's system, even if no harm resulted. Disclosure doesn't increase lawsuits and builds trust</td></tr>
+<tr><td data-l="Situation"><b>A colleague who seems impaired</b> (alcohol, drugs, exhaustion)</td><td data-l="Rule">Protect patients first: stop them working if needed, then report to a supervisor or the physician health program. There's an ethical duty to report impaired or incompetent colleagues</td></tr>
+<tr><td data-l="Situation"><b>Gifts</b></td><td data-l="Rule">Small tokens of gratitude are fine; decline expensive gifts or cash. Industry gifts that could influence prescribing should be declined</td></tr>
+<tr><td data-l="Situation"><b>Romantic relationships</b></td><td data-l="Rule">Never with a current patient. End the professional relationship before any personal one; with former psychiatric patients, never</td></tr>
+<tr><td data-l="Situation"><b>Treating family or friends</b></td><td data-l="Rule">Avoid except in emergencies or for minor problems; objectivity is compromised</td></tr>
+<tr><td data-l="Situation"><b>Conscientious objection</b></td><td data-l="Rule">A physician may decline to provide a legal service they object to (e.g. contraception), but must not obstruct access: refer the patient on and never abandon them in an emergency</td></tr>
+<tr><td data-l="Situation"><b>Ending a doctor-patient relationship</b></td><td data-l="Rule">Give notice, help find another physician, and provide emergency care in the meantime; abandonment is unethical</td></tr>
+<tr><td data-l="Situation"><b>Conflicts of interest</b></td><td data-l="Rule">Disclose financial ties; patient interest comes before the physician's</td></tr>
+</tbody></table></div>
+<h3>Malpractice</h3>
+<p>Negligence is a civil claim. The plaintiff must prove all four <b>D</b>s: <b>D</b>uty (a doctor-patient relationship existed), <b>D</b>ereliction (care fell below the standard of a reasonable physician), <b>D</b>amage (the patient was harmed), and <b>D</b>irect cause (the dereliction caused the harm). Unlike criminal cases, the standard is "more likely than not". A bad outcome alone isn't malpractice.</p>
+<h3>Involuntary admission</h3>
+<p>A person can be held for psychiatric evaluation against their will if, because of mental illness, they are a <b>danger to themselves or others</b>, or are <b>gravely disabled</b> (unable to provide for basic needs). Holds are time-limited and reviewed by a court. Being involuntarily admitted doesn't remove the right to refuse specific treatments outside emergencies.</p>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+<div class="mcq" data-q="q15"></div>
+</section>
+
+<section id="safety" class="band">
+<h2>7. Patient safety</h2>
+<p>Most errors come from <b>systems</b>, not bad people: complex processes, poor design, fatigue, interruptions and handoffs. Blaming individuals drives errors underground; redesigning systems prevents them happening again. A <span class="t">just culture</span> <span class="d">(blame-free for honest mistakes, accountable for reckless behavior)</span> encourages reporting.</p>
+<figure>
+<svg viewBox="0 0 660 220" width="100%" role="img" aria-label="Swiss cheese model: an error passes through aligned holes in several layers of defense">
+<defs><marker id="sw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<g class="fa" opacity=".75"><rect x="140" y="30" width="34" height="160" rx="8"/><rect x="260" y="30" width="34" height="160" rx="8"/><rect x="380" y="30" width="34" height="160" rx="8"/><rect x="500" y="30" width="34" height="160" rx="8"/></g>
+<g class="fc"><ellipse cx="157" cy="100" rx="10" ry="16"/><ellipse cx="157" cy="160" rx="8" ry="10"/><ellipse cx="277" cy="100" rx="10" ry="16"/><ellipse cx="277" cy="55" rx="8" ry="10"/><ellipse cx="397" cy="100" rx="10" ry="16"/><ellipse cx="397" cy="150" rx="8" ry="12"/><ellipse cx="517" cy="100" rx="10" ry="16"/><ellipse cx="517" cy="170" rx="7" ry="9"/></g>
+<line x1="40" y1="100" x2="630" y2="100" class="sr" stroke-width="3" marker-end="url(#sw)"/>
+<text x="20" y="90" class="small">hazard</text><text x="580" y="90" class="small">harm</text>
+<g class="small" text-anchor="middle"><text x="157" y="210">look-alike vials</text><text x="277" y="210">understaffing</text><text x="397" y="210">no double check</text><text x="517" y="210">tired nurse</text></g>
+</svg>
+<figcaption>Each layer of defense has holes (latent conditions). Harm happens only when the holes line up. Fix the holes in the system, not just the last person.</figcaption>
+</figure>
+<ul>
+<li><b>Active error</b>: at the "sharp end", by the person doing the task (giving the wrong drug). Usually obvious and immediate.</li>
+<li><b>Latent error</b>: at the "blunt end", built into the system (look-alike packaging, poor staffing, confusing software). Waiting to cause harm.</li>
+<li><b>Near miss</b>: an error caught before it reached the patient. Should still be reported: it shows where the holes are.</li>
+<li><b>Sentinel event</b>: unexpected death or serious harm, needing a root cause analysis.</li>
+<li><b>Adverse event</b>: harm caused by care, whether preventable or not.</li>
+</ul>
+<h3>Error analysis</h3>
+<div class="two">
+<div class="box"><h4>Root cause analysis (RCA)</h4><b>Retrospective</b>: after an event, asks "why?" repeatedly (the "5 whys", fishbone diagram) to find system causes.</div>
+<div class="box"><h4>Failure mode and effects analysis (FMEA)</h4><b>Prospective</b>: before introducing a new process, lists everything that could go wrong, how likely and how bad, and fixes the worst first.</div>
+</div>
+<h3>Which fixes actually work</h3>
+<figure>
+<svg viewBox="0 0 660 230" width="100%" role="img" aria-label="Hierarchy of effectiveness of safety interventions">
+<path d="M330 15 L630 215 L30 215 Z" class="fp"/>
+<line x1="285" y1="45" x2="375" y2="45" class="sm"/><line x1="240" y1="75" x2="420" y2="75" class="sm"/><line x1="180" y1="115" x2="480" y2="115" class="sm"/><line x1="120" y1="155" x2="540" y2="155" class="sm"/>
+<text x="330" y="38" text-anchor="middle" class="small">strongest</text>
+<text x="330" y="66" text-anchor="middle" class="hd">Forcing functions</text>
+<text x="330" y="100" text-anchor="middle">Automation, computerized alerts</text>
+<text x="330" y="140" text-anchor="middle">Standardization, checklists, protocols</text>
+<text x="330" y="190" text-anchor="middle">Education, policies, "be more careful"</text>
+<text x="330" y="208" text-anchor="middle" class="small">weakest</text>
+</svg>
+<figcaption>A <b>forcing function</b> makes the error impossible (connectors for feeding tubes that can't fit IV lines). Telling people to try harder is the weakest fix.</figcaption>
+</figure>
+<h3>Specific error types and fixes</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Error</th><th>Prevention</th></tr></thead><tbody>
+<tr><td data-l="Error"><b>Handoff errors</b> (shift change, transfer, discharge)</td><td data-l="Prevention">Structured handoff tools (I-PASS, SBAR), face-to-face with time for questions, <b>closed-loop communication</b> (the receiver repeats back and the sender confirms)</td></tr>
+<tr><td data-l="Error"><b>Medication errors</b> (ordering, transcribing, dispensing, administering)</td><td data-l="Prevention">Computerized order entry, barcode scanning, pharmacist review, <b>medication reconciliation</b> at every transition, avoiding dangerous abbreviations, tall-man lettering for look-alike names</td></tr>
+<tr><td data-l="Error"><b>Wrong patient, site or procedure</b></td><td data-l="Prevention"><b>Universal protocol</b>: preprocedure verification, site marking, and a <b>time-out</b> just before starting. Two patient identifiers (name and date of birth, never room number)</td></tr>
+<tr><td data-l="Error"><b>Health care-associated infections</b></td><td data-l="Prevention">Hand hygiene, central line and catheter bundles, early removal of lines and catheters, ventilator bundles</td></tr>
+<tr><td data-l="Error"><b>Diagnostic errors</b></td><td data-l="Prevention">Awareness of cognitive biases, differential diagnosis checklists, second opinions, timeouts to reconsider</td></tr>
+<tr><td data-l="Error"><b>Monitoring errors</b></td><td data-l="Prevention">Drug level monitoring (warfarin INR, vancomycin), alarm management to reduce alarm fatigue</td></tr>
+</tbody></table></div>
+<h3>Cognitive biases in diagnosis</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Bias</th><th>Meaning</th></tr></thead><tbody>
+<tr><td data-l="Bias"><b>Anchoring</b></td><td data-l="Meaning">Sticking with the first impression despite new information</td></tr>
+<tr><td data-l="Bias"><b>Premature closure</b></td><td data-l="Meaning">Stopping the search once one diagnosis fits</td></tr>
+<tr><td data-l="Bias"><b>Availability</b></td><td data-l="Meaning">Overestimating diagnoses that come to mind easily (a recent or memorable case)</td></tr>
+<tr><td data-l="Bias"><b>Confirmation</b></td><td data-l="Meaning">Seeking only evidence that supports your hypothesis</td></tr>
+<tr><td data-l="Bias"><b>Framing</b></td><td data-l="Meaning">Being swayed by how information is presented ("frequent flyer", "drug seeker")</td></tr>
+<tr><td data-l="Bias"><b>Diagnostic momentum</b></td><td data-l="Meaning">Accepting a label passed on by others without re-checking</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q16"></div>
+<div class="mcq" data-q="q17"></div>
+<div class="mcq" data-q="q18"></div>
+</section>
+
+<section id="quality" class="band">
+<h2>8. Quality improvement</h2>
+<p>Quality improvement makes <b>small, measured changes</b> and tests them quickly, rather than redesigning everything at once.</p>
+<figure>
+<svg viewBox="0 0 660 260" width="100%" role="img" aria-label="Plan-do-study-act cycle">
+<defs><marker id="pd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<circle cx="330" cy="130" r="95" class="sm" fill="none" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="250" y="10" width="160" height="56" rx="12" class="fp"/><text x="330" y="34" text-anchor="middle" class="hd">Plan</text><text x="330" y="54" text-anchor="middle" class="small">aim, prediction, measure</text>
+<rect x="440" y="102" width="160" height="56" rx="12" class="ftb"/><text x="520" y="126" text-anchor="middle" class="hd">Do</text><text x="520" y="146" text-anchor="middle" class="small">try it on a small scale</text>
+<rect x="250" y="196" width="160" height="56" rx="12" class="fp"/><text x="330" y="220" text-anchor="middle" class="hd">Study</text><text x="330" y="240" text-anchor="middle" class="small">compare with prediction</text>
+<rect x="60" y="102" width="160" height="56" rx="12" class="ftb"/><text x="140" y="126" text-anchor="middle" class="hd">Act</text><text x="140" y="146" text-anchor="middle" class="small">adopt, adapt or abandon</text>
+<g class="sk" stroke-width="2" fill="none" marker-end="url(#pd)"><path d="M410 50 Q480 60 505 100"/><path d="M510 160 Q490 210 412 222"/><path d="M248 222 Q170 210 150 160"/><path d="M150 100 Q170 55 248 45"/></g>
+</svg>
+<figcaption>Repeated, small PDSA cycles: each one learns from the last.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Measure type</th><th>What it tracks</th><th>Example (reducing central line infections)</th></tr></thead><tbody>
+<tr><td data-l="Type"><b>Structure</b></td><td data-l="Tracks">Resources and setup</td><td data-l="Example">Number of line insertion kits on each ward</td></tr>
+<tr><td data-l="Type"><b>Process</b></td><td data-l="Tracks">Whether the right steps were done</td><td data-l="Example">% of insertions where the checklist was completed</td></tr>
+<tr><td data-l="Type"><b>Outcome</b></td><td data-l="Tracks">The result for patients</td><td data-l="Example">Infections per 1,000 line-days</td></tr>
+<tr><td data-l="Type"><b>Balancing</b></td><td data-l="Tracks">Unintended harm elsewhere</td><td data-l="Example">Time nurses spend on the checklist instead of other care</td></tr>
+</tbody></table></div>
+<p><b>Run charts</b> plot a measure over time to show trends; <b>control charts</b> add statistically calculated limits to separate <b>common cause variation</b> (normal noise) from <b>special cause variation</b> (a real change worth investigating). High-quality care, as defined by the US Institute of Medicine, is <b>safe, effective, patient-centered, timely, efficient and equitable</b>.</p>
+<div class="mcq" data-q="q19"></div>
+</section>
+
+<section id="system" class="band">
+<h2>9. The US health care system</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Program</th><th>Who</th><th>Key points</th></tr></thead><tbody>
+<tr><td data-l="Program"><b>Medicare</b> (federal)</td><td data-l="Who">Age <b>65 and over</b>, people with certain disabilities, <b>end-stage renal disease</b>, ALS</td><td data-l="Key"><b>Part A</b>: hospital (inpatient, hospice, short-term skilled nursing). <b>Part B</b>: outpatient doctor visits and tests. <b>Part C</b>: Medicare Advantage (private plans bundling A and B). <b>Part D</b>: prescription drugs. Doesn't cover long-term custodial nursing home care</td></tr>
+<tr><td data-l="Program"><b>Medicaid</b> (joint federal and state)</td><td data-l="Who">People with <b>low income</b>; eligibility varies by state (expanded under the Affordable Care Act in many states)</td><td data-l="Key">Largest payer for <b>long-term nursing home care</b> and for births</td></tr>
+<tr><td data-l="Program"><b>CHIP</b></td><td data-l="Who">Children in families earning too much for Medicaid but unable to afford private insurance</td><td data-l="Key"></td></tr>
+<tr><td data-l="Program"><b>Private insurance</b></td><td data-l="Who">Mostly through employers, or the ACA marketplace</td><td data-l="Key"><b>HMO</b>: in-network only, primary care gatekeeper and referrals. <b>PPO</b>: more choice, higher cost, out-of-network covered at a higher price</td></tr>
+</tbody></table></div>
+<p>Mnemonic: Medi<b>care</b> is for people who are <b>old</b> (you "care" for elders); Medic<b>aid</b> is for people who need financial <b>aid</b>.</p>
+<ul>
+<li><b>Premium</b>: monthly cost of the plan. <b>Deductible</b>: what the patient pays before insurance starts paying. <b>Copay</b>: fixed fee per visit or prescription. <b>Coinsurance</b>: a percentage of the cost the patient pays.</li>
+<li><b>EMTALA</b> <span class="d">(Emergency Medical Treatment and Labor Act)</span>: any hospital emergency department that takes Medicare must <b>screen and stabilize</b> anyone with an emergency condition, including active labor, <b>regardless of insurance or ability to pay</b>, before any transfer.</li>
+</ul>
+<h3>How payment shapes behavior</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Payment model</th><th>How it works</th><th>Incentive</th></tr></thead><tbody>
+<tr><td data-l="Model"><b>Fee-for-service</b></td><td data-l="How">Paid per test, visit or procedure</td><td data-l="Incentive">Do <b>more</b>: risk of overuse</td></tr>
+<tr><td data-l="Model"><b>Capitation</b></td><td data-l="How">Fixed amount per patient per year, whatever care they need</td><td data-l="Incentive">Do <b>less</b>, keep patients healthy: risk of underuse</td></tr>
+<tr><td data-l="Model"><b>Bundled payment</b></td><td data-l="How">One payment for a whole episode (e.g. a hip replacement and 90 days after)</td><td data-l="Incentive">Coordinate care, avoid complications</td></tr>
+<tr><td data-l="Model"><b>Pay-for-performance</b></td><td data-l="How">Bonuses or penalties tied to quality measures</td><td data-l="Incentive">Hit the measures (may neglect what isn't measured)</td></tr>
+<tr><td data-l="Model"><b>Accountable care organizations</b></td><td data-l="How">Groups of providers share savings if they keep a population's costs down while meeting quality targets</td><td data-l="Incentive">Prevention and coordination</td></tr>
+</tbody></table></div>
+<p><b>Health care disparities</b> (differences in access and outcomes by race and ethnicity, income, literacy, language, disability, sexual and gender identity, immigration status and incarceration) are part of the outline. They arise from unequal access, structural barriers and bias, and they're addressed by interpreters, outreach, accessible facilities, and examining your own assumptions.</p>
+<div class="mcq" data-q="q20"></div>
+<div class="mcq" data-q="q21"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 52-year-old man waited 2 hours past his appointment time. When the physician enters, he says angrily, 'This is ridiculous. My time matters too.' What is the most appropriate initial response?",["'The clinic is very busy today; there was nothing I could do.'","'I'm sorry you had such a long wait. I can see you're frustrated.'","'If you're unhappy, you can see another physician.'","'Let's focus on your medical problem.'","'The nurse should have told you about the delay.'"],1,"Acknowledge the emotion and apologize for the experience before moving on. Excuses, blaming colleagues, offering to transfer care or ignoring the anger all escalate the situation."],
+q2:["A physician must tell a 60-year-old woman that her biopsy shows metastatic pancreatic cancer. After introducing himself in a private room, what should he do next?",["Tell her the diagnosis immediately","Ask what she understands about why the biopsy was done","Give her a leaflet about pancreatic cancer","Discuss chemotherapy options","Ask her family to leave the room"],1,"SPIKES: after setting, assess her perception of the situation. This shows where to start and corrects misunderstandings. Delivering the news before that, jumping to treatment, or sending away support she may want are all less appropriate."],
+q3:["A 70-year-old woman who speaks only Vietnamese comes to clinic with her 12-year-old grandson, who speaks English fluently and offers to translate. What is the most appropriate action?",["Let the grandson translate","Use a professional medical interpreter","Speak slowly in English","Use gestures and a translation app","Reschedule until her adult daughter can come"],1,"A professional interpreter ensures accuracy and confidentiality. Children shouldn't interpret: they may filter information, lack vocabulary, and it burdens them and breaches privacy. Delaying care is unnecessary."],
+q4:["A 78-year-old man with mild dementia and a gangrenous foot refuses amputation. He clearly explains that he understands he may die without surgery, that he has lived a full life, and that he does not want to live without his leg. His daughter insists he have the surgery. What is the most appropriate action?",["Proceed with surgery because his daughter consents","Respect his refusal","Obtain a court order","Ask a psychiatrist to declare him incompetent","Sedate him and operate"],1,"He communicates a consistent choice, understands, appreciates and reasons in line with his values: he has capacity for this decision, despite dementia. A capable adult's refusal must be respected; family can't override it."],
+q5:["A 58-year-old woman is unconscious after a stroke. She has no advance directive. Her husband says she told him she never wanted to be kept alive on machines; her adult son wants 'everything done'. Whose view should guide care?",["The son's, because he wants maximal treatment","The husband's, applying her previously expressed wishes","The physician's, based on best interests","An ethics committee's","The hospital lawyer's"],1,"The spouse is the first surrogate when there's no directive or proxy, and surrogates use substituted judgment: what the patient would have wanted. Her stated wishes outweigh the son's preference."],
+q6:["A 15-year-old girl asks for treatment for vaginal discharge and requests that her parents not be told. Testing shows chlamydia. What is the most appropriate action?",["Inform her parents before treating","Treat her confidentially","Refuse treatment until a parent consents","Report to child protective services","Obtain a court order"],1,"Minors can consent to STI testing and treatment without parental involvement, and confidentiality should be kept. Encourage, but don't require, involving a parent. Sexual activity alone isn't abuse to report, unless the history suggests exploitation."],
+q7:["A 7-year-old boy is brought to the emergency department with severe bleeding after a car crash and needs an urgent transfusion. His parents are Jehovah's Witnesses and refuse. What is the most appropriate action?",["Respect the parents' refusal","Transfuse","Wait for a court order before transfusing","Transfer to another hospital","Ask the child what he wants"],1,"Parents can't refuse life-saving treatment for a child; in an emergency, treat immediately. A court order is sought if there's time (non-emergency). An adult Jehovah's Witness could refuse for themselves."],
+q8:["During a therapy session, a 30-year-old man says he plans to kill his former girlfriend this weekend and describes buying a gun. What is the most appropriate action?",["Maintain confidentiality","Notify the potential victim and/or police","Document and discuss at the next session","Ask him to promise not to act","Prescribe an antipsychotic"],1,"A credible threat against an identifiable person creates a duty to warn and protect (Tarasoff), overriding confidentiality: notify her and/or police and consider hospitalization."],
+q9:["A 32-year-old woman has bruises in different stages of healing on her upper arms. Her partner, who answers most questions, is in the room. What is the most appropriate next step?",["Report to the police","Ask the partner to leave and speak to her privately","Ask the partner directly whether he hit her","Report to adult protective services","Document and do nothing further"],1,"Screen for intimate partner violence alone with the patient. For a competent adult, reporting is generally not mandatory; offer support, resources and a safety plan, and respect her decisions. Confronting the partner may increase danger."],
+q10:["A 45-year-old man is declared brain dead after a head injury, with absent brainstem reflexes and a positive apnea test. His family asks how long he'll stay 'on life support'. Which statement is correct?",["He is alive and the ventilator must continue","He is legally dead","He is in a persistent vegetative state","His family must consent before death can be declared","He may recover brainstem function"],1,"Brain death, including the brainstem, is legal death in the US. A persistent vegetative state differs because the brainstem functions. The ventilator only maintains organ perfusion (e.g. for donation)."],
+q11:["An 80-year-old woman with metastatic lung cancer is dying and severely breathless. Her physician increases her morphine, knowing it may hasten death. Which principle supports this?",["Euthanasia","Principle of double effect","Medical futility","Therapeutic privilege","Substituted judgment"],1,"Double effect: an action intended to relieve suffering is ethical even with a foreseen but unintended risk of hastening death. Euthanasia intends death; futility concerns ineffective treatment; therapeutic privilege concerns withholding information."],
+q12:["A 75-year-old man with end-stage heart failure asks about hospice. Which is required for Medicare hospice eligibility?",["Inability to live at home","Life expectancy of 6 months or less if the illness runs its usual course","A signed DNR order","Admission to a nursing home","Age over 80"],1,"Medicare hospice requires a prognosis of about 6 months or less and choosing comfort-focused care instead of curative treatment. A DNR order isn't required; hospice is usually given at home."],
+q13:["A resident notices that a senior surgeon smells strongly of alcohol and is unsteady just before an operation. What is the most appropriate action?",["Say nothing to avoid embarrassment","Stop the surgeon operating and report to a supervisor","Report anonymously next week","Confront him privately after the operation","Tell the patient"],1,"Patient safety comes first: prevent the impaired physician from operating now, and report to a supervisor or physician health program. Waiting or staying silent puts the patient at risk."],
+q14:["A nurse gives a patient twice the prescribed dose of a beta-blocker. The patient has mild, temporary bradycardia and recovers fully. What should the physician do?",["Not tell the patient because there was no lasting harm","Tell the patient about the error and apologize","Tell the patient's family only","Ask the nurse to tell the patient","Wait to see whether the patient asks"],1,"Errors should be disclosed honestly and promptly, with an apology and an explanation of what's being done to prevent recurrence, and reported internally, even when harm is minor or absent."],
+q15:["A patient sues a physician after a delayed diagnosis. The court finds the physician breached the standard of care and the patient was harmed, but the harm would have occurred anyway. Which element of negligence is missing?",["Duty","Dereliction","Damage","Direct causation","Intent"],3,"All four Ds are needed: duty, dereliction, damage and direct causation. If the harm would have happened regardless, the breach didn't cause it. Intent isn't required for negligence."],
+q16:["Two vials of different concentrations of heparin with almost identical labels are stored next to each other in a ward cupboard. A nurse later gives the wrong one. How is the storage arrangement best classified?",["Active error","Latent error","Near miss","Sentinel event","Never event"],1,"A system weakness waiting to cause harm is a latent error. The nurse's mistake is the active error. A near miss would have been caught before reaching the patient."],
+q17:["Before introducing new infusion pumps across a hospital, a team lists every way the pumps might be misused or fail and ranks them by likelihood and severity. What is this called?",["Root cause analysis","Failure mode and effects analysis","Morbidity and mortality conference","PDSA cycle","Run chart analysis"],1,"FMEA is prospective: it identifies potential failures before they happen. Root cause analysis and M&M reviews are retrospective, after an event."],
+q18:["A 45-year-old man is labeled as having 'anxiety' at his first visit. Over three later visits, other doctors attribute his chest pain to anxiety without examining him; he is eventually found to have aortic stenosis. Which bias most explains the later doctors' error?",["Availability bias","Diagnostic momentum","Recall bias","Hawthorne effect","Lead-time bias"],1,"Accepting a diagnostic label passed on by others without re-checking is diagnostic momentum (related to anchoring). Availability is about recent or memorable cases; recall and Hawthorne are research biases."],
+q19:["A hospital project aims to reduce catheter-associated urinary tract infections. Which is a process measure?",["Infections per 1,000 catheter-days","Percentage of catheters with a documented daily review of need","Number of bladder scanners on each ward","Patient satisfaction with continence care","Increase in urinary retention after early removal"],1,"Process measures check whether the right steps were taken (documented daily review). Infection rate is an outcome measure; scanner numbers are structure; urinary retention is a balancing measure."],
+q20:["A 66-year-old retired teacher wants to know which part of Medicare will cover her outpatient visits to her primary care physician. Which part is it?",["Part A","Part B","Part C","Part D","Medicaid"],1,"Part B covers outpatient physician services and tests. Part A covers inpatient hospital care; Part C is Medicare Advantage (private bundled plans); Part D covers prescription drugs."],
+q21:["An uninsured man arrives at a private hospital emergency department with crushing chest pain. The registration clerk suggests sending him to the county hospital. What does federal law require?",["Transfer him immediately to the county hospital","Screen and stabilize him regardless of ability to pay","Treat him only if he can pay a deposit","Refer him to a free clinic","Admit him only if Medicaid will cover it"],1,"EMTALA requires any Medicare-participating hospital with an emergency department to provide a medical screening exam and stabilizing treatment regardless of insurance or ability to pay, before any transfer."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Active error","Error at the point of care by the person doing the task"],["Advance directive","Patient's own instructions about future care if unable to decide"],["Autonomy","A capable person's right to decide about their own care"],["Beneficence","Acting in the patient's best interest"],["Brain death","Irreversible loss of all brain function including the brainstem; legal death"],["Capacity","Clinical ability to make a specific decision at a specific time"],["Capitation","Fixed payment per patient regardless of services used"],["Closed-loop communication","Receiver repeats back an instruction; sender confirms it"],["Competence","Legal status of being able to make decisions, decided by a court"],["Coinsurance","Percentage of costs a patient pays"],["Deductible","Amount a patient pays before insurance pays"],["DNR","Do-not-resuscitate order: no CPR if the heart stops"],["Double effect","Ethical to relieve suffering even if death may be hastened"],["Durable power of attorney for health care","Person named to make medical decisions if the patient can't"],["Emancipated minor","Under 18 but legally treated as an adult"],["EMTALA","US law requiring emergency screening and stabilization regardless of payment"],["FMEA","Prospective analysis of how a process could fail"],["Forcing function","Design that makes an error impossible"],["HIPAA","US law protecting identifiable health information"],["Hospice","Comfort-focused care for prognosis of about 6 months or less"],["Just culture","Blame-free for honest mistakes, accountable for recklessness"],["Latent error","System weakness that allows errors to happen"],["Medicaid","Joint federal-state insurance for people with low income"],["Medicare","Federal insurance for people 65 and older and some others"],["Near miss","Error caught before reaching the patient"],["Nonmaleficence","Avoiding harm"],["OPO","Organ procurement organization: approaches families about donation"],["PDSA","Plan-do-study-act cycle for testing small changes"],["POLST","Portable medical orders for life-sustaining treatment"],["Root cause analysis","Retrospective search for the system causes of an event"],["Sentinel event","Unexpected death or serious harm from care"],["SPIKES","Framework for breaking bad news"],["Substituted judgment","Deciding as the patient would have decided"],["Tarasoff duty","Duty to warn and protect an identifiable person threatened by a patient"],["Teach-back","Patient explains the plan in their own words to confirm understanding"],["Therapeutic privilege","Rare exception allowing withholding of harmful information"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

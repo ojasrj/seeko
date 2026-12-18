@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skin and breast revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to skin and breast pathology: eczema, psoriasis, pemphigus and pemphigoid, drug reactions, erythema multiforme, Stevens-Johnson syndrome and TEN, skin and soft tissue infection, cellulitis, necrotising fasciitis, dermatophytes, scabies, viral rashes, myositis, seborrhoeic keratosis, warts, keratoacanthoma, BCC, SCC, naevi, melanoma, breast inflammatory and benign disease, fibroadenoma, phyllodes tumour, papilloma, DCIS, invasive breast cancer, Paget's disease of the nipple, BRCA, ER, PR and HER2 testing and breast screening. Reasoning boxes and clickable MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Skin and breast, reasoned from first principles</h1>
+<p>Section 15 of the Lab Med syllabus. For skin, think in <b>layers</b>: where in the epidermis or dermis is the problem, and what holds those layers together? For breast, think of the <b>duct</b>: its lining cells, the myoepithelial layer around them and the basement membrane outside. Whether cells stay inside that boundary separates benign, in situ and invasive disease.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#skin-inflammatory">Inflammatory skin disease</a><a href="#skin-infection">Skin and soft tissue infection</a><a href="#skin-tumours">Skin tumours</a><a href="#breast">Breast disease</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#skin-inflammatory">Inflammatory skin disease</a><a href="#skin-infection">Skin and soft tissue infection</a><a href="#skin-tumours">Skin tumours</a><a href="#breast">Breast disease</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="skin-inflammatory">
+<h2>1. Inflammatory skin disease</h2>
+<p><b>Layers of the epidermis</b> (deep to surface): basal layer (dividing cells, melanocytes), spinous layer (keratinocytes riveted together by <span class="t">desmosomes</span>), granular layer, and the stratum corneum (dead keratin). <span class="t">Hemidesmosomes</span> anchor the basal layer to the basement membrane and dermis.</p>
+<div class="two">
+<div class="box"><h4>Eczema (atopic dermatitis)</h4><p><b>Mechanism:</b> often a faulty skin barrier (loss-of-function variants in <b>filaggrin</b>, a protein that helps form the stratum corneum). Water escapes and allergens and irritants get in, triggering Th2 inflammation; itch leads to scratching, which damages the barrier further.</p><p>Itchy dry skin: face and extensor surfaces in infants, flexures (elbow and knee creases) later; with asthma and hay fever. Histology: <span class="t">spongiosis</span> <span class="d">(fluid between epidermal cells, like a sponge)</span>.</p><p><b>Complications:</b> <i>S. aureus</i> infection; <span class="t">eczema herpeticum</span> <span class="d">(widespread HSV infection on eczema: clusters of punched-out erosions, unwell child; urgent aciclovir)</span>.</p></div>
+<div class="box"><h4>Psoriasis</h4><p><b>Mechanism:</b> T cell-driven (IL-23 and IL-17) inflammation makes keratinocytes divide much faster (skin turnover in days instead of about a month), so cells reach the surface before maturing.</p><p>Well-defined salmon-pink plaques with silvery scale on extensor surfaces, scalp, natal cleft; nail pitting and onycholysis; <span class="t">Koebner phenomenon</span> <span class="d">(new plaques at sites of injury)</span>. Guttate (raindrop) psoriasis follows strep throat. Associations: psoriatic arthritis, metabolic syndrome, cardiovascular disease.</p><p><b>Histology:</b> <span class="t">parakeratosis</span> <span class="d">(nuclei still present in the stratum corneum, because cells rushed up)</span>, neutrophil microabscesses in the stratum corneum, thickened epidermis with long regular rete ridges, absent granular layer, dilated capillaries. Treatment: topical steroids and vitamin D analogues, phototherapy, methotrexate, biologics (anti-IL-17, IL-23, TNF).</p></div>
+</div>
+<p><b>Pemphigus and pemphigoid</b> are covered on the immunology page: pemphigus (antibodies against desmosomes, split <b>within</b> the epidermis, flaccid blisters, mouth involved) vs pemphigoid (antibodies against hemidesmosomes, split <b>below</b> the epidermis, tense blisters, elderly).</p>
+<h3>Drug reactions</h3>
+<table class="stack"><thead><tr><th>Reaction</th><th>Timing and mechanism</th><th>Features</th></tr></thead><tbody>
+<tr><td>Morbilliform (exanthematous) rash</td><td>Commonest; T cell-mediated, 4 to 14 days after starting</td><td>Widespread pink macules and papules, itchy; usually resolves after stopping</td></tr>
+<tr><td>Urticaria, angioedema, anaphylaxis</td><td>IgE-mediated, minutes to hours</td><td>Wheals, swelling, shock</td></tr>
+<tr><td>Fixed drug eruption</td><td>Recurs at the <b>same site</b> with each exposure</td><td>Dusky round plaque, often lips or genitals</td></tr>
+<tr><td>Photosensitivity</td><td>Drug plus UV</td><td>Sun-exposed areas (doxycycline, amiodarone, thiazides)</td></tr>
+<tr><td><b>DRESS</b></td><td>2 to 8 weeks after starting (anticonvulsants, allopurinol, antibiotics); T cells plus HHV-6 reactivation</td><td>Widespread rash, fever, facial swelling, lymph nodes, <b>eosinophilia</b>, atypical lymphocytes, hepatitis, nephritis; can be fatal</td></tr>
+<tr><td><b>SJS / TEN</b></td><td>See below</td><td>&nbsp;</td></tr>
+</tbody></table>
+<h3>Erythema multiforme vs Stevens-Johnson syndrome and TEN</h3>
+<div class="two">
+<div class="box"><h4>Erythema multiforme</h4><p>A T cell reaction usually to <b>infection</b>: <b>HSV</b> (commonest), <i>Mycoplasma</i>; occasionally drugs.</p><p>Classic <b>target lesions</b> (three zones: dusky or blistered centre, pale ring, red outer ring), symmetric, on <b>hands and feet</b> first. <b>Minor</b>: little or no mucosal involvement; <b>major</b>: mucosa involved. Self-limiting; recurrent HSV-triggered cases: suppressive aciclovir.</p></div>
+<div class="box"><h4>SJS and TEN</h4><p>A medical emergency, mostly from <b>drugs</b> 4 to 28 days after starting: allopurinol, anticonvulsants (carbamazepine, lamotrigine, phenytoin), sulfonamides (co-trimoxazole), nevirapine, some NSAIDs; <i>Mycoplasma</i> in children.</p><p><b>Mechanism:</b> drug-specific cytotoxic T cells release granulysin, killing keratinocytes en masse, so the <b>whole thickness of the epidermis dies and peels off</b>. Fever and flu-like prodrome, then painful dusky patches and atypical targets, blisters, positive <span class="t">Nikolsky sign</span> <span class="d">(skin slides off with gentle pressure)</span>, and erosions of <b>two or more mucosae</b> (eyes, mouth, genitals).</p><p>By detached area: <b>SJS</b> under 10%, overlap 10 to 30%, <b>TEN</b> over 30%. Behaves like a major burn: fluid loss, infection, hypothermia. <b>Stop the drug immediately</b>; burns or intensive care; eye care. Genetic risk: HLA-B*15:02 with carbamazepine (Han Chinese), HLA-B*58:01 with allopurinol.</p></div>
+</div>
+<p><b>Biopsy</b> shows full-thickness epidermal necrosis with a split below the epidermis and few inflammatory cells. This separates TEN from <span class="t">staphylococcal scalded skin syndrome</span> <span class="d">(a toddler with a toxin-producing <i>S. aureus</i> infection: toxin cleaves desmoglein 1 high in the epidermis, so only the superficial layer peels and mucosa is spared)</span>.</p>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="skin-infection" class="band">
+<h2>2. Skin and soft tissue infection</h2>
+<h3>Pathogens</h3>
+<div class="two">
+<div class="box"><h4><i>Staphylococcus aureus</i></h4>Lives on skin and in the nose. <b>Impetigo</b> (honey-crusted or bullous), <b>folliculitis</b>, <b>boils</b> (furuncles) and carbuncles, <b>abscesses</b> (drain them), wound infection, cellulitis, scalded skin syndrome, toxic shock (TSST-1). PVL-producing strains cause recurrent boils and necrotising pneumonia.</div>
+<div class="box"><h4><i>Streptococcus pyogenes</i> (group A)</h4>Impetigo, <span class="t">erysipelas</span> <span class="d">(infection of the upper dermis and lymphatics: bright red, raised, sharply defined edge; face or leg)</span>, <b>cellulitis</b>, <b>necrotising fasciitis</b>, scarlet fever (toxin rash: sandpaper texture, strawberry tongue), streptococcal toxic shock; post-streptococcal GN.</div>
+<div class="box"><h4>Fungi</h4><p><span class="t">Dermatophytes</span> <span class="d">(fungi that digest keratin, so they live in skin, hair and nails: <i>Trichophyton</i>, <i>Microsporum</i>, <i>Epidermophyton</i>)</span>: tinea corporis (ring-shaped scaly patch with clearer centre), pedis (athlete's foot: toe-web cracks are an entry point for cellulitis), cruris (groin), capitis (scalp, children: needs oral treatment), unguium (nails). Diagnose with skin scrapings, nail clippings or hair for microscopy and culture. Steroid creams mask it (<b>tinea incognito</b>).</p><p><span class="t">Intertrigo</span> <span class="d">(inflammation in skin folds from moisture and friction: groin, under breasts, abdominal folds)</span>, often with <i>Candida</i> (beefy red with satellite spots) or bacteria; obesity, diabetes.</p></div>
+<div class="box"><h4>Parasites</h4><p><b>Scabies</b>: the mite <i>Sarcoptes scabiei</i> burrows into the stratum corneum. Intense itch, worse at night, starts 2 to 6 weeks after infestation (a delayed allergic reaction to the mites and their faeces). Burrows in finger webs, wrists, genitals. <b>Crusted scabies</b> in elderly or immunocompromised people: millions of mites, outbreaks in care homes. Treat the whole household at the same time with permethrin, repeated after a week; oral ivermectin for crusted scabies.</p><p><b>Hookworm</b>: <span class="t">cutaneous larva migrans</span> <span class="d">(animal hookworm larvae burrow into skin on tropical beaches, making an itchy, wandering, snake-like track)</span>. Human hookworms penetrate skin, travel via lungs to the gut, and cause <b>iron deficiency anaemia</b>.</p></div>
+</div>
+<h3>Clinical syndromes</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Syndrome</th><th>What it is</th><th>Features</th><th>Management</th></tr></thead><tbody>
+<tr><td><b>Cellulitis</b></td><td>Infection of the deep dermis and subcutaneous fat: mostly β-haemolytic streptococci, also <i>S. aureus</i></td><td>Red, hot, swollen, tender area (usually one lower leg), poorly defined edge, fever. Entry via cracks, tinea pedis, ulcers; risk: lymphoedema, obesity. <b>Bilateral red legs are rarely cellulitis</b> (venous eczema, lipodermatosclerosis)</td><td>Flucloxacillin (clarithromycin or doxycycline if allergic); mark the edge; blood cultures if systemically unwell</td></tr>
+<tr><td><b>Necrotising fasciitis</b></td><td>Infection racing along fascial planes, killing tissue. <b>Type 1</b>: polymicrobial (anaerobes plus aerobes; diabetes, after surgery; perineal form is Fournier's gangrene). <b>Type 2</b>: group A strep (sometimes with <i>S. aureus</i>), often in healthy people after minor injury</td><td><b>Pain out of proportion to what you can see</b> (deep tissue dying under normal-looking skin), rapid spread, tense swelling, then numbness (nerves destroyed), crepitus (gas), bullae, dusky skin, sepsis and toxic shock</td><td><b>Emergency surgical debridement</b> (don't wait for imaging), repeated as needed; IV broad-spectrum antibiotics <b>plus clindamycin</b> (switches off toxin production, and works on bacteria in stationary phase); IVIG in streptococcal toxic shock. Invasive group A strep is notifiable; close contacts may need prophylaxis</td></tr>
+<tr><td><b>Viral infection-associated rashes</b></td><td>See the table below</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td><b>Myositis</b></td><td>Muscle infection. <b>Pyomyositis</b>: <i>S. aureus</i> abscess inside a muscle (tropics, immunocompromised). <b>Gas gangrene</b>: <i>Clostridium perfringens</i> in deep contaminated wounds; its alpha toxin destroys cell membranes. <b>Viral myositis</b>: influenza in children (calf pain, raised CK)</td><td>Pain, swelling, fever; gas gangrene: crepitus, rapidly spreading, shock</td><td>Drainage or debridement; penicillin plus clindamycin for clostridia</td></tr>
+</tbody></table></div>
+<h4>Viral and infection-associated rashes</h4>
+<div class="scroll"><table class="stack"><thead><tr><th>Infection</th><th>Rash and clues</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td><b>Measles</b></td><td>Fever with cough, coryza, conjunctivitis; <span class="t">Koplik spots</span> <span class="d">(white spots inside the cheeks)</span>; then a blotchy rash spreading from behind the ears and face downwards</td><td>Extremely contagious (airborne); pneumonia, encephalitis, SSPE years later; notifiable; MMR</td></tr>
+<tr><td><b>Rubella</b></td><td>Mild pink rash face to body, nodes behind the ears and at the back of the head, joint pains</td><td><b>Congenital rubella</b> in early pregnancy (cataracts, deafness, heart defects)</td></tr>
+<tr><td><b>Parvovirus B19</b> (slapped cheek)</td><td>Bright red cheeks, then lacy rash on limbs</td><td>Infects red cell precursors: <b>aplastic crisis</b> in haemolytic anaemias; <b>fetal hydrops</b> in pregnancy</td></tr>
+<tr><td><b>HHV-6</b> (roseola)</td><td>High fever for 3 to 5 days, then rash as the fever goes</td><td>Febrile seizures in infants</td></tr>
+<tr><td>Hand, foot and mouth disease</td><td>Vesicles on hands, feet and mouth (coxsackie A, enterovirus 71)</td><td>Usually mild</td></tr>
+<tr><td>Varicella, zoster, HSV</td><td>Vesicles</td><td>See the microbiology page</td></tr>
+<tr><td>Mpox</td><td>Firm vesicles and pustules, often genital or anal in recent outbreaks, with lymph nodes</td><td>Isolate; notifiable</td></tr>
+<tr><td>Meningococcal septicaemia</td><td><b>Non-blanching</b> petechiae and purpura (the "glass test")</td><td>Emergency antibiotics</td></tr>
+</tbody></table></div>
+<p><b>Approach to management:</b> empirical antibiotics chosen for the likely organism and severity (streptococci and <i>S. aureus</i> for most skin infections; broad cover including anaerobes and Gram-negatives for necrotising or diabetic infections; MRSA cover if colonised or high risk), then narrowed to culture results. <b>Source control</b> matters as much: drain abscesses, debride dead tissue, remove foreign material.</p>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="skin-tumours" class="band">
+<h2>3. Skin tumours</h2>
+<h3>Epidermal tumours</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Lesion</th><th>Nature</th><th>Features</th></tr></thead><tbody>
+<tr><td><b>Seborrhoeic keratosis</b></td><td>Benign overgrowth of basal-type keratinocytes</td><td>Older people; waxy, warty, "stuck-on" brown plaques; histology: thickened epidermis with keratin-filled <b>horn cysts</b>. A sudden eruption of many can signal internal cancer (sign of Leser-Trélat)</td></tr>
+<tr><td><b>Viral wart</b></td><td>HPV (types 1, 2, 4 common warts; 6 and 11 genital)</td><td>Rough papules; histology: <span class="t">koilocytes</span> <span class="d">(infected cells with a clear halo round a wrinkled nucleus)</span>, thick keratin layer; most resolve on their own</td></tr>
+<tr><td><b>Keratoacanthoma</b></td><td>Rapidly growing keratinocyte tumour</td><td>Grows over <b>weeks</b> into a dome with a central keratin-filled crater on sun-damaged skin; may regress, but is hard to tell from SCC, so it's excised</td></tr>
+<tr><td>Actinic keratosis and Bowen's disease</td><td>Precursors: actinic keratosis = UV-induced dysplasia; Bowen's = SCC in situ (full-thickness dysplasia)</td><td>Rough scaly patches on sun-exposed skin; low risk of progression to SCC</td></tr>
+<tr><td><b>Basal cell carcinoma</b></td><td>The commonest cancer. From basal cells; UV (especially intense, intermittent exposure), fair skin; hedgehog pathway mutations (PTCH1; Gorlin syndrome)</td><td>Pearly nodule with a <b>rolled edge</b> and fine telangiectasia; may ulcerate (rodent ulcer); usually face. <b>Locally destructive but almost never metastasises</b>. Histology: nests of basaloid cells with <b>peripheral palisading</b> and retraction clefts. Excision, Mohs surgery, topical treatments</td></tr>
+<tr><td><b>Squamous cell carcinoma</b></td><td>From keratinocytes; <b>cumulative</b> UV exposure, <b>immunosuppression</b> (transplant recipients have a much higher risk), chronic wounds and scars (Marjolin ulcer), radiation, arsenic</td><td>Keratotic, crusted or ulcerated nodule on sun-exposed skin; lip and ear are high-risk sites. <b>Can metastasise</b> to lymph nodes. Histology: keratin pearls, intercellular bridges, invasion of the dermis</td></tr>
+</tbody></table></div>
+<h3>Melanocytic tumours</h3>
+<div class="two">
+<div class="box"><h4>Naevi (moles)</h4><ul><li><b>Acquired</b>: junctional (nests at the dermo-epidermal junction: flat), compound, intradermal (raised, older).</li><li><b>Congenital</b>: present at birth; very large ones (over 20 cm) carry a raised melanoma risk.</li><li><b>Dysplastic (atypical)</b> naevi: larger, irregular, multicoloured; many of them mark an increased melanoma risk (atypical mole syndrome, CDKN2A).</li></ul></div>
+<div class="box"><h4>Malignant melanoma</h4><p>Risk: UV (intermittent burning, especially in childhood), fair skin, many or atypical moles, family history, immunosuppression. <b>ABCDE</b>: Asymmetry, Border irregularity, Colour variation, Diameter over 6 mm, Evolution (change).</p><ul><li><b>Superficial spreading</b> (commonest): spreads sideways first, giving time to catch it.</li><li><b>Nodular</b>: grows downward from the start, worse prognosis.</li><li><b>Lentigo maligna</b>: elderly sun-damaged face.</li><li><b>Acral lentiginous</b>: palms, soles, under nails; the commonest type in darker skin; not UV-related; nail fold pigment (Hutchinson's sign).</li></ul></div>
+</div>
+<div class="why"><b>Reason it out: why Breslow thickness predicts outcome.</b> Melanocytes start in the epidermis, which has no blood vessels or lymphatics. The deeper the melanoma grows into the dermis, the more vessels it meets, so the higher the chance of spread. <b>Breslow thickness</b> (depth in mm from the granular layer to the deepest tumour cell) is the strongest prognostic factor, with ulceration, mitotic rate and sentinel node status. Melanoma spreads by lymph and blood almost anywhere (brain, liver, lung, gut). About half have a <b>BRAF V600E</b> mutation, treatable with BRAF plus MEK inhibitors; immune checkpoint inhibitors have transformed survival. IHC markers: S100, SOX10, Melan-A, HMB-45.</div>
+<h3>Other skin tumours</h3>
+<p><span class="t">Adnexal tumours</span> <span class="d">(from hair follicles, sweat glands or sebaceous glands)</span>, mostly benign; multiple sebaceous tumours suggest Muir-Torre syndrome (a Lynch variant). <b>Metastases to skin</b>: firm painless nodules, sometimes the first sign of cancer (breast in women, lung in men, melanoma, gut (umbilical nodule), kidney). Also cutaneous T cell lymphoma, Kaposi sarcoma and Merkel cell carcinoma.</p>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="breast" class="band">
+<h2>4. Breast disease</h2>
+<p>Most breast lesions arise in the <span class="t">terminal duct lobular unit</span> <span class="d">(the end of the duct system where milk is made)</span>. Ducts have an inner luminal layer and an outer <b>myoepithelial</b> layer, surrounded by basement membrane. <b>If the myoepithelial layer is present around abnormal cells, the lesion is benign or in situ; if it's gone, the tumour is invasive.</b></p>
+<p><b>Triple assessment</b> of any breast lump: clinical examination, imaging (ultrasound under 40, mammography plus ultrasound at 40 and over), and pathology (core biopsy).</p>
+<h3>Inflammatory and benign changes</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Condition</th><th>Mechanism</th><th>Features</th></tr></thead><tbody>
+<tr><td><b>Mastitis</b></td><td><b>Lactational</b>: milk stasis plus <i>S. aureus</i> entering through cracked nipples. <b>Non-lactational (periductal)</b>: linked to smoking; damaged ducts plug with keratin, rupture and become inflamed, often with anaerobes</td><td>Painful red wedge of breast, fever; can form an abscess (needle aspiration). Continue breastfeeding or expressing; flucloxacillin. Periductal mastitis recurs and can form fistulae. <b>Inflammatory breast cancer</b> mimics mastitis (peau d'orange, no response to antibiotics): biopsy</td></tr>
+<tr><td><b>Fat necrosis</b></td><td>Trauma (seatbelt), surgery, radiotherapy damage fat cells; released fat triggers inflammation and scarring</td><td>Firm, irregular, sometimes tethered lump; may calcify: <b>mimics cancer</b>, so triple assessment. Histology: foamy macrophages, giant cells</td></tr>
+<tr><td><b>Duct ectasia</b></td><td>Large ducts under the nipple dilate and fill with thick secretions; periductal inflammation and scarring</td><td>Older and perimenopausal women, smokers; thick green or cream discharge from several ducts; slit-like nipple retraction. Benign</td></tr>
+<tr><td><b>Fibrocystic change</b></td><td>Exaggerated response to cyclical hormones: cysts, fibrosis, adenosis, apocrine metaplasia</td><td>Commonest benign change, age 20 to 50; lumpy, tender breasts before periods; cysts can be aspirated. No increased cancer risk unless <b>proliferative with atypia</b> (atypical ductal hyperplasia raises risk several-fold)</td></tr>
+<tr><td><b>Radial scar</b></td><td>A central fibrous, elastic core with ducts radiating outwards</td><td>Looks <b>stellate</b> (star-shaped) on mammography, mimicking carcinoma; needs biopsy or excision</td></tr>
+</tbody></table></div>
+<h3>Fibroepithelial tumours</h3>
+<div class="two">
+<div class="box"><h4>Fibroadenoma</h4>Young women (15 to 35). Both stroma and glands grow. A smooth, rubbery, very mobile, painless lump ("breast mouse"). Benign; can grow in pregnancy; can be left if confirmed on triple assessment.</div>
+<div class="box"><h4>Phyllodes tumour</h4>Older (40 to 50); rapidly growing, often large. <b>Stroma</b> overgrows, pushing glands into leaf-like (phyllodes) shapes. Graded <b>benign, borderline or malignant</b> by stromal cellularity, atypia and mitoses. Tends to <b>recur locally</b> if shelled out, so wide excision; malignant ones spread through blood (lungs), not lymph.</div>
+</div>
+<h3>Epithelial tumours</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Lesion</th><th>Nature</th><th>Features</th></tr></thead><tbody>
+<tr><td><b>Intraductal papilloma</b></td><td>Benign papillary growth inside a large duct near the nipple</td><td>Commonest cause of <b>bloody nipple discharge from a single duct</b> in women aged 35 to 55; excised to confirm</td></tr>
+<tr><td><b>Ductal carcinoma in situ (DCIS)</b></td><td>Malignant cells filling ducts, but myoepithelial layer and basement membrane intact: can't spread yet</td><td>Usually no lump: found on <b>screening mammography as microcalcifications</b> (calcified dead cells in the ducts, especially high-grade comedo type). Graded low, intermediate, high. Can progress to invasion; treated with surgery and often radiotherapy. Some low-grade DCIS may never progress (overdiagnosis)</td></tr>
+<tr><td><b>Invasive carcinoma</b></td><td>Cells have broken through the basement membrane</td><td>See below</td></tr>
+<tr><td><b>Paget's disease of the nipple</b></td><td>Malignant (Paget) cells spread up from an underlying DCIS or invasive carcinoma into the nipple epidermis</td><td>Red, scaly, eczema-like nipple that <b>starts on the nipple</b> and spreads to the areola, is <b>unilateral</b> and doesn't respond to treatment (eczema usually starts on the areola, is often bilateral, and responds). Biopsy shows large pale cells within the epidermis</td></tr>
+</tbody></table></div>
+<h3>Invasive breast cancer</h3>
+<p>The commonest cancer in UK women (about 1 in 7 lifetime). <b>Risk factors</b> mostly reflect <b>lifetime oestrogen exposure</b>: early menarche, late menopause, no or late first pregnancy, HRT, postmenopausal obesity (fat makes oestrogen), alcohol; plus age, family history and genes (BRCA1, BRCA2, PALB2, TP53, CDH1), previous chest radiotherapy (e.g. for Hodgkin), atypical hyperplasia.</p>
+<div class="two">
+<div class="box"><h4>Invasive ductal (no special type)</h4>About three-quarters. Forms glands in a dense scarring stroma, so it feels <b>hard and irregular</b>, tethers skin (dimpling, peau d'orange) and retracts the nipple.</div>
+<div class="box"><h4>Invasive lobular</h4>About 10 to 15%. Loss of <b>E-cadherin</b> means cells don't stick together and infiltrate in <b>single file</b>: diffuse thickening, can be missed on mammography, often multifocal or bilateral, and spreads to unusual places (peritoneum, gut, ovaries, meninges).</div>
+</div>
+<p><b>Grading</b> (Nottingham): tubule formation, nuclear pleomorphism, mitoses. <b>Staging</b>: TNM, with <b>sentinel lymph node biopsy</b> of the axilla. Prognosis combines size, grade and nodes.</p>
+<h3>BRCA and molecular testing</h3>
+<div class="two">
+<div class="box"><h4>BRCA1 and BRCA2</h4><ul><li><b>BRCA1</b> (chromosome 17): lifetime breast cancer risk roughly 60 to 70%, ovarian about 40%; breast cancers often <b>triple-negative</b>, high grade.</li><li><b>BRCA2</b> (chromosome 13): breast about 55%, ovarian about 15 to 20%, plus <b>male breast</b>, prostate and pancreatic cancer; usually ER-positive.</li><li>Both repair DNA by homologous recombination, so tumours respond to <b>PARP inhibitors</b> and platinum chemotherapy.</li><li>Offered testing based on family history, young age, triple-negative cancer, male breast cancer, ovarian cancer, Ashkenazi Jewish ancestry. Options: MRI surveillance, risk-reducing mastectomy and salpingo-oophorectomy, chemoprevention.</li></ul></div>
+<div class="box"><h4>ER, PR and HER2</h4><ul><li><b>ER</b> (oestrogen receptor, positive in about three-quarters): the tumour grows on oestrogen, so <b>endocrine therapy</b> works: tamoxifen (blocks the receptor) or aromatase inhibitors in postmenopausal women (block oestrogen made in fat tissue).</li><li><b>PR</b> (progesterone receptor): made in response to ER signalling; prognostic.</li><li><b>HER2</b> (overexpressed in about 15%, from gene amplification): IHC 3+ is positive; 2+ is equivocal and is tested by <b>ISH</b> for amplification. Aggressive but treatable with anti-HER2 drugs (trastuzumab, pertuzumab, antibody-drug conjugates).</li><li><b>Triple-negative</b> (ER, PR and HER2 negative): younger women, BRCA1, Black women; aggressive; chemotherapy, immunotherapy, PARP inhibitors if BRCA.</li><li>Gene expression tests help decide on chemotherapy in ER-positive disease.</li></ul></div>
+</div>
+<h3>UK breast screening programme</h3>
+<p>The NHS Breast Screening Programme invites women aged <b>50 to 71</b> for <b>two-view mammography every 3 years</b> (women over 71 can self-refer). Higher-risk women (BRCA carriers, previous chest radiotherapy) start earlier, with MRI. Abnormal results lead to recall for assessment (more imaging and biopsy). <b>Benefits:</b> fewer deaths from breast cancer. <b>Harms:</b> <b>overdiagnosis</b> (detecting DCIS and slow cancers that would never have caused harm, leading to treatment), false positives, anxiety, a small radiation dose. Screening finds DCIS mainly by detecting microcalcifications.</p>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A man develops fever, painful dusky skin patches, blistering over 40% of his body and erosions of the eyes, mouth and genitals 2 weeks after starting carbamazepine. What is the diagnosis and the first action?",["Erythema multiforme minor; aciclovir","Toxic epidermal necrolysis; stop carbamazepine immediately and manage like a major burn","Staphylococcal scalded skin syndrome; flucloxacillin","Bullous pemphigoid; topical steroids","Morbilliform drug rash; antihistamine"],1,"Over 30% detachment with mucosal involvement after a high-risk drug is TEN. Cytotoxic T cells kill keratinocytes across the full epidermal thickness. Stopping the drug is the single most important step."],
+q2:["A 25-year-old has symmetrical target lesions on her palms and soles with mild lip involvement, a week after a cold sore. What is the most likely diagnosis?",["Stevens-Johnson syndrome","Erythema multiforme","Urticaria","Pemphigus vulgaris","Scabies"],1,"Erythema multiforme is usually triggered by HSV, with classic three-zone targets on the hands and feet. It's self-limiting; recurrent cases may need suppressive aciclovir."],
+q3:["A previously healthy 35-year-old cut his leg gardening yesterday. He now has severe leg pain, but the skin looks only mildly red; he is tachycardic and his CK is raised. What is the most important next step?",["Oral flucloxacillin and review in 48 hours","Urgent surgical exploration and debridement with IV antibiotics including clindamycin","MRI before any surgery","Elevation and analgesia","Topical antibiotics"],1,"Pain out of proportion to the visible signs suggests necrotising fasciitis (probably group A strep). Delaying surgery for imaging increases mortality. Clindamycin suppresses toxin production."],
+q4:["A care home resident has intensely itchy, thick crusted plaques on her hands, and several staff now have itchy rashes. What is the likely diagnosis?",["Atopic eczema","Crusted (Norwegian) scabies","Psoriasis","Tinea corporis","Bullous pemphigoid"],1,"Crusted scabies in frail or immunocompromised people involves huge mite numbers and is very contagious, causing outbreaks. Treat all residents and staff at the same time; ivermectin for crusted cases."],
+q5:["A pregnant woman at 14 weeks has been exposed to a child with 'slapped cheek' syndrome. Why does this matter?",["It causes congenital cataracts","Parvovirus B19 infects fetal red cell precursors and can cause fetal anaemia and hydrops","It causes neonatal herpes","It causes neural tube defects","It is harmless in pregnancy"],1,"Parvovirus B19 targets erythroid progenitors. In the first 20 weeks, fetal infection can cause severe anaemia and hydrops. Check her IgG and IgM and monitor the fetus if infected."],
+q6:["A 70-year-old has a pearly nodule with rolled edges and fine vessels on his nose. Histology shows basaloid nests with peripheral palisading. What best describes its behaviour?",["High risk of lymph node spread","Locally invasive but very rarely metastasises","Always benign and can be left","Usually metastasises to the lungs","Regresses spontaneously within weeks"],1,"Basal cell carcinoma is the commonest cancer. It destroys local tissue if untreated but almost never metastasises. Treatment is surgical excision or other local therapy."],
+q7:["A kidney transplant recipient on long-term immunosuppression develops several crusted, ulcerated lesions on sun-exposed skin. Which cancer is most increased?",["Basal cell carcinoma","Squamous cell carcinoma","Seborrhoeic keratosis","Melanoma only","Dermatofibroma"],1,"Immunosuppression greatly increases cutaneous SCC risk (UV and HPV contribute), and these SCCs behave more aggressively. Regular skin surveillance is needed."],
+q8:["Which single feature of an excised melanoma best predicts the risk of spread?",["Diameter","Colour","Breslow thickness","Patient age","Site on the back"],2,"The deeper the tumour invades into the vascular dermis, the higher the chance of lymphatic and blood-borne spread. Ulceration, mitotic rate and sentinel node status add information."],
+q9:["A 23-year-old has a 2 cm smooth, rubbery, very mobile painless breast lump. What is the most likely diagnosis?",["Phyllodes tumour","Fibroadenoma","Invasive lobular carcinoma","Fat necrosis","Intraductal papilloma"],1,"Fibroadenoma: young women, mobile 'breast mouse'. Triple assessment (exam, ultrasound, core biopsy if indicated) confirms it."],
+q10:["A 48-year-old has a large, rapidly growing breast mass. Core biopsy shows leaf-like architecture with a very cellular stroma. Why is wide excision needed rather than enucleation?",["It is always malignant","Phyllodes tumours often recur locally if not excised with a margin","It needs chemotherapy first","It always spreads to the axilla","It's a fibroadenoma"],1,"Phyllodes tumours have stromal overgrowth and recur locally after simple shelling-out. Malignant ones spread by blood (lungs), not to axillary nodes."],
+q11:["A 62-year-old has a red, scaly, crusted rash that started on the nipple and has spread to the areola of one breast, unresponsive to steroid cream. What is the most likely diagnosis?",["Atopic eczema of the nipple","Paget's disease of the nipple from an underlying carcinoma","Duct ectasia","Lactational mastitis","Fat necrosis"],1,"Unilateral nipple 'eczema' starting on the nipple in an older woman is Paget's disease until proven otherwise: malignant cells spread from underlying DCIS or invasive cancer. Biopsy and imaging."],
+q12:["A screening mammogram shows clustered fine microcalcifications but no mass. Biopsy shows malignant cells filling ducts with an intact myoepithelial layer. What is the diagnosis?",["Invasive ductal carcinoma","Ductal carcinoma in situ","Fibrocystic change","Radial scar","Fat necrosis"],1,"Malignant cells confined within ducts (myoepithelium and basement membrane intact) is DCIS. Necrotic debris calcifies, which is how screening finds it."],
+q13:["A breast cancer is HER2 2+ on immunohistochemistry. What happens next?",["Treat as HER2-positive","Treat as HER2-negative","Test for HER2 gene amplification by in situ hybridisation (ISH)","Test for BRCA1","Repeat the biopsy"],2,"HER2 2+ is equivocal. ISH determines whether the gene is amplified (positive, eligible for anti-HER2 therapy) or not."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Breslow thickness","Melanoma depth in mm; main prognostic factor"],["Desmosome","Junction riveting keratinocytes together"],["Dermatophyte","Keratin-digesting fungus of skin, hair and nails"],["DCIS","Malignant cells confined within breast ducts"],["Erysipelas","Superficial dermal and lymphatic strep infection with a sharp edge"],["Hemidesmosome","Junction anchoring basal cells to the basement membrane"],["Koebner phenomenon","New lesions at sites of skin injury"],["Koilocyte","HPV-infected cell with a perinuclear halo"],["Myoepithelial cell","Outer duct cell; its loss marks invasion"],["Nikolsky sign","Skin shearing off with gentle pressure"],["Parakeratosis","Retained nuclei in the stratum corneum"],["Spongiosis","Fluid between epidermal cells, typical of eczema"],["Triple assessment","Clinical, imaging and pathology assessment of a breast lump"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

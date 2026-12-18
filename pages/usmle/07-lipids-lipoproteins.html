@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep dive: lipids and lipoproteins (USMLE Step 1)</title>
+<meta name="claude:search" content="USMLE Step 1 deep dive into lipid metabolism from first principles: fat digestion, bile salts and micelles, chylomicrons, VLDL, IDL, LDL, HDL, apolipoproteins A-I, B-48, B-100, C-II, E, lipoprotein lipase, LCAT, CETP, cholesterol synthesis, HMG-CoA reductase, SREBP, LDL receptor, PCSK9, statins, ezetimibe, bile acid sequestrants, fibrates, niacin, fatty acid synthesis, β-oxidation, odd-chain fatty acids, methylmalonic acidemia, ketone bodies. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Lipids and lipoproteins, step by step</h1>
+<p>A deep dive from the <a href="https://claude.ai/artifact/YGRA4Ptr8QSy8sA7i6xw7e" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Biochemistry, genetics and nutrition</a> page. Fat doesn't dissolve in blood, so the body ships it in <b>lipoproteins</b>: protein-coated packets whose surface proteins act as <b>address labels and keys</b>. Learn what each label does, and the dyslipidemias and lipid drugs explain themselves.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#absorb">Digesting and absorbing fat</a><a href="#lipoproteins">The lipoprotein system</a><a href="#cholesterol">Cholesterol: synthesis, sensing and drugs</a><a href="#fa">Making and burning fatty acids</a><a href="#ketones">Ketone bodies</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#absorb">Digesting and absorbing fat</a><a href="#lipoproteins">The lipoprotein system</a><a href="#cholesterol">Cholesterol: synthesis, sensing and drugs</a><a href="#fa">Making and burning fatty acids</a><a href="#ketones">Ketone bodies</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="absorb">
+<h2>1. Digesting and absorbing fat</h2>
+<div class="steps"><div><b>Emulsify</b>Bile salts (made from cholesterol) break fat droplets into tiny ones</div><div><b>Digest</b>Pancreatic lipase splits triglycerides into fatty acids and monoglycerides</div><div><b>Micelles</b>Bile salts carry these, cholesterol and vitamins A, D, E, K to the gut wall</div><div><b>Repackage</b>Enterocytes rebuild triglycerides and pack them into <b>chylomicrons</b> with apoB-48</div><div><b>Lymph</b>Chylomicrons are too big for capillaries, so they enter lacteals and reach the blood via the thoracic duct</div></div>
+<p>Bile salts are reabsorbed in the <b>terminal ileum</b> and recycled (enterohepatic circulation). Anything that breaks this chain causes <b>steatorrhea</b> (pale, greasy, floating stools) and fat-soluble vitamin deficiency: pancreatic insufficiency (chronic pancreatitis, cystic fibrosis), bile obstruction, ileal resection or Crohn disease, <b>orlistat</b> (a lipase inhibitor for weight loss), or the absent packaging in abetalipoproteinemia. Short and medium-chain fatty acids skip all this and go straight into portal blood, which is why medium-chain triglyceride feeds help in fat malabsorption.</p>
+</section>
+
+<section id="lipoproteins" class="band">
+<h2>2. The lipoprotein system</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Apolipoprotein</th><th>Job (the "label")</th><th>Found on</th></tr></thead><tbody>
+<tr><td data-l="Apo"><b>A-I</b></td><td data-l="Job"><b>Activates LCAT</b> (which traps cholesterol in HDL as cholesteryl ester)</td><td data-l="Found on">HDL, chylomicrons</td></tr>
+<tr><td data-l="Apo"><b>B-48</b></td><td data-l="Job">Structural: needed to <b>build and secrete chylomicrons</b> from the gut</td><td data-l="Found on">Chylomicrons and their remnants</td></tr>
+<tr><td data-l="Apo"><b>B-100</b></td><td data-l="Job">Structural for VLDL; the <b>key that binds the LDL receptor</b></td><td data-l="Found on">VLDL, IDL, LDL</td></tr>
+<tr><td data-l="Apo"><b>C-II</b></td><td data-l="Job"><b>Activates lipoprotein lipase</b> so tissues can unload triglyceride</td><td data-l="Found on">Chylomicrons, VLDL, HDL (HDL lends it out)</td></tr>
+<tr><td data-l="Apo"><b>E</b></td><td data-l="Job">Lets the liver take up <b>remnants</b> (chylomicron remnants, IDL)</td><td data-l="Found on">Chylomicrons, remnants, VLDL, IDL, HDL</td></tr>
+</tbody></table></div>
+<p>The name "B-48" comes from the same gene as B-100: the gut edits the mRNA to insert an early stop codon, making a protein 48% as long that lacks the LDL-receptor binding region. So chylomicrons can't be taken up by LDL receptors and depend on apoE.</p>
+<figure>
+<svg viewBox="0 0 700 340" width="100%" role="img" aria-label="Exogenous, endogenous and reverse cholesterol transport pathways">
+<defs><marker id="lp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<text x="10" y="22" class="hd">1. Dietary fat (exogenous)</text>
+<rect x="10" y="34" width="90" height="40" rx="9" class="fc"/><text x="55" y="59" text-anchor="middle" class="hd">Gut</text>
+<rect x="140" y="34" width="140" height="40" rx="9" class="fp"/><text x="210" y="52" text-anchor="middle" class="hd">Chylomicron</text><text x="210" y="67" text-anchor="middle" class="small">B-48, C-II, E</text>
+<rect x="320" y="34" width="170" height="40" rx="9" class="fa" opacity=".35"/><text x="405" y="52" text-anchor="middle" class="hd">LPL in capillaries</text><text x="405" y="67" text-anchor="middle" class="small">fatty acids to muscle, fat</text>
+<rect x="530" y="34" width="160" height="40" rx="9" class="fp"/><text x="610" y="52" text-anchor="middle" class="hd">Remnant</text><text x="610" y="67" text-anchor="middle" class="small">to liver via apoE</text>
+<text x="10" y="132" class="hd">2. Liver-made fat (endogenous)</text>
+<rect x="10" y="144" width="90" height="40" rx="9" class="fc"/><text x="55" y="169" text-anchor="middle" class="hd">Liver</text>
+<rect x="130" y="144" width="110" height="40" rx="9" class="fp"/><text x="185" y="162" text-anchor="middle" class="hd">VLDL</text><text x="185" y="177" text-anchor="middle" class="small">B-100, C-II, E</text>
+<rect x="275" y="144" width="100" height="40" rx="9" class="fp"/><text x="325" y="162" text-anchor="middle" class="hd">IDL</text><text x="325" y="177" text-anchor="middle" class="small">after LPL</text>
+<rect x="410" y="144" width="100" height="40" rx="9" class="fr"/><text x="460" y="162" text-anchor="middle" class="hd" style="fill:#fff">LDL</text><text x="460" y="177" text-anchor="middle" class="small" style="fill:#fff">B-100</text>
+<rect x="545" y="144" width="145" height="40" rx="9" class="fc"/><text x="617" y="162" text-anchor="middle" class="hd">LDL receptor</text><text x="617" y="177" text-anchor="middle" class="small">liver and tissues</text>
+<text x="10" y="242" class="hd">3. Reverse cholesterol transport</text>
+<rect x="10" y="254" width="140" height="40" rx="9" class="fc"/><text x="80" y="272" text-anchor="middle" class="hd">Tissues</text><text x="80" y="287" text-anchor="middle" class="small">excess cholesterol</text>
+<rect x="200" y="254" width="160" height="40" rx="9" class="ftb"/><text x="280" y="272" text-anchor="middle" class="hd">HDL (A-I)</text><text x="280" y="287" text-anchor="middle" class="small">LCAT traps it as ester</text>
+<rect x="410" y="254" width="120" height="40" rx="9" class="fc"/><text x="470" y="279" text-anchor="middle" class="hd">Liver → bile</text>
+<rect x="560" y="254" width="130" height="40" rx="9" class="fc"/><text x="625" y="272" text-anchor="middle" class="hd">CETP</text><text x="625" y="287" text-anchor="middle" class="small">swaps to VLDL/LDL</text>
+<g class="sk" stroke-width="2" marker-end="url(#lp)"><line x1="100" y1="54" x2="137" y2="54"/><line x1="280" y1="54" x2="317" y2="54"/><line x1="490" y1="54" x2="527" y2="54"/>
+<line x1="100" y1="164" x2="127" y2="164"/><line x1="240" y1="164" x2="272" y2="164"/><line x1="375" y1="164" x2="407" y2="164"/><line x1="510" y1="164" x2="542" y2="164"/>
+<line x1="150" y1="274" x2="197" y2="274"/><line x1="360" y1="274" x2="407" y2="274"/><path d="M360 286 Q460 320 558 286" fill="none"/></g>
+<text x="380" y="200" class="small">hepatic lipase</text><text x="245" y="200" class="small">LPL (C-II)</text>
+</svg>
+<figcaption>Chylomicrons deliver dietary triglyceride; VLDL delivers liver-made triglyceride and becomes LDL, which delivers cholesterol; HDL brings excess cholesterol back.</figcaption>
+</figure>
+<div class="why"><b>Reason it out: predicting the dyslipidemias.</b> Lose <b>LPL or apoC-II</b> and nobody can unload triglyceride: chylomicrons pile up (type I, pancreatitis). Lose the <b>LDL receptor</b> or the apoB-100 key: LDL can't be cleared (familial hypercholesterolemia, early MI). Have <b>apoE2</b>, which binds receptors poorly: remnants pile up (type III). Can't make apoB lipoproteins at all (<b>MTP</b> missing): fat stays stuck in gut and liver (abetalipoproteinemia).</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="cholesterol" class="band">
+<h2>3. Cholesterol: synthesis, sensing and drugs</h2>
+<p>Cells make cholesterol from acetyl-CoA, with <b>HMG-CoA reductase</b> as the rate-limiting step (activated by insulin, inhibited by glucagon and cholesterol). Cholesterol becomes membranes, <b>bile acids</b> (rate-limiting: 7α-hydroxylase), <b>steroid hormones</b> and <b>vitamin D</b>.</p>
+<div class="why"><b>Reason it out: the cell's cholesterol thermostat.</b> When a liver cell's cholesterol falls, a transcription factor (<b>SREBP</b>) is released and switches on two things: more HMG-CoA reductase (make it) and more <b>LDL receptors</b> (fetch it from blood). So any drug that lowers the <b>liver cell's</b> cholesterol makes it pull more LDL out of the blood. Statins, ezetimibe, bile acid sequestrants and bempedoic acid all work this way. <b>PCSK9</b> is a protein that tags LDL receptors for destruction; blocking it keeps more receptors on the surface.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Main effect</th><th>Side effects</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Statins</b> (atorvastatin, rosuvastatin)</td><td data-l="Mechanism">Inhibit <b>HMG-CoA reductase</b> → LDL receptors up</td><td data-l="Effect">LDL ↓↓↓; lower cardiovascular events and death</td><td data-l="Side">Myopathy and rarely rhabdomyolysis (more with fibrates, CYP3A4 inhibitors), raised liver enzymes, slight rise in diabetes risk; avoid in pregnancy</td></tr>
+<tr><td data-l="Drug"><b>Ezetimibe</b></td><td data-l="Mechanism">Blocks cholesterol absorption at the gut wall (NPC1L1)</td><td data-l="Effect">LDL ↓</td><td data-l="Side">Mild GI upset, rarely raised liver enzymes</td></tr>
+<tr><td data-l="Drug"><b>PCSK9 inhibitors</b> (evolocumab, alirocumab; inclisiran is an siRNA)</td><td data-l="Mechanism">Stop PCSK9 from destroying LDL receptors</td><td data-l="Effect">LDL ↓↓↓</td><td data-l="Side">Injection site reactions; expensive</td></tr>
+<tr><td data-l="Drug"><b>Bile acid sequestrants</b> (cholestyramine, colesevelam)</td><td data-l="Mechanism">Bind bile acids in the gut, so the liver uses cholesterol to make new bile</td><td data-l="Effect">LDL ↓, but triglycerides ↑</td><td data-l="Side">Bloating, constipation, <b>block absorption of other drugs</b> and fat-soluble vitamins, gallstones</td></tr>
+<tr><td data-l="Drug"><b>Fibrates</b> (fenofibrate, gemfibrozil)</td><td data-l="Mechanism">Activate <b>PPAR-α</b> → more LPL activity</td><td data-l="Effect"><b>Triglycerides ↓↓↓</b></td><td data-l="Side">Myopathy (especially gemfibrozil with statins), <b>cholesterol gallstones</b> (they inhibit 7α-hydroxylase)</td></tr>
+<tr><td data-l="Drug"><b>Niacin</b></td><td data-l="Mechanism">Reduces fat breakdown in adipose tissue and VLDL production</td><td data-l="Effect">HDL ↑, LDL and TG ↓ (no proven outcome benefit on top of statins)</td><td data-l="Side"><b>Flushing</b> (prostaglandins: prevent with aspirin), hyperglycemia, hyperuricemia (gout)</td></tr>
+<tr><td data-l="Drug"><b>Omega-3 fatty acids</b> (icosapent ethyl)</td><td data-l="Mechanism">Reduce VLDL production</td><td data-l="Effect">Triglycerides ↓</td><td data-l="Side">Fishy aftertaste, slight bleeding and atrial fibrillation risk</td></tr>
+<tr><td data-l="Drug"><b>Bempedoic acid</b></td><td data-l="Mechanism">Inhibits ATP-citrate lyase (upstream of HMG-CoA reductase), activated only in the liver</td><td data-l="Effect">LDL ↓</td><td data-l="Side">Raised uric acid; less muscle toxicity than statins</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="fa" class="band">
+<h2>4. Making and burning fatty acids</h2>
+<div class="two">
+<div class="box"><h4>Synthesis (fed, cytoplasm, liver and fat)</h4>Acetyl-CoA is made in mitochondria but fat is built in the cytoplasm, so it's exported as <b>citrate</b> (citrate shuttle) and split back by ATP-citrate lyase. <b>Acetyl-CoA carboxylase</b> (rate-limiting, <b>biotin</b>; activated by insulin and citrate) makes <b>malonyl-CoA</b>. Fatty acid synthase then adds two carbons at a time using <b>NADPH</b> (from the pentose phosphate pathway), up to 16 carbons (palmitate).</div>
+<div class="box"><h4>β-oxidation (fasting, mitochondria)</h4>Fatty acids are activated to acyl-CoA, carried in by the <b>carnitine shuttle</b> (CPT-1, inhibited by malonyl-CoA), then chopped two carbons at a time into acetyl-CoA, making NADH and FADH2 at each turn. <b>Very-long-chain</b> fatty acids are first shortened in <b>peroxisomes</b> (faulty in adrenoleukodystrophy and Zellweger syndrome).</div>
+</div>
+<div class="why"><b>Reason it out: odd-chain fatty acids and two acidemias.</b> An odd chain leaves a final three-carbon piece, <b>propionyl-CoA</b>. It's carboxylated (<b>biotin</b>) to methylmalonyl-CoA, which <b>methylmalonyl-CoA mutase</b> (needing <b>B12</b>) converts to succinyl-CoA for the TCA cycle (and gluconeogenesis). Block the first step: <b>propionic acidemia</b>. Block the mutase: <b>methylmalonic acidemia</b>; both cause newborn vomiting, metabolic acidosis, hyperammonemia and poor tone. The same mutase explains why B12 deficiency raises methylmalonic acid and damages myelin.</div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="ketones" class="band">
+<h2>5. Ketone bodies</h2>
+<p>When oxaloacetate is used up for gluconeogenesis (fasting, untreated type 1 diabetes, alcoholism) and fatty acids are pouring into the liver, acetyl-CoA can't all enter the TCA cycle. The liver turns it into <b>acetoacetate</b> and <b>β-hydroxybutyrate</b> (rate-limiting: mitochondrial <b>HMG-CoA synthase</b>). Acetone, breathed out (fruity breath), forms from acetoacetate spontaneously.</p>
+<div class="two">
+<div class="box"><h4>Who uses them</h4>Brain (after days of fasting), heart, skeletal muscle and kidney convert them back to acetyl-CoA. The <b>liver can't use ketones</b>: it lacks the enzyme to activate acetoacetate (succinyl-CoA:acetoacetate transferase), so it exports them all. <b>Red cells</b> can't use them either (no mitochondria).</div>
+<div class="box"><h4>The urine dipstick trap</h4>Nitroprusside dipsticks detect <b>acetoacetate</b> (and acetone), not β-hydroxybutyrate. In DKA and especially <b>alcoholic ketoacidosis</b>, high NADH pushes most ketones into β-hydroxybutyrate, so the dipstick can <b>underestimate</b> ketosis, and it may seem to "worsen" as treatment converts β-hydroxybutyrate back to acetoacetate. Measure blood β-hydroxybutyrate.</div>
+</div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 6-year-old has recurrent abdominal pain and two episodes of pancreatitis. He has eruptive xanthomas on his buttocks, and his plasma forms a creamy layer on top after refrigeration. Lipoprotein lipase activity is normal when apoC-II is added in the lab. Which protein is deficient?",["ApoA-I","ApoC-II","ApoB-100","ApoE","LDL receptor"],1,"ApoC-II is the activator of lipoprotein lipase. Without it, chylomicrons can't unload triglyceride (type I hyperlipoproteinemia), even though the LPL enzyme itself is normal. ApoA-I activates LCAT; ApoB-100 binds the LDL receptor; ApoE mediates remnant uptake."],
+q2:["Chylomicron remnants are cleared by the liver after their triglyceride is removed. Which apolipoprotein mediates this uptake?",["ApoB-48","ApoE","ApoC-II","ApoA-I","ApoB-100"],1,"ApoE binds hepatic remnant receptors. ApoB-48 lacks the LDL receptor binding domain, so chylomicron remnants rely on apoE. ApoE2 variants bind poorly, causing remnant accumulation (type III)."],
+q3:["A 55-year-old man starts atorvastatin, and his LDL falls by 45%. Most of the fall in plasma LDL is due to which change?",["Reduced LDL production by the gut","Increased hepatic LDL receptor expression","Increased LDL oxidation","Reduced lipoprotein lipase activity","Increased bile acid excretion"],1,"Inhibiting HMG-CoA reductase lowers hepatocyte cholesterol, activating SREBP, which increases LDL receptors so the liver clears more LDL from the blood. LDL isn't made by the gut; the other options don't explain the fall."],
+q4:["A 49-year-old woman with heterozygous familial hypercholesterolemia remains above her LDL target on a maximal statin and ezetimibe. She starts a monthly injection that prevents degradation of LDL receptors. What does this drug inhibit?",["HMG-CoA reductase","PCSK9","NPC1L1","Cholesteryl ester transfer protein","ATP-citrate lyase"],1,"PCSK9 inhibitors (evolocumab, alirocumab) block PCSK9 from tagging LDL receptors for destruction, so more receptors clear LDL. NPC1L1 is the ezetimibe target; ATP-citrate lyase is the bempedoic acid target."],
+q5:["A 60-year-old man with very high triglycerides is started on a drug that activates PPAR-α. Two years later he develops biliary colic. Which drug was he taking?",["Atorvastatin","Fenofibrate","Niacin","Ezetimibe","Evolocumab"],1,"Fibrates activate PPAR-α, increasing lipoprotein lipase activity and lowering triglycerides. They also inhibit cholesterol 7α-hydroxylase, so less cholesterol is turned into bile acids, raising the risk of cholesterol gallstones."],
+q6:["A 5-day-old infant has vomiting, lethargy, hypotonia and a metabolic acidosis with hyperammonemia. Urine organic acids show a large increase in methylmalonic acid. Which enzyme or cofactor is most likely defective?",["Propionyl-CoA carboxylase","Methylmalonyl-CoA mutase","Acetyl-CoA carboxylase","Pyruvate carboxylase","Carnitine palmitoyltransferase I"],1,"Methylmalonyl-CoA mutase (B12-dependent) converts methylmalonyl-CoA to succinyl-CoA; its deficiency causes methylmalonic acidemia. A propionyl-CoA carboxylase defect (biotin) would raise propionic acid without methylmalonic acid."],
+q7:["A 44-year-old man with heavy alcohol use has vomiting, a high anion gap metabolic acidosis and a normal glucose. The urine dipstick shows only trace ketones. Which explains the discrepancy?",["Ketones are not produced in alcoholic ketoacidosis","High NADH shifts ketones to β-hydroxybutyrate, which dipsticks don't detect","The acidosis is from lactate alone","Alcohol blocks the dipstick reaction","Acetoacetate is rapidly excreted in the lungs"],1,"The high NADH/NAD+ ratio from ethanol metabolism converts acetoacetate to β-hydroxybutyrate, which nitroprusside dipsticks don't measure, so ketosis is underestimated. Measure serum β-hydroxybutyrate."],
+q8:["During a 5-day fast, the liver produces large amounts of ketone bodies but does not use them for energy. Why?",["The liver lacks mitochondria","The liver lacks succinyl-CoA:acetoacetate CoA transferase","Ketones can't enter hepatocytes","Insulin blocks hepatic ketone use","The liver lacks HMG-CoA synthase"],1,"Hepatocytes lack the transferase (thiophorase) needed to reactivate acetoacetate to acetoacetyl-CoA, so they export all ketones for other tissues. The liver has mitochondria and HMG-CoA synthase (it makes the ketones)."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["ApoA-I","Activates LCAT; main HDL protein"],["ApoB-48","Chylomicron structural protein made in the gut"],["ApoB-100","VLDL/LDL protein that binds the LDL receptor"],["ApoC-II","Activates lipoprotein lipase"],["ApoE","Mediates uptake of remnants by the liver"],["β-hydroxybutyrate","Main ketone body in DKA; not detected by dipsticks"],["Bile acid sequestrant","Binds bile acids in the gut, lowering LDL"],["CETP","Moves cholesteryl esters from HDL to VLDL/LDL"],["Chylomicron","Lipoprotein carrying dietary fat from the gut"],["Citrate shuttle","Exports acetyl-CoA from mitochondria as citrate"],["HMG-CoA reductase","Rate-limiting enzyme of cholesterol synthesis; statin target"],["LCAT","Enzyme that esterifies cholesterol in HDL"],["LDL receptor","Takes up LDL via apoB-100"],["Lipoprotein lipase","Endothelial enzyme that releases fatty acids from triglyceride"],["Malonyl-CoA","First committed intermediate of fat synthesis; blocks CPT-1"],["Micelle","Bile salt particle that carries fat to the gut wall"],["MTP","Loads fat onto apoB to make chylomicrons and VLDL"],["PCSK9","Protein that destroys LDL receptors"],["PPAR-α","Nuclear receptor activated by fibrates"],["Propionyl-CoA","Three-carbon end product of odd-chain fatty acids"],["SREBP","Transcription factor that raises cholesterol synthesis and LDL receptors"],["Steatorrhea","Fatty, pale, floating stools from fat malabsorption"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

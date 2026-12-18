@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autonomic pharmacology revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to autonomic pharmacology: sympathetic and parasympathetic anatomy, acetylcholine and norepinephrine synthesis, nicotinic and muscarinic receptors, adrenergic receptors, G protein second messengers, cholinergic agonists, acetylcholinesterase inhibitors, myasthenia gravis, antimuscarinics, sympathomimetics, epinephrine, norepinephrine, isoproterenol, dopamine, dobutamine, phenylephrine, epinephrine reversal, clonidine, α-blockers, β-blockers, pheochromocytoma, glaucoma drugs, neuromuscular blockers, succinylcholine, sugammadex. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Autonomic pharmacology, reasoned from first principles</h1>
+<p>Page 2 of the USMLE pharmacology series. Learn <b>what each receptor does in each organ</b>, and every autonomic drug becomes predictable: an agonist does what the receptor does, an antagonist does the opposite, and side effects are the same receptor acting somewhere you didn't intend. See <a href="https://claude.ai/artifact/T3bBpYAKruUh6eGtaLhXAq" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">page 1: principles</a>.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#anatomy">The wiring</a><a href="#receptors">Receptors and what they do</a><a href="#synapse">The nerve terminal: where drugs act</a><a href="#cholinergic">Cholinergic drugs</a><a href="#adrenergic">Sympathomimetics</a><a href="#blockers">α- and β-blockers</a><a href="#eye">The eye: glaucoma drugs</a><a href="#nmj">Neuromuscular blockers</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#anatomy">The wiring</a><a href="#receptors">Receptors and what they do</a><a href="#synapse">The nerve terminal: where drugs act</a><a href="#cholinergic">Cholinergic drugs</a><a href="#adrenergic">Sympathomimetics</a><a href="#blockers">α- and β-blockers</a><a href="#eye">The eye: glaucoma drugs</a><a href="#nmj">Neuromuscular blockers</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="anatomy">
+<h2>1. The wiring</h2>
+<figure>
+<svg viewBox="0 0 700 330" width="100%" role="img" aria-label="Autonomic and somatic pathways with transmitters and receptors">
+<g class="fp"><rect x="10" y="22" width="70" height="36" rx="8"/><rect x="10" y="82" width="70" height="36" rx="8"/><rect x="10" y="142" width="70" height="36" rx="8"/><rect x="10" y="202" width="70" height="36" rx="8"/><rect x="10" y="262" width="70" height="36" rx="8"/></g>
+<g text-anchor="middle" class="hd"><text x="45" y="45">CNS</text><text x="45" y="105">CNS</text><text x="45" y="165">CNS</text><text x="45" y="225">CNS</text><text x="45" y="285">CNS</text></g>
+<g class="sk" stroke-width="2.5"><line x1="80" y1="40" x2="400" y2="40"/><line x1="400" y1="40" x2="520" y2="40"/><line x1="80" y1="100" x2="190" y2="100"/><line x1="190" y1="100" x2="520" y2="100"/><line x1="80" y1="160" x2="190" y2="160"/><line x1="190" y1="160" x2="520" y2="160"/><line x1="80" y1="220" x2="400" y2="220"/><line x1="80" y1="280" x2="520" y2="280"/></g>
+<g class="ft"><circle cx="400" cy="40" r="9"/><circle cx="190" cy="100" r="9"/><circle cx="190" cy="160" r="9"/></g>
+<g class="ftb"><rect x="520" y="22" width="170" height="36" rx="8"/><rect x="520" y="82" width="170" height="36" rx="8"/><rect x="520" y="142" width="170" height="36" rx="8"/><rect x="400" y="202" width="290" height="36" rx="8"/><rect x="520" y="262" width="170" height="36" rx="8"/></g>
+<g class="small"><text x="530" y="45">Organ: <tspan font-weight="700">ACh → M</tspan></text><text x="530" y="105">Organ: <tspan font-weight="700">NE → α, β</tspan></text><text x="530" y="165">Sweat glands: <tspan font-weight="700">ACh → M</tspan></text><text x="410" y="225">Adrenal medulla: releases <tspan font-weight="700">epinephrine</tspan> into blood</text><text x="530" y="285">Skeletal muscle: <tspan font-weight="700">ACh → Nm</tspan></text></g>
+<g class="small"><text x="90" y="30" font-weight="700">Parasympathetic</text><text x="230" y="30">long preganglionic (ACh → Nn)</text><text x="410" y="30">short</text>
+<text x="90" y="90" font-weight="700">Sympathetic</text><text x="88" y="118">ACh → Nn</text><text x="230" y="90">long postganglionic</text>
+<text x="90" y="150" font-weight="700">Symp. to sweat</text><text x="88" y="178">ACh → Nn</text>
+<text x="90" y="210" font-weight="700">Symp. to adrenal</text><text x="100" y="244">ACh → Nn directly onto the medulla (it acts as the ganglion)</text>
+<text x="90" y="270" font-weight="700">Somatic</text><text x="230" y="298">one neuron, no ganglion</text></g>
+<text x="10" y="322" class="small">Circles = ganglia. Every preganglionic neuron releases ACh onto nicotinic (Nn) receptors.</text>
+</svg>
+<figcaption>Parasympathetic outflow is <b>craniosacral</b> (cranial nerves III, VII, IX, X and S2 to S4) with ganglia near or in the organ. Sympathetic is <b>thoracolumbar</b> (T1 to L2) with ganglia in chains beside the spine.</figcaption>
+</figure>
+<div class="why"><b>Reason it out: the two exceptions.</b> <b>Sweat glands</b> are sympathetic in anatomy but use <b>acetylcholine on muscarinic receptors</b>: so anticholinergic drugs stop sweating (hot, dry skin) and sympathomimetic poisoning still causes sweating. The <b>adrenal medulla</b> is essentially a sympathetic ganglion whose "postganglionic neurons" (chromaffin cells) secrete hormone into the blood instead of onto an organ, which is why a pheochromocytoma reproduces a sympathetic surge.</div>
+</section>
+
+<section id="receptors" class="band">
+<h2>2. Receptors and what they do</h2>
+<p>Most autonomic receptors are <b>G protein-coupled</b>. Three G proteins cover nearly everything:</p>
+<div class="rule2"><div><b>Gq</b>Phospholipase C → IP3 (releases Ca²⁺) + DAG: <b>contraction and secretion</b></div><div><b>Gs</b>Adenylyl cyclase → cAMP ↑ → protein kinase A: <b>"stimulate"</b> the heart; relaxes smooth muscle</div><div><b>Gi</b>Adenylyl cyclase inhibited → cAMP ↓: <b>"inhibit"</b></div></div>
+<p>Mnemonic for which receptor uses which G protein, in order α1, α2, β1, β2, M1, M2, M3, D1, D2, H1, H2, V1, V2: "<b>qiss and qiq till you're siq of sqs</b>" (q i s s q i q s i q s q s).</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Receptor</th><th>G protein</th><th>Main effects</th></tr></thead><tbody>
+<tr><td data-l="Receptor"><b>α1</b></td><td data-l="G">q</td><td data-l="Effects">Vasoconstriction (raises BP), pupil dilation (radial muscle), contracts bladder sphincter and prostate smooth muscle</td></tr>
+<tr><td data-l="Receptor"><b>α2</b></td><td data-l="G">i</td><td data-l="Effects"><b>Presynaptic brake</b>: less norepinephrine release; less insulin; less aqueous humor; central fall in sympathetic outflow</td></tr>
+<tr><td data-l="Receptor"><b>β1</b></td><td data-l="G">s</td><td data-l="Effects">↑ heart rate, ↑ contractility, ↑ AV conduction, ↑ <b>renin</b> release from the kidney</td></tr>
+<tr><td data-l="Receptor"><b>β2</b></td><td data-l="G">s</td><td data-l="Effects"><b>Bronchodilation</b>, vasodilation in skeletal muscle, uterine relaxation, glycogenolysis, insulin release, aqueous humor production, drives <b>potassium into cells</b>, tremor</td></tr>
+<tr><td data-l="Receptor"><b>M1</b></td><td data-l="G">q</td><td data-l="Effects">CNS, enteric nervous system</td></tr>
+<tr><td data-l="Receptor"><b>M2</b></td><td data-l="G">i</td><td data-l="Effects"><b>Heart</b>: ↓ heart rate and AV conduction</td></tr>
+<tr><td data-l="Receptor"><b>M3</b></td><td data-l="G">q</td><td data-l="Effects">Gland secretion (saliva, tears, sweat, gastric acid), bronchoconstriction, ↑ gut motility, bladder contraction, pupil constriction, lens accommodation, endothelial NO release (vasodilation)</td></tr>
+<tr><td data-l="Receptor"><b>D1</b></td><td data-l="G">s</td><td data-l="Effects">Renal and mesenteric vasodilation</td></tr>
+<tr><td data-l="Receptor"><b>D2</b></td><td data-l="G">i</td><td data-l="Effects">Brain (see the behavioral health page), inhibits prolactin</td></tr>
+<tr><td data-l="Receptor"><b>Nicotinic (Nn, Nm)</b></td><td data-l="G">None: ligand-gated Na⁺/K⁺ channels</td><td data-l="Effects">Fast depolarization in ganglia, adrenal medulla and skeletal muscle</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="synapse" class="band">
+<h2>3. The nerve terminal: where drugs act</h2>
+<figure>
+<svg viewBox="0 0 700 300" width="100%" role="img" aria-label="Noradrenergic nerve terminal showing drug targets">
+<defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="20" y="15" width="380" height="270" rx="30" class="fp"/>
+<rect x="520" y="15" width="160" height="270" rx="20" class="ftb"/>
+<text x="40" y="45" class="hd">Tyrosine</text><text x="40" y="95" class="hd">DOPA</text><text x="40" y="145" class="hd">Dopamine</text>
+<g class="sk" stroke-width="2" marker-end="url(#a1)"><line x1="70" y1="52" x2="70" y2="78"/><line x1="70" y1="102" x2="70" y2="128"/><line x1="140" y1="140" x2="215" y2="140"/><line x1="300" y1="150" x2="485" y2="150"/><line x1="485" y1="200" x2="360" y2="225"/></g>
+<text x="80" y="70" class="small">tyrosine hydroxylase (rate-limiting); <tspan font-weight="700">metyrosine</tspan> blocks</text>
+<circle cx="260" cy="140" r="42" class="fc"/><text x="260" y="136" text-anchor="middle" class="hd">NE</text><text x="260" y="154" text-anchor="middle" class="small">vesicle</text>
+<text x="130" y="185" class="small">VMAT loads vesicles: <tspan font-weight="700">reserpine</tspan> blocks</text>
+<text x="310" y="132" class="small">release (Ca²⁺)</text>
+<text x="40" y="215" class="small"><tspan font-weight="700">Amphetamine, ephedrine, tyramine</tspan> force NE out;</text><text x="40" y="231" class="small"><tspan font-weight="700">guanethidine</tspan> blocks release</text>
+<text x="200" y="262" class="small">reuptake (NET): <tspan font-weight="700">cocaine, TCAs</tspan> block</text>
+<text x="250" y="40" class="small">presynaptic α2: brake on release</text><text x="250" y="56" class="small">(<tspan font-weight="700">clonidine</tspan> stimulates it)</text>
+<g class="small"><text x="530" y="80" font-weight="700">α1, α2, β1, β2</text><text x="530" y="98">receptors</text><text x="530" y="200">breakdown:</text><text x="530" y="216">MAO, COMT</text></g>
+</svg>
+<figcaption>Cholinergic terminals follow the same logic: choline is taken up (hemicholinium blocks), joined to acetyl-CoA, packed into vesicles, released when calcium enters (<b>botulinum toxin</b> blocks release by cleaving SNARE proteins), and broken down in the cleft by <b>acetylcholinesterase</b>.</figcaption>
+</figure>
+</section>
+
+<section id="cholinergic" class="band">
+<h2>4. Cholinergic drugs</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>How</th><th>Uses</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Bethanechol</b></td><td data-l="How">Direct muscarinic agonist; not broken down by AChE</td><td data-l="Uses">Postoperative ileus, <b>urinary retention</b> (non-obstructive)</td></tr>
+<tr><td data-l="Drug"><b>Pilocarpine</b></td><td data-l="How">Direct muscarinic agonist</td><td data-l="Uses">Glaucoma (angle closure), dry mouth (Sjögren); potent stimulator of sweat (sweat chloride test)</td></tr>
+<tr><td data-l="Drug"><b>Methacholine</b></td><td data-l="How">Direct muscarinic agonist</td><td data-l="Uses">Bronchial challenge test for asthma</td></tr>
+<tr><td data-l="Drug"><b>Neostigmine</b></td><td data-l="How">AChE inhibitor; charged, so <b>doesn't enter the brain</b></td><td data-l="Uses">Reversing nondepolarizing muscle relaxants, ileus, urinary retention, myasthenia</td></tr>
+<tr><td data-l="Drug"><b>Pyridostigmine</b></td><td data-l="How">AChE inhibitor, longer acting, no CNS entry</td><td data-l="Uses"><b>Myasthenia gravis</b></td></tr>
+<tr><td data-l="Drug"><b>Physostigmine</b></td><td data-l="How">AChE inhibitor, uncharged, <b>crosses</b> the blood-brain barrier</td><td data-l="Uses">Anticholinergic toxicity (including delirium)</td></tr>
+<tr><td data-l="Drug"><b>Donepezil, rivastigmine, galantamine</b></td><td data-l="How">Central AChE inhibitors</td><td data-l="Uses">Alzheimer disease (modest benefit)</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: cholinergic excess and its antidotes.</b> Too much acetylcholine at <b>muscarinic</b> receptors: <b>DUMBELSS</b> (Diarrhea, Urination, Miosis, Bronchospasm and Bronchorrhea, Bradycardia, Emesis, Lacrimation, Salivation, Sweating). At <b>nicotinic</b> receptors: muscle fasciculations then paralysis (including the diaphragm). <b>Atropine</b> blocks only muscarinic receptors, so it dries secretions and lifts the heart rate but doesn't fix weakness; <b>pralidoxime</b> regenerates the enzyme, fixing both, but only before the organophosphate bond "ages" (becomes permanent). Breathing failure (bronchorrhea plus diaphragm paralysis) is what kills.</div>
+<div class="pearl"><b>Myasthenia gravis vs Lambert-Eaton:</b> myasthenia is antibodies against <b>postsynaptic</b> ACh receptors: weakness (eyes, face, swallowing) <b>worse with use</b>, better with AChE inhibitors, associated with thymoma. Lambert-Eaton is antibodies against <b>presynaptic</b> calcium channels (often small cell lung cancer): proximal weakness that <b>improves with repeated use</b> (calcium builds up), with autonomic symptoms such as dry mouth.</div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+<h3>Antimuscarinics</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Use</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Atropine</b></td><td data-l="Use">Symptomatic bradycardia, organophosphate poisoning, reducing secretions, dilating pupils</td></tr>
+<tr><td data-l="Drug"><b>Glycopyrrolate</b></td><td data-l="Use">Reduces secretions; given with neostigmine to block its muscarinic effects. Doesn't enter the brain</td></tr>
+<tr><td data-l="Drug"><b>Benztropine, trihexyphenidyl</b></td><td data-l="Use">Parkinson tremor, antipsychotic-induced dystonia and parkinsonism</td></tr>
+<tr><td data-l="Drug"><b>Ipratropium, tiotropium</b></td><td data-l="Use">COPD and asthma (inhaled bronchodilators)</td></tr>
+<tr><td data-l="Drug"><b>Oxybutynin, solifenacin, tolterodine</b></td><td data-l="Use">Overactive bladder (urge incontinence)</td></tr>
+<tr><td data-l="Drug"><b>Scopolamine</b></td><td data-l="Use">Motion sickness (patch)</td></tr>
+<tr><td data-l="Drug"><b>Tropicamide</b></td><td data-l="Use">Dilating pupils for eye exams</td></tr>
+</tbody></table></div>
+<p><b>Side effects</b> follow from blocking "rest and digest": dry mouth and eyes, constipation, urinary retention, blurred vision (can't accommodate), tachycardia, flushing, fever (no sweating), and confusion in older adults. <b>Avoid</b> in angle-closure glaucoma (dilated pupil blocks drainage), prostate enlargement (retention), and in older adults where possible (the Beers list).</p>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="adrenergic" class="band">
+<h2>5. Sympathomimetics</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Receptors</th><th>Uses</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Epinephrine</b></td><td data-l="Receptors">β > α at low doses; α dominant at high doses</td><td data-l="Uses"><b>Anaphylaxis</b>, cardiac arrest, with local anesthetics (vasoconstriction keeps them in place)</td></tr>
+<tr><td data-l="Drug"><b>Norepinephrine</b></td><td data-l="Receptors">α1 > α2 > β1 (little β2)</td><td data-l="Uses"><b>Septic shock</b> (first-line vasopressor)</td></tr>
+<tr><td data-l="Drug"><b>Phenylephrine</b></td><td data-l="Receptors">α1</td><td data-l="Uses">Hypotension during anesthesia, nasal decongestant, pupil dilation</td></tr>
+<tr><td data-l="Drug"><b>Dopamine</b></td><td data-l="Receptors">Low dose D1, medium β1, high α1</td><td data-l="Uses">Shock with bradycardia (less used now)</td></tr>
+<tr><td data-l="Drug"><b>Dobutamine</b></td><td data-l="Receptors">β1 > β2</td><td data-l="Uses"><b>Cardiogenic shock</b>, acute heart failure, stress echocardiography</td></tr>
+<tr><td data-l="Drug"><b>Isoproterenol</b></td><td data-l="Receptors">β1 = β2</td><td data-l="Uses">Bradyarrhythmias, torsades (raises heart rate); tilt-table testing</td></tr>
+<tr><td data-l="Drug"><b>Albuterol, salmeterol</b></td><td data-l="Receptors">β2</td><td data-l="Uses">Asthma and COPD (short- and long-acting); albuterol also lowers potassium acutely</td></tr>
+<tr><td data-l="Drug"><b>Mirabegron</b></td><td data-l="Receptors">β3</td><td data-l="Uses">Overactive bladder (relaxes detrusor)</td></tr>
+<tr><td data-l="Drug"><b>Clonidine, guanfacine</b></td><td data-l="Receptors">Central α2 agonists: ↓ sympathetic outflow</td><td data-l="Uses">Hypertension, ADHD, Tourette, opioid withdrawal symptoms. <b>Rebound hypertension</b> if stopped abruptly</td></tr>
+<tr><td data-l="Drug"><b>Methyldopa</b></td><td data-l="Receptors">Central α2 agonist</td><td data-l="Uses">Hypertension in <b>pregnancy</b>; positive Coombs test, hemolysis, drug-induced lupus</td></tr>
+<tr><td data-l="Drug"><b>Dexmedetomidine</b></td><td data-l="Receptors">α2 agonist</td><td data-l="Uses">ICU sedation without respiratory depression</td></tr>
+</tbody></table></div>
+<h3>What each pressor does to blood pressure and heart rate</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Systolic BP</th><th>Diastolic BP</th><th>Heart rate</th><th>Why</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Norepinephrine, phenylephrine</b></td><td data-l="Systolic">↑↑</td><td data-l="Diastolic">↑↑</td><td data-l="HR"><b>↓</b> (reflex)</td><td data-l="Why">α1 vasoconstriction raises BP; baroreceptors slow the heart via the vagus, outweighing NE's modest β1 effect</td></tr>
+<tr><td data-l="Drug"><b>Epinephrine (low dose)</b></td><td data-l="Systolic">↑</td><td data-l="Diastolic">↓ or no change</td><td data-l="HR">↑</td><td data-l="Why">β1 raises output (systolic); β2 dilates muscle vessels (diastolic falls)</td></tr>
+<tr><td data-l="Drug"><b>Isoproterenol</b></td><td data-l="Systolic">↑ or no change</td><td data-l="Diastolic">↓↓</td><td data-l="HR">↑↑</td><td data-l="Why">β2 vasodilation drops diastolic and mean pressure; β1 and reflex both raise heart rate</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: epinephrine reversal.</b> Epinephrine hits α1 (constrict) and β2 (dilate) at the same time; normally α1 wins at higher doses and BP rises. Give an <b>α-blocker first</b> (phentolamine), and only β2 is left: the same dose of epinephrine now <b>lowers</b> blood pressure. Give a <b>β-blocker first</b>, and only α is left: epinephrine causes a bigger rise in pressure with reflex bradycardia. This is why anaphylaxis on β-blockers can be resistant to epinephrine (glucagon helps).</div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="blockers" class="band">
+<h2>6. α- and β-blockers</h2>
+<div class="two">
+<div class="box"><h4>α-blockers</h4><b>Nonselective</b>: <b>phenoxybenzamine</b> (irreversible: pheochromocytoma before surgery), <b>phentolamine</b> (reversible: hypertensive crisis from MAOI plus tyramine, cocaine, or norepinephrine extravasation). <b>α1-selective ("-osin")</b>: prazosin, terazosin, doxazosin (hypertension, BPH, PTSD nightmares), <b>tamsulosin</b> (α1A in the prostate: BPH with less BP drop). Side effects: <b>first-dose orthostatic hypotension</b>, dizziness, headache; floppy iris during cataract surgery (tamsulosin).</div>
+<div class="box"><h4>β-blockers</h4><b>β1-selective</b> (mostly A to M): atenolol, metoprolol, bisoprolol, esmolol (short-acting IV). <b>Nonselective</b> (N to Z): propranolol, nadolol, timolol. <b>α + β</b>: carvedilol, labetalol (hypertension in pregnancy and emergencies). <b>Partial agonists</b>: pindolol, acebutolol. <b>Nebivolol</b>: β1 plus nitric oxide vasodilation.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>β-blocker use</th><th>Why it works</th></tr></thead><tbody>
+<tr><td data-l="Use"><b>Angina, after MI</b></td><td data-l="Why">Slower, weaker heart uses less oxygen; longer diastole perfuses coronaries; fewer arrhythmias</td></tr>
+<tr><td data-l="Use"><b>Heart failure with reduced ejection fraction</b></td><td data-l="Why">Blocks harmful long-term sympathetic drive and remodeling: <b>metoprolol succinate, bisoprolol, carvedilol</b> reduce mortality. Start low once stable, never in acute decompensation</td></tr>
+<tr><td data-l="Use"><b>Rate control in atrial fibrillation, SVT</b></td><td data-l="Why">Slows AV node conduction</td></tr>
+<tr><td data-l="Use"><b>Hypertrophic cardiomyopathy</b></td><td data-l="Why">Slower rate lengthens filling, less outflow obstruction</td></tr>
+<tr><td data-l="Use"><b>Thyrotoxicosis, essential tremor, performance anxiety, migraine prevention</b></td><td data-l="Why">Blocks adrenergic symptoms (propranolol, which also reduces T4 to T3 conversion)</td></tr>
+<tr><td data-l="Use"><b>Variceal bleeding prevention</b></td><td data-l="Why">Nonselective (propranolol, nadolol, carvedilol) lower portal pressure: β1 cuts cardiac output, β2 block lets α constrict splanchnic vessels</td></tr>
+<tr><td data-l="Use"><b>Glaucoma</b></td><td data-l="Why">Timolol drops reduce aqueous humor production</td></tr>
+</tbody></table></div>
+<p><b>Side effects</b>: bradycardia and AV block, <b>bronchospasm</b> (nonselective, in asthma), fatigue, erectile dysfunction, sleep disturbance, cold extremities, worse claudication, and <b>masking of hypoglycemia</b> (blocks tremor and palpitations; sweating, which is cholinergic, remains). Stopping abruptly causes rebound tachycardia and angina. Overdose: <b>glucagon</b>.</p>
+<div class="warn"><b>Pheochromocytoma: α before β.</b> Start an α-blocker (phenoxybenzamine) first, and add a β-blocker only after. Blocking β2 first removes the only vasodilator signal, leaving catecholamines to act on α receptors unopposed: a hypertensive crisis.</div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+</section>
+
+<section id="eye" class="band">
+<h2>7. The eye: glaucoma drugs</h2>
+<p>Aqueous humor is made by the <b>ciliary body</b> (driven by β2, inhibited by α2) and drains through the <b>trabecular meshwork</b> (opened when the ciliary muscle contracts) and the <b>uveoscleral</b> route. Glaucoma drugs either make less or drain more.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Notes</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Prostaglandin analogs</b> (latanoprost)</td><td data-l="Mechanism">↑ uveoscleral outflow</td><td data-l="Notes">First line for open-angle; <b>darkens the iris</b> and lengthens eyelashes</td></tr>
+<tr><td data-l="Drug"><b>β-blockers</b> (timolol)</td><td data-l="Mechanism">↓ aqueous production</td><td data-l="Notes">No pupil change; can be absorbed systemically (bradycardia, bronchospasm)</td></tr>
+<tr><td data-l="Drug"><b>α2 agonists</b> (brimonidine)</td><td data-l="Mechanism">↓ aqueous production</td><td data-l="Notes">Blurring, allergic conjunctivitis</td></tr>
+<tr><td data-l="Drug"><b>Carbonic anhydrase inhibitors</b> (dorzolamide drops, acetazolamide tablets)</td><td data-l="Mechanism">↓ aqueous production (bicarbonate needed to make it)</td><td data-l="Notes">Acetazolamide: metabolic acidosis, paresthesias, kidney stones</td></tr>
+<tr><td data-l="Drug"><b>Cholinomimetics</b> (pilocarpine)</td><td data-l="Mechanism">Contracts ciliary muscle and constricts pupil: opens the trabecular meshwork</td><td data-l="Notes">Used in <b>acute angle-closure</b>: pulls the iris away from the angle</td></tr>
+</tbody></table></div>
+<div class="warn"><b>Acute angle-closure glaucoma</b> (painful red eye, halos, fixed mid-dilated pupil, vomiting) can be triggered by anything that <b>dilates the pupil</b>: anticholinergics, sympathomimetics, dim light. Never use mydriatics in a patient at risk.</div>
+<div class="mcq" data-q="q12"></div>
+</section>
+
+<section id="nmj" class="band">
+<h2>8. Neuromuscular blockers</h2>
+<div class="two">
+<div class="box"><h4>Depolarizing: succinylcholine</h4>Binds the nicotinic (Nm) receptor and keeps it open, so the muscle depolarizes once (<b>fasciculations</b>) and then can't fire again: flaccid paralysis. Very fast onset and short action (broken down by plasma <b>pseudocholinesterase</b>), ideal for rapid intubation. AChE inhibitors <b>worsen</b> the block early on (more ACh, more depolarization). Risks: <b>hyperkalemia</b> (avoid in burns, crush injury, denervation, prolonged immobility, muscular dystrophy, where extra receptors leak potassium), <b>malignant hyperthermia</b>, prolonged paralysis in pseudocholinesterase deficiency.</div>
+<div class="box"><h4>Nondepolarizing: the "-curoniums"</h4><b>Rocuronium</b>, vecuronium, cisatracurium (broken down spontaneously in blood, so safe in liver and kidney failure). <b>Competitive</b> antagonists of ACh at Nm. Reversal: <b>neostigmine</b> (more ACh to outcompete them) given <b>with glycopyrrolate</b> (to block neostigmine's muscarinic effects: bradycardia, secretions), or <b>sugammadex</b>, which wraps up rocuronium and vecuronium molecules directly.</div>
+</div>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 40-year-old woman takes a drug that stops excessive underarm sweating but also gives her a dry mouth and constipation. Which receptor mediates sweating?",["α1 adrenergic","Muscarinic","β2 adrenergic","Nicotinic","α2 adrenergic"],1,"Sweat glands are innervated by sympathetic nerves that release acetylcholine onto muscarinic receptors, so antimuscarinics (like glycopyrrolate or oxybutynin) reduce sweating and also cause dry mouth and constipation."],
+q2:["Phenylephrine constricts arterioles by acting on a receptor coupled to which second-messenger pathway?",["Gs → adenylyl cyclase → cAMP","Gq → phospholipase C → IP3 and calcium","Gi → decreased cAMP","Ligand-gated sodium channel","Receptor tyrosine kinase"],1,"α1 receptors are Gq-coupled: phospholipase C produces IP3 (releasing calcium) and DAG, causing smooth muscle contraction. Gs raises cAMP (β receptors); Gi lowers it (α2, M2)."],
+q3:["A 25-year-old with asthma uses high doses of nebulized albuterol in the emergency department. Which electrolyte change is expected?",["Hyperkalemia","Hypokalemia","Hypercalcemia","Hyponatremia","Hypermagnesemia"],1,"β2 stimulation activates Na⁺/K⁺-ATPase, shifting potassium into cells: hypokalemia. This is why albuterol is used as a temporary treatment for hyperkalemia."],
+q4:["A 30-year-old woman has drooping eyelids and double vision that worsen through the day and improve with rest. Which drug would improve her symptoms by inhibiting the breakdown of acetylcholine?",["Bethanechol","Pyridostigmine","Atropine","Succinylcholine","Physostigmine for long-term use"],1,"Myasthenia gravis (antibodies against acetylcholine receptors) improves with pyridostigmine, a peripherally acting AChE inhibitor, which raises acetylcholine at the junction. Physostigmine enters the brain and is used for anticholinergic toxicity, not long-term myasthenia."],
+q5:["Two days after hip surgery, a 72-year-old woman can't pass urine. Bladder scan shows 800 mL, and there is no obstruction. Which drug acts directly on bladder receptors to help?",["Oxybutynin","Bethanechol","Tamsulosin","Atropine","Mirabegron"],1,"Bethanechol is a direct muscarinic agonist that contracts the detrusor muscle. Oxybutynin, atropine and mirabegron relax the bladder (worsening retention); tamsulosin relaxes the outlet in BPH but doesn't stimulate contraction."],
+q6:["A 78-year-old man with benign prostatic hyperplasia takes diphenhydramine for sleep and the next morning can't pass urine and is confused. What property of the drug explains this?",["α1 agonism","Muscarinic antagonism","β2 agonism","Serotonin reuptake inhibition","Dopamine antagonism"],1,"First-generation antihistamines are strongly anticholinergic: blocking M3 receptors relaxes the detrusor (retention, worse with an enlarged prostate), and central muscarinic block causes confusion in older adults."],
+q7:["In an experiment, an animal is pretreated with phentolamine and then given epinephrine. What happens to mean arterial pressure?",["It rises more than usual","It falls","It is unchanged","It rises then stays high","It rises with marked bradycardia"],1,"With α receptors blocked, epinephrine acts only on β receptors; β2-mediated vasodilation dominates and mean pressure falls (epinephrine reversal). Pretreatment with a β-blocker instead would exaggerate the pressure rise."],
+q8:["An IV infusion raises systolic and diastolic blood pressure, while heart rate falls from 80 to 60/min. Atropine pretreatment prevents the fall in heart rate. Which drug was infused?",["Isoproterenol","Norepinephrine","Dobutamine","Low-dose epinephrine","Albuterol"],1,"Norepinephrine's α1 vasoconstriction raises blood pressure; baroreceptors trigger a vagal (muscarinic) reflex that slows the heart, blocked by atropine. Isoproterenol, dobutamine, low-dose epinephrine and albuterol all raise heart rate."],
+q9:["A 55-year-old man with hypertension runs out of one of his medications. Two days later he has a severe headache, sweating, anxiety and a blood pressure of 210/120 mmHg. Which drug did he stop?",["Amlodipine","Clonidine","Lisinopril","Hydrochlorothiazide","Losartan"],1,"Clonidine reduces central sympathetic outflow; stopping it abruptly causes a rebound catecholamine surge with severe hypertension. Taper it, or restart it to treat the rebound."],
+q10:["A 42-year-old woman with episodic headaches, palpitations and sweating has a 4 cm adrenal mass and high plasma metanephrines. Before surgery, which drug should be started first?",["Propranolol","Phenoxybenzamine","Hydrochlorothiazide","Clonidine","Esmolol"],1,"Pheochromocytoma: α-blockade (phenoxybenzamine) first, then β-blockade if needed. Starting a β-blocker first leaves catecholamines acting on α receptors without β2 vasodilation, causing a hypertensive crisis."],
+q11:["A 50-year-old man with moderate asthma needs a β-blocker after a myocardial infarction. Which is the most appropriate choice?",["Propranolol","Metoprolol","Nadolol","Timolol","Labetalol"],1,"Metoprolol is β1-selective, so it's less likely to block β2-mediated bronchodilation. Propranolol, nadolol and timolol are nonselective; labetalol blocks β2 as well as α1."],
+q12:["A 65-year-old woman using eye drops for open-angle glaucoma notices her light green irises have turned brown. Which drug is she using?",["Timolol","Latanoprost","Brimonidine","Pilocarpine","Dorzolamide"],1,"Prostaglandin analogs such as latanoprost increase uveoscleral outflow and can darken the iris and lengthen eyelashes. The others don't change iris color."],
+q13:["A 30-year-old man with 40% burns from 10 days ago needs urgent intubation. Why should succinylcholine be avoided?",["It causes histamine release","It can cause life-threatening hyperkalemia","It has a long duration of action","It is metabolized by the liver","It causes bronchospasm"],1,"After burns, denervation or immobility, muscle expresses extra immature acetylcholine receptors across its surface; succinylcholine opens them all, releasing large amounts of potassium and risking cardiac arrest. Rocuronium is used instead."],
+q14:["At the end of surgery, neostigmine is given to reverse rocuronium. Why is glycopyrrolate given with it?",["To enhance reversal of muscle relaxation","To block the muscarinic effects of the increased acetylcholine","To prevent malignant hyperthermia","To antagonize rocuronium directly","To cause sedation"],1,"Neostigmine raises acetylcholine at all cholinergic synapses, not only the neuromuscular junction, causing bradycardia, bronchospasm and secretions. Glycopyrrolate blocks these muscarinic effects without entering the brain."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Acetylcholinesterase","Enzyme that breaks down acetylcholine in the synapse"],["α1 receptor","Gq receptor causing vasoconstriction and pupil dilation"],["α2 receptor","Gi receptor that reduces norepinephrine release"],["Anticholinergic","Blocks muscarinic acetylcholine receptors"],["β1 receptor","Gs receptor raising heart rate, contractility and renin"],["β2 receptor","Gs receptor causing bronchodilation and vasodilation"],["Botulinum toxin","Blocks acetylcholine release by cleaving SNARE proteins"],["Chromaffin cells","Adrenal medulla cells that secrete epinephrine"],["DUMBELSS","Muscarinic excess: diarrhea, urination, miosis, bronchospasm, bradycardia, emesis, lacrimation, salivation, sweating"],["Epinephrine reversal","Epinephrine lowering BP after α-blockade"],["Ganglion","Cluster of nerve cell bodies outside the CNS"],["Gq","G protein activating phospholipase C (IP3, calcium)"],["Gs","G protein raising cAMP"],["Gi","G protein lowering cAMP"],["Lambert-Eaton syndrome","Antibodies to presynaptic calcium channels; weakness improves with use"],["Muscarinic receptor","G protein-coupled acetylcholine receptor on organs"],["Myasthenia gravis","Antibodies to postsynaptic acetylcholine receptors"],["Nicotinic receptor","Ligand-gated ion channel for acetylcholine (ganglia, muscle)"],["Pralidoxime","Regenerates acetylcholinesterase after organophosphates"],["Pseudocholinesterase","Plasma enzyme that breaks down succinylcholine"],["Reflex bradycardia","Slowing of the heart via baroreceptors after a BP rise"],["Sugammadex","Binds and inactivates rocuronium and vecuronium"],["Sympathomimetic","Drug mimicking sympathetic stimulation"],["VMAT","Transporter that loads monoamines into vesicles; blocked by reserpine"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

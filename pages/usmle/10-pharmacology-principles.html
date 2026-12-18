@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pharmacology principles revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to pharmacology principles: enzyme kinetics, Michaelis-Menten, Lineweaver-Burk, competitive and noncompetitive inhibition, bioavailability, volume of distribution, clearance, half-life, steady state, loading and maintenance doses, zero and first order elimination, urine pH trapping, phase I and II metabolism, CYP450 inducers and inhibitors, pharmacogenomics, potency and efficacy, agonists, partial agonists, antagonists, therapeutic index, toxidromes and antidotes, acetaminophen and salicylate poisoning, toxic alcohols. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Pharmacology principles, reasoned from first principles</h1>
+<p>Page 1 of the USMLE pharmacology series. Every drug question depends on two questions: <b>what does the body do to the drug?</b> (pharmacokinetics: absorption, distribution, metabolism, excretion) and <b>what does the drug do to the body?</b> (pharmacodynamics: receptors, dose and response). Add toxicology and you can reason through drugs you've never seen.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#kinetics">Enzyme kinetics</a><a href="#pk">Pharmacokinetics</a><a href="#metabolism">Drug metabolism and interactions</a><a href="#pd">Pharmacodynamics</a><a href="#tox">Toxicology: toxidromes and antidotes</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#kinetics">Enzyme kinetics</a><a href="#pk">Pharmacokinetics</a><a href="#metabolism">Drug metabolism and interactions</a><a href="#pd">Pharmacodynamics</a><a href="#tox">Toxicology: toxidromes and antidotes</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="kinetics">
+<h2>1. Enzyme kinetics</h2>
+<p>Most drugs act by binding an enzyme or receptor. The <b>Michaelis-Menten</b> equation describes how reaction speed (V) depends on substrate concentration [S]: speed rises then plateaus at <b>Vmax</b> when every enzyme is busy. <b>Km</b> is the substrate concentration giving half of Vmax: a <b>low Km means high affinity</b> (the enzyme reaches half speed at low concentration).</p>
+<figure>
+<svg viewBox="0 0 680 270" width="100%" role="img" aria-label="Michaelis-Menten and Lineweaver-Burk plots for competitive and noncompetitive inhibition">
+<g class="sk" stroke-width="1.5"><line x1="50" y1="220" x2="310" y2="220"/><line x1="50" y1="220" x2="50" y2="25"/><line x1="360" y1="220" x2="660" y2="220"/><line x1="470" y1="220" x2="470" y2="25"/></g>
+<line x1="50" y1="50" x2="310" y2="50" class="sm" stroke-dasharray="4 4"/><text x="255" y="44" class="small">Vmax</text>
+<path d="M50 220 C80 90 150 60 310 55" class="sr" stroke-width="3" fill="none"/>
+<path d="M50 220 C120 150 200 85 310 70" class="st" stroke-width="3" fill="none"/>
+<path d="M50 220 C80 150 150 128 310 124" class="fa" stroke-width="3" fill="none" style="stroke:var(--amb);fill:none"/>
+<text x="180" y="245" text-anchor="middle" class="small">[S] substrate concentration</text><text x="20" y="130" class="small" transform="rotate(-90 20 130)" text-anchor="middle">V (speed)</text>
+<path d="M410 220 L650 100" class="sr" stroke-width="3"/>
+<path d="M430 220 L650 55" class="st" stroke-width="3"/>
+<path d="M410 220 L600 30" stroke-width="3" style="stroke:var(--amb)"/>
+<text x="560" y="245" text-anchor="middle" class="small">1/[S]</text><text x="478" y="40" class="small">1/V</text>
+<text x="370" y="238" class="small">−1/Km</text><text x="478" y="196" class="small">1/Vmax</text>
+<text x="180" y="15" text-anchor="middle" class="hd">Michaelis-Menten</text><text x="520" y="15" text-anchor="middle" class="hd">Lineweaver-Burk (double reciprocal)</text>
+</svg>
+<figcaption>Blue = no inhibitor. Green = competitive inhibitor: same Vmax, higher Km (lines cross on the y-axis). Amber = noncompetitive inhibitor: lower Vmax, same Km (lines cross on the x-axis).</figcaption>
+</figure>
+<div class="two">
+<div class="box"><h4>Competitive inhibitor</h4>Looks like the substrate and binds the <b>active site</b>. Flooding with substrate outcompetes it, so <b>Vmax is unchanged</b> but more substrate is needed: <b>Km rises</b>. <b>Surmountable</b>. Potency falls; efficacy doesn't. Example: methotrexate vs folate at DHFR.</div>
+<div class="box"><h4>Noncompetitive inhibitor</h4>Binds <b>elsewhere</b> (an allosteric site) and disables a fraction of enzymes, so <b>Vmax falls</b>; the remaining enzymes bind substrate normally: <b>Km unchanged</b>. <b>Not surmountable</b> by more substrate. Irreversible inhibitors (aspirin on COX, organophosphates on AChE) behave the same way.</div>
+</div>
+<div class="pearl"><b>Reading Lineweaver-Burk:</b> the y-intercept is 1/Vmax (higher intercept = lower Vmax); the x-intercept is −1/Km (closer to zero = higher Km). <b>C</b>ompetitive lines <b>c</b>ross on the y-axis; <b>n</b>oncompetitive lines <b>n</b>ever cross the y-axis together, they meet on the x-axis.</div>
+<div class="mcq" data-q="q1"></div>
+</section>
+
+<section id="pk" class="band">
+<h2>2. Pharmacokinetics</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning and formula</th><th>Why it matters</th></tr></thead><tbody>
+<tr><td data-l="Term"><b>Bioavailability (F)</b></td><td data-l="Meaning">Fraction of a dose reaching the circulation unchanged. IV = 100%</td><td data-l="Why">Oral drugs lose some to poor absorption and <b>first-pass metabolism</b> in gut wall and liver (nitroglycerin, propranolol, morphine). Sublingual, rectal, IV and transdermal routes avoid it</td></tr>
+<tr><td data-l="Term"><b>Volume of distribution (Vd)</b></td><td data-l="Meaning">Vd = amount of drug in body ÷ plasma concentration</td><td data-l="Why">An "apparent" volume. Low Vd (around 4 L): stays in plasma (large or protein-bound, e.g. heparin, warfarin). Medium (about 14 to 40 L): extracellular or total body water (aminoglycosides, ethanol). High (hundreds of liters): concentrated in tissues and fat (amiodarone, chloroquine, digoxin, TCAs). Hemodialysis removes only low-Vd drugs</td></tr>
+<tr><td data-l="Term"><b>Clearance (CL)</b></td><td data-l="Meaning">CL = rate of elimination ÷ plasma concentration = Vd × elimination constant</td><td data-l="Why">Volume of plasma cleared of drug per unit time. Falls in kidney or liver disease, heart failure and old age</td></tr>
+<tr><td data-l="Term"><b>Half-life (t½)</b></td><td data-l="Meaning">t½ = 0.7 × Vd ÷ CL</td><td data-l="Why">Time for concentration to halve (first-order drugs). Larger Vd or smaller CL = longer half-life</td></tr>
+<tr><td data-l="Term"><b>Loading dose</b></td><td data-l="Meaning">= target concentration × Vd ÷ F</td><td data-l="Why">Fills the volume quickly. Depends on Vd, so <b>not</b> changed in kidney or liver disease</td></tr>
+<tr><td data-l="Term"><b>Maintenance dose</b></td><td data-l="Meaning">= target concentration × CL × dosing interval ÷ F</td><td data-l="Why">Replaces what's cleared. <b>Reduce</b> it when clearance falls (kidney or liver disease)</td></tr>
+</tbody></table></div>
+<h3>Steady state</h3>
+<figure>
+<svg viewBox="0 0 660 250" width="100%" role="img" aria-label="Repeated dosing reaches steady state after four to five half-lives">
+<line x1="60" y1="220" x2="640" y2="220" class="sk"/><line x1="60" y1="220" x2="60" y2="30" class="sk"/>
+<rect x="340" y="58" width="290" height="88" class="ftb" opacity=".6"/>
+<path d="M60 220 L60 140 Q90 180 130 180 L130 100 Q160 160 200 160 L200 80 Q230 150 270 150 L270 70 Q300 145 340 145 L340 65 Q370 142 410 142 L410 62 Q440 141 480 141 L480 61 Q510 140 550 140 L550 60 Q580 140 620 140" class="sr" stroke-width="2.5" fill="none"/>
+<g class="small" text-anchor="middle"><text x="130" y="238">1 t½</text><text x="200" y="238">2</text><text x="270" y="238">3</text><text x="340" y="238">4</text><text x="410" y="238">5</text><text x="480" y="238">6</text></g>
+<text x="350" y="48" class="small">steady state: rate in = rate out; peaks and troughs stop rising</text>
+<text x="70" y="40" class="small">plasma concentration</text>
+<text x="80" y="205" class="small">dose given every half-life</text>
+</svg>
+<figcaption>Steady state is reached after about <b>4 to 5 half-lives</b> (50%, 75%, 87.5%, 94%, 97%), whatever the dose. A loading dose gets there immediately.</figcaption>
+</figure>
+<div class="why"><b>Worked example.</b> A drug has Vd 50 L and clearance 5 L/hour, and the target level is 10 mg/L (IV, so F = 1). <b>Loading dose</b> = 10 × 50 = <b>500 mg</b>. <b>Maintenance</b> = 10 × 5 = 50 mg per hour (1,200 mg a day). <b>Half-life</b> = 0.7 × 50 ÷ 5 = 7 hours, so without a loading dose steady state takes about 28 to 35 hours. If kidney failure halves clearance, halve the maintenance dose; the loading dose is unchanged.</div>
+<h3>First-order vs zero-order elimination</h3>
+<div class="two">
+<div class="box"><h4>First order (most drugs)</h4>A constant <b>fraction</b> is eliminated per unit time: concentration halves every t½. Higher concentration means faster elimination because enzymes aren't saturated.</div>
+<div class="box"><h4>Zero order</h4>A constant <b>amount</b> is eliminated per unit time because enzymes are <b>saturated</b>; there's no fixed half-life, and small dose increases can cause big level rises. Classic: <b>phenytoin</b>, <b>ethanol</b>, high-dose <b>aspirin</b> ("PEA": a pea is round, like the zero in zero order).</div>
+</div>
+<h3>Trapping drugs in urine</h3>
+<div class="why"><b>Reason it out:</b> only the <b>uncharged</b> form of a drug can cross membranes to be reabsorbed from the kidney tubule. A <b>weak acid</b> (aspirin, phenobarbital, methotrexate) becomes charged in <b>alkaline</b> urine, so it's trapped and excreted: treat overdose with <b>sodium bicarbonate</b>. A <b>weak base</b> (amphetamines, TCAs) becomes charged in <b>acidic</b> urine (ammonium chloride, rarely used). "Like dissolves like": acids are trapped by bases, bases by acids.</div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="metabolism" class="band">
+<h2>3. Drug metabolism and interactions</h2>
+<div class="two">
+<div class="box"><h4>Phase I: modification</h4>Oxidation, reduction and hydrolysis, mostly by <b>cytochrome P450</b> enzymes in the liver. Products may still be active or even toxic (acetaminophen → NAPQI). <b>Declines with age</b>, so older adults accumulate drugs cleared this way.</div>
+<div class="box"><h4>Phase II: conjugation</h4>Attaches a large polar group (glucuronide, sulfate, acetyl, glutathione) to make drugs water-soluble for excretion. Usually inactivates. <b>Preserved in older adults</b>, which is why lorazepam, oxazepam and temazepam (phase II only) are preferred in the elderly and in liver disease.</div>
+</div>
+<p><b>Slow acetylators</b> (a common genetic variant) build up drugs cleared by acetylation: <b>isoniazid</b> (neuropathy), <b>hydralazine</b> and <b>procainamide</b> (drug-induced lupus).</p>
+<h3>CYP450 inducers and inhibitors</h3>
+<div class="two">
+<div class="box"><h4>Inducers: more enzyme, lower drug levels</h4><b>Carbamazepine</b>, <b>phenytoin</b>, <b>phenobarbital</b>, <b>rifampin</b>, <b>St John's wort</b>, <b>chronic alcohol</b>, griseofulvin, nevirapine, modafinil. Take days to weeks (new enzyme must be made).</div>
+<div class="box"><h4>Inhibitors: less enzyme activity, higher drug levels</h4><b>Macrolides</b> (not azithromycin), <b>azole antifungals</b>, <b>protease inhibitors</b> (ritonavir), <b>grapefruit juice</b>, <b>amiodarone</b>, cimetidine, isoniazid, ciprofloxacin, acute alcohol, valproate, fluoxetine. Act within hours to days.</div>
+</div>
+<div class="why"><b>Reason it out with warfarin, the classic substrate.</b> A patient stable on warfarin starts <b>rifampin</b> (inducer): warfarin is cleared faster, INR falls, and they clot. They start <b>fluconazole</b> or a macrolide (inhibitor): warfarin levels rise, INR climbs and they bleed. When the interacting drug is stopped, the effect reverses, which is just as dangerous. Other narrow-margin substrates to watch: oral contraceptives (fail with inducers), cyclosporine and tacrolimus, theophylline, statins (myopathy with inhibitors), and some antiepileptics.</div>
+<h3>Pharmacogenomics</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Variant</th><th>Drug</th><th>Consequence</th></tr></thead><tbody>
+<tr><td data-l="Variant"><b>CYP2D6 ultrarapid metabolizer</b></td><td data-l="Drug">Codeine</td><td data-l="Consequence">Converts too much codeine to morphine: overdose (deaths in breastfed infants and children)</td></tr>
+<tr><td data-l="Variant"><b>CYP2C19 poor metabolizer</b></td><td data-l="Drug">Clopidogrel (a prodrug)</td><td data-l="Consequence">Too little active drug: stent thrombosis</td></tr>
+<tr><td data-l="Variant"><b>TPMT deficiency</b></td><td data-l="Drug">Azathioprine, 6-mercaptopurine</td><td data-l="Consequence">Severe bone marrow suppression</td></tr>
+<tr><td data-l="Variant"><b>G6PD deficiency</b></td><td data-l="Drug">Sulfonamides, primaquine, dapsone, nitrofurantoin, rasburicase</td><td data-l="Consequence">Hemolysis</td></tr>
+<tr><td data-l="Variant"><b>HLA-B*57:01</b></td><td data-l="Drug">Abacavir</td><td data-l="Consequence">Hypersensitivity reaction (screen before starting)</td></tr>
+<tr><td data-l="Variant"><b>HLA-B*15:02</b></td><td data-l="Drug">Carbamazepine (also phenytoin)</td><td data-l="Consequence">Stevens-Johnson syndrome, especially in people of Southeast Asian descent</td></tr>
+<tr><td data-l="Variant"><b>Pseudocholinesterase deficiency</b></td><td data-l="Drug">Succinylcholine</td><td data-l="Consequence">Prolonged paralysis and apnea after surgery</td></tr>
+<tr><td data-l="Variant"><b>RYR1 mutation</b></td><td data-l="Drug">Inhaled anesthetics, succinylcholine</td><td data-l="Consequence">Malignant hyperthermia</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="pd" class="band">
+<h2>4. Pharmacodynamics</h2>
+<figure>
+<svg viewBox="0 0 660 260" width="100%" role="img" aria-label="Dose-response curves for agonist with antagonists and a partial agonist">
+<line x1="60" y1="220" x2="640" y2="220" class="sk"/><line x1="60" y1="220" x2="60" y2="30" class="sk"/>
+<line x1="60" y1="60" x2="640" y2="60" class="sm" stroke-dasharray="4 4"/><text x="570" y="52" class="small">max effect</text>
+<path d="M60 218 C160 218 160 60 260 60 L620 60" class="sr" stroke-width="3" fill="none"/>
+<path d="M180 218 C280 218 280 62 380 62 L620 62" class="st" stroke-width="3" fill="none" stroke-dasharray="7 4"/>
+<path d="M60 218 C160 218 160 130 260 130 L620 130" stroke-width="3" fill="none" style="stroke:var(--amb)"/>
+<path d="M60 218 C160 218 160 165 260 165 L620 165" class="sm" stroke-width="3" fill="none"/>
+<text x="80" y="80" class="small">agonist alone</text><text x="390" y="90" class="small">+ competitive antagonist: shifted right, same max</text><text x="400" y="122" class="small">+ noncompetitive antagonist: max lowered</text><text x="330" y="185" class="small">partial agonist alone: lower max even at full occupancy</text>
+<text x="350" y="245" text-anchor="middle" class="small">log dose</text><text x="20" y="130" class="small" transform="rotate(-90 20 130)" text-anchor="middle">effect</text>
+</svg>
+<figcaption>Rightward shift = lower <b>potency</b> (more drug needed). Lower ceiling = lower <b>efficacy</b> (less maximum effect).</figcaption>
+</figure>
+<div class="two">
+<div class="box"><h4>Potency vs efficacy</h4><b>Potency</b>: how much drug is needed for an effect (EC50; further left = more potent). <b>Efficacy</b>: the maximum effect achievable. Efficacy matters more clinically: a less potent drug can simply be given at a higher dose, but nothing beats a ceiling.</div>
+<div class="box"><h4>Partial agonists</h4>Bind the receptor but activate it only partly, even at full occupancy. Alone they act as agonists; in the presence of a full agonist they <b>compete it off</b> and lower the response (acting as antagonists). Examples: <b>buprenorphine</b> (opioid), <b>aripiprazole</b> (D2), <b>varenicline</b> (nicotinic), pindolol (β).</div>
+</div>
+<ul>
+<li><b>Inverse agonists</b> reduce a receptor's baseline (constitutive) activity below normal (e.g. some antihistamines).</li>
+<li><b>Tolerance</b>: reduced response with repeated use (receptor downregulation, more metabolism). <b>Tachyphylaxis</b>: rapid tolerance within minutes or hours (nitrates, ephedrine, which depletes norepinephrine stores).</li>
+<li><b>Therapeutic index (TI)</b> = TD50 ÷ ED50 (or LD50 ÷ ED50): the safety margin. A <b>narrow TI</b> needs blood level monitoring: <b>warfarin, theophylline, digoxin, antiepileptics</b> (phenytoin, carbamazepine), <b>lithium</b>, aminoglycosides, vancomycin, tacrolimus. ("<b>W</b>arning! <b>T</b>hese <b>D</b>rugs <b>A</b>re <b>L</b>ethal")</li>
+</ul>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="tox" class="band">
+<h2>5. Toxicology: toxidromes and antidotes</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Toxidrome</th><th>Pupils</th><th>Skin</th><th>Vitals and other</th><th>Causes</th></tr></thead><tbody>
+<tr><td data-l="Toxidrome"><b>Sympathomimetic</b></td><td data-l="Pupils">Dilated</td><td data-l="Skin"><b>Sweaty</b></td><td data-l="Vitals">Hypertension, tachycardia, fever, agitation, seizures</td><td data-l="Causes">Cocaine, amphetamines, caffeine, theophylline</td></tr>
+<tr><td data-l="Toxidrome"><b>Anticholinergic</b></td><td data-l="Pupils">Dilated</td><td data-l="Skin"><b>Dry</b>, flushed, hot</td><td data-l="Vitals">Tachycardia, fever, delirium, urinary retention, no bowel sounds</td><td data-l="Causes">Antihistamines, TCAs, atropine, jimsonweed</td></tr>
+<tr><td data-l="Toxidrome"><b>Cholinergic</b></td><td data-l="Pupils"><b>Pinpoint</b></td><td data-l="Skin">Sweaty</td><td data-l="Vitals">Bradycardia, bronchorrhea, wheeze, salivation, diarrhea, urination, fasciculations</td><td data-l="Causes">Organophosphate insecticides, nerve agents, some mushrooms</td></tr>
+<tr><td data-l="Toxidrome"><b>Opioid</b></td><td data-l="Pupils"><b>Pinpoint</b></td><td data-l="Skin">Normal</td><td data-l="Vitals"><b>Respiratory depression</b>, sedation, low bowel sounds</td><td data-l="Causes">Heroin, fentanyl, oxycodone, methadone</td></tr>
+<tr><td data-l="Toxidrome"><b>Sedative-hypnotic</b></td><td data-l="Pupils">Normal</td><td data-l="Skin">Normal</td><td data-l="Vitals">Sedation with relatively preserved vital signs (unless mixed with alcohol or opioids)</td><td data-l="Causes">Benzodiazepines, barbiturates, alcohol</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Separate the two dilated-pupil syndromes by the skin:</b> sweaty = sympathomimetic (sweat glands are driven by sympathetic nerves that release acetylcholine, so they still work); dry = anticholinergic.</div>
+<h3>Acetaminophen</h3>
+<div class="why"><b>Reason it out:</b> most acetaminophen is safely conjugated (phase II). A small amount is oxidized by CYP2E1 to the toxic <b>NAPQI</b>, which is normally neutralized by <b>glutathione</b>. In overdose, conjugation saturates, more NAPQI forms and glutathione runs out, so NAPQI destroys hepatocytes (worst around the central vein, zone 3, where CYP2E1 is concentrated). <b>N-acetylcysteine</b> replenishes glutathione; it works best within 8 hours. Risk is higher with chronic alcohol use (induced CYP2E1, low glutathione) and starvation. Early symptoms are minimal; liver failure appears at 1 to 3 days. Use the timed level on the Rumack-Matthew nomogram.</div>
+<h3>Salicylates (aspirin)</h3>
+<div class="why"><b>Reason it out:</b> salicylate stimulates the respiratory center directly, causing early <b>respiratory alkalosis</b>. It also <b>uncouples oxidative phosphorylation</b>, so cells make lactate and heat, and it adds an acid load: a <b>high anion gap metabolic acidosis</b>. The mixed picture (respiratory alkalosis plus metabolic acidosis) with <b>tinnitus</b>, vomiting, fever and confusion is classic. Treat with <b>sodium bicarbonate</b> (traps salicylate, a weak acid, in alkaline urine and keeps it out of the brain) and hemodialysis if severe.</div>
+<h3>Toxic alcohols</h3>
+<p><b>Methanol</b> (windshield fluid, moonshine) becomes formic acid: <b>blindness</b> ("snowstorm" vision). <b>Ethylene glycol</b> (antifreeze) becomes glycolic and oxalic acid: <b>kidney failure</b> with <b>calcium oxalate crystals</b> in urine. Both cause a high anion gap acidosis with a raised <b>osmolar gap</b> early on. Treat with <b>fomepizole</b> (blocks alcohol dehydrogenase, so the toxic metabolites aren't made) and dialysis. <b>Isopropanol</b> (rubbing alcohol) becomes acetone: high osmolar gap, ketosis, <b>no acidosis</b>.</p>
+<h3>Antidotes</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Poison</th><th>Antidote</th></tr></thead><tbody>
+<tr><td data-l="Poison">Acetaminophen</td><td data-l="Antidote">N-acetylcysteine</td></tr>
+<tr><td data-l="Poison">Opioids</td><td data-l="Antidote">Naloxone</td></tr>
+<tr><td data-l="Poison">Benzodiazepines</td><td data-l="Antidote">Flumazenil (rarely used: seizures in long-term users)</td></tr>
+<tr><td data-l="Poison">Organophosphates</td><td data-l="Antidote">Atropine (muscarinic effects) + pralidoxime (regenerates acetylcholinesterase)</td></tr>
+<tr><td data-l="Poison">Anticholinergics</td><td data-l="Antidote">Physostigmine</td></tr>
+<tr><td data-l="Poison">β-blockers</td><td data-l="Antidote">Glucagon (raises cAMP bypassing β receptors), high-dose insulin</td></tr>
+<tr><td data-l="Poison">Calcium channel blockers</td><td data-l="Antidote">IV calcium, high-dose insulin with glucose</td></tr>
+<tr><td data-l="Poison">Digoxin</td><td data-l="Antidote">Digoxin-specific antibody fragments (Fab); correct potassium and magnesium</td></tr>
+<tr><td data-l="Poison">TCAs</td><td data-l="Antidote">Sodium bicarbonate</td></tr>
+<tr><td data-l="Poison">Heparin</td><td data-l="Antidote">Protamine sulfate</td></tr>
+<tr><td data-l="Poison">Warfarin</td><td data-l="Antidote">Vitamin K; prothrombin complex concentrate (or fresh frozen plasma) for fast reversal</td></tr>
+<tr><td data-l="Poison">Dabigatran</td><td data-l="Antidote">Idarucizumab</td></tr>
+<tr><td data-l="Poison">Apixaban, rivaroxaban</td><td data-l="Antidote">Andexanet alfa (or prothrombin complex concentrate)</td></tr>
+<tr><td data-l="Poison">tPA, streptokinase</td><td data-l="Antidote">Aminocaproic acid, tranexamic acid</td></tr>
+<tr><td data-l="Poison">Methanol, ethylene glycol</td><td data-l="Antidote">Fomepizole</td></tr>
+<tr><td data-l="Poison">Cyanide</td><td data-l="Antidote">Hydroxocobalamin; nitrites + thiosulfate</td></tr>
+<tr><td data-l="Poison">Carbon monoxide</td><td data-l="Antidote">100% or hyperbaric oxygen</td></tr>
+<tr><td data-l="Poison">Methemoglobinemia (nitrites, dapsone, benzocaine)</td><td data-l="Antidote">Methylene blue</td></tr>
+<tr><td data-l="Poison">Iron</td><td data-l="Antidote">Deferoxamine</td></tr>
+<tr><td data-l="Poison">Lead</td><td data-l="Antidote">Succimer; EDTA and dimercaprol if severe</td></tr>
+<tr><td data-l="Poison">Arsenic, mercury</td><td data-l="Antidote">Dimercaprol, succimer</td></tr>
+<tr><td data-l="Poison">Copper (Wilson)</td><td data-l="Antidote">Penicillamine, trientine</td></tr>
+<tr><td data-l="Poison">Isoniazid</td><td data-l="Antidote">Pyridoxine (B6)</td></tr>
+<tr><td data-l="Poison">Sulfonylureas</td><td data-l="Antidote">Glucose, octreotide (blocks insulin release)</td></tr>
+<tr><td data-l="Poison">Methotrexate</td><td data-l="Antidote">Leucovorin</td></tr>
+<tr><td data-l="Poison">Local anesthetic toxicity</td><td data-l="Antidote">IV lipid emulsion</td></tr>
+<tr><td data-l="Poison">Serotonin syndrome</td><td data-l="Antidote">Cyproheptadine</td></tr>
+<tr><td data-l="Poison">Malignant hyperthermia, NMS</td><td data-l="Antidote">Dantrolene</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A drug is added to an enzyme assay. Vmax is unchanged, but the substrate concentration needed for half-maximal velocity doubles. Which statement about the drug is correct?",["It binds an allosteric site","Its effect can be overcome by increasing substrate concentration","It decreases the y-intercept of a Lineweaver-Burk plot","It irreversibly inactivates the enzyme","It increases enzyme efficacy"],1,"Unchanged Vmax with a raised Km is competitive inhibition: the drug competes for the active site, so flooding with substrate overcomes it. Allosteric (noncompetitive) and irreversible inhibitors reduce Vmax; the y-intercept (1/Vmax) is unchanged."],
+q2:["A drug has a volume of distribution of 40 L and clearance of 4 L/hour. A steady plasma concentration of 5 mg/L is needed, and it is given IV. What loading dose is required?",["20 mg","200 mg","160 mg","50 mg","800 mg"],1,"Loading dose = target concentration × Vd = 5 mg/L × 40 L = 200 mg. 20 mg would be the hourly maintenance dose (5 × 4)."],
+q3:["A patient with stable kidney function starts a drug with a half-life of 12 hours, given twice daily without a loading dose. About how long until steady state?",["12 hours","2 to 2.5 days","1 week","6 hours","It depends on the dose"],1,"Steady state takes about 4 to 5 half-lives regardless of dose: 48 to 60 hours. Changing the dose changes the steady-state level, not how long it takes to get there."],
+q4:["A 45-year-old man has seizures controlled on phenytoin. His dose is increased by 10%, and 2 weeks later his serum level has risen by 60%, with nystagmus and ataxia. Why?",["Phenytoin induces its own metabolism","Phenytoin follows zero-order kinetics at therapeutic levels","Phenytoin has a large volume of distribution","Phenytoin is renally cleared","Phenytoin is a prodrug"],1,"Phenytoin's metabolizing enzymes saturate within the therapeutic range, so a constant amount is eliminated per hour: small dose increases cause disproportionately large rises in level and toxicity (nystagmus, ataxia)."],
+q5:["A 60-year-old woman with a mechanical heart valve has a stable INR on warfarin. She is started on rifampin for latent tuberculosis. Three weeks later, what is most likely?",["INR rises and she bleeds","INR falls and she is at risk of valve thrombosis","No change","Warfarin causes hepatotoxicity","Rifampin displaces warfarin from albumin, raising INR"],1,"Rifampin induces CYP450 enzymes, increasing warfarin metabolism, so INR falls and clot risk rises. The warfarin dose must be increased, and reduced again when rifampin stops."],
+q6:["A breastfed 2-week-old becomes lethargic with apnea. His mother has been taking codeine after a cesarean delivery. Genetic testing of the mother would most likely show which variant?",["CYP2C19 poor metabolizer","CYP2D6 ultrarapid metabolizer","TPMT deficiency","Slow acetylator status","Pseudocholinesterase deficiency"],1,"Ultrarapid CYP2D6 metabolizers convert codeine to large amounts of morphine, which passes into breast milk and causes opioid toxicity in the infant. CYP2C19 affects clopidogrel; TPMT thiopurines."],
+q7:["Drug A produces a maximum fall in blood pressure of 30 mmHg at a dose of 10 mg. Drug B produces a maximum fall of 30 mmHg at 100 mg. Which statement is correct?",["Drug A is more efficacious","Drug A is more potent; both are equally efficacious","Drug B is more potent","Drug B has a higher therapeutic index","Drug A is a partial agonist"],1,"Same maximum effect means equal efficacy; needing less drug for that effect means Drug A is more potent. Nothing here tells us about therapeutic index or partial agonism."],
+q8:["A man taking heroin daily is given buprenorphine and develops sweating, yawning, piloerection and diarrhea. What property of buprenorphine explains this?",["Full agonist with low affinity","Partial agonist with high affinity","Inverse agonist","Noncompetitive antagonist","Irreversible antagonist"],1,"Buprenorphine binds tightly but activates the receptor only partly, so it displaces the full agonist and lowers the overall response: precipitated withdrawal."],
+q9:["A 19-year-old is brought in 10 hours after taking 40 tablets of acetaminophen. She feels well apart from nausea, and her liver enzymes are normal. What is the mechanism of the recommended treatment?",["Inhibits CYP2E1","Replenishes glutathione to neutralize NAPQI","Increases renal excretion of acetaminophen","Binds acetaminophen in the gut","Induces glucuronidation"],1,"N-acetylcysteine replenishes glutathione, which conjugates NAPQI. Normal early labs and few symptoms are typical; liver injury appears at 1 to 3 days, so treat based on the timed level and history, not symptoms."],
+q10:["A 70-year-old man on long-term aspirin for arthritis has tinnitus, vomiting, confusion and a temperature of 38.4°C. Arterial blood gas shows pH 7.42, PaCO2 22 mmHg and HCO3 14 mEq/L, with a high anion gap. What is the acid-base disorder?",["Pure respiratory alkalosis","Mixed respiratory alkalosis and high anion gap metabolic acidosis","Metabolic alkalosis","Respiratory acidosis","Normal anion gap metabolic acidosis"],1,"Salicylates stimulate breathing (low PaCO2: respiratory alkalosis) and cause a high anion gap metabolic acidosis (low HCO3). The two balance to a near-normal pH. Treat with sodium bicarbonate and consider dialysis."],
+q11:["A 35-year-old man is found confused after drinking a liquid from his garage. He has a high anion gap acidosis, a raised osmolar gap and envelope-shaped crystals in his urine. Which treatment blocks formation of the toxic metabolites?",["Ethanol avoidance","Fomepizole","N-acetylcysteine","Thiamine","Methylene blue"],1,"Ethylene glycol (antifreeze) is metabolized by alcohol dehydrogenase to glycolate and oxalate (calcium oxalate crystals, kidney injury). Fomepizole inhibits alcohol dehydrogenase. Dialysis removes the parent compound and toxic acids."],
+q12:["A farmer is brought in drooling, vomiting and wheezing, with pinpoint pupils, a heart rate of 44/min and muscle twitching after spraying crops. In addition to atropine, which drug should be given early?",["Physostigmine","Pralidoxime","Neostigmine","Naloxone","Flumazenil"],1,"Organophosphate poisoning inhibits acetylcholinesterase. Atropine blocks muscarinic effects but not nicotinic ones (twitching, weakness); pralidoxime regenerates the enzyme if given before the bond 'ages'. Physostigmine and neostigmine would worsen toxicity."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Agonist","Drug that activates a receptor"],["Antagonist","Drug that binds a receptor without activating it, blocking agonists"],["Bioavailability","Fraction of a dose reaching the circulation unchanged"],["Clearance","Volume of plasma cleared of drug per unit time"],["CYP450","Liver enzyme family responsible for most phase I metabolism"],["EC50","Concentration giving half the maximum effect (a measure of potency)"],["Efficacy","Maximum effect a drug can produce"],["First-pass metabolism","Drug removed by gut wall and liver before reaching the circulation"],["Half-life","Time for plasma concentration to halve"],["Inducer","Drug that increases CYP450 enzyme production"],["Inhibitor (CYP450)","Drug that reduces CYP450 activity, raising other drug levels"],["Inverse agonist","Drug that lowers a receptor's baseline activity"],["Km","Substrate concentration at half Vmax; inverse of affinity"],["Loading dose","Initial larger dose to reach target level quickly"],["Maintenance dose","Regular dose replacing what is eliminated"],["NAPQI","Toxic acetaminophen metabolite neutralized by glutathione"],["Osmolar gap","Measured minus calculated osmolality; raised by toxic alcohols"],["Partial agonist","Drug that activates a receptor less than a full agonist"],["Pharmacodynamics","What a drug does to the body"],["Pharmacokinetics","What the body does to a drug"],["Phase I metabolism","Oxidation, reduction, hydrolysis (mostly CYP450)"],["Phase II metabolism","Conjugation making drugs water-soluble"],["Potency","Amount of drug needed for an effect"],["Steady state","Rate of drug in equals rate out; reached in 4 to 5 half-lives"],["Tachyphylaxis","Rapidly developing tolerance"],["Therapeutic index","TD50 ÷ ED50: margin of safety"],["Toxidrome","Recognizable cluster of signs caused by a class of poison"],["Volume of distribution","Apparent volume a drug distributes into"],["Vmax","Maximum enzyme reaction speed"],["Zero-order kinetics","Constant amount eliminated per unit time (saturated enzymes)"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

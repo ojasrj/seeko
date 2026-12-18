@@ -1,0 +1,12 @@
+[build]
+  command = "python3 build.py"
+  publish = "dist"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+  NODE_VERSION = "20"
+
+[[headers]]
+  for = "/decks.json"
+  [headers.values]
+    Cache-Control = "public, max-age=300"

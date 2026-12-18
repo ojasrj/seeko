@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Female genital revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to female genital pathology: menstrual disorders, endometrial hyperplasia and carcinoma, polyps, endometritis, adenomyosis, drug effects on the endometrium including tamoxifen, fibroids and leiomyosarcoma, abnormal placentation, miscarriage, pre-eclampsia, molar pregnancy and choriocarcinoma, vertical transmission of infection, vulval disease, vaginal tumours, cervicitis, CIN and cervical cancer, HPV vaccination, cervical screening, PID, ectopic pregnancy, ovarian cysts, epithelial, germ cell and stromal ovarian tumours, and endometriosis. Reasoning boxes and clickable MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Female genital tract, reasoned from first principles</h1>
+<p>Section 16 of the Lab Med syllabus. Two ideas explain most of it: <b>oestrogen makes the endometrium grow and progesterone matures and protects it</b> (so unopposed oestrogen leads to hyperplasia and cancer), and <b>high-risk HPV causes almost all cervical cancer</b> by switching off p53 and Rb in the cervix's transformation zone.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#uterus">Diseases of the uterus</a><a href="#pregnancy">Pregnancy-associated conditions</a><a href="#vulva-cervix">Diseases of the vulva, vagina and cervix</a><a href="#ovary-tube">Diseases of the ovaries and fallopian tubes</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#uterus">Diseases of the uterus</a><a href="#pregnancy">Pregnancy-associated conditions</a><a href="#vulva-cervix">Diseases of the vulva, vagina and cervix</a><a href="#ovary-tube">Diseases of the ovaries and fallopian tubes</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="uterus">
+<h2>1. Diseases of the uterus</h2>
+<h3>Menstrual cycle abnormalities</h3>
+<div class="steps">
+<div><b>Follicular phase</b>FSH grows follicles; rising <b>oestrogen</b> makes the endometrium proliferate</div>
+<div><b>Ovulation</b>LH surge releases the egg</div>
+<div><b>Luteal phase</b>Corpus luteum makes <b>progesterone</b>: endometrium becomes secretory, ready for implantation</div>
+<div><b>Menstruation</b>No pregnancy: corpus luteum dies, progesterone falls, the lining sheds</div>
+</div>
+<div class="why"><b>Reason it out: why anovulation causes irregular heavy bleeding.</b> Without ovulation there's no corpus luteum, so no progesterone. The endometrium keeps growing under oestrogen alone until it outgrows its blood supply and sheds unpredictably and heavily. This happens at both ends of reproductive life (puberty, perimenopause) and in PCOS, and long-term unopposed oestrogen leads to hyperplasia and cancer.</div>
+<p><b>Abnormal uterine bleeding</b> is classified as <b>PALM</b> (structural: Polyp, Adenomyosis, Leiomyoma, Malignancy and hyperplasia) and <b>COEIN</b> (non-structural: Coagulopathy such as von Willebrand disease, Ovulatory dysfunction, Endometrial, Iatrogenic, Not otherwise classified).</p>
+<p><b>Amenorrhoea</b>: always exclude <b>pregnancy</b> first. Then: hypothalamic (weight loss, exercise, stress: low FSH and LH), pituitary (prolactinoma), ovarian (PCOS: high LH:FSH ratio, high testosterone, low SHBG; premature ovarian insufficiency: high FSH under age 40), thyroid, uterine (Asherman's scarring).</p>
+<p><b>Lab and investigations:</b> hCG, FBC and ferritin, TFTs, prolactin, FSH/LH, oestradiol, testosterone and SHBG, mid-luteal progesterone (confirms ovulation), clotting and vWF if heavy since the first period, pelvic ultrasound, endometrial biopsy if over 45 or with risk factors. <b>Postmenopausal bleeding</b> is endometrial cancer until proven otherwise: transvaginal ultrasound (endometrium over 4 mm needs biopsy or hysteroscopy).</p>
+<h3>Endometrial disease</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Condition</th><th>Mechanism</th><th>Features</th></tr></thead><tbody>
+<tr><td><b>Endometrial hyperplasia</b></td><td>Glands proliferate more than stroma under <b>unopposed oestrogen</b>: obesity (fat converts androgens to oestrogen), anovulation (PCOS), oestrogen-only HRT, tamoxifen, oestrogen-secreting granulosa cell tumour</td><td>Abnormal or postmenopausal bleeding. <b>Without atypia</b>: low risk of cancer; treated with progestogen (e.g. levonorgestrel IUS). <b>Atypical hyperplasia</b>: a high proportion already have, or progress to, endometrioid carcinoma: hysterectomy is usually advised</td></tr>
+<tr><td><b>Endometrial carcinoma</b></td><td><b>Endometrioid type</b> (most): oestrogen-driven via atypical hyperplasia; obesity, diabetes, nulliparity, late menopause, PCOS, tamoxifen, <b>Lynch syndrome</b> (all endometrial cancers are tested for MMR deficiency); PTEN, KRAS mutations. <b>Serous type</b>: older, thin women, atrophic endometrium, not oestrogen-related, <b>TP53</b> mutated, aggressive</td><td>The commonest gynaecological cancer in the UK; <b>postmenopausal bleeding</b> (so often caught early). Molecular groups predict prognosis: POLE-mutated (excellent), MMR-deficient, p53-abnormal (poor), and no specific profile. Combined pill, LNG-IUS and pregnancy are protective</td></tr>
+<tr><td><b>Endometrial polyps</b></td><td>Localised overgrowth of endometrial glands and stroma with thick-walled vessels</td><td>Intermenstrual or postmenopausal bleeding; linked to tamoxifen; usually benign; removed hysteroscopically</td></tr>
+<tr><td><b>Endometritis</b></td><td><b>Acute</b>: after delivery, miscarriage or procedures, especially with retained products; polymicrobial, group B strep, <b>group A strep</b> (puerperal sepsis: can be rapidly fatal), anaerobes. <b>Chronic</b>: plasma cells in the endometrial stroma; PID (chlamydia), IUD, retained products, TB</td><td>Acute: fever, tender uterus, offensive discharge. Chronic: abnormal bleeding, infertility</td></tr>
+<tr><td><b>Adenomyosis</b></td><td>Endometrial glands and stroma <b>within the myometrium</b>; they bleed each cycle inside the muscle</td><td>Bulky, tender, globular uterus; heavy, painful periods; women in their 40s, often after children. MRI; hysterectomy is definitive</td></tr>
+</tbody></table></div>
+<h3>Effects of drugs on the endometrium</h3>
+<table class="stack"><thead><tr><th>Drug</th><th>Effect</th></tr></thead><tbody>
+<tr><td>Combined pill, progestogens, LNG-IUS</td><td>Progestogen dominance: stroma becomes decidualised, glands small and inactive, lining thin. Protects against hyperplasia and cancer; used to treat hyperplasia</td></tr>
+<tr><td><b>Tamoxifen</b></td><td>An oestrogen receptor blocker in breast, but a <b>partial agonist in the endometrium</b>: polyps, hyperplasia and endometrial cancer (including aggressive types). Postmenopausal bleeding on tamoxifen must be investigated</td></tr>
+<tr><td>Oestrogen-only HRT (with a uterus)</td><td>Unopposed oestrogen: hyperplasia and cancer, which is why women with a uterus get combined HRT</td></tr>
+<tr><td>GnRH analogues, aromatase inhibitors</td><td>Low oestrogen: thin, atrophic endometrium</td></tr>
+</tbody></table>
+<h3>Uterine smooth muscle tumours</h3>
+<div class="two">
+<div class="box"><h4>Leiomyoma (fibroids)</h4><p>The commonest tumour in women: benign clonal smooth muscle tumours, often with <b>MED12</b> mutations. Driven by oestrogen and progesterone, so they grow in pregnancy and shrink after menopause. More common and larger in Black women.</p><p><b>Submucosal</b> (heavy bleeding, infertility, miscarriage), intramural, <b>subserosal</b> (pressure symptoms). Firm white whorled cut surface. Complications: degeneration (red degeneration in pregnancy: pain), pressure on bladder or bowel, obstructed labour. Not a precursor of leiomyosarcoma.</p></div>
+<div class="box"><h4>Leiomyosarcoma</h4><p>Rare malignant smooth muscle tumour, usually postmenopausal. A <b>rapidly enlarging</b> uterine mass, especially after menopause, is a warning. Diagnosed by <b>atypia</b>, <b>high mitotic rate</b> and <b>tumour cell necrosis</b>. Spreads through blood (lungs); poor prognosis. One reason surgeons avoid cutting up (morcellating) presumed fibroids inside the abdomen.</p></div>
+</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="pregnancy" class="band">
+<h2>2. Pregnancy-associated conditions</h2>
+<h3>Abnormal placentation</h3>
+<table class="stack"><thead><tr><th>Condition</th><th>What happens</th><th>Presentation</th></tr></thead><tbody>
+<tr><td>Placenta praevia</td><td>Placenta implants over or near the cervical opening; risk after a previous caesarean</td><td><b>Painless</b> bright red bleeding in late pregnancy</td></tr>
+<tr><td><b>Placenta accreta spectrum</b></td><td>The decidua (normally a barrier) is deficient, usually at a caesarean scar, so villi attach to (accreta), invade (increta) or go through (percreta) the myometrium</td><td>Placenta doesn't separate at delivery: massive haemorrhage, often hysterectomy. Identified antenatally by imaging</td></tr>
+<tr><td>Placental abruption</td><td>Placenta separates early</td><td><b>Painful</b> bleeding, tense uterus; hypertension, cocaine, trauma; DIC</td></tr>
+<tr><td>Placental insufficiency</td><td>Poor maternal blood flow to the placenta</td><td>Fetal growth restriction, pre-eclampsia, stillbirth</td></tr>
+</tbody></table>
+<h3>Spontaneous abortion (miscarriage)</h3>
+<p>Loss before 24 weeks: about 15 to 20% of recognised pregnancies, mostly in the first trimester. <b>Causes:</b> <b>chromosomal abnormalities</b> in about half of early losses (trisomies, especially 16; triploidy; 45,X); maternal factors: antiphospholipid syndrome, poorly controlled diabetes, thyroid disease, uterine anomalies, cervical weakness (second trimester), infection (<i>Listeria</i>, parvovirus), increasing age. <b>Recurrent</b> miscarriage (three or more) is investigated for APS, parental chromosomes and uterine structure. Histology of the products confirms chorionic villi (an intrauterine pregnancy) and excludes molar change.</p>
+<h3>Pre-eclampsia and eclampsia</h3>
+<div class="steps">
+<div><b>Faulty placentation</b>Normally trophoblast invades and remodels the mother's <span class="t">spiral arteries</span> into wide, low-resistance channels. In pre-eclampsia this remodelling fails</div>
+<div><b>Placental ischaemia</b>The stressed placenta releases <b>anti-angiogenic factors</b> (sFlt-1, soluble endoglin) that mop up placental growth factor (PlGF) and VEGF</div>
+<div><b>Endothelium damaged everywhere</b>Hypertension and leaky vessels throughout the mother's body</div>
+<div><b>Organ damage</b>Kidney: <span class="t">glomerular endotheliosis</span> <span class="d">(swollen glomerular endothelial cells)</span>, proteinuria. Liver and blood: <b>HELLP</b> (haemolysis, elevated liver enzymes, low platelets). Brain: seizures (<b>eclampsia</b>). Placenta: infarcts, fetal growth restriction</div>
+</div>
+<ul><li><b>Definition:</b> new hypertension after 20 weeks plus proteinuria or other maternal organ dysfunction (kidney, liver, neurological, haematological) or uteroplacental dysfunction.</li><li><b>Risk factors:</b> first pregnancy, previous pre-eclampsia, chronic hypertension, CKD, diabetes, APS or SLE, multiple pregnancy, obesity, age over 40, IVF. High-risk women take low-dose <b>aspirin</b> from 12 weeks.</li><li><b>Lab:</b> urine protein:creatinine ratio, FBC (platelets), LFTs, creatinine, urate; <b>PlGF-based testing</b> (low PlGF, or high sFlt-1:PlGF ratio) supports the diagnosis.</li><li><b>Treatment:</b> antihypertensives (labetalol), <b>magnesium sulphate</b> to prevent or treat eclamptic seizures; <b>delivery of the placenta is the only cure</b>.</li></ul>
+<h3>Hydatidiform mole and choriocarcinoma</h3>
+<div class="why"><b>Reason it out: moles are about the paternal genome.</b> The placenta needs paternal genes to grow; the embryo needs maternal genes. A <b>complete mole</b> has <b>only paternal DNA</b> (an empty egg fertilised by one sperm that duplicates, giving 46,XX), so there's massive placental overgrowth with no embryo. A <b>partial mole</b> has <b>two paternal sets plus one maternal</b> (triploid 69,XXY), so there's some fetal tissue and milder placental change. <b>p57</b> is made only from the maternal gene, so it's <b>absent</b> in complete moles: a useful stain.</div>
+<div class="two">
+<div class="box"><h4>Complete mole</h4><p>Diffusely swollen villi ("bunch of grapes"), widespread trophoblast proliferation, no fetus; p57 negative. <b>Very high hCG</b>: vaginal bleeding, uterus large for dates, severe vomiting, early pre-eclampsia, <b>hyperthyroidism</b> (hCG resembles TSH), theca lutein ovarian cysts. About 15 to 20% develop persistent gestational trophoblastic neoplasia.</p></div>
+<div class="box"><h4>Partial mole</h4><p>Triploid; some fetal parts; patchy villous swelling; p57 positive; lower hCG; often presents as a miscarriage. About 0.5 to 1% need further treatment.</p></div>
+</div>
+<p><b>Management:</b> suction evacuation, histology, registration with a UK trophoblastic disease screening centre, and <b>serial hCG</b> until normal (hCG is the tumour marker); avoid pregnancy until follow-up allows.</p>
+<p><b>Choriocarcinoma:</b> a malignant tumour of trophoblast (cytotrophoblast and syncytiotrophoblast, <b>no villi</b>), after a molar pregnancy (about half), miscarriage or even a normal pregnancy. Very high hCG; haemorrhagic; early blood-borne spread to <b>lungs</b> (haemoptysis), vagina, brain, liver. Extremely chemosensitive (methotrexate-based), so cure rates are very high.</p>
+<h3>Vertical transmission of infection</h3>
+<p>Infection passes from mother to baby <b>across the placenta</b>, <b>during delivery</b> or through <b>breast milk</b>. First-trimester infection tends to cause structural defects (organs are forming); later infection causes growth restriction, organ inflammation or neonatal illness.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Infection</th><th>Route</th><th>Consequence and prevention</th></tr></thead><tbody>
+<tr><td>CMV</td><td>Placenta</td><td>Commonest congenital infection: hearing loss, microcephaly, brain calcification</td></tr>
+<tr><td><i>Toxoplasma</i></td><td>Placenta (cat faeces, undercooked meat)</td><td>Hydrocephalus, chorioretinitis, intracranial calcification</td></tr>
+<tr><td>Rubella</td><td>Placenta, early pregnancy</td><td>Cataracts, deafness, heart defects (PDA); MMR before pregnancy</td></tr>
+<tr><td>Parvovirus B19</td><td>Placenta</td><td>Fetal anaemia and hydrops</td></tr>
+<tr><td>VZV</td><td>Placenta or perinatal</td><td>Congenital varicella (early); severe neonatal chickenpox (rash around delivery)</td></tr>
+<tr><td><b>Syphilis</b></td><td>Placenta</td><td>Stillbirth, congenital syphilis; <b>screened antenatally</b>; penicillin</td></tr>
+<tr><td><b>HIV</b></td><td>Placenta, delivery, breast milk</td><td><b>Screened antenatally</b>; maternal ART to an undetectable load (then vaginal birth is possible), neonatal prophylaxis, avoid breastfeeding in the UK: transmission under 0.5%</td></tr>
+<tr><td><b>Hepatitis B</b></td><td>Mainly at delivery</td><td><b>Screened antenatally</b>; vaccine at birth (plus HBIG if high risk) prevents most infections</td></tr>
+<tr><td>HSV</td><td>Delivery</td><td>Neonatal herpes (highest risk with primary infection in late pregnancy: caesarean)</td></tr>
+<tr><td><b>Group B streptococcus</b></td><td>Delivery</td><td>Early-onset neonatal sepsis and meningitis; intrapartum penicillin for risk factors or known carriage</td></tr>
+<tr><td><i>Listeria</i></td><td>Placenta</td><td>Miscarriage, stillbirth, neonatal sepsis; avoid soft cheeses and pâté</td></tr>
+<tr><td>Chlamydia, gonorrhoea</td><td>Delivery</td><td>Neonatal conjunctivitis, pneumonia (chlamydia)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="vulva-cervix" class="band">
+<h2>3. Diseases of the vulva, vagina and cervix</h2>
+<h3>Vulva</h3>
+<div class="two">
+<div class="box"><h4>Non-neoplastic</h4><ul><li><b>Bartholin's cyst</b>: blocked gland duct fills with fluid; if infected, a painful <b>abscess</b> (<i>E. coli</i>, staph, gonococcus); drainage or marsupialisation; biopsy a new mass over 40 to exclude cancer.</li><li><b>Lichen sclerosus</b>: chronic inflammatory (autoimmune-associated) disease, mostly postmenopausal women and girls. Intense itch, white thin "parchment" skin in a figure-of-eight around vulva and anus, scarring (loss of labia minora, narrowing of the introitus). Histology: thin epidermis, glassy (hyalinised) upper dermis with a band of lymphocytes beneath. A small lifetime risk of vulval SCC; potent topical steroids and long-term follow-up.</li></ul></div>
+<div class="box"><h4>Neoplastic</h4><ul><li><span class="t">Vulval intraepithelial neoplasia (VIN)</span>: <b>HPV-associated (HSIL)</b>: younger women, smokers, immunosuppressed, multifocal, p16 positive; or <b>differentiated VIN</b>: HPV-independent, older women with lichen sclerosus, p53 abnormal, higher risk of progressing.</li><li><b>Vulval SCC</b>: the commonest vulval cancer, via either pathway; lump, ulcer, itch, bleeding; spreads to inguinal nodes.</li><li><b>Extramammary Paget's disease</b>: malignant glandular cells (large, pale, mucin-containing) spreading within the vulval epidermis: a red, eczema-like, itchy plaque that doesn't respond to treatment in an older woman; can be linked to an underlying adnexal or internal (anorectal, urothelial) cancer; often recurs.</li><li><b>Malignant melanoma</b>: second commonest vulval cancer; poor prognosis.</li></ul></div>
+</div>
+<h3>Vagina</h3>
+<p>Primary vaginal cancer is rare; spread from the cervix or vulva is commoner and must be excluded. <b>SCC</b> (most; HPV-related, older women). <b>Adenocarcinoma</b>: notably <b>clear cell adenocarcinoma</b> in young women exposed in the womb to diethylstilboestrol (a synthetic oestrogen given to pregnant women decades ago), arising from vaginal adenosis. In young girls, embryonal rhabdomyosarcoma (sarcoma botryoides) forms a grape-like mass.</p>
+<h3>Cervix</h3>
+<p><b>Cervicitis:</b> acute (chlamydia, gonorrhoea, HSV, <i>Trichomonas</i>, <i>Mycoplasma genitalium</i>: discharge, post-coital and contact bleeding) or chronic non-specific inflammation (common). <b>HPV-associated change</b>: koilocytes (low-grade squamous intraepithelial lesion).</p>
+<div class="why"><b>Reason it out: why the transformation zone, and how HPV causes cancer.</b> The <span class="t">transformation zone</span> <span class="d">(where the glandular lining of the cervical canal is replaced by squamous epithelium through metaplasia)</span> contains immature basal cells that are easy for HPV to reach and infect. Most infections are cleared within 1 to 2 years. If <b>high-risk HPV</b> (16, 18, and others) persists, its DNA can integrate into the host genome, often disrupting the viral E2 gene that normally restrains it, so the oncoproteins <b>E6</b> (destroys p53) and <b>E7</b> (inactivates Rb) are overproduced. The cell can't stop dividing or repair its DNA: dysplasia (CIN), then invasion. Co-factors: smoking, immunosuppression (HIV), long-term combined pill, high parity. Strong p16 staining marks HPV-driven lesions.</div>
+<div class="steps">
+<div><b>CIN 1 (LSIL)</b>Dysplasia in the lower third; usually regresses: monitor</div>
+<div><b>CIN 2 and 3 (HSIL)</b>Dysplasia through two-thirds to the full thickness; CIN 3 progresses to cancer in a substantial minority over years: treat with <span class="t">LLETZ</span> <span class="d">(large loop excision of the transformation zone)</span></div>
+<div><b>Invasive carcinoma</b><b>SCC</b> (about 70 to 80%) or <b>adenocarcinoma</b> (about 20%, from glandular cells, precursor CGIN; harder to pick up by cytology; HPV 18 more often)</div>
+</div>
+<p><b>Presentation</b> of cervical cancer: post-coital, intermenstrual or postmenopausal bleeding, discharge; advanced disease blocks the <b>ureters</b> (hydronephrosis, kidney failure: a common cause of death), forms fistulae, and causes pelvic pain. Staged by FIGO; treated with surgery or chemoradiotherapy.</p>
+<h3>HPV vaccination</h3>
+<p>The vaccine contains <span class="t">virus-like particles</span> <span class="d">(empty shells of the L1 capsid protein with no viral DNA, so they can't infect)</span> that induce neutralising antibodies. The UK uses a 9-valent vaccine (types 6, 11, 16, 18, 31, 33, 45, 52, 58) for <b>all children aged 12 to 13</b> (girls and boys), now as a single dose, plus MSM up to 45 at sexual health clinics. Most effective <b>before</b> sexual activity starts; it doesn't treat existing infection, and doesn't cover every high-risk type, so <b>screening is still needed</b>.</p>
+<h3>UK cervical screening programme</h3>
+<div class="steps">
+<div><b>Who</b>Women and people with a cervix aged <b>25 to 64</b>, with routine recall every few years (intervals lengthened as HPV testing is so sensitive)</div>
+<div><b>Primary HPV test</b>A liquid-based sample is first tested for high-risk HPV</div>
+<div><b>HPV negative</b>Return to routine recall: very low risk</div>
+<div><b>HPV positive</b>The same sample has <b>cytology</b>. Abnormal cytology: <b>colposcopy</b>. Normal cytology: repeat HPV test in 12 months; colposcopy if HPV persists</div>
+<div><b>Colposcopy</b>Magnified view with acetic acid (abnormal areas turn white) and iodine; biopsy; LLETZ</div>
+</div>
+<p>Testing for HPV first catches more disease than cytology alone (higher sensitivity) and a negative result is very reassuring, which is why intervals can safely be longer. Self-sampling is being offered to those who don't attend.</p>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+
+<section id="ovary-tube" class="band">
+<h2>4. Diseases of the ovaries and fallopian tubes</h2>
+<h3>Fallopian tubes</h3>
+<ul><li><b>Inflammatory</b>: <span class="t">salpingitis</span> and salpingo-oophoritis as part of <b>pelvic inflammatory disease</b> (chlamydia, gonorrhoea, <i>M. genitalium</i>, anaerobes): tubo-ovarian abscess, hydrosalpinx, scarred tubes causing infertility and ectopic pregnancy (see the kidney and urogenital page).</li><li><b>Neoplastic</b>: many "ovarian" high-grade serous carcinomas actually start in the <b>fimbriated end of the fallopian tube</b> as <span class="t">serous tubal intraepithelial carcinoma (STIC)</span>. That's why risk-reducing surgery in BRCA carriers removes the tubes, and why tubes are often removed at other pelvic operations. Primary peritoneal serous carcinoma behaves the same way.</li></ul>
+<h3>Ectopic pregnancy</h3>
+<div class="why"><b>Reason it out:</b> the embryo is normally moved along the tube by cilia and muscle into the uterus. If the tube is <b>damaged</b> (previous PID especially chlamydia, previous ectopic, tubal surgery), cilia and transport fail, and the embryo implants in the tube (about 95% of ectopics; mostly the ampulla). The tube can't stretch, so it ruptures, typically at 6 to 8 weeks. Other risks: pregnancy with an IUD in place, IVF, smoking.</div>
+<ul><li><b>Presentation:</b> missed period, one-sided pelvic pain, vaginal bleeding (shedding decidua), <b>shoulder tip pain</b> (blood in the abdomen irritating the diaphragm), collapse if ruptured. Any woman of reproductive age with abdominal pain needs a pregnancy test.</li><li><b>Lab:</b> positive hCG; transvaginal ultrasound shows an empty uterus with or without an adnexal mass. <b>Serial hCG</b>: a healthy intrauterine pregnancy roughly doubles every 48 hours; an ectopic usually rises slowly or plateaus. An hCG above about 1,500 IU/L with an empty uterus is strongly suspicious.</li><li><b>Pathology:</b> chorionic villi in the tube, none in the uterine curettings (which may show the decidual Arias-Stella reaction).</li><li><b>Management:</b> methotrexate (stable, unruptured, low hCG), surgery (salpingectomy), or monitoring; rupture is a surgical emergency.</li></ul>
+<h3>Ovarian lesions</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Lesion</th><th>Biology</th><th>Features</th></tr></thead><tbody>
+<tr><td><b>Follicular cysts</b></td><td>Functional: a follicle fails to rupture and keeps filling with fluid (corpus luteum cysts can bleed)</td><td>Usually under 5 cm, resolve over 1 to 2 cycles; can cause pain, torsion or rupture with bleeding</td></tr>
+<tr><td><b>Epithelial tumours</b></td><td>About 90% of ovarian cancers. Graded as <b>benign</b> (cystadenoma), <b>borderline</b> (proliferation and atypia but <b>no stromal invasion</b>; younger women, good prognosis) or <b>malignant</b></td><td>See types below</td></tr>
+<tr><td>Serous</td><td>Commonest. <b>Low-grade serous carcinoma</b> develops from borderline tumours (KRAS, BRAF; slow). <b>High-grade serous carcinoma</b>: the commonest and most lethal; tubal origin; <b>TP53</b> mutated in almost all; BRCA-associated</td><td>Usually advanced at diagnosis: vague bloating, early satiety, urinary frequency, abdominal swelling (ascites), pelvic mass; spreads across the peritoneum (omental "cake"). <b>CA-125 plus ultrasound</b> (risk of malignancy index); NICE advises CA-125 in women over 50 with persistent bloating or similar symptoms. Psammoma bodies; WT1 and PAX8 positive</td></tr>
+<tr><td>Mucinous</td><td>Large multiloculated cysts filled with mucus; usually benign or borderline</td><td>Can be huge. Exclude spread from the gut, especially the <b>appendix</b> (<span class="t">pseudomyxoma peritonei</span> <span class="d">(abdomen filling with jelly-like mucin)</span>)</td></tr>
+<tr><td>Endometrioid and clear cell</td><td>Often arise from <b>endometriosis</b> (ARID1A, PTEN); endometrioid linked to Lynch</td><td>&nbsp;</td></tr>
+<tr><td><b>Mature cystic teratoma (dermoid cyst)</b></td><td>The commonest ovarian tumour in young women; benign germ cell tumour containing tissues from two or more germ layers: skin, <b>hair</b>, sebaceous material, <b>teeth</b>, bone, neural tissue, thyroid</td><td>Bilateral in about 10 to 15%. Complications: <b>torsion</b> (heavy), rupture (chemical peritonitis), rare malignant change (usually SCC in older women), <b>hyperthyroidism</b> if mostly thyroid (struma ovarii), <b>anti-NMDA receptor encephalitis</b> (antibodies against its neural tissue). Typical ultrasound appearance; cystectomy</td></tr>
+<tr><td>Other germ cell tumours</td><td>Young women: dysgerminoma (ovarian seminoma), yolk sac tumour (<b>AFP</b>), immature teratoma</td><td>Chemosensitive; markers AFP, hCG, LDH</td></tr>
+<tr><td><b>Sex cord-stromal tumours</b></td><td><b>Granulosa cell tumour</b> makes <b>oestrogen</b> (inhibin is a marker; Call-Exner bodies, coffee-bean nuclei; FOXL2): endometrial hyperplasia or cancer, postmenopausal bleeding, early puberty in girls. <b>Fibroma/thecoma</b>: <span class="t">Meigs syndrome</span> <span class="d">(fibroma with ascites and pleural effusion, resolving after removal)</span>. <b>Sertoli-Leydig</b>: androgens, virilisation</td><td>&nbsp;</td></tr>
+<tr><td><b>Metastatic tumours</b></td><td>Stomach (<b>Krukenberg</b>: signet ring cells), colorectal, appendix, breast (lobular)</td><td>Often bilateral; look for a primary</td></tr>
+<tr><td><b>Endometriosis</b></td><td>Endometrial glands and stroma <b>outside the uterus</b>: ovaries (<span class="t">endometrioma</span> or "chocolate cyst", full of old blood), pouch of Douglas, uterosacral ligaments, peritoneum. Theories: retrograde menstruation, metaplasia, spread via lymph or blood</td><td>Deposits bleed each cycle, causing inflammation, scarring and adhesions: painful periods, <b>deep dyspareunia</b>, painful defecation, chronic pelvic pain, <b>infertility</b>. Laparoscopy diagnoses it; histology shows glands, stroma and haemosiderin-laden macrophages. CA-125 can be mildly raised. Linked to endometrioid and clear cell carcinoma. Hormonal suppression or surgery</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 58-year-old obese woman with type 2 diabetes and no children has postmenopausal bleeding. Ultrasound shows endometrium of 12 mm. What is the most likely underlying process?",["Atrophic endometrium","Unopposed oestrogen causing hyperplasia or endometrioid carcinoma","Cervical ectropion","Adenomyosis","Fibroid degeneration"],1,"Fat converts androgens to oestrogen; with no progesterone after menopause, the endometrium is stimulated unopposed. Obesity, diabetes and nulliparity are classic risks. Biopsy or hysteroscopy is needed."],
+q2:["A woman taking tamoxifen for breast cancer develops postmenopausal bleeding. Why?",["Tamoxifen is a pure oestrogen blocker everywhere","Tamoxifen is a partial oestrogen agonist in the endometrium, causing polyps, hyperplasia and cancer","Tamoxifen causes thrombocytopenia","Tamoxifen thins the cervix","It is coincidental"],1,"Tamoxifen blocks oestrogen receptors in breast tissue but partly stimulates them in the endometrium. Postmenopausal bleeding on tamoxifen must be investigated."],
+q3:["A 45-year-old has heavy, painful periods and a uniformly enlarged, tender, globular uterus. MRI shows a thickened junctional zone. What is the diagnosis?",["Leiomyosarcoma","Adenomyosis","Endometrial polyp","Endometritis","Ovarian cyst"],1,"Adenomyosis is endometrial tissue within the myometrium that bleeds each cycle inside the muscle, causing a bulky, tender uterus with heavy painful periods."],
+q4:["A 32-year-old in her first pregnancy has BP 165/110 at 34 weeks, proteinuria, platelets 80 and raised ALT. What is the underlying cause of the disease?",["Primary kidney disease","Failed remodelling of spiral arteries, causing placental ischaemia and anti-angiogenic factors that damage maternal endothelium","Autoimmune hepatitis","Gestational diabetes","Thrombotic thrombocytopenic purpura"],1,"Pre-eclampsia with HELLP features. Poor trophoblast invasion leaves narrow spiral arteries; the ischaemic placenta releases sFlt-1, causing widespread endothelial dysfunction. Delivery of the placenta is curative; magnesium prevents seizures."],
+q5:["At 11 weeks, a woman has heavy bleeding, severe vomiting, a uterus large for dates and very high hCG. Evacuation shows diffusely swollen villi, no fetal tissue, and negative p57 staining. What is the genetic basis?",["Triploid 69,XXY with maternal and paternal genes","Diploid with only paternal DNA (empty egg fertilised by one sperm that duplicated)","Trisomy 16","Normal diploid with maternal and paternal DNA","45,X"],1,"Complete mole: all-paternal genome, so no embryo and abundant trophoblast. p57 is expressed only from the maternal allele, so it's absent. Follow up with serial hCG."],
+q6:["A pregnant woman is HIV positive with an undetectable viral load on ART. Which statement is correct?",["She must have a caesarean section","Vaginal delivery is possible; the baby receives post-exposure prophylaxis and breastfeeding is generally avoided in the UK","Transmission risk is about 25%","The baby needs no follow-up","ART should stop in pregnancy"],1,"With a suppressed viral load, transmission risk is under 0.5% and vaginal birth is an option. Neonatal prophylaxis and formula feeding further reduce risk."],
+q7:["Why does cervical neoplasia almost always arise in the transformation zone?",["It has no blood supply","Its immature metaplastic basal cells are readily accessible to HPV infection","It's covered by keratin","It contains no epithelium","Oestrogen receptors are absent there"],1,"The transformation zone, where glandular epithelium becomes squamous by metaplasia, exposes immature basal cells that HPV can infect. That's where CIN and cancer arise and what LLETZ removes."],
+q8:["A cervical screening sample is high-risk HPV positive with normal cytology. What happens next?",["Immediate LLETZ","Routine recall in several years","Repeat HPV test in 12 months; colposcopy if HPV persists","Hysterectomy","No further action ever"],2,"HPV positive with normal cytology means many infections will clear. Retesting at 12 months, with colposcopy if HPV persists, identifies the persistent infections that carry risk."],
+q9:["How does high-risk HPV cause cervical cancer at the molecular level?",["E6 inactivates Rb and E7 activates p53","E6 promotes degradation of p53 and E7 inactivates Rb","HPV activates KRAS","HPV deletes BRCA1","HPV causes trisomy"],1,"Integrated HPV DNA drives overexpression of E6 (which targets p53 for degradation) and E7 (which inactivates Rb). Cells divide uncontrollably and can't repair DNA. p16 overexpression is a marker."],
+q10:["A 70-year-old woman has intense vulval itch and white, thin, crinkled skin around the vulva and anus with loss of the labia minora. Biopsy shows a hyalinised upper dermis with a band of lymphocytes beneath. What is the diagnosis, and what is the long-term risk?",["Candida; none","Lichen sclerosus; a small risk of vulval squamous cell carcinoma","Extramammary Paget's; adenocarcinoma","Psoriasis; arthritis","Bartholin's cyst; abscess"],1,"Lichen sclerosus causes scarring and itch, with characteristic histology. It carries a small risk of HPV-independent vulval SCC (via differentiated VIN), so long-term follow-up and potent topical steroids are needed."],
+q11:["A woman with previous chlamydia PID has 7 weeks of amenorrhoea, left iliac fossa pain and shoulder tip pain. hCG is 2,400 IU/L and the uterus is empty on transvaginal ultrasound. What is the likely diagnosis and why did it happen?",["Miscarriage; chromosomal abnormality","Ectopic pregnancy; tubal damage impaired transport of the embryo","Molar pregnancy; paternal genome","Ovarian torsion; dermoid","Appendicitis"],1,"With hCG above about 1,500 and no intrauterine pregnancy, an ectopic is likely. PID scars the tube and damages cilia. Shoulder tip pain suggests haemoperitoneum: emergency."],
+q12:["A 60-year-old has bloating, early satiety, ascites and a pelvic mass. CA-125 is 850. Biopsy shows high-grade serous carcinoma with TP53 mutation. Where does this tumour most often originate?",["Ovarian surface stroma","Fimbrial end of the fallopian tube (STIC)","Endometrium","Cervix","Appendix"],1,"Most high-grade serous carcinomas begin as serous tubal intraepithelial carcinoma in the fallopian tube fimbria, which is why risk-reducing surgery in BRCA carriers includes the tubes."],
+q13:["A 24-year-old has sudden severe pelvic pain. Ultrasound shows an ovarian cyst containing fat and calcification (teeth). What is the most likely diagnosis and complication?",["Endometrioma; rupture","Mature cystic teratoma (dermoid) with torsion","Granulosa cell tumour; bleeding","Follicular cyst; infection","Krukenberg tumour; metastasis"],1,"A dermoid cyst contains tissues from several germ layers (fat, hair, teeth). Its weight makes torsion likely, causing sudden severe pain: surgical emergency."],
+q14:["A 62-year-old has postmenopausal bleeding, a thickened endometrium on biopsy showing atypical hyperplasia, and a solid ovarian mass with raised inhibin. What links these?",["Serous carcinoma","Granulosa cell tumour secreting oestrogen","Mature cystic teratoma","Krukenberg tumour","Endometriosis"],1,"Granulosa cell tumours make oestrogen, which stimulates the endometrium unopposed, causing hyperplasia or carcinoma. Inhibin is the tumour marker."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Adenomyosis","Endometrium within the myometrium"],["Atypical hyperplasia","Endometrial hyperplasia with atypia; high cancer risk"],["CIN","Cervical intraepithelial neoplasia, graded 1 to 3"],["Complete mole","All-paternal diploid conception with no embryo"],["Endometrioma","Ovarian endometriosis cyst full of old blood"],["HELLP","Haemolysis, elevated liver enzymes, low platelets"],["LLETZ","Loop excision of the cervical transformation zone"],["Lichen sclerosus","Scarring inflammatory vulval disease"],["Placenta accreta","Placenta invading the myometrium"],["Pseudomyxoma peritonei","Mucinous ascites, usually from an appendiceal tumour"],["STIC","Serous tubal intraepithelial carcinoma, precursor of high-grade serous cancer"],["Transformation zone","Area of squamous metaplasia on the cervix where neoplasia arises"],["VIN","Vulval intraepithelial neoplasia"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

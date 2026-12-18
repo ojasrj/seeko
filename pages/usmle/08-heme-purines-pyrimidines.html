@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep dive: heme, purines and pyrimidines (USMLE Step 1)</title>
+<meta name="claude:search" content="USMLE Step 1 deep dive into heme and nucleotide metabolism from first principles: heme synthesis, ALA synthase, ALA dehydratase, porphobilinogen deaminase, acute intermittent porphyria, porphyria cutanea tarda, lead poisoning, basophilic stippling, chelation, heme breakdown and bilirubin, purine and pyrimidine synthesis, PRPP, carbamoyl phosphate synthetase II, ribonucleotide reductase, thymidylate synthase, dihydrofolate reductase, methotrexate, leucovorin, 5-fluorouracil, hydroxyurea, mycophenolate, leflunomide, azathioprine and 6-mercaptopurine, salvage, HGPRT, Lesch-Nyhan, adenosine deaminase, xanthine oxidase, allopurinol, rasburicase. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Heme, purines and pyrimidines, step by step</h1>
+<p>A deep dive from the <a href="https://claude.ai/artifact/YGRA4Ptr8QSy8sA7i6xw7e" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">Biochemistry, genetics and nutrition</a> page. Two assembly lines that Step 1 loves: the one that builds <b>heme</b> (where blocks cause porphyrias and lead poisoning) and the ones that build <b>DNA and RNA letters</b> (where most chemotherapy, immunosuppressants and gout drugs act).</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#heme">Building heme</a><a href="#bilirubin">Breaking heme down: bilirubin</a><a href="#nucleotides">Building DNA and RNA letters</a><a href="#salvage">Recycling and breaking down purines</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#heme">Building heme</a><a href="#bilirubin">Breaking heme down: bilirubin</a><a href="#nucleotides">Building DNA and RNA letters</a><a href="#salvage">Recycling and breaking down purines</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="heme">
+<h2>1. Building heme</h2>
+<p>Heme is an iron-containing ring that carries oxygen (hemoglobin, myoglobin) and electrons (cytochromes). About 85% is made in <b>bone marrow</b> and 15% in the <b>liver</b> (for cytochrome P450 enzymes). The pathway starts and ends in mitochondria, with the middle in the cytoplasm.</p>
+<figure>
+<svg viewBox="0 0 720 400" width="100%" role="img" aria-label="Heme synthesis pathway with enzymes and associated diseases">
+<defs><marker id="h1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="0" y="8" width="720" height="88" class="ftb" opacity=".55"/><rect x="0" y="100" width="720" height="180" class="fc"/><rect x="0" y="284" width="720" height="92" class="ftb" opacity=".55"/>
+<text x="10" y="26" class="small">MITOCHONDRION</text><text x="10" y="118" class="small">CYTOPLASM</text><text x="10" y="302" class="small">MITOCHONDRION</text>
+<g class="fp"><rect x="200" y="20" width="190" height="28" rx="8"/><rect x="200" y="66" width="190" height="28" rx="8"/><rect x="200" y="112" width="190" height="28" rx="8"/><rect x="200" y="158" width="190" height="28" rx="8"/><rect x="200" y="204" width="190" height="28" rx="8"/><rect x="200" y="250" width="190" height="28" rx="8"/><rect x="200" y="296" width="190" height="28" rx="8"/></g>
+<rect x="200" y="342" width="190" height="28" rx="8" class="fr"/>
+<g text-anchor="middle" class="hd"><text x="295" y="39">Glycine + succinyl-CoA</text><text x="295" y="85">ALA</text><text x="295" y="131">Porphobilinogen</text><text x="295" y="177">Hydroxymethylbilane</text><text x="295" y="223">Uroporphyrinogen III</text><text x="295" y="269">Coproporphyrinogen III</text><text x="295" y="315">Protoporphyrin IX</text><text x="295" y="361" style="fill:#fff">Heme</text></g>
+<g class="sk" stroke-width="2" marker-end="url(#h1)"><line x1="260" y1="48" x2="260" y2="64"/><line x1="260" y1="94" x2="260" y2="110"/><line x1="260" y1="140" x2="260" y2="156"/><line x1="260" y1="186" x2="260" y2="202"/><line x1="260" y1="232" x2="260" y2="248"/><line x1="260" y1="278" x2="260" y2="294"/><line x1="260" y1="324" x2="260" y2="340"/></g>
+<g class="small"><text x="400" y="60" font-weight="700">★ ALA synthase (B6)</text><text x="400" y="106">ALA dehydratase</text><text x="400" y="152">PBG deaminase</text><text x="400" y="198">UROgen III synthase</text><text x="400" y="244">UROgen decarboxylase</text><text x="400" y="290">coproporphyrinogen oxidase</text><text x="400" y="336">ferrochelatase (+ Fe²⁺)</text></g>
+<g class="small" font-weight="700" transform="translate(-8 0)"><text x="560" y="60">sideroblastic anemia</text><text x="560" y="106">lead</text><text x="560" y="152">acute intermittent</text><text x="560" y="166">porphyria</text><text x="560" y="198">congenital</text><text x="560" y="212">erythropoietic porphyria</text><text x="560" y="244">porphyria cutanea tarda</text><text x="560" y="336">lead; erythropoietic</text><text x="560" y="350">protoporphyria</text></g>
+<path d="M198 356 C110 356 110 34 196 34" class="sm" stroke-width="2" fill="none" stroke-dasharray="5 4" marker-end="url(#h1)"/>
+<text x="20" y="195" class="small">heme (and glucose)</text><text x="20" y="211" class="small">switch off ALA synthase</text>
+</svg>
+<figcaption>★ = rate-limiting step. Bold labels on the right = what goes wrong at each enzyme.</figcaption>
+</figure>
+<div class="why"><b>Reason it out: why some porphyrias hurt and others burn.</b> The early intermediates <b>ALA and porphobilinogen</b> (before the ring is closed) are <b>neurotoxic</b>: a block early in the pathway causes abdominal pain, neuropathy and psychiatric symptoms, but no skin problems. The later <b>porphyrins</b> (closed rings) absorb light and generate reactive oxygen in the skin: a block late in the pathway causes <b>photosensitive blistering</b>. Where the block sits predicts the clinical picture.</div>
+<div class="why"><b>Reason it out: why attacks follow drugs, alcohol and dieting.</b> Heme normally switches off ALA synthase. Drugs that induce liver cytochrome P450 (barbiturates, some anticonvulsants, rifampin, alcohol) use up heme to make more P450, releasing the brake, so ALA synthase speeds up and pours intermediates against the block. Fasting also induces ALA synthase. Treatment works backwards: <b>IV hemin</b> (replaces heme, restoring the brake) and <b>glucose</b> (suppresses ALA synthase).</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Enzyme</th><th>Picture</th><th>Lab findings</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Acute intermittent porphyria</b></td><td data-l="Enzyme"><b>Porphobilinogen deaminase</b> (AD)</td><td data-l="Picture">Attacks of the 5 Ps: <b>P</b>ainful abdomen, <b>P</b>ort-wine urine, <b>P</b>olyneuropathy, <b>P</b>sychological disturbance, <b>P</b>recipitated by drugs, alcohol, fasting or menstruation. <b>No photosensitivity</b>. Often women, young adults</td><td data-l="Labs"><b>High urine porphobilinogen</b> and ALA during attacks; urine darkens on standing</td></tr>
+<tr><td data-l="Disorder"><b>Porphyria cutanea tarda</b> (most common)</td><td data-l="Enzyme"><b>Uroporphyrinogen decarboxylase</b></td><td data-l="Picture"><b>Blistering, fragile skin on sun-exposed areas</b> (backs of hands), hyperpigmentation, <b>increased facial hair</b>, tea-colored urine. Triggered by <b>hepatitis C</b>, alcohol, iron overload, estrogens, HIV</td><td data-l="Labs">High urine uroporphyrin; pink-red fluorescence under UV light. Treat: phlebotomy, low-dose hydroxychloroquine, treat hepatitis C</td></tr>
+<tr><td data-l="Disorder"><b>Lead poisoning</b></td><td data-l="Enzyme"><b>ALA dehydratase</b> and <b>ferrochelatase</b></td><td data-l="Picture">See below</td><td data-l="Labs">High ALA; high <b>zinc protoporphyrin</b> (zinc gets inserted instead of iron)</td></tr>
+<tr><td data-l="Disorder"><b>Sideroblastic anemia</b></td><td data-l="Enzyme"><b>ALA synthase</b> (X-linked), or acquired: B6 deficiency (isoniazid), alcohol, lead, copper deficiency, myelodysplasia</td><td data-l="Picture">Microcytic anemia: iron enters mitochondria but can't be put into heme</td><td data-l="Labs"><b>Ringed sideroblasts</b> (iron-filled mitochondria around the nucleus) on Prussian blue stain; high iron and ferritin. Hereditary form often responds to B6</td></tr>
+</tbody></table></div>
+<h3>Lead poisoning</h3>
+<div class="two">
+<div class="box"><h4>Sources</h4>Old house paint (chips, dust during renovation), old water pipes, imported ceramics and folk remedies, battery recycling, shooting ranges, retained bullets. Children absorb more lead and eat paint chips (<span class="t">pica</span> <span class="d">(eating non-food items)</span>).</div>
+<div class="box"><h4>Features ("LEAD")</h4><b>L</b>ead lines on gums and in long bone metaphyses on X-ray. <b>E</b>ncephalopathy (children: learning and behavior problems, seizures) and <b>E</b>rythrocyte basophilic stippling. <b>A</b>bdominal colic and microcytic <b>A</b>nemia. <b>D</b>rops: wrist and foot drop (motor neuropathy, adults). Also hypertension, gout and kidney damage.</div>
+</div>
+<p><b>Chelation</b>: <b>succimer</b> (oral, children with moderate levels); <b>EDTA</b> plus <b>dimercaprol</b> for severe poisoning or encephalopathy. Removing the source matters most.</p>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="bilirubin" class="band">
+<h2>2. Breaking heme down: bilirubin</h2>
+<div class="steps"><div><b>Macrophages</b> (spleen)Old red cells eaten; <b>heme oxygenase</b> opens the ring to biliverdin (green), releasing CO and iron</div><div><b>Bilirubin</b>Biliverdin reductase makes bilirubin (yellow): <b>unconjugated</b>, fat-soluble, carried on albumin</div><div><b>Liver</b><b>UDP-glucuronosyltransferase</b> conjugates it, making it water-soluble</div><div><b>Bile and gut</b>Bacteria turn it into urobilinogen; most becomes <b>stercobilin</b> (brown stool); some is reabsorbed and excreted as urobilin (yellow urine)</div></div>
+<div class="why"><b>Reason it out: jaundice type from the step that fails.</b> Too much heme broken down (hemolysis) or poor conjugation (Gilbert, Crigler-Najjar, newborns): <b>unconjugated</b> bilirubin rises, which can't be excreted in urine (bound to albumin, fat-soluble), so urine isn't dark, but it can cross the newborn blood-brain barrier (kernicterus). Blocked bile flow (stones, cancer, Dubin-Johnson): <b>conjugated</b> bilirubin backs up into blood and spills into urine (<b>dark urine</b>), while stool loses its pigment (<b>pale stool</b>) and urine urobilinogen falls. Bruises change color purple to green to yellow as heme becomes biliverdin then bilirubin.</div>
+</section>
+
+<section id="nucleotides" class="band">
+<h2>3. Building DNA and RNA letters</h2>
+<p>Nucleotides are a base plus a ribose sugar (from the pentose phosphate pathway, as <b>PRPP</b>) plus phosphate. The two families are built in opposite orders.</p>
+<div class="two">
+<div class="box"><h4>Pyrimidines (C, T, U): base first</h4>Glutamine + CO2 → carbamoyl phosphate (<b>carbamoyl phosphate synthetase II</b>, cytoplasm, rate-limiting) → + aspartate → dihydroorotate → <b>orotate</b> (dihydroorotate dehydrogenase) → attached to PRPP and made into <b>UMP</b> (UMP synthase; deficient in orotic aciduria) → UDP → CTP, or dUMP → <b>dTMP</b> (thymidylate synthase).</div>
+<div class="box"><h4>Purines (A, G): built on the sugar</h4>The ring is assembled piece by piece directly on PRPP, using <b>glycine, aspartate, glutamine, CO2 and folate</b> (rate-limiting: glutamine-PRPP amidotransferase) → <b>IMP</b>, the parent purine → AMP, or GMP via <b>IMP dehydrogenase</b>. Expensive, so cells also <b>recycle</b> bases (salvage).</div>
+</div>
+<div class="pearl"><b>Telling the two carbamoyl phosphate synthetases apart:</b> CPS <b>I</b> is in mitochondria, uses ammonia and starts the urea cycle (needs N-acetylglutamate). CPS <b>II</b> is in the cytoplasm, uses glutamine and starts pyrimidine synthesis. That's why OTC deficiency spills mitochondrial carbamoyl phosphate into pyrimidine synthesis, raising orotic acid.</div>
+<h3>Deoxy and thymine: the steps chemotherapy targets</h3>
+<ul>
+<li><b>Ribonucleotide reductase</b> removes an oxygen from ribose to make the deoxyribose of DNA (rate-limiting for DNA synthesis).</li>
+<li><b>Thymidylate synthase</b> converts dUMP to dTMP (thymine, the DNA-only base), using a methyl group from <b>N5,N10-methylene tetrahydrofolate</b>, which becomes dihydrofolate (DHF).</li>
+<li><b>Dihydrofolate reductase (DHFR)</b> regenerates tetrahydrofolate (THF) from DHF. Without it, folate is trapped as DHF and thymine production stops.</li>
+</ul>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Target</th><th>Use</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Methotrexate</b></td><td data-l="Target">Human <b>DHFR</b></td><td data-l="Use">Cancers, rheumatoid arthritis, psoriasis, ectopic pregnancy</td><td data-l="Know">Myelosuppression, mucositis, liver fibrosis, pneumonitis, teratogenic. Rescue with <b>leucovorin</b> (folinic acid), a reduced folate that bypasses DHFR</td></tr>
+<tr><td data-l="Drug"><b>Trimethoprim, pyrimethamine</b></td><td data-l="Target">Bacterial and protozoal DHFR</td><td data-l="Use">UTIs, Pneumocystis (with sulfamethoxazole); toxoplasmosis</td><td data-l="Know">Mild human DHFR effect: megaloblastic anemia, hyperkalemia (trimethoprim)</td></tr>
+<tr><td data-l="Drug"><b>5-fluorouracil</b> (and capecitabine)</td><td data-l="Target"><b>Thymidylate synthase</b> (as 5-FdUMP)</td><td data-l="Use">Colorectal and other solid tumors; topical for actinic keratoses</td><td data-l="Know">Myelosuppression, mucositis, hand-foot syndrome. Leucovorin <b>enhances</b> 5-FU (stabilizes its binding), the opposite of its role with methotrexate</td></tr>
+<tr><td data-l="Drug"><b>Hydroxyurea</b></td><td data-l="Target"><b>Ribonucleotide reductase</b></td><td data-l="Use">Sickle cell disease (raises fetal hemoglobin), myeloproliferative disorders</td><td data-l="Know">Myelosuppression, macrocytosis</td></tr>
+<tr><td data-l="Drug"><b>Leflunomide</b></td><td data-l="Target"><b>Dihydroorotate dehydrogenase</b> (pyrimidine synthesis)</td><td data-l="Use">Rheumatoid arthritis</td><td data-l="Know">Hepatotoxic, teratogenic</td></tr>
+<tr><td data-l="Drug"><b>Mycophenolate</b></td><td data-l="Target"><b>IMP dehydrogenase</b> (GMP synthesis)</td><td data-l="Use">Transplant rejection, lupus nephritis</td><td data-l="Know">GI upset, myelosuppression, teratogenic. Ribavirin also inhibits IMP dehydrogenase</td></tr>
+<tr><td data-l="Drug"><b>6-mercaptopurine, azathioprine</b> (prodrug)</td><td data-l="Target">Purine analog: blocks de novo purine synthesis; activated by <b>HGPRT</b></td><td data-l="Use">ALL, IBD, transplant</td><td data-l="Know">Broken down by <b>xanthine oxidase</b> and <b>TPMT</b>: allopurinol, or low TPMT activity (genetic), causes severe myelosuppression</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why mycophenolate targets lymphocytes.</b> Most cells can recycle purines through salvage, but activated <b>T and B lymphocytes</b> rely heavily on <b>de novo</b> purine synthesis to divide. Blocking IMP dehydrogenase therefore starves proliferating lymphocytes of guanine nucleotides while sparing most other tissues.</div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="salvage" class="band">
+<h2>4. Recycling and breaking down purines</h2>
+<figure>
+<svg viewBox="0 0 700 230" width="100%" role="img" aria-label="Purine breakdown to uric acid and salvage by HGPRT">
+<defs><marker id="p1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<g class="fp"><rect x="10" y="40" width="80" height="30" rx="8"/><rect x="120" y="40" width="95" height="30" rx="8"/><rect x="250" y="40" width="80" height="30" rx="8"/><rect x="365" y="40" width="110" height="30" rx="8"/><rect x="510" y="40" width="80" height="30" rx="8"/></g>
+<rect x="605" y="40" width="85" height="30" rx="8" class="fr"/>
+<g text-anchor="middle" class="hd"><text x="50" y="60">AMP</text><text x="167" y="60">Adenosine</text><text x="290" y="60">Inosine</text><text x="420" y="60">Hypoxanthine</text><text x="550" y="60">Xanthine</text><text x="647" y="60" style="fill:#fff">Uric acid</text></g>
+<g class="sk" stroke-width="2" marker-end="url(#p1)"><line x1="90" y1="55" x2="117" y2="55"/><line x1="215" y1="55" x2="247" y2="55"/><line x1="330" y1="55" x2="362" y2="55"/><line x1="475" y1="55" x2="507" y2="55"/><line x1="590" y1="55" x2="602" y2="55"/></g>
+<text x="218" y="30" class="small" font-weight="700">ADA</text><text x="470" y="30" class="small" font-weight="700">xanthine oxidase</text><text x="470" y="18" class="small">(allopurinol, febuxostat block)</text>
+<rect x="365" y="150" width="110" height="30" rx="8" class="ftb"/><text x="420" y="170" text-anchor="middle" class="hd">IMP</text>
+<rect x="510" y="150" width="80" height="30" rx="8" class="ftb"/><text x="550" y="170" text-anchor="middle" class="hd">GMP</text>
+<rect x="510" y="95" width="80" height="30" rx="8" class="fp"/><text x="550" y="115" text-anchor="middle" class="hd">Guanine</text>
+<g class="st" stroke-width="2.5" marker-end="url(#p1)"><line x1="420" y1="72" x2="420" y2="147"/><line x1="550" y1="127" x2="550" y2="147"/></g>
+<line x1="550" y1="93" x2="550" y2="73" class="sk" stroke-width="2" marker-end="url(#p1)"/>
+<text x="428" y="115" class="small" font-weight="700">HGPRT salvage</text><text x="560" y="142" class="small">HGPRT</text>
+<text x="620" y="105" class="small">rasburicase →</text><text x="620" y="121" class="small">allantoin</text>
+<text x="10" y="215" class="small">Green = salvage (recycling bases back into nucleotides). Lose HGPRT and bases go to uric acid instead, while de novo synthesis speeds up.</text>
+</svg>
+<figcaption>Humans lack uricase, so uric acid is the end product. Rasburicase (recombinant uricase) converts it to soluble allantoin.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder or drug</th><th>Mechanism</th><th>Result</th></tr></thead><tbody>
+<tr><td data-l="Item"><b>Lesch-Nyhan syndrome</b></td><td data-l="Mechanism">No HGPRT (X-linked): bases can't be recycled; PRPP builds up and drives more de novo purine synthesis</td><td data-l="Result">Massive <b>uric acid</b> (gout, kidney stones, orange crystals in diapers), <b>self-mutilation</b>, dystonia, intellectual disability. Allopurinol helps the uric acid only</td></tr>
+<tr><td data-l="Item"><b>Adenosine deaminase deficiency</b></td><td data-l="Mechanism">Adenosine and deoxyadenosine build up as <b>dATP</b>, which inhibits ribonucleotide reductase</td><td data-l="Result">Rapidly dividing <b>lymphocytes</b> can't make DNA and die: <b>SCID</b> (autosomal recessive). Treated by enzyme replacement, stem cell transplant or gene therapy</td></tr>
+<tr><td data-l="Item"><b>Allopurinol, febuxostat</b></td><td data-l="Mechanism">Inhibit <b>xanthine oxidase</b></td><td data-l="Result">Lower uric acid (gout prevention, tumor lysis prevention). Allopurinol raises azathioprine and 6-MP levels (dangerous); allopurinol can cause severe skin reactions (HLA-B*58:01)</td></tr>
+<tr><td data-l="Item"><b>Rasburicase</b></td><td data-l="Mechanism">Recombinant uricase: uric acid → allantoin</td><td data-l="Result">Rapidly lowers uric acid in <b>tumor lysis syndrome</b>; contraindicated in <b>G6PD deficiency</b> (its by-product hydrogen peroxide causes hemolysis)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 26-year-old woman has severe abdominal pain, weakness in her arms and agitation 3 days after starting a barbiturate. Her abdominal exam is soft and nontender, and her urine darkens when left in the light. She has no skin lesions. What is the most appropriate treatment?",["Phlebotomy","Intravenous hemin and glucose","Hydroxychloroquine","Iron supplementation","Succimer"],1,"Acute intermittent porphyria (PBG deaminase deficiency): the barbiturate induced P450, using up heme and releasing ALA synthase from inhibition. Hemin restores feedback inhibition and glucose suppresses ALA synthase. Phlebotomy and hydroxychloroquine treat porphyria cutanea tarda; succimer treats lead."],
+q2:["A 50-year-old man with chronic hepatitis C has fragile skin and painless blisters on the backs of his hands, with increased hair on his cheeks. His urine fluoresces pink under a Wood's lamp. Which enzyme is deficient?",["ALA synthase","Uroporphyrinogen decarboxylase","Porphobilinogen deaminase","Ferrochelatase","ALA dehydratase"],1,"Porphyria cutanea tarda: uroporphyrins (late, light-reactive ring intermediates) accumulate, causing photosensitive blistering. Hepatitis C, alcohol and iron overload are triggers. PBG deaminase deficiency causes neurovisceral attacks without skin lesions."],
+q3:["A 3-year-old living in a house built in 1940 is irritable, constipated and anemic. The blood film shows microcytic red cells with coarse basophilic stippling. Which enzymes are inhibited?",["ALA synthase and UROgen decarboxylase","ALA dehydratase and ferrochelatase","PBG deaminase and heme oxygenase","Ferrochelatase and UROgen III synthase","Heme oxygenase and biliverdin reductase"],1,"Lead inhibits ALA dehydratase (ALA builds up) and ferrochelatase (zinc protoporphyrin rises), causing microcytic anemia. It also inhibits rRNA breakdown, leaving ribosomal clumps seen as basophilic stippling."],
+q4:["A patient receiving high-dose methotrexate for osteosarcoma is given leucovorin 24 hours later. How does leucovorin protect normal cells?",["It inhibits methotrexate uptake into cells","It provides reduced folate that bypasses dihydrofolate reductase","It activates thymidylate synthase","It increases methotrexate excretion","It inhibits ribonucleotide reductase"],1,"Methotrexate blocks DHFR, trapping folate as dihydrofolate. Leucovorin (folinic acid) is already reduced, so it restores tetrahydrofolate without DHFR, rescuing normal cells. With 5-FU, leucovorin instead enhances the drug's effect."],
+q5:["A 62-year-old man with colon cancer receives a drug that forms a covalent complex with thymidylate synthase and folate, depleting dTMP. Which drug is this?",["Methotrexate","5-fluorouracil","Hydroxyurea","Mycophenolate","6-mercaptopurine"],1,"5-FU is converted to 5-FdUMP, which forms a stable complex with thymidylate synthase and N5,N10-methylene THF, stopping thymidine production. Methotrexate inhibits DHFR; hydroxyurea ribonucleotide reductase; mycophenolate IMP dehydrogenase; 6-MP de novo purine synthesis."],
+q6:["A 14-year-old with sickle cell disease has frequent pain crises. He starts a drug that increases fetal hemoglobin. What is the drug's primary mechanism?",["Inhibits thymidylate synthase","Inhibits ribonucleotide reductase","Inhibits IMP dehydrogenase","Inhibits xanthine oxidase","Inhibits dihydroorotate dehydrogenase"],1,"Hydroxyurea inhibits ribonucleotide reductase, and by stressing erythroid precursors it increases fetal hemoglobin, which doesn't sickle. The other enzymes are targets of 5-FU, mycophenolate, allopurinol and leflunomide."],
+q7:["A kidney transplant recipient takes a drug that selectively inhibits lymphocyte proliferation because lymphocytes depend on de novo guanine nucleotide synthesis. Which enzyme does it inhibit?",["Dihydrofolate reductase","IMP dehydrogenase","Adenosine deaminase","HGPRT","Thymidylate synthase"],1,"Mycophenolate inhibits IMP dehydrogenase, blocking GMP synthesis. Activated lymphocytes rely on the de novo pathway rather than salvage, so they're affected most."],
+q8:["A 45-year-old man with Crohn disease, well controlled on azathioprine, is started on allopurinol for gout. Three weeks later he has a severe pancytopenia. What is the mechanism?",["Allopurinol induces TPMT","Allopurinol inhibits xanthine oxidase, which breaks down 6-mercaptopurine","Azathioprine inhibits xanthine oxidase","Allopurinol activates HGPRT","Allopurinol causes vitamin B12 deficiency"],1,"Azathioprine is converted to 6-mercaptopurine, which is inactivated partly by xanthine oxidase. Blocking xanthine oxidase raises 6-MP levels, causing bone marrow suppression. The azathioprine dose must be cut by about 75% or the combination avoided."],
+q9:["A 7-month-old boy has recurrent severe infections, chronic diarrhea and failure to thrive. Lymphocyte counts are very low. Deoxyadenosine levels in his red cells are high. What is the mechanism of lymphocyte loss?",["Complement deficiency","dATP accumulation inhibiting ribonucleotide reductase","Defective NADPH oxidase","Absent CD40 ligand","Defective thymic development"],1,"Adenosine deaminase deficiency: deoxyadenosine builds up as dATP, which inhibits ribonucleotide reductase, preventing DNA synthesis in dividing lymphocytes, causing SCID. NADPH oxidase defects cause chronic granulomatous disease; absent CD40L causes hyper-IgM syndrome; thymic aplasia is DiGeorge."],
+q10:["A 9-year-old boy with Burkitt lymphoma starts chemotherapy. Twelve hours later his uric acid, potassium and phosphate are rising, and his urine output is falling. He has G6PD deficiency. Which drug should be avoided?",["Allopurinol","Rasburicase","Intravenous fluids","Sevelamer","Calcium gluconate"],1,"Rasburicase converts uric acid to allantoin and releases hydrogen peroxide, which causes severe hemolysis in G6PD deficiency. Allopurinol and aggressive fluids are used instead, with management of hyperkalemia and hyperphosphatemia."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["ALA synthase","Rate-limiting enzyme of heme synthesis; needs B6"],["Basophilic stippling","Blue dots of ribosomal RNA in red cells, as in lead poisoning"],["Biliverdin","Green pigment from heme breakdown"],["Chelation","Drugs that bind metals so they can be excreted"],["Conjugated bilirubin","Water-soluble bilirubin made by the liver"],["DHFR","Dihydrofolate reductase; regenerates tetrahydrofolate"],["HGPRT","Salvage enzyme that recycles hypoxanthine and guanine"],["Hemin","IV heme used to treat porphyria attacks"],["IMP","Inosine monophosphate: the parent purine nucleotide"],["Kernicterus","Brain damage from unconjugated bilirubin in newborns"],["Leucovorin","Folinic acid; rescues normal cells from methotrexate"],["Pica","Eating non-food substances"],["Porphyria","Disorder of a heme synthesis enzyme"],["PRPP","Activated ribose used to build nucleotides"],["Ribonucleotide reductase","Makes deoxyribonucleotides for DNA"],["Ringed sideroblasts","Red cell precursors with iron-loaded mitochondria around the nucleus"],["Salvage pathway","Recycling free bases back into nucleotides"],["Thymidylate synthase","Converts dUMP to dTMP using folate"],["TPMT","Enzyme that inactivates thiopurines; low activity raises toxicity"],["Unconjugated bilirubin","Fat-soluble bilirubin carried on albumin"],["Xanthine oxidase","Converts hypoxanthine and xanthine to uric acid"],["Zinc protoporphyrin","Formed when zinc replaces iron, as in lead poisoning"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

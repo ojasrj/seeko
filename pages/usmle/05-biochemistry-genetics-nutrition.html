@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biochemistry, genetics and nutrition revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to biochemistry, genetics and nutrition: metabolic map, fed and fasting states, ethanol metabolism, glycogen storage diseases, galactosemia, fructose intolerance, PKU, alkaptonuria, homocystinuria, maple syrup urine disease, urea cycle and OTC deficiency, orotic aciduria, Lesch-Nyhan, fatty acid oxidation and MCAD deficiency, familial dyslipidemias, lysosomal storage diseases, inheritance patterns, Hardy-Weinberg, imprinting, trinucleotide repeats, Down, Edwards, Patau, Turner and Klinefelter syndromes, vitamins, minerals, kwashiorkor and marasmus. Diagrams, a glossary and clickable vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Biochemistry, genetics and nutrition, reasoned from first principles</h1>
+<p>The genetic, metabolic and nutrition parts of the USMLE Step 1 outline (Multisystem Processes). Step 1 tests far more biochemistry than most UK courses, but nearly every inborn error follows one rule: <b>a blocked enzyme makes what's before the block pile up and what's after it run short</b>. Find the block on the map, and the symptoms follow.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#map">The metabolic map and the fed-fast switch</a><a href="#carbs">Carbohydrate disorders</a><a href="#aminoacids">Amino acids, the urea cycle and nucleotides</a><a href="#lipids">Fats: oxidation, ketones and lipoproteins</a><a href="#lysosomal">Lysosomal and peroxisomal storage diseases</a><a href="#genetics">Genetics: inheritance and chromosomes</a><a href="#vitamins">Vitamins</a><a href="#minerals">Minerals and malnutrition</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#map">The metabolic map and the fed-fast switch</a><a href="#carbs">Carbohydrate disorders</a><a href="#aminoacids">Amino acids, the urea cycle and nucleotides</a><a href="#lipids">Fats: oxidation, ketones and lipoproteins</a><a href="#lysosomal">Lysosomal and peroxisomal storage diseases</a><a href="#genetics">Genetics: inheritance and chromosomes</a><a href="#vitamins">Vitamins</a><a href="#minerals">Minerals and malnutrition</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="map">
+<h2>1. The metabolic map and the fed-fast switch</h2>
+<div class="pearl"><b>Deep-dive pages:</b> this page gives the high-yield summary. For the full step-by-step mechanisms see <a href="https://claude.ai/artifact/1Psxfx131JhYPti8iaHfrm" target="_blank" rel="noopener"><b>Metabolic pathways</b></a>, <a href="https://claude.ai/artifact/Hvoi5Sru2sRzCMd3wcCUU9" target="_blank" rel="noopener"><b>Lipids and lipoproteins</b></a>, <a href="https://claude.ai/artifact/HdfgW4PhU3JWPaszVo7tw3" target="_blank" rel="noopener"><b>Heme, purines and pyrimidines</b></a> and <a href="https://claude.ai/artifact/2oC3uhVwL1qKsUmhox8bGQ" target="_blank" rel="noopener"><b>Molecular and cell biology</b></a>.</div>
+<figure>
+<svg viewBox="0 0 700 440" width="100%" role="img" aria-label="Simplified metabolic map with rate-limiting enzymes">
+<defs><marker id="mm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="30" y="228" width="640" height="200" rx="20" class="ftb" opacity=".6"/><text x="44" y="422" class="small">MITOCHONDRION</text>
+<rect x="290" y="8" width="120" height="34" rx="9" class="fp"/><text x="350" y="30" text-anchor="middle" class="hd">Glucose</text>
+<rect x="270" y="70" width="160" height="34" rx="9" class="fp"/><text x="350" y="92" text-anchor="middle" class="hd">Glucose-6-P</text>
+<rect x="60" y="70" width="130" height="34" rx="9" class="fc"/><text x="125" y="92" text-anchor="middle" class="hd">Glycogen</text>
+<rect x="500" y="62" width="190" height="50" rx="9" class="fc"/><text x="595" y="82" text-anchor="middle" class="hd">Pentose phosphate</text><text x="595" y="101" text-anchor="middle" class="small">G6PD → NADPH, ribose</text>
+<rect x="290" y="170" width="120" height="34" rx="9" class="fp"/><text x="350" y="192" text-anchor="middle" class="hd">Pyruvate</text>
+<rect x="60" y="170" width="130" height="34" rx="9" class="fc"/><text x="125" y="192" text-anchor="middle" class="hd">Lactate</text>
+<rect x="290" y="250" width="120" height="34" rx="9" class="fr"/><text x="350" y="272" text-anchor="middle" class="hd" style="fill:#fff">Acetyl-CoA</text>
+<circle cx="350" cy="355" r="45" class="fc"/><text x="350" y="352" text-anchor="middle" class="hd">TCA</text><text x="350" y="370" text-anchor="middle" class="small">cycle</text>
+<rect x="500" y="335" width="150" height="40" rx="9" class="fp"/><text x="575" y="360" text-anchor="middle" class="hd">ETC → ATP</text>
+<rect x="50" y="250" width="150" height="34" rx="9" class="fc"/><text x="125" y="272" text-anchor="middle" class="hd">Fatty acids</text>
+<rect x="50" y="340" width="150" height="40" rx="9" class="fc"/><text x="125" y="358" text-anchor="middle" class="hd">Ketone bodies</text><text x="125" y="374" text-anchor="middle" class="small">liver, fasting</text>
+<rect x="500" y="245" width="160" height="44" rx="9" class="fc"/><text x="580" y="264" text-anchor="middle" class="hd">NH3 → urea</text><text x="580" y="281" text-anchor="middle" class="small">urea cycle (CPS-I)</text>
+<g class="sk" stroke-width="2" fill="none" marker-end="url(#mm)">
+<line x1="350" y1="42" x2="350" y2="67"/><line x1="268" y1="87" x2="193" y2="87"/><line x1="432" y1="87" x2="497" y2="87"/>
+<line x1="330" y1="104" x2="330" y2="167"/><path d="M372 167 V107"/><line x1="288" y1="187" x2="193" y2="187"/>
+<line x1="350" y1="204" x2="350" y2="247"/><line x1="350" y1="284" x2="350" y2="307"/><line x1="397" y1="355" x2="497" y2="355"/>
+<path d="M203 260 H287"/><path d="M287 276 H203"/><path d="M330 284 L203 345"/></g>
+<text x="200" y="125" class="small">glycolysis (PFK-1)</text>
+<text x="380" y="135" class="small">gluconeogenesis</text><text x="380" y="150" class="small">(F-1,6-BPase)</text>
+<text x="198" y="62" class="small">glycogen synthase /</text><text x="198" y="76" class="small">phosphorylase</text>
+<text x="360" y="230" class="small">PDH (B1, B2, B3, B5, lipoic acid)</text>
+<text x="205" y="244" class="small">β-oxidation (CPT-1)</text><text x="205" y="298" class="small">synthesis (ACC)</text>
+<text x="415" y="347" class="small">NADH, FADH2</text>
+</svg>
+<figcaption>Rate-limiting enzymes in brackets. Glycolysis, the pentose phosphate pathway and fatty acid synthesis happen in the cytoplasm; the TCA cycle, β-oxidation, ketogenesis and the start of the urea cycle in mitochondria. Red cells have no mitochondria, so they can only use glucose (anaerobically).</figcaption>
+</figure>
+<div class="two">
+<div class="box"><h4>Fed state: insulin says "store"</h4>Glucose is taken up (muscle and fat via GLUT4), stored as <b>glycogen</b>, and surplus becomes <b>fatty acids</b> and triglyceride. Protein synthesis rises. Insulin dephosphorylates key enzymes, switching on storage.</div>
+<div class="box"><h4>Fasting: glucagon and epinephrine say "release"</h4>Hours 0 to about 24: <b>glycogenolysis</b> in the liver. Then <b>gluconeogenesis</b> from amino acids (muscle protein), lactate and glycerol. Fat is broken down (<b>lipolysis</b>) and the liver turns fatty acids into <b>ketone bodies</b>. After several days the brain switches largely to ketones, sparing muscle protein.</div>
+</div>
+<div class="why"><b>Reason it out: why the liver and muscle store glycogen for different reasons.</b> The liver has <b>glucose-6-phosphatase</b>, so it can release free glucose into the blood: its glycogen serves the whole body. Muscle lacks it, so muscle glycogen can only fuel muscle itself. That's why liver glycogen diseases cause <b>fasting hypoglycemia</b> and muscle ones cause <b>exercise intolerance</b>.</div>
+<div class="why"><b>Reason it out: what alcohol does to metabolism.</b> Alcohol dehydrogenase and acetaldehyde dehydrogenase both turn NAD+ into <b>NADH</b>. With so much NADH, reactions are pushed toward their reduced side: pyruvate → <b>lactate</b> (lactic acidosis), oxaloacetate → malate (so <b>gluconeogenesis stalls</b>: fasting hypoglycemia in a drinker who hasn't eaten), and glycerol-3-phosphate builds up while fatty acid oxidation slows (<b>fatty liver</b>). Fomepizole blocks alcohol dehydrogenase (used for methanol and ethylene glycol poisoning); disulfiram blocks acetaldehyde dehydrogenase.</div>
+<p><b>Go deeper:</b> glycolysis regulation, the TCA cycle, electron transport poisons, gluconeogenesis, glycogen signaling and the pentose phosphate pathway, in <a href="https://claude.ai/artifact/1Psxfx131JhYPti8iaHfrm" target="_blank" rel="noopener"><b>Metabolic pathways</b></a>.</p>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="carbs" class="band">
+<h2>2. Carbohydrate disorders</h2>
+<h3>Glycogen storage diseases</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Disease</th><th>Missing enzyme</th><th>Picture</th><th>Why</th></tr></thead><tbody>
+<tr><td data-l="Disease"><b>Von Gierke (type I)</b></td><td data-l="Enzyme"><b>Glucose-6-phosphatase</b> (liver)</td><td data-l="Picture">Severe <b>fasting hypoglycemia</b>, big liver and kidneys, <b>lactic acidosis</b>, high uric acid (gout), high triglycerides, doll-like face</td><td data-l="Why">Glycogen and gluconeogenesis both end at G6P, which can't leave the liver; the trapped G6P overflows into lactate, fat and purine breakdown</td></tr>
+<tr><td data-l="Disease"><b>Pompe (type II)</b></td><td data-l="Enzyme">Lysosomal <b>acid α-glucosidase</b> (acid maltase)</td><td data-l="Picture">Infant with <b>cardiomegaly</b>, floppy muscles, large tongue; early death untreated. Normal blood glucose</td><td data-l="Why">A <b>lysosomal</b> storage disease: glycogen fills lysosomes in heart and muscle. "<b>P</b>ompe trashes the <b>P</b>ump"</td></tr>
+<tr><td data-l="Disease"><b>Cori (type III)</b></td><td data-l="Enzyme"><b>Debranching enzyme</b></td><td data-l="Picture">Milder Von Gierke: hypoglycemia, hepatomegaly, but <b>normal lactate</b></td><td data-l="Why">Glucose from branch points is still released and gluconeogenesis works, because G6Pase is intact</td></tr>
+<tr><td data-l="Disease"><b>McArdle (type V)</b></td><td data-l="Enzyme"><b>Muscle glycogen phosphorylase</b> (myophosphorylase)</td><td data-l="Picture">Painful <b>cramps on exercise</b>, <b>myoglobinuria</b> (dark urine), "second wind" after a few minutes; <b>no rise in blood lactate</b> on exercise</td><td data-l="Why">Muscle can't release its own glycogen; after a few minutes, blood glucose and fatty acids arrive (second wind)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+
+<h3>Galactose, fructose and lactose</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Defect</th><th>Picture and reasoning</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Classic galactosemia</b></td><td data-l="Defect"><b>Galactose-1-phosphate uridyltransferase (GALT)</b>, AR</td><td data-l="Picture">Starts once the baby drinks milk (lactose = glucose + galactose): vomiting, <b>jaundice</b>, hepatomegaly, hypoglycemia, <b>cataracts</b>, intellectual disability, and <b>E. coli sepsis</b>. Galactose-1-phosphate is toxic; galactose is also reduced to <b>galactitol</b> in the lens, which draws in water (cataract). Treat: no galactose or lactose</td></tr>
+<tr><td data-l="Disorder"><b>Galactokinase deficiency</b></td><td data-l="Defect">Galactokinase</td><td data-l="Picture">Mild: only galactitol builds up, so <b>cataracts</b> (infant doesn't track objects) without liver damage</td></tr>
+<tr><td data-l="Disorder"><b>Essential fructosuria</b></td><td data-l="Defect">Fructokinase</td><td data-l="Picture">Harmless: fructose in blood and urine</td></tr>
+<tr><td data-l="Disorder"><b>Hereditary fructose intolerance</b></td><td data-l="Defect"><b>Aldolase B</b>, AR</td><td data-l="Picture">After first fruit, juice, honey or table sugar (at weaning): vomiting, <b>hypoglycemia</b>, jaundice, cirrhosis. Fructose-1-phosphate builds up and <b>traps phosphate</b>, so glycogenolysis and gluconeogenesis stop. Treat: avoid fructose, sucrose, sorbitol</td></tr>
+<tr><td data-l="Disorder"><b>Lactose intolerance</b></td><td data-l="Defect">Lactase (usually declines with age, more in people of Asian, African and Indigenous American descent; or after gut infection)</td><td data-l="Picture">Bloating, cramps, <b>osmotic diarrhea</b> after dairy. Gut bacteria ferment lactose: positive <b>hydrogen breath test</b>, acidic stool</td></tr>
+</tbody></table></div>
+<p><b>Sorbitol</b>: aldose reductase turns glucose into sorbitol in the lens, nerves, retina and kidney, which lack enough sorbitol dehydrogenase to clear it. In diabetes, high glucose drives sorbitol build-up and osmotic damage: cataracts, neuropathy, retinopathy.</p>
+<p><b>Pyruvate dehydrogenase deficiency</b>: pyruvate can't enter the TCA cycle, so it becomes lactate and alanine: <b>lactic acidosis</b> and neurological damage in infancy. Treat with a ketogenic diet and the purely ketogenic amino acids <b>lysine and leucine</b> (which make acetyl-CoA without needing PDH).</p>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="aminoacids" class="band">
+<h2>3. Amino acids, the urea cycle and nucleotides</h2>
+<h3>The phenylalanine-tyrosine pathway</h3>
+<div class="steps"><div><b>Phenylalanine</b>Essential amino acid from diet</div><div><b>Tyrosine</b>Made by <b>phenylalanine hydroxylase</b> (needs BH4)</div><div><b>Branch 1: DOPA</b>→ dopamine → norepinephrine → epinephrine; also <b>melanin</b> (tyrosinase)</div><div><b>Branch 2: thyroid hormones</b></div><div><b>Breakdown</b>→ homogentisate (homogentisate oxidase) → fumarate</div></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Block</th><th>Picture and reasoning</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Phenylketonuria (PKU)</b></td><td data-l="Block"><b>Phenylalanine hydroxylase</b> (or BH4 cofactor), AR</td><td data-l="Picture">Phenylalanine builds up (toxic to the developing brain) and becomes phenylketones: <b>intellectual disability</b>, seizures, <b>musty odor</b>, eczema. Too little tyrosine: <b>fair skin and hair</b> (less melanin). Tyrosine becomes <b>essential</b>. Found on newborn screening; treat with low-phenylalanine diet (avoid aspartame). <b>Maternal PKU</b>: high phenylalanine in pregnancy causes microcephaly, intellectual disability and heart defects in the baby</td></tr>
+<tr><td data-l="Disorder"><b>Alkaptonuria</b></td><td data-l="Block"><b>Homogentisate oxidase</b>, AR</td><td data-l="Picture">Homogentisic acid accumulates: <b>urine turns black on standing</b>, blue-black pigment in cartilage, sclerae and ear (<span class="t">ochronosis</span>), arthritis in later life. Otherwise benign</td></tr>
+<tr><td data-l="Disorder"><b>Albinism</b></td><td data-l="Block">Tyrosinase (or melanocyte migration)</td><td data-l="Picture">No melanin: pale skin, hair and eyes, high skin cancer risk</td></tr>
+</tbody></table></div>
+<h3>Other amino acid disorders</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Block</th><th>Picture and reasoning</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Homocystinuria</b></td><td data-l="Block">Usually <b>cystathionine β-synthase</b> (needs B6), AR</td><td data-l="Picture">Homocysteine builds up: <b>Marfan-like</b> tall build, <b>lens dislocation down and in</b> (Marfan: up and out), intellectual disability, osteoporosis, <b>thrombosis</b> and early atherosclerosis (homocysteine damages vessels). Cysteine becomes essential. Treat: B6, B12, folate, low methionine diet</td></tr>
+<tr><td data-l="Disorder"><b>Maple syrup urine disease</b></td><td data-l="Block"><b>Branched-chain α-ketoacid dehydrogenase</b> (needs <b>thiamine</b>), AR</td><td data-l="Picture">Branched-chain amino acids (<b>isoleucine, leucine, valine</b>: "I Love Vermont" maple syrup) and their ketoacids build up: poor feeding, vomiting, severe brain damage, <b>sweet burnt-sugar smell</b> of urine. Treat: restrict these amino acids, thiamine</td></tr>
+<tr><td data-l="Disorder"><b>Cystinuria</b></td><td data-l="Block">Kidney tubule transporter for <b>C</b>ystine, <b>O</b>rnithine, <b>L</b>ysine, <b>A</b>rginine ("COLA")</td><td data-l="Picture">Cystine is poorly soluble: <b>hexagonal cystine kidney stones</b>. Positive cyanide-nitroprusside test. Treat: lots of water, urine alkalinization</td></tr>
+<tr><td data-l="Disorder"><b>Hartnup disease</b></td><td data-l="Block">Neutral amino acid transporter (gut and kidney)</td><td data-l="Picture">Tryptophan lost in urine, so less is made into <b>niacin</b>: <b>pellagra</b>-like rash, diarrhea, ataxia. Treat with niacin and a high-protein diet</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+
+<h3>The urea cycle: getting rid of ammonia</h3>
+<p>Amino acid nitrogen becomes <b>ammonia</b>, which is toxic to the brain. The liver converts it to urea, starting in mitochondria with <b>carbamoyl phosphate synthetase I</b> (CPS-I) and <b>ornithine transcarbamylase</b> (OTC).</p>
+<div class="why"><b>Reason it out: why ammonia harms the brain.</b> Neurons mop up ammonia by turning glutamate into glutamine and α-ketoglutarate into glutamate. That <b>drains α-ketoglutarate from the TCA cycle</b>, starving neurons of energy, and the extra glutamine swells astrocytes (cerebral edema). Result: vomiting, irritability, <b>asterixis</b> <span class="d">(flapping tremor)</span>, slurred speech, lethargy, seizures, coma. Treat by limiting protein, <b>lactulose</b> (traps ammonia in the gut as ammonium) and drugs that give nitrogen another way out (sodium benzoate, phenylbutyrate).</div>
+<div class="two">
+<div class="box"><h4>OTC deficiency</h4>Most common urea cycle disorder; <b>X-linked recessive</b> (boys). Carbamoyl phosphate can't enter the cycle, so it spills into pyrimidine synthesis: <b>high orotic acid</b> in urine. <b>Hyperammonemia</b>, low BUN. <b>No megaloblastic anemia</b>.</div>
+<div class="box"><h4>Orotic aciduria</h4>AR defect in <b>UMP synthase</b> (pyrimidine synthesis). High orotic acid, <b>megaloblastic anemia</b> that doesn't respond to B12 or folate (cells can't make DNA bases), growth delay. <b>No hyperammonemia</b>. Treat with uridine.</div>
+</div>
+<p><b>Lesch-Nyhan syndrome</b>: X-linked deficiency of <b>HGPRT</b>, the enzyme that recycles purine bases. Without recycling, cells make purines from scratch and break the surplus down to <b>uric acid</b>: gout, kidney stones, plus <b>self-mutilation</b> (biting lips and fingers), dystonia and intellectual disability. Allopurinol lowers uric acid but not the neurological problems. (Adenosine deaminase deficiency, another purine salvage defect, causes SCID: see the immunology page.)</p>
+<p><b>Go deeper:</b> heme synthesis, porphyrias, lead, bilirubin, and the nucleotide pathways behind methotrexate, 5-FU, mycophenolate and allopurinol, in <a href="https://claude.ai/artifact/HdfgW4PhU3JWPaszVo7tw3" target="_blank" rel="noopener"><b>Heme, purines and pyrimidines</b></a>.</p>
+<div class="mcq" data-q="q10"></div>
+
+<h3>What amino acids are made into</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Amino acid</th><th>Becomes</th></tr></thead><tbody>
+<tr><td data-l="Amino acid"><b>Tyrosine</b></td><td data-l="Becomes">Dopamine, norepinephrine, epinephrine, melanin, thyroid hormones</td></tr>
+<tr><td data-l="Amino acid"><b>Tryptophan</b></td><td data-l="Becomes"><b>Serotonin</b> → melatonin; <b>niacin</b> (needs B6). Carcinoid tumors use up tryptophan making serotonin, so niacin runs short (pellagra)</td></tr>
+<tr><td data-l="Amino acid"><b>Histidine</b></td><td data-l="Becomes">Histamine</td></tr>
+<tr><td data-l="Amino acid"><b>Glycine</b></td><td data-l="Becomes">Heme (with succinyl-CoA, via ALA synthase, needs B6)</td></tr>
+<tr><td data-l="Amino acid"><b>Arginine</b></td><td data-l="Becomes">Nitric oxide, creatine, urea</td></tr>
+<tr><td data-l="Amino acid"><b>Glutamate</b></td><td data-l="Becomes">GABA (needs B6), glutathione</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="lipids" class="band">
+<h2>4. Fats: oxidation, ketones and lipoproteins</h2>
+<p>Long-chain fatty acids enter mitochondria for β-oxidation only via the <b>carnitine shuttle</b>, controlled by <b>CPT-1</b> <span class="d">(carnitine palmitoyltransferase I; blocked by malonyl-CoA, so fat isn't burned while it's being made)</span>. In the liver, the resulting acetyl-CoA becomes <b>ketone bodies</b> (acetoacetate and β-hydroxybutyrate) when oxaloacetate is scarce (fasting, diabetes). The liver makes ketones but can't use them; brain, heart and muscle can.</p>
+<div class="why"><b>Reason it out: hypoketotic hypoglycemia.</b> Normally, fasting hypoglycemia comes with high ketones, because fat is being burned. If the problem is <b>in</b> fat burning (carnitine deficiency, MCAD deficiency), the body can't make ketones <b>and</b> can't fuel gluconeogenesis (which needs the ATP and acetyl-CoA from β-oxidation). So the combination "low glucose, <b>low</b> ketones after fasting" points to a fatty acid oxidation defect.</div>
+<div class="two">
+<div class="box"><h4>MCAD deficiency</h4>Medium-chain acyl-CoA dehydrogenase, AR; the most common fatty acid oxidation disorder. A previously well infant who <b>fasts or has an illness</b> develops vomiting, lethargy, seizures, <b>hypoketotic hypoglycemia</b>, and can die suddenly (a cause of SIDS-like deaths). Dicarboxylic acids in urine. Found on newborn screening. Treat: avoid fasting, frequent carbohydrate.</div>
+<div class="box"><h4>Carnitine deficiency</h4>Long-chain fatty acids can't enter mitochondria: weakness, <b>myopathy</b>, cardiomyopathy, hypoketotic hypoglycemia. Can be primary (transporter defect) or secondary (e.g. valproate, dialysis).</div>
+</div>
+<h3>Familial dyslipidemias</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Defect</th><th>What's raised</th><th>Picture</th></tr></thead><tbody>
+<tr><td data-l="Type"><b>I</b>: familial chylomicronemia</td><td data-l="Defect"><b>Lipoprotein lipase</b> or apoC-II (its activator), AR</td><td data-l="Raised">Chylomicrons, triglycerides</td><td data-l="Picture"><b>Acute pancreatitis</b>, eruptive xanthomas, lipemia retinalis, creamy plasma. Not linked to atherosclerosis</td></tr>
+<tr><td data-l="Type"><b>IIa</b>: familial hypercholesterolemia</td><td data-l="Defect"><b>LDL receptor</b> (or apoB-100, or gain-of-function PCSK9), <b>AD</b></td><td data-l="Raised">LDL</td><td data-l="Picture"><b>Tendon xanthomas</b> (Achilles, knuckles), corneal arcus in youth, <b>early MI</b>. Heterozygotes (about 1 in 250) have LDL around 2 to 3 times normal; homozygotes can have MIs in childhood</td></tr>
+<tr><td data-l="Type"><b>III</b>: dysbetalipoproteinemia</td><td data-l="Defect"><b>ApoE2</b> variant (remnants not cleared)</td><td data-l="Raised">Chylomicron and VLDL remnants</td><td data-l="Picture"><b>Palmar xanthomas</b> (creases of the palms), tuberous xanthomas, premature atherosclerosis</td></tr>
+<tr><td data-l="Type"><b>IV</b>: hypertriglyceridemia</td><td data-l="Defect">Overproduction of VLDL, AD</td><td data-l="Raised">VLDL, triglycerides</td><td data-l="Picture">Pancreatitis when severe; associated with obesity and insulin resistance</td></tr>
+</tbody></table></div>
+<p><b>Abetalipoproteinemia</b>: absent <b>microsomal triglyceride transfer protein</b> (MTP), so the gut and liver can't package fat into apoB lipoproteins. Infant with <b>fat malabsorption</b>, steatorrhea, failure to thrive, <b>acanthocytes</b> (spiky red cells) and, from lack of <b>vitamin E</b>, spinocerebellar degeneration and retinitis pigmentosa.</p>
+<p><b>Go deeper:</b> how lipoproteins and apolipoproteins work, cholesterol sensing and every lipid drug, in <a href="https://claude.ai/artifact/Hvoi5Sru2sRzCMd3wcCUU9" target="_blank" rel="noopener"><b>Lipids and lipoproteins</b></a>.</p>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+
+<section id="lysosomal" class="band">
+<h2>5. Lysosomal and peroxisomal storage diseases</h2>
+<p>Lysosomes are the cell's recycling bins, full of enzymes that break down large molecules. Missing one enzyme means its substrate piles up inside lysosomes, swelling the cells that turn over the most of it. Where the substrate is mainly found predicts the symptoms: <b>gangliosides</b> in neurons (brain), <b>glucocerebroside</b> in macrophages (spleen, liver, bone marrow), <b>glycosaminoglycans</b> in connective tissue (coarse face, joints, cornea). Almost all are <b>autosomal recessive</b>; the exceptions are <b>Fabry</b> and <b>Hunter</b> (X-linked recessive).</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Disease</th><th>Missing enzyme</th><th>Key features</th></tr></thead><tbody>
+<tr><td data-l="Disease"><b>Tay-Sachs</b></td><td data-l="Enzyme"><b>Hexosaminidase A</b> (GM2 ganglioside builds up)</td><td data-l="Features">Infant with progressive neurodegeneration, exaggerated startle, <b>cherry-red spot</b> on the macula, <b>no hepatosplenomegaly</b>. "Onion skin" lysosomes. More common in Ashkenazi Jewish families</td></tr>
+<tr><td data-l="Disease"><b>Niemann-Pick</b> (types A and B)</td><td data-l="Enzyme"><b>Sphingomyelinase</b></td><td data-l="Features">Neurodegeneration, cherry-red spot <b>plus hepatosplenomegaly</b>, foamy macrophages. Also more common in Ashkenazi Jewish families</td></tr>
+<tr><td data-l="Disease"><b>Gaucher</b></td><td data-l="Enzyme"><b>Glucocerebrosidase</b></td><td data-l="Features">Most common lysosomal storage disease. Hepatosplenomegaly, pancytopenia, <b>bone pain and crises</b>, avascular necrosis of the femur, Erlenmeyer flask-shaped femurs. Macrophages look like <b>crumpled tissue paper</b> (Gaucher cells). Enzyme replacement available</td></tr>
+<tr><td data-l="Disease"><b>Fabry</b> (X-linked)</td><td data-l="Enzyme"><b>α-galactosidase A</b></td><td data-l="Features">Childhood <b>burning pain in hands and feet</b>, reduced sweating, <b>angiokeratomas</b> (small red-purple skin spots), then kidney failure, cardiomyopathy and strokes in adulthood</td></tr>
+<tr><td data-l="Disease"><b>Krabbe</b></td><td data-l="Enzyme"><b>Galactocerebrosidase</b></td><td data-l="Features">Peripheral neuropathy, optic atrophy, developmental regression; <b>globoid cells</b></td></tr>
+<tr><td data-l="Disease"><b>Metachromatic leukodystrophy</b></td><td data-l="Enzyme"><b>Arylsulfatase A</b></td><td data-l="Features">Central and peripheral <b>demyelination</b>: ataxia, dementia</td></tr>
+<tr><td data-l="Disease"><b>Hurler</b></td><td data-l="Enzyme"><b>α-L-iduronidase</b></td><td data-l="Features">Mucopolysaccharidosis: developmental delay, <b>coarse "gargoyle" facial features</b>, <b>corneal clouding</b>, hepatosplenomegaly, airway obstruction, heart valve disease</td></tr>
+<tr><td data-l="Disease"><b>Hunter</b> (X-linked)</td><td data-l="Enzyme"><b>Iduronate-2-sulfatase</b></td><td data-l="Features">Milder Hurler with <b>no corneal clouding</b> and aggressive behavior. "The <b>Hunter</b> needs clear eyes to aim for the <b>X</b>"</td></tr>
+<tr><td data-l="Disease"><b>I-cell disease</b></td><td data-l="Enzyme"><b>N-acetylglucosamine-1-phosphotransferase</b></td><td data-l="Features">The Golgi can't tag enzymes with <b>mannose-6-phosphate</b>, the "address label" for lysosomes, so enzymes are secreted out of the cell instead: <b>high lysosomal enzymes in the blood</b>, empty-handed lysosomes with inclusion bodies. Coarse face, corneal clouding, stiff joints, death in childhood</td></tr>
+</tbody></table></div>
+<p><b>Peroxisomal disorders</b>: peroxisomes break down <b>very-long-chain fatty acids (VLCFA)</b>. <b>X-linked adrenoleukodystrophy</b> (ABCD1 transporter): VLCFA build up in the adrenal cortex and white matter, causing <b>adrenal insufficiency</b> and progressive demyelination in boys. <b>Zellweger syndrome</b>: no functional peroxisomes; hypotonia, seizures, liver disease, early death.</p>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+<div class="mcq" data-q="q15"></div>
+</section>
+
+<section id="genetics" class="band">
+<h2>6. Genetics: inheritance and chromosomes</h2>
+<p><b>Go deeper:</b> DNA replication, mutation types, DNA repair syndromes, transcription, translation and antibiotics, collagen disorders and the cell cycle, in <a href="https://claude.ai/artifact/2oC3uhVwL1qKsUmhox8bGQ" target="_blank" rel="noopener"><b>Molecular and cell biology</b></a>.</p>
+<figure>
+<svg viewBox="0 0 700 250" width="100%" role="img" aria-label="Four mini pedigrees: autosomal dominant, autosomal recessive, X-linked recessive and mitochondrial inheritance">
+<defs><pattern id="half" width="1" height="1" patternUnits="objectBoundingBox" patternContentUnits="objectBoundingBox"><rect width="1" height="1" class="fc"/><rect width=".5" height="1" class="fr"/></pattern></defs>
+<g class="small" text-anchor="middle"><text x="87" y="20" class="hd">Autosomal dominant</text><text x="262" y="20" class="hd">Autosomal recessive</text><text x="437" y="20" class="hd">X-linked recessive</text><text x="612" y="20" class="hd">Mitochondrial</text></g>
+<g class="sk" stroke-width="1.5" fill="none">
+<line x1="65" y1="60" x2="110" y2="60"/><line x1="87" y1="60" x2="87" y2="100"/><line x1="27" y1="100" x2="147" y2="100"/><line x1="27" y1="100" x2="27" y2="120"/><line x1="67" y1="100" x2="67" y2="120"/><line x1="107" y1="100" x2="107" y2="120"/><line x1="147" y1="100" x2="147" y2="120"/>
+<line x1="240" y1="60" x2="285" y2="60"/><line x1="262" y1="60" x2="262" y2="100"/><line x1="202" y1="100" x2="322" y2="100"/><line x1="202" y1="100" x2="202" y2="120"/><line x1="242" y1="100" x2="242" y2="120"/><line x1="282" y1="100" x2="282" y2="120"/><line x1="322" y1="100" x2="322" y2="120"/>
+<line x1="415" y1="60" x2="460" y2="60"/><line x1="437" y1="60" x2="437" y2="100"/><line x1="377" y1="100" x2="497" y2="100"/><line x1="377" y1="100" x2="377" y2="120"/><line x1="417" y1="100" x2="417" y2="120"/><line x1="457" y1="100" x2="457" y2="120"/><line x1="497" y1="100" x2="497" y2="120"/>
+<line x1="590" y1="60" x2="635" y2="60"/><line x1="612" y1="60" x2="612" y2="100"/><line x1="552" y1="100" x2="672" y2="100"/><line x1="552" y1="100" x2="552" y2="120"/><line x1="592" y1="100" x2="592" y2="120"/><line x1="632" y1="100" x2="632" y2="120"/><line x1="672" y1="100" x2="672" y2="120"/></g>
+<rect x="45" y="50" width="20" height="20" class="fr"/><circle cx="120" cy="60" r="10" class="fc sk" stroke-width="1.5"/>
+<rect x="17" y="120" width="20" height="20" class="fr"/><circle cx="67" cy="130" r="10" class="fc sk" stroke-width="1.5"/><rect x="97" y="120" width="20" height="20" class="fc sk" stroke-width="1.5"/><circle cx="147" cy="130" r="10" class="fr"/>
+<rect x="220" y="50" width="20" height="20" fill="url(#half)" class="sk" stroke-width="1.5"/><circle cx="295" cy="60" r="10" fill="url(#half)" class="sk" stroke-width="1.5"/>
+<rect x="192" y="120" width="20" height="20" class="fc sk" stroke-width="1.5"/><circle cx="242" cy="130" r="10" class="fr"/><rect x="272" y="120" width="20" height="20" fill="url(#half)" class="sk" stroke-width="1.5"/><circle cx="322" cy="130" r="10" fill="url(#half)" class="sk" stroke-width="1.5"/>
+<rect x="395" y="50" width="20" height="20" class="fc sk" stroke-width="1.5"/><circle cx="470" cy="60" r="10" class="fc sk" stroke-width="1.5"/><circle cx="470" cy="60" r="3.5" class="fr"/>
+<rect x="367" y="120" width="20" height="20" class="fr"/><circle cx="417" cy="130" r="10" class="fc sk" stroke-width="1.5"/><circle cx="417" cy="130" r="3.5" class="fr"/><rect x="447" y="120" width="20" height="20" class="fc sk" stroke-width="1.5"/><circle cx="497" cy="130" r="10" class="fc sk" stroke-width="1.5"/>
+<rect x="570" y="50" width="20" height="20" class="fc sk" stroke-width="1.5"/><circle cx="645" cy="60" r="10" class="fr"/>
+<rect x="542" y="120" width="20" height="20" class="fr"/><circle cx="592" cy="130" r="10" class="fr" opacity=".6"/><rect x="622" y="120" width="20" height="20" class="fr" opacity=".85"/><circle cx="672" cy="130" r="10" class="fr" opacity=".5"/>
+<g class="small" text-anchor="middle"><text x="87" y="170">every generation</text><text x="87" y="186">both sexes, ~50%</text><text x="87" y="202">male to male occurs</text>
+<text x="262" y="170">skips generations</text><text x="262" y="186">carrier parents, 25%</text><text x="262" y="202">consanguinity</text>
+<text x="437" y="170">mostly males</text><text x="437" y="186">via carrier mothers</text><text x="437" y="202">never male to male</text>
+<text x="612" y="170">only from mothers</text><text x="612" y="186">all children at risk</text><text x="612" y="202">variable severity</text></g>
+<text x="20" y="240" class="small">Squares = males, circles = females; filled = affected; half-filled or dot = carrier; faded = milder (heteroplasmy).</text>
+</svg>
+<figcaption>Read the pedigree for these clues before thinking about the disease.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Pattern</th><th>Typical diseases</th><th>Why that pattern</th></tr></thead><tbody>
+<tr><td data-l="Pattern"><b>Autosomal dominant</b></td><td data-l="Diseases">ADPKD, familial hypercholesterolemia, Huntington, Marfan, NF1 and NF2, tuberous sclerosis, von Hippel-Lindau, achondroplasia, hereditary spherocytosis, FAP, Lynch syndrome, BRCA1/2, Li-Fraumeni, MEN, myotonic dystrophy</td><td data-l="Why">Often <b>structural proteins, receptors or tumor suppressors</b>: half the normal amount isn't enough, or the abnormal protein interferes (dominant negative)</td></tr>
+<tr><td data-l="Pattern"><b>Autosomal recessive</b></td><td data-l="Diseases">Cystic fibrosis, sickle cell, thalassemias, PKU, most lysosomal and glycogen storage diseases, hemochromatosis, Wilson, Friedreich ataxia, spinal muscular atrophy, albinism, ARPKD, CAH</td><td data-l="Why">Mostly <b>enzymes</b>: carriers with 50% enzyme activity are fine, so both copies must fail</td></tr>
+<tr><td data-l="Pattern"><b>X-linked recessive</b></td><td data-l="Diseases">Duchenne and Becker, hemophilia A and B, G6PD deficiency, Fabry, Hunter, Lesch-Nyhan, OTC deficiency, Bruton agammaglobulinemia, Wiskott-Aldrich, Menkes</td><td data-l="Why">Males have one X, so one faulty copy shows; females are usually protected by their second X (except with skewed X-inactivation)</td></tr>
+<tr><td data-l="Pattern"><b>X-linked dominant</b></td><td data-l="Diseases">Hypophosphatemic rickets, fragile X (special case), Rett (usually lethal in males)</td><td data-l="Why">An affected father passes it to <b>all daughters</b> and <b>no sons</b></td></tr>
+<tr><td data-l="Pattern"><b>Mitochondrial</b></td><td data-l="Diseases">MELAS (mitochondrial encephalopathy, lactic acidosis, stroke-like episodes), MERRF (myoclonic epilepsy with ragged red fibers), Leber hereditary optic neuropathy</td><td data-l="Why">Mitochondria come only from the egg. Cells carry a mixture of normal and mutant mitochondria (<span class="t">heteroplasmy</span>), so severity varies. Muscle biopsy: <b>ragged red fibers</b></td></tr>
+</tbody></table></div>
+<h3>Genetic terms that explain odd pedigrees</h3>
+<ul>
+<li><b>Variable expressivity</b>: same genotype, different severity (NF1). <b>Incomplete penetrance</b>: some people with the mutation show no disease at all (BRCA1).</li>
+<li><b>Pleiotropy</b>: one gene affects many systems (Marfan: eyes, heart, skeleton). <b>Locus heterogeneity</b>: mutations in different genes give the same disease (albinism). <b>Allelic heterogeneity</b>: different mutations in one gene (β-thalassemia).</li>
+<li><b>Mosaicism</b>: two cell lines in one person, from a mutation after fertilization (mosaic Down syndrome is milder; McCune-Albright).</li>
+<li><b>Loss of heterozygosity</b>: a tumor suppressor needs both copies lost before cancer develops (Knudson's "two-hit" hypothesis; retinoblastoma).</li>
+<li><b>Uniparental disomy</b>: both copies of a chromosome from one parent.</li>
+</ul>
+<h3>Anticipation: trinucleotide repeats</h3>
+<p>Some diseases are caused by a three-letter DNA repeat that <b>expands</b> each time it's passed on, so the disease appears <b>earlier and more severely</b> in each generation (<span class="t">anticipation</span>).</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Disease</th><th>Repeat</th><th>Features</th></tr></thead><tbody>
+<tr><td data-l="Disease"><b>Huntington disease</b> (AD)</td><td data-l="Repeat">CAG</td><td data-l="Features">Chorea, behavior change, dementia; caudate atrophy. Expansion mainly during <b>sperm</b> formation (paternal transmission)</td></tr>
+<tr><td data-l="Disease"><b>Myotonic dystrophy</b> (AD)</td><td data-l="Repeat">CTG</td><td data-l="Features"><b>Myotonia</b> (can't release a handshake), cataracts, frontal balding, testicular atrophy, arrhythmia</td></tr>
+<tr><td data-l="Disease"><b>Fragile X syndrome</b> (X-linked)</td><td data-l="Repeat">CGG</td><td data-l="Features">Most common <b>inherited</b> cause of intellectual disability: long face, large jaw, large ears, <b>macroorchidism</b>, autism, mitral valve prolapse. Repeat causes <b>hypermethylation</b> that silences FMR1. Expansion during <b>egg</b> formation</td></tr>
+<tr><td data-l="Disease"><b>Friedreich ataxia</b> (AR)</td><td data-l="Repeat">GAA</td><td data-l="Features">Frataxin loss impairs mitochondrial iron handling: ataxia, loss of position sense, <b>hypertrophic cardiomyopathy</b> (main cause of death), diabetes, kyphoscoliosis, pes cavus</td></tr>
+</tbody></table></div>
+<h3>Imprinting: Prader-Willi vs Angelman</h3>
+<p>For a few genes, only one parent's copy is switched on; the other is silenced (<span class="t">imprinted</span>) by methylation. On chromosome <b>15q11-q13</b>, the key Prader-Willi genes work only from the <b>father's</b> copy, and <b>UBE3A</b> works only from the <b>mother's</b>.</p>
+<div class="two">
+<div class="box"><h4>Prader-Willi syndrome</h4>Lost <b>paternal</b> genes (paternal deletion, or <b>maternal</b> uniparental disomy). Neonatal <b>hypotonia</b> and poor feeding, then <b>insatiable appetite and obesity</b>, intellectual disability, hypogonadism, short stature.</div>
+<div class="box"><h4>Angelman syndrome</h4>Lost <b>maternal</b> UBE3A (maternal deletion, or <b>paternal</b> uniparental disomy). <b>Happy demeanor with inappropriate laughter</b>, seizures, ataxia, severe intellectual disability, absent speech.</div>
+</div>
+<p>Memory hook: <b>P</b>rader-Willi = <b>P</b>aternal copy missing; <b>A</b>ngelman = <b>m</b>aternal (A<b>M</b>gelman).</p>
+<div class="mcq" data-q="q16"></div>
+<div class="mcq" data-q="q17"></div>
+
+<h3>Hardy-Weinberg</h3>
+<p>For two alleles with frequencies p (normal) and q (disease), in a large randomly mating population: <b>p + q = 1</b> and <b>p² + 2pq + q² = 1</b>. For an autosomal recessive disease, <b>q² = disease prevalence</b> and <b>2pq ≈ 2q = carrier frequency</b> (because p is close to 1). For an X-linked recessive disease, the frequency in <b>males = q</b> (one X), and in females q².</p>
+<div class="why"><b>Worked example.</b> Cystic fibrosis affects about 1 in 2,500 births in people of northern European ancestry. q² = 1/2,500, so q = 1/50. Carrier frequency ≈ 2q = <b>1 in 25</b>. Assumptions: no mutation, selection, migration or genetic drift, and random mating.</div>
+<div class="mcq" data-q="q18"></div>
+
+<h3>Chromosomal disorders</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Karyotype</th><th>Key features</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Down syndrome</b></td><td data-l="Karyotype">Trisomy 21: about 95% <b>meiotic nondisjunction</b> (mostly maternal meiosis I, rising with maternal age), about 4% Robertsonian translocation (can recur in families), about 1% mosaic</td><td data-l="Features">Most common <b>genetic</b> cause of intellectual disability. Flat face, upslanting eyes, epicanthal folds, single palmar crease, sandal gap. <b>Atrioventricular septal defect</b>, <b>duodenal atresia</b>, Hirschsprung disease, early <b>Alzheimer disease</b> (APP gene on chromosome 21), ALL and AML, hypothyroidism, atlantoaxial instability</td></tr>
+<tr><td data-l="Disorder"><b>Edwards syndrome</b></td><td data-l="Karyotype">Trisomy 18</td><td data-l="Features">Severe intellectual disability, <b>rocker-bottom feet</b>, <b>clenched fists with overlapping fingers</b>, small jaw, prominent occiput, heart defects; death usually within a year</td></tr>
+<tr><td data-l="Disorder"><b>Patau syndrome</b></td><td data-l="Karyotype">Trisomy 13</td><td data-l="Features"><b>Holoprosencephaly</b>, <b>cleft lip and palate</b>, <b>polydactyly</b>, microphthalmia, cutis aplasia (scalp defects), heart defects; death usually within a year</td></tr>
+<tr><td data-l="Disorder"><b>Turner syndrome</b></td><td data-l="Karyotype">45,X</td><td data-l="Features">Short stature, webbed neck, lymphedema of hands and feet at birth (cystic hygroma in utero), broad chest, <b>bicuspid aortic valve</b>, <b>coarctation</b>, horseshoe kidney, <b>streak ovaries</b> (primary amenorrhea, high FSH and LH). Normal intelligence</td></tr>
+<tr><td data-l="Disorder"><b>Klinefelter syndrome</b></td><td data-l="Karyotype">47,XXY</td><td data-l="Features">Tall, <b>small firm testes</b>, infertility, gynecomastia, female fat distribution. Seminiferous tubules fail (low inhibin, so high FSH) and Leydig cells fail (low testosterone, so high LH, with relatively high estrogen)</td></tr>
+<tr><td data-l="Disorder"><b>22q11.2 deletion</b> (DiGeorge)</td><td data-l="Karyotype">Microdeletion</td><td data-l="Features">CATCH-22: cardiac defects (tetralogy, truncus), abnormal face, thymic hypoplasia (T-cell deficiency), cleft palate, hypocalcemia (absent parathyroids)</td></tr>
+<tr><td data-l="Disorder"><b>Williams syndrome</b></td><td data-l="Karyotype">7q11.23 microdeletion (includes elastin gene)</td><td data-l="Features">"Elfin" face, very friendly personality, intellectual disability with good verbal skills, <b>hypercalcemia</b>, <b>supravalvular aortic stenosis</b></td></tr>
+<tr><td data-l="Disorder"><b>Cri-du-chat</b></td><td data-l="Karyotype">5p deletion</td><td data-l="Features">High-pitched cat-like cry, microcephaly, intellectual disability, VSD</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Prenatal screening patterns (second-trimester quad screen):</b> Down syndrome: <b>low AFP, high hCG, low estriol, high inhibin A</b> ("HIgh" = hCG and Inhibin up). Edwards: AFP, hCG and estriol all low. In the first trimester, Down shows high hCG, low PAPP-A and increased nuchal translucency. Neural tube defects show <b>high AFP</b>.</div>
+<div class="mcq" data-q="q19"></div>
+<div class="mcq" data-q="q20"></div>
+</section>
+
+<section id="vitamins" class="band">
+<h2>7. Vitamins</h2>
+<p>Vitamins are mostly <b>cofactors</b>: small helpers that enzymes need. So a deficiency looks like the enzymes it serves failing. <b>Fat-soluble</b> vitamins (A, D, E, K) are absorbed with fat (so deficient in fat malabsorption: cystic fibrosis, celiac disease, cholestasis, orlistat), stored in the body, and can reach toxic levels. <b>Water-soluble</b> ones (B and C) wash out in urine and are rarely toxic, except B3, B6 and C in large doses; B12 and folate are stored in the liver.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Vitamin</th><th>Job</th><th>Deficiency</th><th>Excess, and causes to know</th></tr></thead><tbody>
+<tr><td data-l="Vitamin"><b>A</b> (retinol)</td><td data-l="Job">Visual pigment (rhodopsin), epithelial differentiation, immunity</td><td data-l="Deficiency"><b>Night blindness</b>, dry eyes, Bitot spots (foamy patches on the conjunctiva), keratomalacia, blindness; severe measles</td><td data-l="Excess">Teratogenic (isotretinoin, cleft palate, heart defects), idiopathic intracranial hypertension, liver toxicity, hair loss. Vitamin A given in measles</td></tr>
+<tr><td data-l="Vitamin"><b>B1</b> (thiamine)</td><td data-l="Job">Cofactor for <b>pyruvate dehydrogenase</b>, α-ketoglutarate dehydrogenase, transketolase, branched-chain ketoacid dehydrogenase</td><td data-l="Deficiency"><b>Wernicke-Korsakoff</b> syndrome; <b>dry beriberi</b> (symmetric peripheral neuropathy, muscle wasting); <b>wet beriberi</b> (high-output heart failure, edema)</td><td data-l="Excess">Alcohol use disorder, malnutrition, hyperemesis. Give thiamine before glucose</td></tr>
+<tr><td data-l="Vitamin"><b>B2</b> (riboflavin)</td><td data-l="Job">Makes FAD and FMN (electron carriers)</td><td data-l="Deficiency">Cracks at mouth corners (angular cheilitis), sore red tongue, corneal blood vessels</td><td data-l="Excess"></td></tr>
+<tr><td data-l="Vitamin"><b>B3</b> (niacin)</td><td data-l="Job">Makes NAD and NADP; can be made from tryptophan</td><td data-l="Deficiency"><b>Pellagra</b>: <b>D</b>iarrhea, <b>D</b>ermatitis on sun-exposed skin (Casal necklace), <b>D</b>ementia (and <b>D</b>eath)</td><td data-l="Excess">Flushing (prostaglandin-mediated, reduced by aspirin), high glucose and uric acid. Deficiency causes: Hartnup disease, carcinoid syndrome, isoniazid (B6 lack), corn-based diets</td></tr>
+<tr><td data-l="Vitamin"><b>B5</b> (pantothenic acid)</td><td data-l="Job">Part of coenzyme A</td><td data-l="Deficiency">Rare: dermatitis, hair loss, adrenal insufficiency</td><td data-l="Excess"></td></tr>
+<tr><td data-l="Vitamin"><b>B6</b> (pyridoxine)</td><td data-l="Job">Transamination, decarboxylation; making heme (ALA synthase), niacin, serotonin, GABA, dopamine, histamine</td><td data-l="Deficiency">Peripheral neuropathy, <b>seizures</b> (low GABA), <b>sideroblastic anemia</b> (no heme), cheilosis</td><td data-l="Excess">Causes: <b>isoniazid</b>, oral contraceptives. High doses cause sensory neuropathy</td></tr>
+<tr><td data-l="Vitamin"><b>B7</b> (biotin)</td><td data-l="Job">Carboxylases (pyruvate carboxylase, acetyl-CoA carboxylase, propionyl-CoA carboxylase)</td><td data-l="Deficiency">Dermatitis, hair loss, enteritis</td><td data-l="Excess">Eating many <b>raw egg whites</b> (avidin binds biotin), long-term antibiotics</td></tr>
+<tr><td data-l="Vitamin"><b>B9</b> (folate)</td><td data-l="Job">Carries one-carbon units for DNA synthesis (thymidine, purines)</td><td data-l="Deficiency"><b>Megaloblastic anemia</b> with high homocysteine and <b>normal methylmalonic acid</b>; <b>neural tube defects</b> in pregnancy. Stores last months</td><td data-l="Excess">Causes: poor diet, alcohol, pregnancy, <b>methotrexate</b>, trimethoprim, phenytoin</td></tr>
+<tr><td data-l="Vitamin"><b>B12</b> (cobalamin)</td><td data-l="Job">Methionine synthase (recycles folate) and methylmalonyl-CoA mutase (odd-chain fat metabolism, myelin)</td><td data-l="Deficiency">Megaloblastic anemia with high homocysteine <b>and high methylmalonic acid</b>; <b>subacute combined degeneration</b> (dorsal columns, corticospinal tracts): loss of vibration and position sense, ataxia, spasticity, dementia. Stores last years</td><td data-l="Excess">Causes: pernicious anemia (anti-intrinsic factor), vegan diet, gastrectomy, terminal ileum disease or resection (Crohn), <i>Diphyllobothrium latum</i>, metformin, nitrous oxide</td></tr>
+<tr><td data-l="Vitamin"><b>C</b> (ascorbic acid)</td><td data-l="Job"><b>Hydroxylation of proline and lysine in collagen</b>; keeps iron reduced (Fe²⁺) for absorption; dopamine β-hydroxylase</td><td data-l="Deficiency"><b>Scurvy</b>: swollen bleeding gums, bruising, perifollicular hemorrhages, <b>corkscrew hairs</b>, poor wound healing, anemia. Seen with very restricted diets (older adults on tea and toast)</td><td data-l="Excess">Kidney stones (oxalate), iron overload in hemochromatosis</td></tr>
+<tr><td data-l="Vitamin"><b>D</b></td><td data-l="Job">Raises calcium and phosphate absorption from the gut, mineralizes bone</td><td data-l="Deficiency"><b>Rickets</b> in children (bowed legs, rachitic rosary, delayed fontanelle closure), <b>osteomalacia</b> in adults; low calcium, secondary hyperparathyroidism</td><td data-l="Excess"><b>Hypercalcemia</b>, kidney stones; granulomatous diseases (sarcoidosis, TB) make extra active vitamin D</td></tr>
+<tr><td data-l="Vitamin"><b>E</b></td><td data-l="Job">Antioxidant protecting cell membranes from free radicals</td><td data-l="Deficiency"><b>Hemolytic anemia</b>, acanthocytes, <b>posterior column and spinocerebellar degeneration</b> (like B12 deficiency but without megaloblastic anemia or raised methylmalonic acid)</td><td data-l="Excess">High doses can enhance warfarin's effect</td></tr>
+<tr><td data-l="Vitamin"><b>K</b></td><td data-l="Job"><b>γ-carboxylation</b> of clotting factors <b>II, VII, IX, X</b> and proteins C and S (lets them bind calcium)</td><td data-l="Deficiency">Bleeding with prolonged <b>PT</b> (and later PTT). <b>Newborns</b> lack it (sterile gut, little crosses the placenta, little in breast milk), so vitamin K is given at birth to prevent hemorrhagic disease of the newborn</td><td data-l="Excess">Causes: long-term antibiotics (kill gut bacteria that make it), fat malabsorption; warfarin blocks its recycling</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: B12 vs folate.</b> Both are needed to make DNA, so both cause megaloblastic anemia (big cells whose nuclei lag behind their cytoplasm), and both raise <b>homocysteine</b> because methionine synthase uses both. But only B12 is a cofactor for <b>methylmalonyl-CoA mutase</b>, so only B12 deficiency raises <b>methylmalonic acid</b>, and the faulty fatty acids that result damage myelin. That's why giving folate alone to a B12-deficient patient can fix the anemia while the neurological damage keeps progressing.</div>
+<div class="mcq" data-q="q21"></div>
+<div class="mcq" data-q="q22"></div>
+<div class="mcq" data-q="q23"></div>
+<div class="mcq" data-q="q24"></div>
+</section>
+
+<section id="minerals" class="band">
+<h2>8. Minerals and malnutrition</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Mineral</th><th>Deficiency</th><th>Excess or notes</th></tr></thead><tbody>
+<tr><td data-l="Mineral"><b>Zinc</b></td><td data-l="Deficiency">Poor wound healing, loss of taste and smell (<b>dysgeusia, anosmia</b>), hair loss, rash around mouth, eyes and anus (<span class="t">acrodermatitis enteropathica</span> <span class="d">(inherited zinc absorption defect)</span>), delayed puberty and hypogonadism; risk with alcohol use and malabsorption</td><td data-l="Excess">Excess zinc blocks copper absorption, causing copper deficiency</td></tr>
+<tr><td data-l="Mineral"><b>Copper</b></td><td data-l="Deficiency">Anemia, neutropenia, myeloneuropathy mimicking B12 deficiency (after gastric bypass). <b>Menkes disease</b> (X-linked ATP7A transport defect): kinky brittle hair, growth failure, neurodegeneration</td><td data-l="Excess"><b>Wilson disease</b> (ATP7B, AR): copper builds up in liver, brain (movement disorder, psychiatric symptoms) and cornea (Kayser-Fleischer rings)</td></tr>
+<tr><td data-l="Mineral"><b>Selenium</b></td><td data-l="Deficiency">Dilated cardiomyopathy (Keshan disease), muscle pain</td><td data-l="Excess"></td></tr>
+<tr><td data-l="Mineral"><b>Iodine</b></td><td data-l="Deficiency">Goiter, hypothyroidism; congenital hypothyroidism (cretinism) in the fetus</td><td data-l="Excess">Can cause hypo- or hyperthyroidism</td></tr>
+<tr><td data-l="Mineral"><b>Iron</b></td><td data-l="Deficiency">Microcytic anemia (see the haematology page)</td><td data-l="Excess">Hemochromatosis; acute overdose in children is dangerous (GI bleeding, metabolic acidosis); antidote deferoxamine</td></tr>
+<tr><td data-l="Mineral"><b>Fluoride</b></td><td data-l="Deficiency">Dental caries</td><td data-l="Excess">Mottled teeth (fluorosis)</td></tr>
+</tbody></table></div>
+<h3>Protein-energy malnutrition</h3>
+<div class="two">
+<div class="box"><h4>Kwashiorkor: protein lacking</h4>Calories adequate (often from starch) but too little protein. <b>Edema</b>, swollen belly, <b>fatty liver</b>, skin lesions, hair changes, apathy. Muscle wasting hidden by edema. "<b>MEAL</b>": Malnutrition, Edema, Anemia, Liver (fatty).</div>
+<div class="box"><h4>Marasmus: everything lacking</h4>Too few total calories. Severe <b>wasting</b> of muscle and fat ("skin and bones"), growth failure, <b>no edema</b>. The body breaks down its own muscle for amino acids, which keeps albumin relatively preserved.</div>
+</div>
+<div class="why"><b>Reason it out: why only kwashiorkor causes edema and fatty liver.</b> Without dietary protein, the liver can't make enough <b>albumin</b>, so plasma <b>oncotic pressure</b> falls and fluid leaks into tissues (edema). It also can't make enough <b>apolipoproteins</b> to package fat into VLDL and export it, so triglyceride gets stuck in the liver (fatty liver). In marasmus, breaking down muscle supplies amino acids, so these functions are better preserved.</div>
+<h3>Obesity and nutrition support</h3>
+<ul>
+<li><b>Obesity</b>: BMI 30 or more (BMI = weight in kg ÷ height in m²). Linked to type 2 diabetes, hypertension, dyslipidemia, obstructive sleep apnea, fatty liver disease, osteoarthritis, and cancers (endometrial, breast, colon). Leptin (from fat cells) signals satiety; obesity usually involves leptin <b>resistance</b>, not deficiency. Bariatric surgery can cause B12, iron, calcium, vitamin D, thiamine and copper deficiencies.</li>
+<li><b>Enteral nutrition</b> (via the gut, e.g. a feeding tube) is preferred when the gut works: it keeps the gut lining healthy and has fewer infections. <b>Parenteral nutrition (TPN)</b> by IV is for a non-functioning gut. TPN risks: <b>line infections</b>, <b>cholestasis</b> and fatty liver, gallstones, hyperglycemia, refeeding syndrome.</li>
+</ul>
+<div class="mcq" data-q="q25"></div>
+<div class="mcq" data-q="q26"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 30-year-old man has fasted for 5 days during a religious retreat. His blood glucose is low-normal. Which fuel is now supplying a large share of his brain's energy?",["Free fatty acids","Ketone bodies","Glycogen","Lactate","Amino acids"],1,"In prolonged fasting, the liver turns fatty acids into ketone bodies, which the brain increasingly uses, sparing muscle protein. Free fatty acids don't cross the blood-brain barrier well; liver glycogen runs out within about a day; lactate and amino acids feed gluconeogenesis rather than the brain directly."],
+q2:["A 45-year-old man who drank heavily for 2 days without eating is found confused with a glucose of 40 mg/dL and a mild lactic acidosis. What is the main mechanism of his hypoglycemia?",["Increased insulin secretion","A high NADH/NAD+ ratio inhibiting gluconeogenesis","Glycogen storage enzyme deficiency","Increased glucose uptake by muscle","Thiamine deficiency blocking glycolysis"],1,"Alcohol metabolism generates NADH, which pushes pyruvate to lactate and oxaloacetate to malate, starving gluconeogenesis of substrate. With glycogen exhausted by fasting, glucose falls. Insulin isn't raised, and thiamine deficiency causes Wernicke encephalopathy rather than hypoglycemia."],
+q3:["A 4-month-old girl has a protuberant abdomen, a doll-like face, hepatomegaly and seizures when feeds are delayed. Labs show glucose 30 mg/dL, high lactate, high uric acid and high triglycerides. Which enzyme is deficient?",["Muscle glycogen phosphorylase","Glucose-6-phosphatase","Acid α-glucosidase","Debranching enzyme","Glycogen synthase"],1,"Von Gierke disease: without glucose-6-phosphatase the liver can't release glucose, so fasting hypoglycemia is severe, and trapped G6P overflows into lactate, fat and uric acid. Debranching deficiency (Cori) is milder with normal lactate; acid α-glucosidase (Pompe) causes cardiomegaly; myophosphorylase (McArdle) affects muscle."],
+q4:["A 20-year-old man has painful muscle cramps and dark urine after sprinting, but feels better if he keeps going slowly for a few minutes. In a forearm exercise test, venous lactate fails to rise. Which enzyme is deficient?",["Glucose-6-phosphatase","Muscle glycogen phosphorylase","Lysosomal acid α-glucosidase","Carnitine palmitoyltransferase I","Pyruvate dehydrogenase"],1,"McArdle disease: muscle can't break down its glycogen, so no lactate is produced during exercise; myoglobinuria follows muscle damage; the 'second wind' comes when blood glucose and fatty acids arrive. The others don't fit this pattern."],
+q5:["A 1-week-old breastfed infant has vomiting, jaundice, hepatomegaly and cataracts. Blood culture grows E. coli. Which enzyme is most likely deficient?",["Galactokinase","Galactose-1-phosphate uridyltransferase","Aldolase B","Lactase","Fructokinase"],1,"Classic galactosemia: toxic galactose-1-phosphate damages the liver and raises susceptibility to E. coli sepsis; galactitol causes cataracts. Galactokinase deficiency causes cataracts only; aldolase B deficiency presents at weaning with fruit; lactase deficiency gives diarrhea; fructokinase deficiency is benign."],
+q6:["A 7-month-old boy has vomiting, sweating and lethargy after his first feeds of fruit puree. Glucose is low. Which enzyme is deficient?",["Fructokinase","Aldolase B","Galactose-1-phosphate uridyltransferase","Glucose-6-phosphatase","Lactase"],1,"Hereditary fructose intolerance: fructose-1-phosphate accumulates and traps phosphate, stopping glycogenolysis and gluconeogenesis, so hypoglycemia follows fructose intake. Fructokinase deficiency is benign; the others don't depend on fructose."],
+q7:["A 1-year-old boy who missed newborn screening has developmental delay, eczema, fair hair and a musty body odor. Which amino acid becomes essential in his diet?",["Phenylalanine","Tyrosine","Tryptophan","Methionine","Leucine"],1,"PKU: phenylalanine hydroxylase can't make tyrosine from phenylalanine, so tyrosine must come from the diet. Phenylalanine is restricted, not essential-added; the others aren't affected."],
+q8:["A 50-year-old man has back and knee arthritis. His wife notices his urine turns black when left standing, and his ear cartilage has a blue-gray tint. Which enzyme is deficient?",["Phenylalanine hydroxylase","Homogentisate oxidase","Tyrosinase","Cystathionine β-synthase","Fumarylacetoacetate hydrolase"],1,"Alkaptonuria: homogentisic acid accumulates, darkens urine on oxidation and deposits as ochronosis in cartilage, causing arthritis. Tyrosinase loss causes albinism; cystathionine synthase loss causes homocystinuria."],
+q9:["A 14-year-old tall, thin boy has intellectual disability, downward dislocation of both lenses and a deep vein thrombosis. What is the most likely cause?",["FBN1 mutation","Cystathionine β-synthase deficiency","Branched-chain ketoacid dehydrogenase deficiency","LDL receptor mutation","Homogentisate oxidase deficiency"],1,"Homocystinuria: Marfan-like build with lens dislocation down and in, intellectual disability and thrombosis from high homocysteine. Marfan syndrome (FBN1) dislocates lenses up and out, with normal intelligence and no thrombosis tendency."],
+q10:["A 3-day-old boy becomes lethargic and starts vomiting after beginning feeds. Plasma ammonia is very high, BUN is low and urine orotic acid is high. There is no megaloblastic anemia. Which enzyme is deficient?",["UMP synthase","Ornithine transcarbamylase","HGPRT","Glutamine synthetase","Arginase"],1,"OTC deficiency (X-linked) blocks the urea cycle: ammonia accumulates and carbamoyl phosphate spills into pyrimidine synthesis, raising orotic acid. UMP synthase deficiency (orotic aciduria) raises orotic acid with megaloblastic anemia and no hyperammonemia."],
+q11:["A previously well 18-month-old boy becomes lethargic and has a seizure after 24 hours of vomiting with a viral illness. Glucose is 35 mg/dL and urine ketones are negative. Which disorder is most likely?",["Von Gierke disease","Medium-chain acyl-CoA dehydrogenase deficiency","Type 1 diabetes","Hereditary fructose intolerance","Maple syrup urine disease"],1,"Fasting hypoglycemia with low ketones points to a fatty acid oxidation defect: MCAD deficiency can't make ketones or fuel gluconeogenesis during fasting. Von Gierke also causes hypoglycemia but with lactic acidosis and hepatomegaly from early infancy; diabetes gives high glucose."],
+q12:["A 26-year-old man has a myocardial infarction. He has yellow nodules on his Achilles tendons, and his father died of an MI at 40. LDL is 310 mg/dL. Which defect is most likely?",["Lipoprotein lipase deficiency","LDL receptor mutation","ApoE2 homozygosity","Microsomal triglyceride transfer protein deficiency","ApoC-II deficiency"],1,"Familial hypercholesterolemia (type IIa, autosomal dominant): LDL receptor defects raise LDL, causing tendon xanthomas and early MI. LPL and apoC-II deficiency raise chylomicrons and cause pancreatitis; apoE2 causes palmar xanthomas; MTP loss causes abetalipoproteinemia."],
+q13:["A 6-month-old infant of Ashkenazi Jewish parents has loss of milestones, an exaggerated startle response and a cherry-red spot on the macula. There is no hepatosplenomegaly. Which enzyme is deficient?",["Sphingomyelinase","Hexosaminidase A","Glucocerebrosidase","α-galactosidase A","Arylsulfatase A"],1,"Tay-Sachs: GM2 ganglioside accumulates in neurons, causing neurodegeneration and a cherry-red spot, without hepatosplenomegaly. Niemann-Pick (sphingomyelinase) also has a cherry-red spot but with hepatosplenomegaly."],
+q14:["A 28-year-old man has had episodes of burning pain in his hands and feet since childhood and sweats very little. He has dark red papules around his umbilicus and proteinuria. His maternal uncle died of kidney failure. Which enzyme is deficient?",["Glucocerebrosidase","α-galactosidase A","Iduronate-2-sulfatase","Hexosaminidase A","Galactocerebrosidase"],1,"Fabry disease (X-linked): globotriaosylceramide builds up in nerves, skin, kidney and heart: painful neuropathy, hypohidrosis, angiokeratomas, kidney failure. The maternal uncle fits X-linked inheritance."],
+q15:["A 2-year-old has coarse facial features, corneal clouding, stiff joints and developmental delay. Plasma levels of lysosomal enzymes are markedly elevated. What is the underlying defect?",["Absent α-L-iduronidase","Failure to add mannose-6-phosphate to lysosomal enzymes","Defective peroxisomal fatty acid transport","Absent hexosaminidase A","Defective proteasome"],1,"I-cell disease: without the mannose-6-phosphate tag, enzymes are secreted into the blood instead of reaching lysosomes, so plasma levels are high while lysosomes fill with undigested material. Hurler (α-L-iduronidase) has similar features but normal plasma enzymes."],
+q16:["A 38-year-old man develops chorea and personality change. His father developed the same disease at 50, and his grandfather at 62. What explains the earlier onset in each generation?",["Incomplete penetrance","Expansion of a trinucleotide repeat","Mitochondrial heteroplasmy","Uniparental disomy","Mosaicism"],1,"Huntington disease shows anticipation: the CAG repeat expands as it's passed on (especially through sperm), so onset is earlier and more severe. The other mechanisms don't produce a consistent trend toward earlier onset."],
+q17:["A 4-year-old boy had poor feeding and hypotonia as a baby and now has an insatiable appetite, obesity and developmental delay. Genetic testing shows both copies of chromosome 15 came from his mother. What is the diagnosis?",["Angelman syndrome","Prader-Willi syndrome","Fragile X syndrome","Williams syndrome","Klinefelter syndrome"],1,"Maternal uniparental disomy of 15 means no active paternal copy of the imprinted Prader-Willi region: hypotonia, then hyperphagia and obesity. Paternal disomy (or a maternal deletion) would cause Angelman syndrome."],
+q18:["An autosomal recessive disease affects 1 in 10,000 people in a population. Approximately what proportion of people are carriers?",["1 in 100","1 in 50","1 in 10,000","1 in 200","1 in 25"],1,"q² = 1/10,000, so q = 1/100. Carrier frequency 2pq ≈ 2q = 2/100 = 1 in 50. 1 in 100 is the allele frequency, not the carrier frequency."],
+q19:["A 16-year-old girl has primary amenorrhea and short stature. She has a webbed neck, widely spaced nipples and a murmur. FSH and LH are high. Which cardiovascular abnormality is most likely?",["Tetralogy of Fallot","Bicuspid aortic valve","Mitral valve prolapse","Supravalvular aortic stenosis","Ebstein anomaly"],1,"Turner syndrome (45,X): streak ovaries cause primary amenorrhea with high gonadotropins. Bicuspid aortic valve and coarctation are the typical heart lesions. Supravalvular aortic stenosis fits Williams; mitral valve prolapse fits Marfan or fragile X."],
+q20:["A second-trimester quad screen shows low AFP, high hCG, low estriol and high inhibin A. Which condition is most likely?",["Neural tube defect","Trisomy 21","Trisomy 18","Twin pregnancy","Turner syndrome"],1,"Down syndrome gives low AFP and estriol with high hCG and inhibin A. Trisomy 18 lowers AFP, hCG and estriol; neural tube defects and twins raise AFP."],
+q21:["A 60-year-old woman has fatigue, reduced vibration sense in her feet and a broad-based gait. Hemoglobin is 9 g/dL with MCV 112 fL. Which lab result best distinguishes the cause from folate deficiency?",["Raised homocysteine","Raised methylmalonic acid","Raised LDH","Hypersegmented neutrophils","Low reticulocyte count"],1,"Only B12 is a cofactor for methylmalonyl-CoA mutase, so raised methylmalonic acid points to B12 deficiency. Homocysteine, LDH and hypersegmented neutrophils rise in both deficiencies."],
+q22:["A 52-year-old man with alcohol use disorder has shortness of breath, leg edema, warm extremities and bounding pulses. Echocardiography shows a dilated heart with high cardiac output. Deficiency of which vitamin is most likely?",["Niacin","Thiamine","Pyridoxine","Vitamin C","Vitamin E"],1,"Wet beriberi: thiamine deficiency impairs aerobic energy production, causing peripheral vasodilation and high-output heart failure. Niacin deficiency causes pellagra; pyridoxine deficiency neuropathy and seizures; vitamin C scurvy; vitamin E hemolysis and neuropathy."],
+q23:["A 58-year-old man with flushing episodes and diarrhea from a metastatic small-bowel carcinoid tumor develops a scaly rash on his sun-exposed neck and forearms and becomes forgetful. What is the mechanism of these new symptoms?",["Serotonin toxicity to the skin","Tryptophan diverted to serotonin, causing niacin deficiency","Zinc deficiency from diarrhea","Vitamin A deficiency from malabsorption","Biotin deficiency from bacterial overgrowth"],1,"Carcinoid tumors use large amounts of tryptophan to make serotonin, leaving less to make niacin: pellagra (dermatitis on sun-exposed skin, diarrhea, dementia)."],
+q24:["A 75-year-old man who lives alone and eats mainly toast and tea has swollen bleeding gums, bruises on his legs and small hemorrhages around hair follicles with coiled hairs. Which process is impaired?",["γ-carboxylation of clotting factors","Hydroxylation of proline and lysine in collagen","Cross-linking of elastin","Synthesis of von Willebrand factor","Platelet thromboxane production"],1,"Scurvy: vitamin C is needed to hydroxylate proline and lysine, which stabilizes collagen triple helices. Weak collagen gives fragile vessels and gums. γ-carboxylation is vitamin K; the others aren't vitamin C dependent."],
+q25:["A 3-year-old child in a famine area has a distended abdomen, edema of the legs, a fatty liver and peeling skin, despite eating mainly maize porridge. What causes the edema?",["Heart failure from thiamine deficiency","Low plasma oncotic pressure from reduced albumin synthesis","Increased capillary hydrostatic pressure","Lymphatic obstruction","Excess sodium intake"],1,"Kwashiorkor: inadequate protein means the liver makes too little albumin, so oncotic pressure falls and fluid leaks into tissues. The liver also can't make enough apolipoproteins to export fat, causing fatty liver."],
+q26:["Six months after gastric bypass surgery, a 40-year-old woman has poor wound healing, loss of taste and a scaly rash around her mouth. Which deficiency is most likely?",["Copper","Zinc","Selenium","Vitamin K","Iodine"],1,"Zinc deficiency causes poor wound healing, dysgeusia and a perioral or acral rash (acrodermatitis). Copper deficiency causes anemia, neutropenia and neuropathy; selenium deficiency cardiomyopathy."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Abetalipoproteinemia","Absent MTP; can't package fat into lipoproteins"],["Acanthocyte","Spiky red blood cell"],["Anticipation","Earlier, more severe disease in each generation"],["Asterixis","Flapping tremor of outstretched hands, seen in hyperammonemia"],["Carnitine shuttle","Transports long-chain fatty acids into mitochondria"],["Cherry-red spot","Red macula seen through a pale, lipid-filled retina"],["Cofactor","Small molecule an enzyme needs to work"],["CPT-1","Rate-limiting enzyme of fatty acid entry into mitochondria"],["Dominant negative","Abnormal protein interferes with the normal one"],["Galactitol","Sugar alcohol from galactose that causes cataracts"],["Glycogenolysis","Breaking glycogen down to glucose"],["Gluconeogenesis","Making new glucose from non-carbohydrate sources"],["Hardy-Weinberg","p² + 2pq + q² = 1 for allele frequencies in a stable population"],["Heteroplasmy","Mix of normal and mutant mitochondria in a cell"],["Hyperammonemia","High blood ammonia, toxic to the brain"],["Imprinting","Gene expressed from only one parent's copy"],["Incomplete penetrance","Some carriers of a mutation never show disease"],["Ketone bodies","Acetoacetate and β-hydroxybutyrate made by the liver in fasting"],["Kwashiorkor","Protein malnutrition with edema and fatty liver"],["Lysosome","Organelle that digests large molecules"],["Mannose-6-phosphate","Tag that sends enzymes to lysosomes"],["Marasmus","Total calorie malnutrition with wasting, no edema"],["Megaloblastic anemia","Large red cells from impaired DNA synthesis"],["Methylmalonic acid","Raised in B12 but not folate deficiency"],["Mosaicism","Two genetically different cell lines in one person"],["Nondisjunction","Failure of chromosomes to separate during cell division"],["Ochronosis","Blue-black pigment in connective tissue in alkaptonuria"],["Pellagra","Niacin deficiency: diarrhea, dermatitis, dementia"],["Pleiotropy","One gene affecting many systems"],["Rate-limiting enzyme","Slowest, regulated step that controls a pathway"],["Robertsonian translocation","Fusion of two acrocentric chromosomes"],["Scurvy","Vitamin C deficiency causing weak collagen"],["Subacute combined degeneration","Spinal cord damage in B12 deficiency"],["Trinucleotide repeat","Repeated three-base DNA sequence that can expand"],["Uniparental disomy","Both copies of a chromosome from one parent"],["Variable expressivity","Same mutation, different severity"],["Wernicke encephalopathy","Thiamine deficiency: confusion, ophthalmoplegia, ataxia"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

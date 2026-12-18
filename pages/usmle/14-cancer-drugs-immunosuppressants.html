@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cancer drugs and immunosuppressants revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to cancer pharmacology and immunosuppressants: cell cycle specificity, antimetabolites, alkylating agents, cyclophosphamide and mesna, platinum drugs, anthracyclines and cardiotoxicity, bleomycin, vinca alkaloids, taxanes, topoisomerase inhibitors, tamoxifen, aromatase inhibitors, GnRH agonists, antiandrogens, abiraterone, targeted therapies, imatinib, trastuzumab, rituximab, bevacizumab, EGFR and BRAF inhibitors, checkpoint inhibitors and immune-related adverse events, CAR-T and cytokine release syndrome, supportive care, toxicities by organ, cyclosporine, tacrolimus, sirolimus, mycophenolate, azathioprine, belatacept, basiliximab, TNF inhibitors, biologic naming. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Cancer drugs and immunosuppressants, reasoned from first principles</h1>
+<p>Page 5 of the USMLE pharmacology series. Classic chemotherapy kills <b>dividing cells</b>, so it damages the tissues that divide fastest (marrow, gut lining, hair). Targeted drugs hit a <b>specific molecule</b> a cancer depends on, so their side effects follow that molecule's normal job. Immunosuppressants block the steps a <b>T cell</b> needs to activate and multiply. Builds on the <a href="https://claude.ai/artifact/HdfgW4PhU3JWPaszVo7tw3" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">nucleotides</a> and <a href="https://claude.ai/artifact/2oC3uhVwL1qKsUmhox8bGQ" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">cell cycle</a> deep dives.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#principles">Principles of chemotherapy</a><a href="#cytotoxic">Cytotoxic drug classes</a><a href="#hormonal">Hormonal therapy</a><a href="#targeted">Targeted therapy and immunotherapy</a><a href="#support">Toxicity by organ and supportive care</a><a href="#immuno">Immunosuppressants</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#principles">Principles of chemotherapy</a><a href="#cytotoxic">Cytotoxic drug classes</a><a href="#hormonal">Hormonal therapy</a><a href="#targeted">Targeted therapy and immunotherapy</a><a href="#support">Toxicity by organ and supportive care</a><a href="#immuno">Immunosuppressants</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="principles">
+<h2>1. Principles of chemotherapy</h2>
+<ul>
+<li><b>Cell cycle specific</b> drugs act in one phase: antimetabolites in <b>S</b>, bleomycin in <b>G2</b>, vinca alkaloids and taxanes in <b>M</b>, topoisomerase inhibitors in S and G2. Best against fast-growing tumors (leukemias, lymphomas). <b>Non-specific</b> drugs (alkylating agents, platinum, anthracyclines) damage DNA in any phase, so they also work on slow-growing tumors.</li>
+<li><b>Log kill</b>: each cycle kills a constant <b>fraction</b> of cells, not a fixed number, so repeated cycles are needed, spaced to let normal marrow recover.</li>
+<li><b>Combinations</b> use drugs with different mechanisms and non-overlapping toxicities, to kill more cells and prevent resistance.</li>
+<li><b>Universal toxicities</b> come from killing normal labile cells: <b>myelosuppression</b> (infection, anemia, bleeding; nadir about 7 to 14 days), <b>mucositis</b> and diarrhea, <b>alopecia</b>, infertility, and nausea and vomiting.</li>
+</ul>
+<div class="mcq" data-q="q1"></div>
+</section>
+
+<section id="cytotoxic" class="band">
+<h2>2. Cytotoxic drug classes</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Class</th><th>Drugs</th><th>Mechanism</th><th>Signature toxicity</th></tr></thead><tbody>
+<tr><td data-l="Class"><b>Antimetabolites</b></td><td data-l="Drugs">Methotrexate, 5-FU, capecitabine, cytarabine, gemcitabine, 6-MP, hydroxyurea, fludarabine, cladribine, pemetrexed</td><td data-l="Mechanism">Mimic or starve nucleotide building blocks (S phase)</td><td data-l="Toxicity">Myelosuppression, mucositis. Methotrexate: liver fibrosis, pneumonitis, kidney injury (leucovorin rescue). Cytarabine: cerebellar toxicity. 5-FU: hand-foot syndrome. Cladribine: hairy cell leukemia</td></tr>
+<tr><td data-l="Class"><b>Alkylating agents</b></td><td data-l="Drugs">Cyclophosphamide, ifosfamide, busulfan, nitrosoureas (carmustine, lomustine), temozolomide, procarbazine</td><td data-l="Mechanism">Add alkyl groups that cross-link DNA strands</td><td data-l="Toxicity">Cyclophosphamide and ifosfamide: <b>hemorrhagic cystitis</b> (prevent with <b>mesna</b>), SIADH, bladder cancer. Busulfan: pulmonary fibrosis, skin darkening. Nitrosoureas and temozolomide cross the blood-brain barrier: <b>brain tumors</b>. Procarbazine: disulfiram-like reaction. All: secondary leukemia, infertility</td></tr>
+<tr><td data-l="Class"><b>Platinum drugs</b></td><td data-l="Drugs">Cisplatin, carboplatin, oxaliplatin</td><td data-l="Mechanism">Cross-link DNA</td><td data-l="Toxicity">Cisplatin: <b>nephrotoxicity</b> (hydrate; amifostine), <b>ototoxicity</b>, neuropathy, severe vomiting, hypomagnesemia. Carboplatin: more myelosuppression. Oxaliplatin: cold-triggered neuropathy</td></tr>
+<tr><td data-l="Class"><b>Anthracyclines</b></td><td data-l="Drugs">Doxorubicin, daunorubicin</td><td data-l="Mechanism">Intercalate DNA, inhibit topoisomerase II, generate free radicals</td><td data-l="Toxicity"><b>Dose-dependent dilated cardiomyopathy</b> (check ejection fraction; <b>dexrazoxane</b>, an iron chelator, protects), red urine, extravasation necrosis</td></tr>
+<tr><td data-l="Class"><b>Bleomycin</b></td><td data-l="Drugs"></td><td data-l="Mechanism">Free radicals break DNA strands (G2)</td><td data-l="Toxicity"><b>Pulmonary fibrosis</b>, skin hyperpigmentation (flagellate streaks); little myelosuppression. Used in testicular cancer and Hodgkin lymphoma</td></tr>
+<tr><td data-l="Class"><b>Vinca alkaloids</b></td><td data-l="Drugs">Vincristine, vinblastine</td><td data-l="Mechanism">Bind tubulin and <b>stop microtubules forming</b>: mitotic arrest (M)</td><td data-l="Toxicity">Vincristine: <b>peripheral neuropathy</b>, constipation and paralytic ileus, SIADH; fatal if given intrathecally. Vinblastine: myelosuppression ("vin<b>blast</b>ine <b>blast</b>s the marrow")</td></tr>
+<tr><td data-l="Class"><b>Taxanes</b></td><td data-l="Drugs">Paclitaxel, docetaxel</td><td data-l="Mechanism"><b>Stabilize microtubules</b> so they can't break down: mitosis stalls (M)</td><td data-l="Toxicity">Myelosuppression, neuropathy, hypersensitivity (premedicate with steroids and antihistamines), fluid retention (docetaxel)</td></tr>
+<tr><td data-l="Class"><b>Topoisomerase inhibitors</b></td><td data-l="Drugs">Irinotecan, topotecan (topo I); etoposide (topo II)</td><td data-l="Mechanism">Trap the enzyme on DNA, leaving strand breaks</td><td data-l="Toxicity">Irinotecan: severe <b>diarrhea</b> (worse with low UGT1A1 activity, as in Gilbert syndrome). Etoposide: myelosuppression, secondary AML</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: mesna and dexrazoxane.</b> Cyclophosphamide is activated in the liver; one by-product, <b>acrolein</b>, is excreted in urine and burns the bladder lining. <b>Mesna</b> carries a thiol group that binds acrolein in the bladder, inactivating it. Anthracyclines generate free radicals in the heart using iron; <b>dexrazoxane</b> binds iron and reduces that damage. Each antidote targets the specific chemistry of the toxicity.</div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="hormonal" class="band">
+<h2>3. Hormonal therapy</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Use</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Tamoxifen</b></td><td data-l="Mechanism">SERM: estrogen <b>antagonist in breast</b>, <b>agonist in bone and endometrium</b></td><td data-l="Use">ER-positive breast cancer (all ages), prevention in high risk</td><td data-l="Know"><b>Endometrial cancer</b>, VTE, hot flashes; protects bone</td></tr>
+<tr><td data-l="Drug"><b>Raloxifene</b></td><td data-l="Mechanism">SERM: agonist in bone, antagonist in breast <b>and</b> endometrium</td><td data-l="Use">Osteoporosis, breast cancer prevention</td><td data-l="Know">VTE, hot flashes; no endometrial cancer</td></tr>
+<tr><td data-l="Drug"><b>Aromatase inhibitors</b> (anastrozole, letrozole, exemestane)</td><td data-l="Mechanism">Block conversion of androgens to estrogen in fat</td><td data-l="Use">ER-positive breast cancer in <b>postmenopausal</b> women</td><td data-l="Know"><b>Osteoporosis</b>, joint pain. Ineffective alone before menopause (the ovaries still make estrogen)</td></tr>
+<tr><td data-l="Drug"><b>Fulvestrant</b></td><td data-l="Mechanism">Degrades the estrogen receptor</td><td data-l="Use">Advanced ER-positive breast cancer</td><td data-l="Know">Injection</td></tr>
+<tr><td data-l="Drug"><b>GnRH agonists</b> (leuprolide, goserelin)</td><td data-l="Mechanism">Continuous stimulation desensitizes pituitary GnRH receptors: LH, FSH and testosterone fall after an initial <b>flare</b></td><td data-l="Use">Prostate cancer, premenopausal breast cancer, endometriosis, precocious puberty</td><td data-l="Know">Add an androgen receptor blocker for the first weeks to prevent flare (bone pain, urinary obstruction). <b>Pulsatile</b> GnRH does the opposite (stimulates, for infertility)</td></tr>
+<tr><td data-l="Drug"><b>GnRH antagonists</b> (degarelix, relugolix)</td><td data-l="Mechanism">Block GnRH receptors directly</td><td data-l="Use">Prostate cancer</td><td data-l="Know">No flare</td></tr>
+<tr><td data-l="Drug"><b>Androgen receptor blockers</b> (bicalutamide, flutamide, enzalutamide)</td><td data-l="Mechanism">Block testosterone at its receptor</td><td data-l="Use">Prostate cancer</td><td data-l="Know">Gynecomastia, hot flashes; flutamide hepatotoxicity; enzalutamide seizures</td></tr>
+<tr><td data-l="Drug"><b>Abiraterone</b></td><td data-l="Mechanism">Inhibits <b>CYP17</b> (17α-hydroxylase), blocking androgen synthesis everywhere</td><td data-l="Use">Castration-resistant prostate cancer</td><td data-l="Know">Given with <b>prednisone</b>: blocking CYP17 lowers cortisol, ACTH rises and drives mineralocorticoid excess (hypertension, hypokalemia)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="targeted" class="band">
+<h2>4. Targeted therapy and immunotherapy</h2>
+<div class="pearl"><b>Read the name to know the drug:</b> "<b>-nib</b>" = small-molecule kinase inhibitor (oral). "<b>-mab</b>" = monoclonal antibody (IV or injected): "-ximab" chimeric, "-zumab" humanized, "-umab" fully human. "<b>-cept</b>" = receptor fused to an antibody tail (etanercept). "<b>-tinib</b>" = tyrosine kinase inhibitor; "<b>-rafenib</b>" = BRAF; "<b>-ciclib</b>" = CDK inhibitor; "<b>-parib</b>" = PARP inhibitor.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Target</th><th>Use</th><th>Key toxicity</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Imatinib</b> (dasatinib, nilotinib)</td><td data-l="Target"><b>BCR-ABL</b> tyrosine kinase; KIT</td><td data-l="Use"><b>CML</b>, Philadelphia-positive ALL, <b>GIST</b></td><td data-l="Toxicity">Fluid retention, edema, myelosuppression</td></tr>
+<tr><td data-l="Drug"><b>Trastuzumab</b></td><td data-l="Target"><b>HER2</b> (ERBB2)</td><td data-l="Use">HER2-positive breast and gastric cancer</td><td data-l="Toxicity"><b>Cardiotoxicity</b> (usually reversible, unlike anthracyclines)</td></tr>
+<tr><td data-l="Drug"><b>Rituximab</b></td><td data-l="Target"><b>CD20</b> on B cells</td><td data-l="Use">B-cell lymphomas, CLL, rheumatoid arthritis, ANCA vasculitis, ITP</td><td data-l="Toxicity">Infusion reactions, <b>hepatitis B reactivation</b> (screen first), progressive multifocal leukoencephalopathy (PML)</td></tr>
+<tr><td data-l="Drug"><b>Bevacizumab</b></td><td data-l="Target"><b>VEGF-A</b> (blocks new vessel growth)</td><td data-l="Use">Colorectal, lung, renal cancer, glioblastoma; wet macular degeneration (eye injection)</td><td data-l="Toxicity"><b>Hypertension</b>, proteinuria, bleeding, <b>poor wound healing</b>, GI perforation, clots (all follow from blocking vessel maintenance)</td></tr>
+<tr><td data-l="Drug"><b>Cetuximab, panitumumab</b></td><td data-l="Target">EGFR (antibody)</td><td data-l="Use">Colorectal cancer <b>without RAS mutation</b>, head and neck cancer</td><td data-l="Toxicity">Acne-like rash, hypomagnesemia. Useless if KRAS is mutated (signal is "stuck on" downstream of the receptor)</td></tr>
+<tr><td data-l="Drug"><b>Osimertinib, erlotinib</b></td><td data-l="Target">EGFR tyrosine kinase</td><td data-l="Use">EGFR-mutant non-small cell lung cancer</td><td data-l="Toxicity">Rash, diarrhea</td></tr>
+<tr><td data-l="Drug"><b>Vemurafenib, dabrafenib</b> (+ MEK inhibitors)</td><td data-l="Target">BRAF V600E</td><td data-l="Use">Melanoma, some thyroid and other cancers</td><td data-l="Toxicity">Cutaneous squamous cell carcinomas, photosensitivity</td></tr>
+<tr><td data-l="Drug"><b>Alectinib, crizotinib</b></td><td data-l="Target">ALK fusion</td><td data-l="Use">ALK-positive lung cancer</td><td data-l="Toxicity">Liver enzymes, visual effects (crizotinib)</td></tr>
+<tr><td data-l="Drug"><b>Ibrutinib</b></td><td data-l="Target">Bruton tyrosine kinase</td><td data-l="Use">CLL, mantle cell lymphoma</td><td data-l="Toxicity">Bleeding, atrial fibrillation</td></tr>
+<tr><td data-l="Drug"><b>Sunitinib, sorafenib</b></td><td data-l="Target">Multiple kinases incl. VEGF receptors</td><td data-l="Use">Renal cell carcinoma, hepatocellular carcinoma, GIST</td><td data-l="Toxicity">Hypertension, hand-foot reaction, hypothyroidism</td></tr>
+<tr><td data-l="Drug"><b>Bortezomib</b></td><td data-l="Target">Proteasome</td><td data-l="Use">Multiple myeloma</td><td data-l="Toxicity">Neuropathy, shingles reactivation (give acyclovir)</td></tr>
+<tr><td data-l="Drug"><b>Lenalidomide, thalidomide</b></td><td data-l="Target">Immunomodulators (cereblon)</td><td data-l="Use">Multiple myeloma, 5q-deletion myelodysplasia</td><td data-l="Toxicity"><b>Teratogenic</b> (limb defects), VTE</td></tr>
+<tr><td data-l="Drug"><b>Daratumumab</b></td><td data-l="Target">CD38</td><td data-l="Use">Multiple myeloma</td><td data-l="Toxicity">Infusion reactions, interferes with blood crossmatching</td></tr>
+<tr><td data-l="Drug"><b>All-trans retinoic acid</b>, arsenic trioxide</td><td data-l="Target">PML-RARα fusion (makes promyelocytes mature)</td><td data-l="Use"><b>Acute promyelocytic leukemia</b></td><td data-l="Toxicity"><b>Differentiation syndrome</b> (fever, breathlessness, fluid retention; treat with dexamethasone); arsenic: QT</td></tr>
+<tr><td data-l="Drug"><b>Olaparib</b></td><td data-l="Target">PARP</td><td data-l="Use">BRCA-mutated ovarian, breast, prostate, pancreatic cancer</td><td data-l="Toxicity">Myelosuppression</td></tr>
+<tr><td data-l="Drug"><b>Palbociclib</b></td><td data-l="Target">CDK4/6</td><td data-l="Use">HR-positive breast cancer (with endocrine therapy)</td><td data-l="Toxicity">Neutropenia</td></tr>
+</tbody></table></div>
+<h3>Immune checkpoint inhibitors</h3>
+<div class="why"><b>Reason it out: releasing the brakes.</b> T cells carry inhibitory "checkpoint" receptors that stop them attacking healthy tissue. <b>CTLA-4</b> dampens T-cell priming in lymph nodes; <b>PD-1</b> on T cells binds <b>PD-L1</b> on tissues (and tumors) to switch T cells off in the periphery. Many tumors exploit this. Blocking the brakes (<b>ipilimumab</b>: CTLA-4; <b>pembrolizumab, nivolumab</b>: PD-1; <b>atezolizumab, durvalumab</b>: PD-L1) lets T cells attack the tumor, but also releases them against normal organs: <b>immune-related adverse events</b>.</div>
+<p><b>Immune-related adverse events</b>: colitis (diarrhea), pneumonitis, hepatitis, skin rash, <b>thyroiditis</b> and <b>hypophysitis</b> (pituitary inflammation), adrenalitis, new <b>type 1 diabetes</b>, myocarditis (rare, often fatal), arthritis, nephritis. Treated with <b>corticosteroids</b> and stopping the drug. Endocrine damage is often permanent (lifelong hormone replacement).</p>
+<p><b>CAR-T cells</b> (the patient's own T cells engineered to target, for example, CD19 on B-cell cancers) and <b>bispecific T-cell engagers</b> (blinatumomab: CD19 and CD3) cause <b>cytokine release syndrome</b> (fever, hypotension, hypoxia; treat with <b>tocilizumab</b>, an IL-6 receptor blocker, and steroids) and neurotoxicity.</p>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="support" class="band">
+<h2>5. Toxicity by organ and supportive care</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Organ</th><th>Drugs</th><th>Protection</th></tr></thead><tbody>
+<tr><td data-l="Organ"><b>Heart</b></td><td data-l="Drugs">Anthracyclines (dilated cardiomyopathy), trastuzumab, 5-FU (coronary vasospasm), ICIs (myocarditis)</td><td data-l="Protection">Dexrazoxane; echo monitoring</td></tr>
+<tr><td data-l="Organ"><b>Lungs</b></td><td data-l="Drugs">Bleomycin, busulfan, methotrexate, carmustine</td><td data-l="Protection">Dose limits; avoid high oxygen after bleomycin</td></tr>
+<tr><td data-l="Organ"><b>Kidney</b></td><td data-l="Drugs">Cisplatin, methotrexate, ifosfamide</td><td data-l="Protection">Hydration, amifostine (cisplatin), urine alkalinization (methotrexate)</td></tr>
+<tr><td data-l="Organ"><b>Bladder</b></td><td data-l="Drugs">Cyclophosphamide, ifosfamide</td><td data-l="Protection">Mesna, hydration</td></tr>
+<tr><td data-l="Organ"><b>Nerves</b></td><td data-l="Drugs">Vincristine, platinum drugs, taxanes, bortezomib</td><td data-l="Protection">Dose reduction</td></tr>
+<tr><td data-l="Organ"><b>Ears</b></td><td data-l="Drugs">Cisplatin</td><td data-l="Protection">Hearing checks</td></tr>
+<tr><td data-l="Organ"><b>Liver</b></td><td data-l="Drugs">Methotrexate, flutamide, many kinase inhibitors</td><td data-l="Protection">Liver function monitoring</td></tr>
+</tbody></table></div>
+<ul>
+<li><b>Nausea and vomiting</b>: <b>ondansetron</b> (5-HT3 antagonist: QT, constipation), <b>aprepitant</b> (NK1 antagonist: delayed vomiting), dexamethasone, olanzapine, metoclopramide (D2: extrapyramidal effects).</li>
+<li><b>Neutropenia</b>: <b>filgrastim</b> (G-CSF) speeds neutrophil recovery (bone pain). Neutropenic fever is an emergency: broad-spectrum antibiotics covering Pseudomonas within an hour.</li>
+<li><b>Tumor lysis syndrome</b>: high-turnover tumors (Burkitt lymphoma, ALL) release potassium, phosphate and uric acid when killed: arrhythmia, kidney failure, low calcium (phosphate binds it). Prevent with fluids and <b>allopurinol</b> or <b>rasburicase</b>.</li>
+</ul>
+<div class="mcq" data-q="q10"></div>
+</section>
+
+<section id="immuno" class="band">
+<h2>6. Immunosuppressants</h2>
+<figure>
+<svg viewBox="0 0 700 320" width="100%" role="img" aria-label="Three signals of T cell activation and immunosuppressant sites">
+<defs><marker id="o1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="10" y="40" width="130" height="200" rx="20" class="fp"/><text x="75" y="30" text-anchor="middle" class="hd">APC</text>
+<rect x="220" y="20" width="470" height="290" rx="30" class="ftb"/><text x="680" y="44" text-anchor="end" class="hd">T cell</text>
+<g class="small"><text x="20" y="80">MHC + antigen</text><text x="20" y="160">B7 (CD80/86)</text></g>
+<g class="sk" stroke-width="2.5"><line x1="140" y1="76" x2="220" y2="76"/><line x1="140" y1="156" x2="220" y2="156"/></g>
+<text x="150" y="70" class="small" font-weight="700">Signal 1</text><text x="150" y="150" class="small" font-weight="700">Signal 2</text>
+<text x="228" y="72" class="small">TCR</text><text x="228" y="152" class="small">CD28</text>
+<text x="150" y="182" class="small">✕ belatacept,</text><text x="150" y="198" class="small">abatacept</text>
+<rect x="290" y="58" width="120" height="32" rx="8" class="fc"/><text x="350" y="79" text-anchor="middle" class="hd">Calcineurin</text>
+<text x="290" y="112" class="small" font-weight="700">✕ cyclosporine, tacrolimus</text>
+<rect x="450" y="58" width="80" height="32" rx="8" class="fc"/><text x="490" y="79" text-anchor="middle" class="hd">NFAT</text>
+<circle cx="610" cy="110" r="44" class="fp"/><text x="610" y="106" text-anchor="middle" class="small">nucleus:</text><text x="610" y="122" text-anchor="middle" class="small">IL-2 gene</text>
+<rect x="540" y="200" width="130" height="32" rx="8" class="fc"/><text x="605" y="221" text-anchor="middle" class="hd">IL-2 receptor</text>
+<text x="540" y="250" class="small" font-weight="700">✕ basiliximab (CD25)</text>
+<rect x="380" y="200" width="100" height="32" rx="8" class="fc"/><text x="430" y="221" text-anchor="middle" class="hd">mTOR</text>
+<text x="370" y="250" class="small" font-weight="700">✕ sirolimus, everolimus</text>
+<rect x="240" y="200" width="110" height="32" rx="8" class="fc"/><text x="295" y="221" text-anchor="middle" class="hd">Proliferation</text>
+<text x="230" y="270" class="small" font-weight="700">✕ azathioprine, mycophenolate</text><text x="230" y="286" class="small">(no DNA building blocks)</text>
+<g class="sk" stroke-width="2" marker-end="url(#o1)"><line x1="260" y1="76" x2="287" y2="74"/><line x1="410" y1="74" x2="447" y2="74"/><line x1="530" y1="74" x2="568" y2="88"/><line x1="610" y1="154" x2="610" y2="197"/><line x1="538" y1="216" x2="483" y2="216"/><line x1="378" y1="216" x2="353" y2="216"/></g>
+<text x="600" y="182" text-anchor="end" class="small">IL-2 made and secreted</text>
+<text x="230" y="302" class="small">Corticosteroids block many cytokine genes (NF-κB) at once</text>
+</svg>
+<figcaption>Signal 1 (antigen) plus signal 2 (co-stimulation) turn on IL-2; IL-2 is signal 3, driving the T cell to multiply. Each immunosuppressant cuts a different link.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Key toxicity</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Cyclosporine</b></td><td data-l="Mechanism">Binds cyclophilin; the complex inhibits <b>calcineurin</b>, so NFAT can't switch on IL-2</td><td data-l="Toxicity"><b>Nephrotoxicity</b>, hypertension, hyperkalemia, neurotoxicity (tremor), <b>gingival hyperplasia</b>, <b>hirsutism</b>, hyperlipidemia</td></tr>
+<tr><td data-l="Drug"><b>Tacrolimus</b></td><td data-l="Mechanism">Binds FKBP12; the complex inhibits calcineurin</td><td data-l="Toxicity">Nephrotoxicity, hypertension, hyperkalemia, tremor and seizures, <b>new-onset diabetes</b>; no gum or hair growth. Both are CYP3A4 substrates: azoles and macrolides raise levels</td></tr>
+<tr><td data-l="Drug"><b>Sirolimus, everolimus</b></td><td data-l="Mechanism">Bind FKBP12 but inhibit <b>mTOR</b>, blocking the response to IL-2</td><td data-l="Toxicity"><b>Not nephrotoxic</b>; hyperlipidemia, pancytopenia, <b>poor wound healing</b>, mouth ulcers, pneumonitis. Used in kidney transplants and drug-eluting coronary stents</td></tr>
+<tr><td data-l="Drug"><b>Mycophenolate</b></td><td data-l="Mechanism">Inhibits IMP dehydrogenase (guanine synthesis lymphocytes depend on)</td><td data-l="Toxicity">GI upset, myelosuppression, <b>teratogenic</b>, CMV infection</td></tr>
+<tr><td data-l="Drug"><b>Azathioprine</b></td><td data-l="Mechanism">Prodrug of 6-MP: purine antagonist</td><td data-l="Toxicity">Myelosuppression (TPMT deficiency, <b>allopurinol</b>), pancreatitis, liver toxicity</td></tr>
+<tr><td data-l="Drug"><b>Belatacept</b> (abatacept for RA)</td><td data-l="Mechanism">CTLA-4 fused to an antibody tail: binds B7, blocking co-stimulation (signal 2)</td><td data-l="Toxicity">Post-transplant lymphoproliferative disorder (EBV-negative recipients)</td></tr>
+<tr><td data-l="Drug"><b>Basiliximab</b></td><td data-l="Mechanism">Antibody to the IL-2 receptor α chain (CD25)</td><td data-l="Toxicity">Induction therapy at transplant; few side effects</td></tr>
+<tr><td data-l="Drug"><b>Antithymocyte globulin, alemtuzumab (CD52)</b></td><td data-l="Mechanism">Deplete lymphocytes</td><td data-l="Toxicity">Infusion reactions, cytokine release, infections</td></tr>
+<tr><td data-l="Drug"><b>Corticosteroids</b></td><td data-l="Mechanism">Inhibit NF-κB and many cytokine genes; broad anti-inflammatory</td><td data-l="Toxicity">Cushing features, diabetes, osteoporosis, avascular necrosis, cataracts, adrenal suppression, infections</td></tr>
+</tbody></table></div>
+<h3>Biologics for autoimmune disease</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Target</th><th>Drugs</th><th>Uses</th><th>Watch for</th></tr></thead><tbody>
+<tr><td data-l="Target"><b>TNF-α</b></td><td data-l="Drugs">Infliximab, adalimumab, etanercept (decoy receptor), certolizumab</td><td data-l="Uses">RA, IBD, psoriasis, ankylosing spondylitis</td><td data-l="Watch"><b>Reactivation of latent TB</b> (screen first: TNF holds granulomas together), fungal infections, hepatitis B, demyelination, worse heart failure, drug-induced lupus</td></tr>
+<tr><td data-l="Target"><b>IL-6 receptor</b></td><td data-l="Drugs">Tocilizumab</td><td data-l="Uses">RA, giant cell arteritis, cytokine release syndrome</td><td data-l="Watch">Infections, raised lipids, GI perforation</td></tr>
+<tr><td data-l="Target"><b>IL-17, IL-12/23, IL-23</b></td><td data-l="Drugs">Secukinumab; ustekinumab; guselkumab</td><td data-l="Uses">Psoriasis, psoriatic arthritis; IBD (ustekinumab)</td><td data-l="Watch">IL-17 blockers can worsen IBD; Candida</td></tr>
+<tr><td data-l="Target"><b>IL-1</b></td><td data-l="Drugs">Anakinra</td><td data-l="Uses">Autoinflammatory syndromes, gout flares</td><td data-l="Watch">Infections</td></tr>
+<tr><td data-l="Target"><b>IgE, IL-5, IL-4Rα</b></td><td data-l="Drugs">Omalizumab; mepolizumab; dupilumab</td><td data-l="Uses">Allergic or eosinophilic asthma; atopic dermatitis (dupilumab)</td><td data-l="Watch">Anaphylaxis (omalizumab), conjunctivitis (dupilumab)</td></tr>
+<tr><td data-l="Target"><b>α4-integrin</b></td><td data-l="Drugs">Natalizumab</td><td data-l="Uses">Multiple sclerosis, Crohn disease</td><td data-l="Watch"><b>PML</b> (JC virus)</td></tr>
+<tr><td data-l="Target"><b>JAK kinases</b></td><td data-l="Drugs">Tofacitinib, baricitinib, upadacitinib</td><td data-l="Uses">RA, ulcerative colitis, alopecia areata</td><td data-l="Watch">Infections (shingles), VTE, cardiovascular events</td></tr>
+<tr><td data-l="Target"><b>RANKL</b></td><td data-l="Drugs">Denosumab</td><td data-l="Uses">Osteoporosis, bone metastases</td><td data-l="Watch">Hypocalcemia, jaw osteonecrosis; rebound fractures if stopped</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A rapidly growing Burkitt lymphoma responds dramatically to chemotherapy, while a slow-growing low-grade lymphoma responds poorly to the same S-phase-specific drugs. Why?",["Slow tumors express more drug pumps","Cell cycle-specific drugs kill mainly cells actively in S phase","Fast tumors have better blood supply only","Low-grade lymphomas lack DNA","Slow tumors metabolize drugs faster"],1,"Cell cycle-specific drugs act on dividing cells in one phase; a tumor with a high growth fraction has more cells in that phase. Slow tumors have many resting (G0) cells that escape."],
+q2:["A 45-year-old woman receiving cyclophosphamide for lupus nephritis develops painful gross hematuria. Which drug should have been given to prevent this?",["Leucovorin","Mesna","Dexrazoxane","Amifostine","Allopurinol"],1,"Cyclophosphamide's metabolite acrolein damages the bladder lining (hemorrhagic cystitis). Mesna binds acrolein in the urine. Leucovorin rescues from methotrexate; dexrazoxane protects the heart; amifostine the kidneys from cisplatin."],
+q3:["A 30-year-old man treated for Hodgkin lymphoma with ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) develops a dry cough and progressive breathlessness, with reticular changes on CT. Which drug is most likely responsible?",["Doxorubicin","Bleomycin","Vinblastine","Dacarbazine","Prednisone"],1,"Bleomycin generates free radicals, and the lung (low in the inactivating enzyme bleomycin hydrolase) is particularly damaged: pulmonary fibrosis. Doxorubicin's signature toxicity is cardiomyopathy."],
+q4:["A 6-year-old with ALL develops constipation, jaw pain, foot drop and loss of ankle reflexes during induction chemotherapy. Which drug is responsible, and how does it work?",["Methotrexate; DHFR inhibition","Vincristine; prevents microtubule polymerization","Paclitaxel; stabilizes microtubules","Asparaginase; depletes asparagine","Cytarabine; DNA polymerase inhibition"],1,"Vincristine binds tubulin and prevents microtubule assembly; neurons depend on microtubules for axonal transport, so it causes peripheral and autonomic neuropathy (constipation, ileus). Paclitaxel stabilizes microtubules instead."],
+q5:["A 50-year-old woman taking tamoxifen for 4 years for ER-positive breast cancer has postmenopausal vaginal bleeding. Why?",["Tamoxifen is an estrogen antagonist in the endometrium","Tamoxifen is a partial estrogen agonist in the endometrium","Tamoxifen causes thrombocytopenia","Tamoxifen inhibits aromatase","Tamoxifen causes vaginal atrophy only"],1,"Tamoxifen blocks estrogen receptors in breast tissue but activates them in the endometrium, causing hyperplasia and endometrial cancer. Postmenopausal bleeding needs investigation. Raloxifene doesn't stimulate the endometrium."],
+q6:["A 70-year-old man starting leuprolide for metastatic prostate cancer develops worsening bone pain and urinary retention in the first week. What should have been given?",["Finasteride","An androgen receptor blocker such as bicalutamide","Tamsulosin alone","Estrogen","Ketoconazole"],1,"GnRH agonists cause an initial surge in LH and testosterone (flare) before receptors desensitize. Starting an androgen receptor blocker first blocks the effects of that surge. GnRH antagonists avoid the flare entirely."],
+q7:["A 55-year-old man with a GIST and a 40-year-old woman with CML are both treated with the same oral drug. What is its target?",["HER2","BCR-ABL and KIT tyrosine kinases","VEGF-A","CD20","EGFR"],1,"Imatinib inhibits BCR-ABL (the Philadelphia chromosome fusion in CML) and KIT (mutated in most GISTs)."],
+q8:["A 62-year-old man with metastatic melanoma on pembrolizumab develops 8 watery stools a day and abdominal pain. Infection testing is negative. What is the mechanism, and the treatment?",["Direct mucosal toxicity; loperamide","T cells released from PD-1 inhibition attacking the colon; corticosteroids","C. difficile infection; vancomycin","Tumor spread to bowel; surgery","Neutropenic colitis; antibiotics"],1,"Checkpoint inhibitors remove a brake on T cells, which can then attack normal organs. Immune-related colitis is treated by stopping the drug and giving corticosteroids (infliximab if refractory)."],
+q9:["A 58-year-old with colorectal cancer starts a drug that blocks VEGF-A. Which side effect is most expected?",["Pulmonary fibrosis","Hypertension and proteinuria","Hemorrhagic cystitis","Ototoxicity","Gingival hyperplasia"],1,"Bevacizumab blocks VEGF, which maintains blood vessels and keeps them dilated, causing hypertension, proteinuria, bleeding, poor wound healing and GI perforation."],
+q10:["A 9-year-old with Burkitt lymphoma develops oliguria, potassium 6.8 mEq/L, phosphate 9 mg/dL and calcium 6.5 mg/dL 24 hours after starting chemotherapy. What is the cause of the low calcium?",["Vitamin D deficiency","Phosphate binding calcium as it is released from dying tumor cells","Hypoparathyroidism","Cisplatin-induced magnesium loss","Bisphosphonate effect"],1,"Tumor lysis releases potassium, phosphate and nucleic acids (uric acid). Excess phosphate binds calcium and precipitates as calcium phosphate, lowering serum calcium and damaging kidneys."],
+q11:["A kidney transplant recipient on tacrolimus is prescribed clarithromycin for pneumonia. A week later his creatinine rises and he develops a tremor. What is the mechanism?",["Clarithromycin is nephrotoxic","Clarithromycin inhibits CYP3A4, raising tacrolimus levels","Tacrolimus induces clarithromycin metabolism","Acute rejection","Clarithromycin causes hyperkalemia"],1,"Tacrolimus is a CYP3A4 substrate; clarithromycin (like azoles and diltiazem) inhibits CYP3A4, raising tacrolimus levels and causing nephrotoxicity and neurotoxicity. Azithromycin would be safer."],
+q12:["Which immunosuppressant inhibits mTOR, is not nephrotoxic, and is also used to coat coronary stents to prevent restenosis?",["Cyclosporine","Sirolimus","Mycophenolate","Basiliximab","Azathioprine"],1,"Sirolimus (and everolimus) bind FKBP12 but block mTOR, preventing the proliferative response to IL-2; they inhibit smooth muscle proliferation in stents. Calcineurin inhibitors are the nephrotoxic ones."],
+q13:["Before starting infliximab for Crohn disease, a 32-year-old man has an interferon-γ release assay. Why?",["Infliximab causes false-positive TB tests","TNF-α is needed to maintain granulomas, so latent TB can reactivate","Infliximab is ineffective in patients with TB","Infliximab cross-reacts with mycobacterial antigens","To check for hepatitis B"],1,"TNF-α is essential for forming and maintaining granulomas that contain Mycobacterium tuberculosis. Blocking it can let latent TB reactivate, often as disseminated disease, so latent TB is screened for and treated first."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Alkylating agent","Drug that cross-links DNA strands"],["Anthracycline","DNA-intercalating chemotherapy with cardiotoxicity"],["Aromatase inhibitor","Blocks estrogen production in peripheral fat"],["CAR-T","Engineered T cells targeting a tumor antigen"],["Calcineurin","Phosphatase that activates NFAT and IL-2 transcription"],["Checkpoint inhibitor","Antibody blocking PD-1, PD-L1 or CTLA-4"],["Cytokine release syndrome","Fever, hypotension and hypoxia from massive cytokine release"],["Differentiation syndrome","Inflammatory reaction to ATRA or arsenic in APL"],["Flare","Temporary testosterone surge after starting a GnRH agonist"],["G-CSF","Growth factor that speeds neutrophil recovery"],["Hemorrhagic cystitis","Bladder bleeding from acrolein"],["Immune-related adverse event","Autoimmune injury caused by checkpoint inhibitors"],["Log kill","Each cycle kills a fixed fraction of cancer cells"],["Mesna","Binds acrolein to protect the bladder"],["mTOR","Kinase driving cell growth after IL-2 signaling"],["Myelosuppression","Bone marrow suppression"],["PML","Progressive multifocal leukoencephalopathy from JC virus"],["SERM","Selective estrogen receptor modulator"],["Tumor lysis syndrome","Electrolyte release from rapidly killed tumor cells"],["Tyrosine kinase inhibitor","Small molecule blocking a signaling kinase ('-tinib')"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

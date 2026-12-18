@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardiovascular revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to cardiovascular pathology: atherosclerosis, angina, acute coronary syndrome, myocardial infarction timeline, cardiomyopathies, pericarditis, tamponade, myocarditis, peripheral and renal artery disease, lipoprotein metabolism and hyperlipidaemia, troponin and NT-proBNP, valve disease and rheumatic fever, prosthetic valves, endocarditis and Duke criteria, line infections, Staphylococcus aureus bacteraemia, hypertension, heart failure, pulmonary oedema, pulmonary hypertension and pulmonary embolism. Reasoning boxes and clickable MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Cardiovascular disease, reasoned from first principles</h1>
+<p>Section 7 of the Lab Med syllabus. The heart is a pump that needs its own blood supply, valves that open and close properly, and a stiff-but-not-too-stiff muscle. Most cardiovascular disease is a <b>pipe problem</b> (atherosclerosis, thrombosis), a <b>pump problem</b> (cardiomyopathy, infarction), a <b>valve problem</b>, or a <b>pressure problem</b> (hypertension).</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#ischaemic">Ischaemic, myocardial and pericardial disease</a><a href="#lipids">Lipoproteins, lipid disorders and cardiac markers</a><a href="#valves">Valvular heart disease</a><a href="#endocarditis">Endocarditis and endovascular infection</a><a href="#hypertension-hf">Hypertension, heart failure and the pulmonary circulation</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#ischaemic">Ischaemic, myocardial and pericardial disease</a><a href="#lipids">Lipoproteins, lipid disorders and cardiac markers</a><a href="#valves">Valvular heart disease</a><a href="#endocarditis">Endocarditis and endovascular infection</a><a href="#hypertension-hf">Hypertension, heart failure and the pulmonary circulation</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="ischaemic">
+<h2>1. Ischaemic, myocardial and pericardial disease</h2>
+<h3>Coronary atherosclerosis</h3>
+<div class="steps">
+<div><b>Endothelial injury</b>From high LDL, smoking, hypertension, diabetes, turbulent flow at branch points</div>
+<div><b>LDL enters the wall</b>Trapped LDL is oxidised in the <span class="t">intima</span> <span class="d">(innermost layer of the artery)</span></div>
+<div><b>Foam cells</b>Macrophages eat oxidised LDL and swell with lipid: the fatty streak (seen even in teenagers)</div>
+<div><b>Fibrous plaque</b>Smooth muscle cells migrate in and make collagen, forming a fibrous cap over a soft lipid and necrotic core</div>
+<div><b>Complications</b>Narrowing, rupture or erosion with thrombosis, calcification, aneurysm (weakened wall)</div>
+</div>
+<div class="why"><b>Reason it out: stable angina vs acute coronary syndrome.</b> A <b>stable plaque</b> (thick cap) narrows the artery. At rest flow is enough, but on exertion the muscle needs more oxygen than can get through: <b>angina</b> on exertion, relieved by rest or GTN. A <b>vulnerable plaque</b> (thin cap, big lipid core, lots of inflammation) can <b>rupture</b>, exposing clot-promoting material. A thrombus forms within minutes: that's an <b>acute coronary syndrome</b>, and it can happen in a plaque that was only causing a mild narrowing before.</div>
+<table class="stack"><thead><tr><th>Syndrome</th><th>Thrombus</th><th>Troponin</th><th>ECG</th></tr></thead><tbody>
+<tr><td>Unstable angina</td><td>Partial, no cell death</td><td>Normal</td><td>Normal or ST depression, T inversion</td></tr>
+<tr><td>NSTEMI</td><td>Partial or transient; <span class="t">subendocardial</span> infarct <span class="d">(inner layer, furthest from the coronary arteries, dies first)</span></td><td>Raised</td><td>ST depression, T inversion, or normal</td></tr>
+<tr><td>STEMI</td><td>Complete occlusion: <span class="t">transmural</span> infarct <span class="d">(full wall thickness)</span></td><td>Raised</td><td>ST elevation or new LBBB: emergency reperfusion (PCI)</td></tr>
+</tbody></table>
+<p><b>Sudden cardiac death</b>: unexpected death within an hour of symptoms, usually from <b>ventricular fibrillation</b> triggered by ischaemia (often the first sign of coronary disease). In young people: hypertrophic cardiomyopathy, inherited channelopathies (long QT, Brugada), arrhythmogenic cardiomyopathy, myocarditis, coronary anomalies.</p>
+<h3>Myocardial infarction: the tissue timeline</h3>
+<p>The heart dies by <span class="t">coagulative necrosis</span> <span class="d">(cells die but keep their outline for a while)</span>. The timeline predicts complications:</p>
+<div class="steps">
+<div><b>0 to 12 hours</b>Little to see; irreversible after about 20 to 40 minutes of no flow. Risk: <b>VF</b></div>
+<div><b>12 to 72 hours</b>Wavy dead fibres, then <b>neutrophils</b> invade</div>
+<div><b>3 to 7 days</b><b>Macrophages</b> clear dead muscle: the wall is softest. Risk: <b>rupture</b> (free wall causing tamponade, papillary muscle causing acute mitral regurgitation, septum causing VSD)</div>
+<div><b>1 to 2 weeks</b>Granulation tissue</div>
+<div><b>Weeks to months</b>Collagen <b>scar</b>. Risks: ventricular aneurysm, mural thrombus and emboli, heart failure, <span class="t">Dressler syndrome</span> <span class="d">(autoimmune pericarditis weeks after MI)</span></div>
+</div>
+<h3>Cardiomyopathies</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>What goes wrong</th><th>Causes</th><th>Features</th></tr></thead><tbody>
+<tr><td><b>Dilated</b></td><td>Chambers enlarge and contract weakly: <b>systolic</b> failure</td><td>Genetic (e.g. titin), alcohol, after viral myocarditis, peripartum, chemotherapy (anthracyclines, trastuzumab), haemochromatosis, thyroid disease</td><td>Heart failure, arrhythmia, functional mitral regurgitation, emboli</td></tr>
+<tr><td><b>Hypertrophic</b></td><td>Thick, stiff walls (often asymmetric septum): <b>diastolic</b> dysfunction; may obstruct outflow</td><td>Mutations in <span class="t">sarcomere</span> <span class="d">(the contractile unit)</span> genes (MYH7, MYBPC3), autosomal dominant</td><td>Breathlessness, chest pain, syncope, <b>sudden death in young athletes</b>. Histology: <b>myocyte disarray</b> and fibrosis. Screen first-degree relatives</td></tr>
+<tr><td><b>Restrictive</b></td><td>Stiff walls of normal thickness and size; can't fill</td><td>Amyloid (AL or transthyretin), sarcoidosis, haemochromatosis, radiation, endomyocardial fibrosis</td><td>Heart failure with large atria; in amyloid, thick walls on echo but <b>low-voltage ECG</b></td></tr>
+</tbody></table></div>
+<div class="two">
+<div class="box"><h4>Pericarditis</h4><p>Inflammation of the <span class="t">pericardium</span> <span class="d">(the sac around the heart)</span>. Causes: viral (commonest), after MI or cardiac surgery, uraemia, TB, autoimmune disease, cancer, radiation.</p><p>Sharp chest pain worse lying flat and on breathing, <b>eased by sitting forward</b>; pericardial friction rub; ECG: <b>widespread saddle-shaped ST elevation</b> with PR depression. Troponin rises if the muscle is also inflamed (myopericarditis). NSAIDs plus colchicine.</p></div>
+<div class="box"><h4>Cardiac tamponade</h4><p>Fluid in the pericardial sac squeezes the heart so it can't fill: output falls. Causes: cancer, after cardiac surgery, trauma, aortic dissection, free wall rupture, uraemia, TB.</p><p><b>Beck's triad</b>: hypotension, raised JVP, muffled heart sounds. <span class="t">Pulsus paradoxus</span> <span class="d">(systolic pressure falls over 10 mmHg on breathing in, because the filling right ventricle pushes the septum into the left)</span>. Echo confirms; urgent <b>pericardiocentesis</b>.</p></div>
+<div class="box"><h4>Myocarditis</h4><p>Inflammation of heart muscle: viral (coxsackie B, adenovirus, influenza, SARS-CoV-2), drugs (immune checkpoint inhibitors, clozapine), autoimmune, giant cell myocarditis.</p><p>A young person with chest pain, breathlessness, arrhythmia or heart failure after a viral illness; can cause sudden death. <b>Raised troponin with normal coronary arteries</b>; cardiac MRI shows inflammation and patchy scarring; biopsy shows lymphocytes with myocyte damage.</p></div>
+</div>
+<h3>Non-coronary atherosclerosis</h3>
+<table class="stack"><thead><tr><th>Artery</th><th>Consequence</th></tr></thead><tbody>
+<tr><td>Carotid</td><td>Emboli from plaque: TIA, amaurosis fugax, stroke. Symptomatic significant stenosis: carotid endarterectomy</td></tr>
+<tr><td>Renal</td><td>Kidney underperfused, so it releases renin: <b>renovascular hypertension</b>; AKI after starting ACE inhibitors (bilateral disease: the kidney depends on angiotensin II constricting the efferent arteriole); flash pulmonary oedema. (Fibromuscular dysplasia causes it in young women)</td></tr>
+<tr><td>Mesenteric</td><td>Chronic mesenteric ischaemia (pain after meals, weight loss); acute thrombosis</td></tr>
+<tr><td>Peripheral</td><td><span class="t">Intermittent claudication</span> <span class="d">(calf pain on walking, relieved by rest)</span>, then critical limb ischaemia (rest pain, ulcers, gangrene); ABPI under 0.9</td></tr>
+<tr><td>Aorta</td><td>Abdominal aortic aneurysm (screening: men at 65; repair at 5.5 cm or symptomatic)</td></tr>
+</tbody></table>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="lipids" class="band">
+<h2>2. Lipoproteins, lipid disorders and cardiac markers</h2>
+<p>Fats don't dissolve in blood, so they travel inside <span class="t">lipoproteins</span> <span class="d">(particles with a core of triglyceride and cholesterol ester, wrapped in phospholipid and labelled with apolipoproteins that act as address tags and enzyme switches)</span>.</p>
+<div class="two">
+<div class="box"><h4>Exogenous pathway (dietary fat)</h4><ol><li>Gut packages dietary fat into <b>chylomicrons</b> (apoB48), released into lymph</li><li><b>Lipoprotein lipase</b> in capillaries (switched on by apoC-II) strips triglyceride into fatty acids for muscle and fat</li><li><b>Chylomicron remnants</b> (apoE) are taken up by the liver</li></ol></div>
+<div class="box"><h4>Endogenous pathway (liver-made fat)</h4><ol><li>Liver releases <b>VLDL</b> (triglyceride-rich, apoB100)</li><li>Lipoprotein lipase removes triglyceride: VLDL becomes IDL then <b>LDL</b> (cholesterol-rich)</li><li>LDL is taken up via the <b>LDL receptor</b> (mostly liver)</li><li><b>HDL</b> (apoA1) carries cholesterol back from tissues to the liver: <b>reverse cholesterol transport</b></li></ol></div>
+</div>
+<p><b>Atherogenic particles</b> all carry one apoB: LDL, IDL, remnants and <span class="t">Lp(a)</span> <span class="d">(an LDL with an extra protein, genetically determined)</span>. <b>Non-HDL cholesterol</b> (total minus HDL) captures them all and doesn't need fasting.</p>
+<h3>Primary and secondary hyperlipidaemia</h3>
+<div class="two">
+<div class="box"><h4>Primary (genetic)</h4><ul><li><b>Familial hypercholesterolaemia (FH):</b> faulty LDL receptor (or apoB, or overactive PCSK9), autosomal dominant, about 1 in 250. Very high LDL from birth: tendon xanthomata, xanthelasma, corneal arcus under 45, premature coronary disease. Diagnosed by clinical criteria and genetic testing; <b>cascade testing</b> of relatives</li><li>Familial combined hyperlipidaemia (commonest; both raised)</li><li>Familial dysbetalipoproteinaemia (APOE2/2: remnant accumulation; palmar xanthomas)</li><li>Severe hypertriglyceridaemia and familial chylomicronaemia (LPL deficiency): triglycerides over 10 to 20 mmol/L: <b>pancreatitis</b>, eruptive xanthomas, milky plasma</li></ul></div>
+<div class="box"><h4>Secondary (check before treating)</h4><ul><li>Diabetes, obesity</li><li><b>Hypothyroidism</b> (fewer LDL receptors: check TSH)</li><li><b>Nephrotic syndrome</b></li><li>Cholestasis (PBC)</li><li>Alcohol (triglycerides), CKD, pregnancy</li><li>Drugs: thiazides, steroids, antiretrovirals, retinoids, ciclosporin, oestrogen, antipsychotics</li></ul></div>
+</div>
+<h3>Preventing coronary disease</h3>
+<p><b>Genetic predisposition:</b> family history, FH, Lp(a), South Asian heritage. <b>Modifiable risk factors:</b> smoking, hypertension, diabetes, high non-HDL cholesterol, obesity, inactivity, diet, alcohol. Risk is calculated with <b>QRISK3</b>; statins are offered for primary prevention at a 10-year risk of 10% or more (atorvastatin 20 mg), and to everyone with established cardiovascular disease (atorvastatin 80 mg), aiming for over 40% fall in non-HDL.</p>
+<p><b>Treatments (overview):</b> <b>statins</b> block HMG-CoA reductase, so liver cells make less cholesterol and put more LDL receptors on their surface to pull it from blood; <b>ezetimibe</b> blocks gut cholesterol absorption; <b>PCSK9 inhibitors</b> and inclisiran stop LDL receptors being destroyed; bempedoic acid; fibrates and omega-3 for triglycerides. Before a statin check lipids, ALT, TSH, HbA1c and renal function; CK only if muscle symptoms.</p>
+<h3>Cardiac markers</h3>
+<div class="two">
+<div class="box"><h4>Troponin (I or T)</h4><p>A structural protein of heart muscle, released when cardiomyocytes are injured. High-sensitivity assays detect it within 1 to 3 hours; it peaks at 12 to 48 hours and stays raised for 7 to 14 days.</p><p><b>Timing:</b> test at presentation and again 1 to 3 hours later (depending on the assay). A <b>rise or fall</b> shows acute injury; a stable raised level suggests chronic injury (e.g. CKD).</p><p><b>MI</b> = a rise and/or fall with at least one value above the 99th percentile, <b>plus</b> clinical evidence of ischaemia (symptoms, ECG, imaging).</p><p><b>Raised without MI:</b> myocarditis, PE, sepsis, heart failure, tachyarrhythmias, CKD, Takotsubo, aortic dissection, stroke, cardiac contusion, extreme exercise.</p></div>
+<div class="box"><h4>NT-proBNP</h4><p>Released by ventricular muscle when its walls are <b>stretched</b>, so it reflects wall stress.</p><p>Used to <b>rule out heart failure</b>: under 400 ng/L makes it unlikely; 400 to 2,000 needs echo within 6 weeks; over 2,000 within 2 weeks (NICE). Also prognostic.</p><p><b>Raised by:</b> age, AF, CKD, PE, sepsis, pulmonary hypertension. <b>Lowered by:</b> obesity, diuretics and other heart failure drugs.</p><p>(Older markers such as CK-MB and myoglobin are now largely obsolete.)</p></div>
+</div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="valves" class="band">
+<h2>3. Valvular heart disease</h2>
+<div class="why"><b>Reason it out: murmurs from first principles.</b> A <b>stenotic</b> valve murmurs when blood is pushed <i>through</i> it (aortic stenosis in systole; mitral stenosis in diastole). A <b>regurgitant</b> valve murmurs when blood leaks <i>back</i> through it when it should be shut (mitral regurgitation in systole; aortic regurgitation in diastole). The chamber behind a stenosis thickens (pressure load); the chamber receiving a leak dilates (volume load).</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Lesion</th><th>Causes</th><th>Signs</th><th>Consequences</th></tr></thead><tbody>
+<tr><td><b>Aortic stenosis</b></td><td>Calcific degeneration (elderly); <b>bicuspid valve</b> (younger, calcifies earlier); rheumatic</td><td>Ejection systolic murmur radiating to the carotids; slow-rising pulse; narrow pulse pressure; soft second sound</td><td>LV hypertrophy; <b>syncope, angina, breathlessness</b> (poor prognosis once symptomatic); valve replacement (surgical or TAVI)</td></tr>
+<tr><td><b>Aortic regurgitation</b></td><td>Root dilation (hypertension, Marfan, aortitis from syphilis or ankylosing spondylitis, dissection) or leaflet damage (bicuspid, endocarditis, rheumatic)</td><td>Early diastolic murmur at the left sternal edge; collapsing pulse; wide pulse pressure</td><td>LV dilatation, heart failure; acute AR (endocarditis, dissection) is an emergency</td></tr>
+<tr><td><b>Mitral stenosis</b></td><td>Almost always <b>rheumatic</b></td><td>Mid-diastolic rumble, opening snap, malar flush, tapping apex</td><td>Left atrium enlarges: <b>AF</b>, emboli, pulmonary hypertension, right heart failure</td></tr>
+<tr><td><b>Mitral regurgitation</b></td><td>Degenerative (myxomatous prolapse), ischaemic (papillary muscle), functional (dilated LV stretching the ring), endocarditis, rheumatic</td><td>Pansystolic murmur radiating to the axilla</td><td>LA and LV dilatation, AF, heart failure</td></tr>
+<tr><td><b>Tricuspid regurgitation</b></td><td>Mostly functional (RV dilatation from pulmonary hypertension); endocarditis in people who inject drugs; carcinoid</td><td>Pansystolic murmur at left lower sternal edge, louder on inspiration; giant JVP waves; pulsatile liver</td><td>Right heart failure</td></tr>
+<tr><td><b>Pulmonary stenosis</b></td><td>Mostly congenital (Noonan syndrome); carcinoid</td><td>Ejection systolic murmur at the left upper sternal edge</td><td>RV hypertrophy</td></tr>
+</tbody></table></div>
+<h3>Rheumatic fever and rheumatic heart disease</h3>
+<div class="steps">
+<div><b>Group A strep throat</b>Untreated <i>Streptococcus pyogenes</i> pharyngitis</div>
+<div><b>2 to 4 weeks</b>Antibodies against the bacterial M protein form</div>
+<div><b>Molecular mimicry</b>They cross-react with heart, joint, brain and skin proteins (type II hypersensitivity)</div>
+<div><b>Acute rheumatic fever</b>Pancarditis (all heart layers; <span class="t">Aschoff bodies</span> <span class="d">(granuloma-like nodules in the heart)</span>), migratory large joint arthritis, Sydenham chorea, erythema marginatum, subcutaneous nodules</div>
+<div><b>Years later</b>Repeated attacks scar the valves: <b>mitral</b> most, then aortic; leaflets thicken, commissures fuse ("fish-mouth" mitral stenosis)</div>
+</div>
+<p><b>Diagnosis:</b> Jones criteria (major: carditis, arthritis, chorea, erythema marginatum, nodules; minor: fever, raised ESR/CRP, arthralgia, prolonged PR) plus evidence of recent strep infection (raised anti-streptolysin O or anti-DNase B, throat culture). <b>Prevention:</b> treating strep throat; long-term penicillin to prevent recurrence. Still the commonest acquired heart disease in young people worldwide.</p>
+<p><b>Infective endocarditis</b> damages valves by destroying leaflets (regurgitation) and is covered in the next section.</p>
+<h3>Prosthetic heart valves</h3>
+<div class="two">
+<div class="box"><h4>Mechanical</h4>Durable, but foreign surfaces activate clotting: <b>lifelong warfarin</b> (DOACs don't work well enough). Risks: valve thrombosis, emboli, bleeding, <b>haemolysis</b> (MAHA from shear), endocarditis.</div>
+<div class="box"><h4>Bioprosthetic (tissue)</h4>No long-term anticoagulation, but degenerate after about 10 to 15 years. Both types risk <b>prosthetic valve endocarditis</b> (early, under a year: staphylococci from surgery; later: as for native valves), paravalvular leaks and dehiscence.</div>
+</div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="endocarditis" class="band">
+<h2>4. Endocarditis and endovascular infection</h2>
+<p><span class="t">Bacteraemia</span> <span class="d">(bacteria in the blood)</span>. <b>Transient</b> bacteraemia happens daily (tooth brushing, chewing, dental work) and is cleared within minutes. <b>Persistent</b> bacteraemia (repeatedly positive cultures over time) means a continuous source: an <b>endovascular</b> infection (endocarditis, infected line or graft) or an undrained abscess.</p>
+<div class="why"><b>Reason it out: why vegetations form and why treatment is long.</b> Damaged or prosthetic valve surfaces, and turbulent jets, collect platelets and fibrin. Passing bacteria stick and multiply inside this mesh, building a <span class="t">vegetation</span>. Inside, bacteria are packed densely, grow slowly and are shielded from neutrophils, and the vegetation has no blood supply. So antibiotics must be <b>bactericidal, high-dose, IV and prolonged</b> (4 to 6 weeks).</div>
+<h3>Infective endocarditis</h3>
+<ul>
+<li><b>Risk factors:</b> prosthetic valve, previous endocarditis, congenital heart disease, rheumatic or degenerative valve disease, <b>injecting drug use</b> (right-sided, tricuspid), intravascular devices and lines, haemodialysis, poor dental health, immunosuppression.</li>
+<li><b>Pathogens:</b> <b><i>S. aureus</i></b> (now commonest; acute, destructive; drug use, lines); <b>viridans streptococci</b> (mouth; subacute, on damaged native valves); <b>enterococci</b> (older people after GU or GI procedures); <b><i>Streptococcus gallolyticus</i></b> (look for colorectal cancer); coagulase-negative staph (early prosthetic valves); HACEK organisms. <b>Culture-negative</b>: prior antibiotics, <i>Coxiella</i> (Q fever), <i>Bartonella</i>, <i>Brucella</i>, fungi.</li>
+<li><b>Clinical:</b> fever plus a new or changed murmur; <b>embolic</b> (stroke, splenic and renal infarcts, septic lung emboli in right-sided disease, <span class="t">Janeway lesions</span> <span class="d">(painless red spots on palms and soles)</span>, <span class="t">mycotic aneurysms</span>); <b>immune complex</b> phenomena (<span class="t">Osler's nodes</span> <span class="d">(painful nodules on finger pulps)</span>, Roth spots in the retina, glomerulonephritis, haematuria); splinter haemorrhages; heart failure from valve destruction.</li>
+</ul>
+<h4>Duke criteria</h4>
+<div class="two">
+<div class="box"><h4>Major</h4><ul><li><b>Microbiological:</b> a typical organism in two separate blood cultures, or persistently positive cultures; positive <i>Coxiella</i> serology</li><li><b>Imaging:</b> vegetation, abscess, new valve dehiscence on echo (TTE, then TOE); PET-CT for prosthetic valves</li></ul></div>
+<div class="box"><h4>Minor</h4><ul><li>Predisposing heart condition or injecting drug use</li><li>Fever 38°C or more</li><li>Vascular phenomena (emboli, mycotic aneurysm, Janeway lesions, intracranial bleed)</li><li>Immunological phenomena (Osler's nodes, Roth spots, GN, rheumatoid factor)</li><li>Microbiological evidence not meeting major criteria</li></ul></div>
+</div>
+<p><b>Definite</b>: 2 major, or 1 major plus 3 minor, or 5 minor. <b>Blood cultures</b>: at least 3 sets from separate venepunctures <b>before antibiotics</b>.</p>
+<p><b>Complications:</b> valve destruction and heart failure (the main reason for surgery); <b>aortic root abscess</b> (heart block: a lengthening PR interval is a warning); emboli; metastatic infection (spine, joints, spleen); AKI (GN, drugs). <b>Treatment:</b> prolonged IV antibiotics guided by sensitivities; surgery for heart failure, uncontrolled infection, abscess, or large vegetations with emboli. In the UK, routine antibiotic prophylaxis before dental work is not recommended; good dental hygiene is.</p>
+<h3>Intravascular catheter-associated bacteraemia</h3>
+<p>Organisms from the skin or hub track along the catheter and form a <b>biofilm</b> <span class="d">(a slimy, protected community stuck to the plastic)</span>, shedding into the blood. Organisms: coagulase-negative staph, <i>S. aureus</i>, Gram-negatives, <i>Candida</i>. <b>Diagnosis:</b> paired cultures from the line and a peripheral vein (if the line culture turns positive 2 or more hours earlier, the line is the source); tip culture after removal; exit site inflammation. <b>Remove the line</b> for <i>S. aureus</i>, <i>Candida</i>, <i>Pseudomonas</i>, tunnel infection or persistent bacteraemia.</p>
+<h3>Prosthetic valve and endovascular graft infection</h3>
+<p>Biofilm on foreign material makes infection very hard to clear without removing the device. Organisms: coagulase-negative staph, <i>S. aureus</i>, <i>Cutibacterium</i>, Gram-negatives. Challenges: indolent presentation, imaging is harder (PET-CT helps), long courses, often <b>rifampicin</b> added for its activity against staphylococci in biofilm, and high-risk surgery.</p>
+<h3><i>Staphylococcus aureus</i> bacteraemia</h3>
+<div class="warn"><b><i>S. aureus</i> in a blood culture is never a contaminant.</b> It seeds valves, bones, joints, spine and abscesses; a significant minority have endocarditis.</div>
+<ul><li>Seek microbiology or infection advice.</li><li><b>Find and remove the source</b> (lines especially).</li><li><b>Repeat blood cultures</b> at 48 to 72 hours to prove clearance.</li><li><b>Echocardiography</b> (TTE, and TOE if high risk).</li><li>Look for metastatic infection (back pain, joints).</li><li>Treat with IV <b>flucloxacillin</b> for MSSA (better than vancomycin), or vancomycin/daptomycin for MRSA, for at least 14 days if uncomplicated and 4 to 6 weeks if complicated.</li></ul>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+</section>
+
+<section id="hypertension-hf" class="band">
+<h2>5. Hypertension, heart failure and the pulmonary circulation</h2>
+<h3>Hypertension</h3>
+<p>About 90% is <b>essential</b> (polygenic, salt, obesity, alcohol, age). <b>Secondary</b> causes: renal disease, renal artery stenosis, Conn's, phaeochromocytoma, Cushing's, coarctation, sleep apnoea, drugs (NSAIDs, steroids, oral contraceptive), pregnancy.</p>
+<div class="two">
+<div class="box"><h4>Effects on vessels</h4><ul><li>Accelerated atherosclerosis</li><li><span class="t">Hyaline arteriolosclerosis</span> (benign): glassy thickened arteriole walls, narrow lumens</li><li>Malignant hypertension: <span class="t">hyperplastic arteriolosclerosis</span> <span class="d">("onion-skin" layering)</span> and <span class="t">fibrinoid necrosis</span>; MAHA</li><li>Aortic dissection, aneurysms, intracerebral haemorrhage (Charcot-Bouchard microaneurysms), retinopathy</li></ul></div>
+<div class="box"><h4>Effects on organs</h4><ul><li>Heart: concentric LV hypertrophy, heart failure with preserved EF, AF, coronary disease</li><li>Kidney: nephrosclerosis (small granular kidneys), proteinuria, CKD, which raises BP further</li><li>Brain: stroke, vascular dementia</li><li>Eyes: AV nipping, flame haemorrhages, cotton wool spots, papilloedema (malignant)</li></ul></div>
+</div>
+<h3>Heart failure</h3>
+<p>The heart can't pump enough blood for the body's needs at normal filling pressures.</p>
+<ul><li><b>HFrEF</b> (ejection fraction under 40%): weak pump: MI, dilated cardiomyopathy. <b>HFpEF</b>: stiff pump that can't fill: hypertension, age, diabetes, obesity, HCM, amyloid.</li><li><b>Left-sided</b> failure backs blood into the lungs: breathlessness, orthopnoea, paroxysmal nocturnal dyspnoea, crackles. <b>Right-sided</b> failure backs blood into systemic veins: raised JVP, ankle oedema, enlarged liver, ascites.</li></ul>
+<div class="why"><b>Reason it out: why the drugs work.</b> A failing heart lowers output, which the body reads as blood loss: it switches on the sympathetic system, RAAS and ADH. Short term this props up blood pressure; long term it retains fluid, constricts vessels (more work for the heart) and drives harmful remodelling and fibrosis. So the drugs that save lives <b>block those responses</b>: ACE inhibitors or ARNI, β-blockers, mineralocorticoid antagonists, and SGLT2 inhibitors. Diuretics relieve congestion.</div>
+<p><b>Pathology:</b> myocyte hypertrophy and interstitial fibrosis; in the lungs, <span class="t">"heart failure cells"</span> <span class="d">(macrophages full of haemosiderin from red cells leaked into alveoli)</span>; in the liver, <span class="t">nutmeg liver</span> <span class="d">(chronic congestion around central veins gives a speckled cut surface)</span>, eventually cardiac cirrhosis.</p>
+<h3>Pulmonary oedema</h3>
+<div class="two">
+<div class="box"><h4>Cardiogenic (high pressure)</h4>Left heart failure or mitral stenosis raises pressure in lung capillaries, pushing fluid into the interstitium then alveoli. CXR: upper lobe blood diversion, Kerley B lines, "bat wing" shadowing, effusions, big heart.</div>
+<div class="box"><h4>Non-cardiogenic (leaky)</h4>Capillaries damaged by sepsis, pneumonia, aspiration, trauma, pancreatitis, TRALI: <b>ARDS</b>. Normal-sized heart; doesn't respond to diuretics.</div>
+</div>
+<h3>Pulmonary hypertension</h3>
+<p>Mean pulmonary artery pressure above 20 mmHg. Groups: <b>(1) pulmonary arterial hypertension</b> (idiopathic, heritable BMPR2, drugs, scleroderma, HIV, portal hypertension, congenital shunts); <b>(2) left heart disease</b> (commonest); <b>(3) lung disease and hypoxia</b> (COPD, ILD, sleep apnoea: low oxygen constricts lung arterioles); <b>(4) chronic thromboembolic</b>; <b>(5) other</b>. Histology: thickened muscle in small arteries, intimal fibrosis, plexiform lesions. The right ventricle thickens then fails.</p>
+<h3>Pulmonary embolism</h3>
+<div class="steps">
+<div><b>Clot travels</b>Usually from deep leg or pelvic veins, through the right heart, into the pulmonary arteries</div>
+<div><b>Ventilated but not perfused</b>Lung units with no blood flow: <span class="t">dead space</span>, hypoxia; patients hyperventilate (low CO<sub>2</sub>)</div>
+<div><b>Right heart strain</b>Raised pulmonary resistance: RV dilates and can fail; massive saddle embolus causes cardiac arrest</div>
+<div><b>Infarction (sometimes)</b>The lung has two blood supplies (pulmonary and bronchial), so only about 10% infarct, more with heart failure: wedge-shaped, haemorrhagic, pleuritic pain, haemoptysis</div>
+</div>
+<p><b>Presentation:</b> pleuritic chest pain, breathlessness, tachycardia, haemoptysis, hypoxia, collapse. <b>Investigations:</b> Wells score, D-dimer if low probability, CTPA; ECG (sinus tachycardia, RV strain, S1Q3T3); troponin and BNP for risk; blood gas shows low O<sub>2</sub> and low CO<sub>2</sub>. <b>Complications:</b> death, recurrence, chronic thromboembolic pulmonary hypertension.</p>
+<p><span class="t">Cor pulmonale</span> <span class="d">(right ventricular enlargement and failure caused by lung disease or pulmonary vascular disease, not left heart disease)</span>: from COPD, ILD, PE, sleep apnoea. Raised JVP, ankle oedema, loud P2, RV heave.</p>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["Five days after an anterior STEMI, a man suddenly becomes hypotensive with a raised JVP and muffled heart sounds. Why is this timing typical?",["Neutrophils are just arriving","Macrophages have cleared dead muscle, so the infarcted wall is at its weakest","The scar is fully formed","Troponin is peaking","Dressler syndrome"],1,"At 3 to 7 days, macrophages remove necrotic tissue before collagen is laid down, so the wall is softest and can rupture. Free wall rupture causes tamponade."],
+q2:["A 17-year-old footballer collapses and dies during a match. Post-mortem shows asymmetric septal thickening; histology shows disorganised myocytes and fibrosis. What is the diagnosis and the action for the family?",["Dilated cardiomyopathy; nothing","Hypertrophic cardiomyopathy; screen first-degree relatives (ECG, echo, genetic testing)","Myocarditis; vaccinate relatives","Coronary atherosclerosis; statins for family","Restrictive cardiomyopathy; nothing"],1,"Myocyte disarray with asymmetric septal hypertrophy is HCM, an autosomal dominant sarcomere disease and a leading cause of sudden death in young athletes. Relatives need screening."],
+q3:["A man with bilateral renal artery stenosis starts ramipril. A week later creatinine has doubled. Why?",["Allergic interstitial nephritis","Glomerular filtration depends on angiotensin II constricting the efferent arteriole, which ramipril removes","Ramipril is directly toxic to tubules","Hypokalaemia","Ureteric obstruction"],1,"With poor inflow, the kidney maintains GFR by constricting the efferent arteriole via angiotensin II. ACE inhibitors abolish this, so GFR falls sharply."],
+q4:["A 35-year-old man has LDL 7.8 mmol/L, Achilles tendon thickening and a father who had an MI at 42. What is the most likely diagnosis and next step?",["Secondary hyperlipidaemia: lifestyle only","Familial hypercholesterolaemia: genetic testing, high-intensity statin and cascade testing of relatives","Familial chylomicronaemia: fibrate","Hypothyroidism: levothyroxine","Nephrotic syndrome: steroids"],1,"Tendon xanthomata, very high LDL and premature family CHD point to FH (usually an LDL receptor mutation). Confirm genetically, treat intensively and test relatives."],
+q5:["A woman has new hypercholesterolaemia, weight gain and fatigue. What should be checked before starting a statin?",["Serum amylase","TSH","Troponin","Cortisol","PSA"],1,"Hypothyroidism reduces LDL receptor activity and is a common secondary cause of raised LDL. Treating it may correct the lipids, and untreated hypothyroidism increases statin muscle toxicity."],
+q6:["A man with stable CKD stage 4 has a chest pain episode. Troponin is 38 ng/L at 0 h and 39 ng/L at 3 h (99th centile 14). What is the best interpretation?",["Acute myocardial infarction","Chronic myocardial injury without a rise or fall pattern","Normal result","Lab error","Pericarditis"],1,"MI needs a dynamic rise or fall with clinical ischaemia. A stable raised troponin is typical of chronic myocardial injury, common in CKD."],
+q7:["A 30-year-old woman who grew up in Nigeria has breathlessness, AF and a mid-diastolic rumbling murmur with an opening snap. What is the most likely underlying cause?",["Bicuspid aortic valve","Rheumatic heart disease causing mitral stenosis","Mitral valve prolapse","Infective endocarditis","Dilated cardiomyopathy"],1,"Mitral stenosis is almost always rheumatic. Fused commissures obstruct filling; the left atrium enlarges, causing AF and pulmonary hypertension. Rheumatic fever remains common in many countries."],
+q8:["Three weeks after a sore throat, a child has fever, migrating painful large joints, a new murmur and jerky involuntary movements. What links these features?",["Direct bacterial invasion of joints and brain","Antibodies to streptococcal M protein cross-reacting with heart, joints and brain","Viral myocarditis","Kawasaki disease","Immune complex vasculitis"],1,"Acute rheumatic fever: molecular mimicry after group A strep pharyngitis (type II hypersensitivity) causes carditis, migratory arthritis and Sydenham chorea."],
+q9:["A man who injects drugs has fever, a pansystolic murmur at the left sternal edge louder on inspiration, and multiple cavitating lung lesions. Which organism and valve are most likely?",["Viridans streptococci, mitral","Staphylococcus aureus, tricuspid","Enterococcus, aortic","Coxiella, mitral","Candida, aortic"],1,"Injected bacteria first meet the tricuspid valve. S. aureus causes acute right-sided endocarditis, with septic emboli to the lungs (cavitating lesions)."],
+q10:["Which finding is a major Duke criterion?",["Fever over 38°C","Osler's nodes","A typical organism such as viridans streptococci in two separate blood cultures","Splinter haemorrhages","A history of injecting drug use"],2,"Major criteria are microbiological (typical organism in two separate cultures, persistent bacteraemia, Coxiella serology) and imaging (vegetation, abscess, dehiscence). The others are minor criteria."],
+q11:["A patient has S. aureus in 1 of 2 blood culture sets. He has a peripheral cannula that has been in for 4 days. What is correct?",["Likely contaminant, no treatment","Treat as true bacteraemia: remove the cannula, repeat cultures, echo, and give IV flucloxacillin for at least 14 days if MSSA","Give 5 days of oral antibiotics","Leave the cannula and give vancomycin","Repeat cultures only if he gets fever"],1,"S. aureus in blood is never a contaminant. Remove the source, prove clearance with repeat cultures, look for endocarditis and metastatic infection, and treat with an adequate IV course."],
+q12:["A patient with chronic right heart failure has abnormal LFTs. The liver cut surface would most likely show:",["Nodular cirrhosis from alcohol","Nutmeg pattern from congestion around central veins","Granulomas","Fatty change only","Normal liver"],1,"Back-pressure from the right heart congests the centrilobular zones around central veins, giving a nutmeg appearance; long-term it can cause cardiac cirrhosis."],
+q13:["Why do most pulmonary emboli not cause lung infarction?",["The lung has a dual blood supply (pulmonary and bronchial arteries)","Emboli dissolve immediately","Lungs have no oxygen needs","Emboli go only to the bronchial arteries","Alveoli are made of cartilage"],0,"Bronchial arteries from the systemic circulation keep lung tissue alive. Infarction is more likely when bronchial supply is also impaired, e.g. in left heart failure."],
+q14:["A patient with severe COPD has raised JVP, ankle oedema and a parasternal heave. What is the mechanism?",["Left ventricular failure","Hypoxic pulmonary vasoconstriction causing pulmonary hypertension and right ventricular failure","Constrictive pericarditis","Aortic stenosis","Hypoalbuminaemia"],1,"Chronic hypoxia constricts pulmonary arterioles, raising pulmonary pressure. The right ventricle thickens then fails: cor pulmonale."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Bacteraemia","Bacteria in the blood; transient or persistent"],["Beck's triad","Hypotension, raised JVP and muffled heart sounds in tamponade"],["Coagulative necrosis","Cell death preserving tissue outline, e.g. in MI"],["Cor pulmonale","Right heart failure from lung or pulmonary vascular disease"],["Foam cell","Macrophage full of lipid in an atherosclerotic plaque"],["HFpEF","Heart failure with preserved ejection fraction"],["Lp(a)","Genetically determined atherogenic lipoprotein"],["Myocyte disarray","Disorganised heart muscle cells, typical of HCM"],["NT-proBNP","Peptide released by stretched ventricles"],["Pulsus paradoxus","Systolic fall over 10 mmHg on inspiration"],["Troponin","Cardiac structural protein released by injured myocytes"],["Vegetation","Infected mass of platelets, fibrin and bacteria on a valve"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

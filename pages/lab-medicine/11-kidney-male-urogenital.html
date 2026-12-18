@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kidney and male urogenital revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to kidney and male urogenital pathology: tests of glomerular and tubular function, acute and chronic kidney injury, renal tubular acidosis, kidney stones, hydronephrosis, nephrotic and nephritic syndromes, proteinuria and haematuria, CKD mineral bone disease, polycystic kidney disease, renal and bladder tumours, prostate disease and PSA, testicular disease, penile cancer, urinary tract infection, pelvic inflammatory disease, chlamydia and gonorrhoea. Reasoning boxes and clickable MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Kidney and male urogenital, reasoned from first principles</h1>
+<p>Section 12 of the Lab Med syllabus. The kidney filters about 180 litres of plasma a day through the <b>glomerulus</b>, then the <b>tubules</b> reclaim almost all of it, adjust salt, water, acid and potassium, and make hormones. Ask of every disease: is the problem in the filter, the tubules, the plumbing below, or the blood supply?</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#renal-tests">Tests of glomerular and tubular function</a><a href="#aki-ckd">Acute and chronic kidney injury</a><a href="#rta">Renal tubular acidosis</a><a href="#stones">Kidney stones and hydronephrosis</a><a href="#glomerular">Nephrotic and nephritic syndromes</a><a href="#prot-haem">Proteinuria and haematuria</a><a href="#chronic-disease">Chronic disease and the kidney</a><a href="#cystic-renal">Cystic and neoplastic renal disease</a><a href="#bladder-prostate">Bladder, prostate, testis and penis</a><a href="#uti">Urinary tract infection and STIs</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#renal-tests">Tests of glomerular and tubular function</a><a href="#aki-ckd">Acute and chronic kidney injury</a><a href="#rta">Renal tubular acidosis</a><a href="#stones">Kidney stones and hydronephrosis</a><a href="#glomerular">Nephrotic and nephritic syndromes</a><a href="#prot-haem">Proteinuria and haematuria</a><a href="#chronic-disease">Chronic disease and the kidney</a><a href="#cystic-renal">Cystic and neoplastic renal disease</a><a href="#bladder-prostate">Bladder, prostate, testis and penis</a><a href="#uti">Urinary tract infection and STIs</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="renal-tests">
+<h2>1. Tests of glomerular and tubular function</h2>
+<h3>Glomerular function: estimating GFR</h3>
+<p><span class="t">GFR</span> <span class="d">(glomerular filtration rate: the volume of plasma filtered per minute; normal about 90 to 120 mL/min/1.73m²)</span> can't be measured directly in routine practice, so we use substances that are filtered and not reabsorbed.</p>
+<div class="two">
+<div class="box"><h4>Creatinine</h4><p>Made at a steady rate from muscle; freely filtered and only slightly secreted. Its blood level rises as GFR falls.</p><p><b>Limitations, reasoned:</b> depends on <b>muscle mass</b> (low in the elderly, amputees and frail; high in bodybuilders), meat intake, and some drugs (<b>trimethoprim</b> and cimetidine block its secretion, raising creatinine without changing GFR). The relationship is curved: GFR can halve before creatinine leaves the normal range. In AKI it lags behind the true fall.</p></div>
+<div class="box"><h4>eGFR, cystatin C, urea</h4><p><b>eGFR</b> calculates GFR from creatinine, age and sex (CKD-EPI). Only valid in a steady state, so not in AKI, pregnancy or extremes of muscle mass.</p><p><b>Cystatin C</b> is made by all cells, so it doesn't depend on muscle; used to confirm CKD when creatinine may mislead.</p><p><b>Urea</b> varies with protein intake, <b>GI bleeding</b> (digested blood is a protein meal), dehydration (reabsorbed along with water) and catabolism, and is low in liver failure. A high urea:creatinine ratio suggests a pre-renal cause or an upper GI bleed.</p></div>
+</div>
+<h3>Tubular function</h3>
+<table class="stack"><thead><tr><th>Test</th><th>What it shows</th></tr></thead><tbody>
+<tr><td><b>Glucose in urine with normal blood glucose</b></td><td>Proximal tubule can't reabsorb glucose (renal glycosuria; Fanconi syndrome; SGLT2 inhibitor drugs do this deliberately)</td></tr>
+<tr><td><b>Phosphate, amino acids, bicarbonate, urate in urine</b></td><td><span class="t">Fanconi syndrome</span> <span class="d">(general failure of the proximal tubule to reabsorb; causes include myeloma light chains, tenofovir, Wilson's disease, cystinosis)</span></td></tr>
+<tr><td><b>Low molecular weight proteins</b> (β2-microglobulin, retinol-binding protein)</td><td>Small proteins are normally filtered and all reabsorbed by the proximal tubule; their appearance means tubular damage</td></tr>
+<tr><td><b>Fractional excretion of sodium (FENa)</b></td><td>Under 1%: tubules are holding on to sodium (pre-renal: they work, they're just under-perfused). Over 2%: tubules damaged and leaking sodium (acute tubular necrosis). Unreliable on diuretics</td></tr>
+<tr><td><b>Urine osmolality and concentration</b></td><td>Can the collecting duct concentrate urine in response to ADH? Low in AVP deficiency or resistance, CKD, hypercalcaemia, hypokalaemia</td></tr>
+<tr><td><b>Urine pH and acid-loading test</b></td><td>Can the distal tubule acidify urine (below 5.5)? Tests for distal RTA</td></tr>
+</tbody></table>
+<p><b>Proteinuria</b> is quantified by <span class="t">ACR</span> <span class="d">(albumin:creatinine ratio on a spot urine; normal under 3 mg/mmol; used in diabetes and CKD)</span> or <span class="t">PCR</span> <span class="d">(protein:creatinine ratio, captures all proteins)</span>. Dividing by creatinine corrects for how dilute the sample is.</p>
+<div class="mcq" data-q="q1"></div>
+</section>
+
+<section id="aki-ckd" class="band">
+<h2>2. Acute and chronic kidney injury</h2>
+<h3>Acute kidney injury (AKI)</h3>
+<p>A rapid fall in kidney function: creatinine rises by 26 µmol/L or more within 48 hours, or to 1.5 times baseline within 7 days, or urine output under 0.5 mL/kg/h for 6 hours.</p>
+<div class="two">
+<div class="box"><h4>Pre-renal (commonest)</h4>Not enough blood reaching a normal kidney: dehydration, bleeding, sepsis, heart failure, and drugs that impair the kidney's control of its own blood flow (<b>NSAIDs</b> constrict the afferent arteriole; <b>ACE inhibitors and ARBs</b> dilate the efferent). Tubules work, so urine is concentrated with low sodium. Reversible if flow is restored quickly.</div>
+<div class="box"><h4>Renal (intrinsic)</h4><b>Acute tubular necrosis</b> (most common: prolonged ischaemia or toxins: aminoglycosides, contrast, myoglobin from rhabdomyolysis). Tubular cells die and slough, forming <span class="t">muddy brown granular casts</span>; cells regenerate over 1 to 3 weeks. Also glomerulonephritis, interstitial nephritis, vasculitis, myeloma, TTP/HUS.</div>
+<div class="box"><h4>Post-renal</h4>Obstruction to outflow: prostate enlargement, stones (bilateral, or in a single kidney), tumours, blocked catheter. Ultrasound shows hydronephrosis. Relieve the obstruction.</div>
+</div>
+<p><b>Lab and clinical features:</b> rising creatinine and urea, <b>hyperkalaemia</b> (can't excrete potassium: ECG changes, cardiac arrest), <b>metabolic acidosis</b>, fluid overload, uraemic symptoms. Always dipstick the urine: blood and protein suggest a glomerular cause.</p>
+<h3>Chronic kidney disease (CKD)</h3>
+<p>eGFR under 60, or markers of damage (ACR 3 or more, haematuria, structural abnormality) for over 3 months. Staged by eGFR (G1 to G5) and albuminuria (A1 to A3). Causes: <b>diabetes</b> and <b>hypertension</b> (most), glomerulonephritis, polycystic kidney disease, renovascular disease, obstruction and reflux.</p>
+<div class="why"><b>Reason it out: what failing kidneys can no longer do.</b> Excrete waste (uraemia: fatigue, itch, nausea, pericarditis), excrete potassium and acid (hyperkalaemia, acidosis), excrete salt and water (oedema, hypertension), make <b>EPO</b> (normocytic anaemia), activate <b>vitamin D</b> (bone disease) and excrete phosphate. Cardiovascular disease is the main cause of death.</div>
+<h3>The kidney's endocrine functions</h3>
+<ul><li><b>EPO:</b> made by peritubular interstitial cells sensing oxygen. Falls in CKD, giving a normocytic anaemia with low reticulocytes. Treat with iron first (often IV), then erythropoiesis-stimulating agents (targeting Hb about 100 to 120 g/L).</li><li><b>1α-hydroxylase:</b> converts vitamin D to active <b>calcitriol</b>.</li><li><b>Renin:</b> from juxtaglomerular cells, starting the RAAS to control blood pressure and sodium.</li></ul>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="rta" class="band">
+<h2>3. Renal tubular acidosis</h2>
+<p><span class="t">RTA</span> <span class="d">(the tubules can't handle acid properly, though the glomeruli filter normally)</span>. All types give a <b>normal anion gap (hyperchloraemic) metabolic acidosis</b>: bicarbonate is lost or not regenerated, and chloride is retained in its place to keep the charges balanced.</p>
+<div class="why"><b>Reason it out:</b> the kidney handles acid in two places. The <b>proximal tubule</b> reclaims filtered bicarbonate (most of it). The <b>distal tubule and collecting duct</b> secrete H<sup>+</sup> to make new bicarbonate and acidify the urine, partly under aldosterone's control. Break each step and you get one type.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Defect</th><th>Urine pH</th><th>Potassium</th><th>Clues and causes</th></tr></thead><tbody>
+<tr><td><b>Type 1 (distal)</b></td><td>Collecting duct can't secrete H<sup>+</sup></td><td>Always <b>over 5.5</b>, even when acidotic</td><td>Low</td><td><b>Kidney stones and nephrocalcinosis</b> (alkaline urine and low citrate favour calcium phosphate stones). Causes: Sjögren syndrome, SLE, inherited, amphotericin, lithium</td></tr>
+<tr><td><b>Type 2 (proximal)</b></td><td>Proximal tubule can't reclaim bicarbonate, so it's wasted until plasma bicarbonate falls low enough</td><td>Can fall below 5.5 once bicarbonate is low (distal tubule still works)</td><td>Low</td><td>Often part of <b>Fanconi syndrome</b> (glycosuria, phosphaturia, aminoaciduria) causing rickets or osteomalacia. Causes: myeloma light chains, tenofovir, carbonic anhydrase inhibitors, Wilson's</td></tr>
+<tr><td><b>Type 4</b></td><td>Not enough aldosterone, or the tubule doesn't respond to it</td><td>Can acidify</td><td><b>High</b></td><td>The commonest type. Causes: <b>diabetic nephropathy</b> (low renin), ACE inhibitors, spironolactone, Addison's disease, trimethoprim</td></tr>
+</tbody></table></div>
+<p>Why potassium falls in types 1 and 2: more sodium reaches the distal tubule, and the resulting volume loss stimulates aldosterone, which swaps sodium for potassium. In type 4, the lack of aldosterone action means potassium can't be excreted.</p>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="stones" class="band">
+<h2>4. Kidney stones and hydronephrosis</h2>
+<p>Stones form when urine becomes <span class="t">supersaturated</span> <span class="d">(holds more of a substance than can stay dissolved)</span>, especially when urine is concentrated, its pH favours that crystal, and natural inhibitors such as <b>citrate</b> are low.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Stone</th><th>Share</th><th>Why it forms</th><th>Notes</th></tr></thead><tbody>
+<tr><td><b>Calcium oxalate</b></td><td>About 75 to 80%</td><td>Hypercalciuria, hyperoxaluria (Crohn's and small bowel resection: fat binds calcium, freeing oxalate to be absorbed), low citrate, low fluid intake</td><td>Radio-opaque</td></tr>
+<tr><td><b>Calcium phosphate</b></td><td>About 10%</td><td>Alkaline urine: distal RTA, hyperparathyroidism</td><td>Radio-opaque</td></tr>
+<tr><td><b>Uric acid</b></td><td>About 5 to 10%</td><td>Acid urine and high urate: gout, tumour lysis, high purine diet, diabetes</td><td><b>Radiolucent</b> on X-ray but seen on CT; dissolves with urine alkalinisation</td></tr>
+<tr><td><b>Struvite</b> (magnesium ammonium phosphate)</td><td>About 5%</td><td><span class="t">Urease</span>-producing bacteria (<b><i>Proteus</i></b>) split urea into ammonia, making urine alkaline</td><td>Can fill the whole collecting system: <span class="t">staghorn calculus</span>; recurrent UTIs</td></tr>
+<tr><td><b>Cystine</b></td><td>Rare</td><td><span class="t">Cystinuria</span> <span class="d">(autosomal recessive defect in reabsorbing cystine and other dibasic amino acids)</span></td><td>Hexagonal crystals; young patients, recurrent</td></tr>
+</tbody></table></div>
+<p><b>Presentation:</b> <span class="t">renal colic</span> <span class="d">(severe colicky loin pain radiating to the groin as the ureter tries to push the stone along)</span>, restlessness, haematuria, nausea. <b>Investigation:</b> urine dipstick (blood), non-contrast CT KUB, renal function, calcium and urate, and stone analysis when passed. Recurrent formers: 24-hour urine (volume, calcium, oxalate, citrate, urate).</p>
+<div class="warn"><b>Emergency:</b> an obstructed <i>and</i> infected kidney (fever with a stone) needs urgent drainage (nephrostomy or stent), not just antibiotics. Pus behind a blockage can't be sterilised.</div>
+<h3>Hydronephrosis</h3>
+<p><span class="t">Hydronephrosis</span> <span class="d">(dilation of the renal pelvis and calyces, usually from obstruction to urine flow below)</span>.</p>
+<div class="two">
+<div class="box"><h4>Causes, by where the block is</h4><ul><li><b>In the lumen:</b> stone, blood clot, sloughed papilla</li><li><b>In the wall:</b> pelviureteric junction obstruction (congenital), stricture, urothelial carcinoma</li><li><b>Outside pressing in:</b> <b>prostate enlargement</b> (bilateral), pregnancy, pelvic tumours (cervical, bladder, rectal), <span class="t">retroperitoneal fibrosis</span> <span class="d">(scar tissue around the aorta encasing the ureters; IgG4 disease, drugs)</span></li><li>Also vesicoureteric reflux in children</li></ul></div>
+<div class="box"><h4>Consequences</h4><ul><li>Back-pressure compresses and atrophies the tubules and medulla, so <b>concentrating ability</b> is lost first</li><li><b>Unilateral:</b> the other kidney compensates, so creatinine may stay normal; often silent</li><li><b>Bilateral or bladder outlet:</b> post-renal AKI, then CKD if prolonged</li><li>Stagnant urine invites infection and stones</li><li>After relief: <span class="t">post-obstructive diuresis</span> <span class="d">(large urine volumes as damaged tubules can't concentrate and retained solute is cleared; watch fluids and electrolytes)</span></li></ul></div>
+</div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="glomerular" class="band">
+<h2>5. Nephrotic and nephritic syndromes</h2>
+<div class="why"><b>Reason it out: the glomerular filter has three layers</b>: fenestrated endothelium, the glomerular basement membrane (GBM), and <span class="t">podocytes</span> <span class="d">(cells whose interlocking "foot processes" form the final, finest slit)</span>. <b>Damage the podocytes</b> or the size/charge barrier and protein pours through, but there's no inflammation: that's <b>nephrotic</b>. <b>Inflame the capillaries</b> so they break and leak red cells, with reduced filtration: that's <b>nephritic</b>.</div>
+<div class="two">
+<div class="box"><h4>Nephrotic syndrome</h4><ul><li><b>Heavy proteinuria</b> (over 3.5 g/day; PCR over 300 mg/mmol)</li><li><b>Low albumin</b> (lost in urine)</li><li><b>Oedema</b> (low oncotic pressure plus sodium retention)</li><li><b>High cholesterol</b> (the liver ramps up protein production, including lipoproteins)</li><li>Frothy urine</li><li>Complications follow from what is lost: <b>thrombosis</b> (antithrombin lost, renal vein thrombosis especially in membranous), <b>infection</b> (immunoglobulins lost)</li></ul></div>
+<div class="box"><h4>Nephritic syndrome</h4><ul><li><b>Haematuria</b> with <span class="t">dysmorphic red cells</span> and <span class="t">red cell casts</span> <span class="d">(red cells moulded in the shape of a tubule, proving they came from the glomerulus)</span></li><li><b>Hypertension</b> and <b>oedema</b> (salt and water retention)</li><li><b>Oliguria</b> and rising creatinine (AKI)</li><li>Some proteinuria (under nephrotic range)</li></ul></div>
+</div>
+<h3>Glomerulonephritis: main causes</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Disease</th><th>Pattern</th><th>Who and clues</th><th>Lab and biopsy</th></tr></thead><tbody>
+<tr><td><b>Minimal change disease</b></td><td>Nephrotic</td><td>Commonest cause in <b>children</b>; also NSAIDs, Hodgkin lymphoma</td><td>Normal on light microscopy; only <b>foot process effacement</b> on electron microscopy. Responds to steroids, so children are treated without biopsy</td></tr>
+<tr><td><b>Focal segmental glomerulosclerosis</b></td><td>Nephrotic</td><td>Adults, people of African heritage (APOL1), HIV, obesity, heroin</td><td>Scarring in parts of some glomeruli; less steroid-responsive</td></tr>
+<tr><td><b>Membranous nephropathy</b></td><td>Nephrotic</td><td>Commonest primary cause in white adults; secondary to cancer, SLE, hepatitis B, drugs</td><td>Anti-<b>PLA2R</b> antibodies (in about 70%); thick capillary walls with subepithelial deposits ("spikes")</td></tr>
+<tr><td><b>Diabetic nephropathy</b></td><td>Nephrotic-range proteinuria eventually</td><td>Long-standing diabetes; usually with retinopathy</td><td>Section 7</td></tr>
+<tr><td><b>IgA nephropathy</b></td><td>Nephritic or isolated haematuria</td><td>Commonest GN worldwide. Young man with visible haematuria <b>1 to 2 days after</b> a sore throat (the infection triggers IgA production); IgA vasculitis (HSP) is the systemic version</td><td>Mesangial IgA deposits; complement normal</td></tr>
+<tr><td><b>Post-streptococcal GN</b></td><td>Nephritic</td><td>Child, <b>1 to 3 weeks after</b> a strep throat or skin infection (time to make antibodies and immune complexes)</td><td><b>Low C3</b>, raised anti-streptolysin O or anti-DNase B; subepithelial "humps". Usually recovers</td></tr>
+<tr><td><b>Anti-GBM disease (Goodpasture)</b></td><td>Rapidly progressive (crescentic)</td><td>Kidney failure plus lung haemorrhage (the same collagen IV antigen is in lung alveoli); smokers</td><td>Anti-GBM antibodies; <b>linear</b> IgG along the GBM on immunofluorescence</td></tr>
+<tr><td><b>ANCA vasculitis</b></td><td>Rapidly progressive (crescentic)</td><td>GPA (sinus, lung, kidney), microscopic polyangiitis</td><td>c-ANCA/PR3 (GPA) or p-ANCA/MPO (MPA); <span class="t">pauci-immune</span> <span class="d">(few or no immune deposits)</span>; necrotising crescents</td></tr>
+<tr><td><b>Lupus nephritis</b></td><td>Any pattern</td><td>SLE, often young women</td><td>Low C3 and C4, high anti-dsDNA; "full house" immune deposits; classes I to VI</td></tr>
+</tbody></table></div>
+<p><span class="t">Rapidly progressive GN</span> <span class="d">(kidney function lost over days to weeks)</span> shows <span class="t">crescents</span> <span class="d">(cells proliferating in Bowman's space after the capillary wall ruptures)</span> on biopsy. It is an emergency needing urgent ANCA, anti-GBM, complement and biopsy.</p>
+<h3>Tubulo-interstitial nephritis</h3>
+<p>Inflammation of the tubules and the tissue between them, rather than the glomeruli.</p>
+<ul><li><b>Acute interstitial nephritis:</b> mostly a <b>drug hypersensitivity</b> reaction (PPIs, NSAIDs, penicillins and other antibiotics), also infections and sarcoidosis. Features: AKI, sometimes fever, rash and blood eosinophilia; urine shows <span class="t">sterile pyuria</span> <span class="d">(white cells without bacterial growth)</span> and white cell casts; little proteinuria. Biopsy: interstitial infiltrate with eosinophils. Stop the drug; steroids may help.</li><li><b>Chronic:</b> scarring from long-term obstruction, reflux, analgesic overuse, lithium.</li></ul>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="prot-haem" class="band">
+<h2>6. Proteinuria and haematuria</h2>
+<div class="two">
+<div class="box"><h4>Proteinuria: causes</h4><ul><li><b>Glomerular</b> (albumin): diabetes, hypertension, GN, amyloid</li><li><b>Tubular</b> (small proteins): interstitial nephritis, Fanconi</li><li><b>Overflow</b>: so much small protein in blood it exceeds tubular reabsorption: <b>myeloma light chains</b> (dipsticks detect albumin, so they can miss these)</li><li><b>Transient</b>: fever, heavy exercise, UTI, heart failure</li><li><span class="t">Orthostatic</span> <span class="d">(only when upright; benign, adolescents; first-morning sample is normal)</span></li></ul><p><b>Work-up:</b> quantify (ACR/PCR), creatinine and eGFR, BP, urine microscopy, ultrasound; then as indicated: glucose and HbA1c, autoantibodies, complement, ANCA, anti-PLA2R, serum free light chains and electrophoresis, hepatitis B and C and HIV; biopsy if heavy, unexplained or with falling function.</p></div>
+<div class="box"><h4>Haematuria: causes</h4><ul><li><b>Glomerular:</b> IgA, other GN, thin basement membrane, Alport; clues: dysmorphic red cells, red cell casts, proteinuria, hypertension</li><li><b>Urological:</b> stones, infection, <b>bladder cancer</b>, kidney cancer, prostate (BPH, cancer), trauma, schistosomiasis</li></ul><p><b>Mimics:</b> a positive dipstick with no red cells on microscopy means <b>myoglobin</b> (rhabdomyolysis) or <b>free haemoglobin</b> (intravascular haemolysis); red urine without blood can be beetroot, rifampicin, porphyria.</p><p><b>Work-up:</b> exclude UTI and menstruation. In England, visible haematuria at 45 or over (without UTI), or non-visible haematuria at 60 or over with dysuria or raised white cells, warrants an urgent suspected cancer referral for <b>cystoscopy</b> and upper tract imaging. Glomerular features point to a nephrology referral instead.</p></div>
+</div>
+<div class="mcq" data-q="q10"></div>
+</section>
+
+<section id="chronic-disease" class="band">
+<h2>7. Chronic disease and the kidney</h2>
+<table class="stack"><thead><tr><th>Disease</th><th>Mechanism</th><th>Pathology and lab</th></tr></thead><tbody>
+<tr><td><b>Diabetes</b></td><td>High glucose dilates the afferent arteriole, causing <span class="t">hyperfiltration</span> <span class="d">(each glomerulus overworking under high pressure)</span>. Glycation thickens basement membranes; mesangial matrix expands</td><td>First sign: <b>microalbuminuria</b> (ACR raised), so screen ACR yearly. Then heavy proteinuria and falling GFR. Biopsy: thickened GBM, mesangial expansion, <span class="t">Kimmelstiel-Wilson nodules</span> <span class="d">(round nodular scars in the glomeruli)</span>, hyaline thickening of <b>both</b> afferent and efferent arterioles. ACE inhibitors or ARBs (dilate the efferent arteriole, lowering glomerular pressure) and SGLT2 inhibitors slow progression</td></tr>
+<tr><td><b>Hypertension</b></td><td>Long-term high pressure thickens small arteries and arterioles, narrowing them, so nephrons become ischaemic and scar</td><td><span class="t">Hyaline arteriolosclerosis</span> <span class="d">(glassy pink thickening of arteriole walls)</span>; small, granular kidneys (<b>benign nephrosclerosis</b>). <b>Malignant hypertension</b> (very high BP with organ damage): <span class="t">fibrinoid necrosis</span> and "onion-skin" thickening of arterioles, MAHA, AKI, retinal haemorrhages and papilloedema</td></tr>
+<tr><td><b>Vasculitis</b></td><td>ANCA-activated neutrophils damage small vessel walls, including glomerular capillaries</td><td>Necrotising, crescentic, pauci-immune GN; rapidly progressive; ANCA positive</td></tr>
+<tr><td><b>SLE</b></td><td>Immune complexes (DNA-anti-DNA) deposit in glomeruli and activate complement</td><td>Lupus nephritis classes I to VI (IV diffuse proliferative is the commonest serious class; V membranous causes nephrotic syndrome); "wire loop" capillaries; low C3, C4; high anti-dsDNA in flares</td></tr>
+</tbody></table>
+<h3>CKD mineral and bone disorder (CKD-MBD)</h3>
+<div class="steps">
+<div><b>GFR falls</b>Less phosphate excreted: phosphate rises</div>
+<div><b>FGF23 rises</b>Bone hormone trying to excrete phosphate; it also blocks 1α-hydroxylase</div>
+<div><b>Calcitriol falls</b>Also because there are fewer functioning kidney cells to make it: less calcium absorbed from the gut</div>
+<div><b>Calcium falls, PTH rises</b><b>Secondary hyperparathyroidism</b>: PTH pulls calcium from bone</div>
+<div><b>Bone and vessels suffer</b><span class="t">Renal osteodystrophy</span> <span class="d">(bone disease of CKD: high-turnover osteitis fibrosa, low-turnover adynamic bone, osteomalacia)</span>; calcium phosphate deposits in arteries: cardiovascular disease</div>
+</div>
+<p>After years of stimulation, the parathyroids may become autonomous: <span class="t">tertiary hyperparathyroidism</span> <span class="d">(high PTH with <b>high</b> calcium, often after a kidney transplant)</span>. Treatment: dietary phosphate restriction, phosphate binders, active vitamin D (alfacalcidol), cinacalcet, parathyroidectomy. See also the calcium section of Bone and joints.</p>
+<div class="mcq" data-q="q11"></div>
+</section>
+
+<section id="cystic-renal" class="band">
+<h2>8. Cystic and neoplastic renal disease</h2>
+<h3>Cystic disease</h3>
+<table class="stack"><thead><tr><th>Condition</th><th>Features</th></tr></thead><tbody>
+<tr><td><b>Simple renal cysts</b></td><td>Very common with age; thin-walled, fluid-filled, harmless. Complex cysts (septa, calcification, solid parts) are graded by the <b>Bosniak</b> classification for cancer risk</td></tr>
+<tr><td><b>Autosomal dominant polycystic kidney disease (ADPKD)</b></td><td>The commonest inherited kidney disease (about 1 in 1,000). Genes <b>PKD1</b> (chromosome 16, about 85%, more severe) and <b>PKD2</b>; they code polycystins in the cilia of tubular cells, which sense flow and restrain growth. Cysts grow throughout life and crush normal tissue. Features: big kidneys (palpable), <b>hypertension</b> (early), loin pain, haematuria, UTIs, stones, then CKD (kidney failure often by 50s to 60s). Outside the kidney: <b>liver cysts</b>, <b>berry aneurysms</b> (subarachnoid haemorrhage), mitral valve prolapse, hernias. Diagnosis: ultrasound with age-based cyst counts, or genetic testing. Tolvaptan slows growth (blocks the ADH receptor, reducing the cAMP that drives cyst growth)</td></tr>
+<tr><td><b>Autosomal recessive PKD</b></td><td>PKHD1 gene; presents in infancy with huge kidneys, <span class="t">oligohydramnios</span> <span class="d">(too little amniotic fluid, because the fetus makes little urine)</span> causing underdeveloped lungs, and liver fibrosis</td></tr>
+<tr><td>Acquired cystic disease</td><td>In long-term dialysis; raised risk of renal cell carcinoma</td></tr>
+</tbody></table>
+<h3>Renal tumours</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Tumour</th><th>Pathology</th><th>Clinical</th></tr></thead><tbody>
+<tr><td><b>Oncocytoma</b> (benign)</td><td>Large pink mitochondria-rich cells; often a central scar</td><td>Usually incidental; hard to tell from RCC on imaging, so often removed</td></tr>
+<tr><td><b>Angiomyolipoma</b> (benign)</td><td>Mix of fat, smooth muscle and thick-walled blood vessels (fat shows clearly on CT)</td><td>Associated with <b>tuberous sclerosis</b> (multiple and bilateral). Abnormal vessels can bleed into the retroperitoneum, especially when over 4 cm</td></tr>
+<tr><td><b>Renal cell carcinoma</b> (malignant)</td><td>From proximal tubule epithelium. <b>Clear cell</b> (about 75%): loss of the <b>VHL</b> gene, so cells behave as if starved of oxygen (HIF builds up), producing VEGF and EPO: highly vascular tumours full of clear, lipid-rich cells. Papillary and chromophobe are other subtypes</td><td>Risks: <b>smoking</b>, obesity, hypertension, dialysis, VHL syndrome. Classic triad of haematuria, loin pain and mass is late; most are found by chance on imaging. <b>Paraneoplastic effects</b>: polycythaemia (EPO), hypercalcaemia (PTHrP), hypertension (renin), fever. Grows into the renal vein and IVC; a left renal vein block causes a <b>left varicocele</b>. Spreads to lung ("cannonball" metastases) and bone (lytic). Resistant to standard chemo and radiotherapy; treated by surgery, TKIs and immunotherapy</td></tr>
+<tr><td><b>Wilms tumour</b> (nephroblastoma, malignant)</td><td>Embryonal kidney tumour with three parts: <span class="t">triphasic</span> <span class="d">(blastema, stroma and primitive tubules)</span>. <b>WT1</b> gene; syndromes: WAGR, Denys-Drash, Beckwith-Wiedemann</td><td>Children aged 2 to 5 with a large smooth abdominal mass that doesn't cross the midline, sometimes haematuria or hypertension. About 90% cured with surgery and chemotherapy</td></tr>
+<tr><td><b>Urothelial (transitional cell) carcinoma</b></td><td>From the lining of the renal pelvis and ureter (same lining as the bladder)</td><td>Haematuria; same risks as bladder cancer; upper tract tumours are linked to <b>Lynch syndrome</b></td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+</section>
+
+<section id="bladder-prostate" class="band">
+<h2>9. Bladder, prostate, testis and penis</h2>
+<h3>Bladder tumours</h3>
+<div class="why"><b>Reason it out:</b> the bladder lining (<span class="t">urothelium</span>) bathes in concentrated urine for hours, so anything carcinogenic that is excreted in urine, especially from tobacco smoke, damages the whole lining. The whole field is at risk, so tumours are often multiple and recur. Chronic irritation instead converts the lining to tougher squamous epithelium (<span class="t">squamous metaplasia</span>), which can become squamous cancer.</div>
+<table class="stack"><thead><tr><th>Type</th><th>Cause</th><th>Features</th></tr></thead><tbody>
+<tr><td><b>Urothelial carcinoma</b> (about 90%)</td><td><b>Smoking</b> (aromatic amines); occupational dyes and rubber chemicals (aniline dyes, 2-naphthylamine); cyclophosphamide; pelvic radiotherapy</td><td><b>Painless visible haematuria</b>. Two pathways: <b>papillary</b> non-invasive (low grade, frequently recurs, rarely progresses) and <b>flat carcinoma in situ</b> (high grade, aggressive, often progresses to invasion). Stage depends on whether muscle (detrusor) is invaded. Diagnosis: cystoscopy and transurethral resection (TURBT); urine cytology picks up high-grade disease. Intravesical BCG for high-risk non-invasive disease</td></tr>
+<tr><td><b>Squamous cell carcinoma</b></td><td>Chronic irritation: <b><i>Schistosoma haematobium</i></b> (Africa, Middle East), long-term catheters, stones</td><td>Often presents late and invasive</td></tr>
+<tr><td><b>Adenocarcinoma</b></td><td>Urachal remnant at the bladder dome, bladder exstrophy, glandular metaplasia</td><td>Rare; exclude spread from bowel</td></tr>
+</tbody></table>
+<h3>Prostate</h3>
+<div class="two">
+<div class="box"><h4>Benign prostatic hyperplasia (BPH)</h4><p>Nodular overgrowth of glands and stroma in the <b>transition zone</b> (which surrounds the urethra), driven by <b>DHT</b> <span class="d">(dihydrotestosterone, made from testosterone by 5α-reductase)</span>. Very common with age.</p><p>Because it squeezes the urethra: <span class="t">LUTS</span> <span class="d">(lower urinary tract symptoms: hesitancy, weak stream, dribbling, frequency, nocturia, urgency)</span>, acute or chronic retention, UTIs, bladder stones, a thick-walled <span class="t">trabeculated</span> bladder, hydronephrosis and post-renal AKI.</p><p>Not premalignant. Treatment: <b>α-blockers</b> (tamsulosin: relax prostatic smooth muscle, fast relief), <b>5α-reductase inhibitors</b> (finasteride: shrink the gland over months, and halve PSA), surgery (TURP).</p></div>
+<div class="box"><h4>Prostate carcinoma</h4><p>The commonest cancer in UK men. Adenocarcinoma mostly in the <b>peripheral zone</b> (posterior), so it can be felt on rectal examination, and causes urinary symptoms only late. Risks: age, <b>Black ethnicity</b>, family history, <b>BRCA2</b>. Growth is driven by androgens.</p><p><b>Grading:</b> Gleason pattern scores grouped into <b>ISUP grade groups 1 to 5</b>. <b>Spread:</b> to pelvic nodes and <b>bone</b>, where metastases are <b>sclerotic (osteoblastic)</b>, so ALP rises; bone pain, cord compression.</p><p><b>Diagnosis:</b> PSA, DRE, <b>multiparametric MRI first</b>, then targeted biopsy. <b>Treatment:</b> active surveillance for low-risk disease, radical prostatectomy or radiotherapy, androgen deprivation therapy for advanced disease.</p></div>
+</div>
+<h4>PSA testing</h4>
+<p><span class="t">PSA (prostate-specific antigen)</span> <span class="d">(an enzyme made by prostate epithelium to liquefy semen)</span> is <b>prostate</b>-specific, not <b>cancer</b>-specific: anything that disrupts the gland's architecture leaks more into the blood.</p>
+<ul><li><b>Raised by:</b> cancer, BPH (bigger gland), prostatitis and UTI (wait 6 weeks after infection), urinary retention, catheterisation and instrumentation, recent ejaculation or vigorous exercise (cycling); DRE has only a minor effect. Age-specific thresholds are used.</li><li><b>Lowered by:</b> 5α-reductase inhibitors (about halved).</li><li><b>No UK population screening:</b> PSA screening finds many slow cancers that would never cause harm (<span class="t">overdiagnosis</span>), leading to overtreatment with incontinence and impotence, plus false positives and biopsy complications; the mortality benefit is small. Men over 50 can ask for a test after counselling (informed choice).</li><li>Main roles: assessing symptomatic men, and monitoring after treatment.</li></ul>
+<h3>Testicular disease</h3>
+<div class="two">
+<div class="box"><h4>Testicular torsion</h4><p>The spermatic cord twists, blocking first the veins and then the arteries: the testis infarcts within hours. Typically adolescents, often with a <span class="t">bell-clapper deformity</span> <span class="d">(the testis hangs free because its attachment to the scrotal wall is missing)</span>.</p><p>Sudden severe one-sided scrotal pain, nausea and vomiting, a high-riding testis lying horizontally, absent <span class="t">cremasteric reflex</span> <span class="d">(stroking the inner thigh normally makes the testis rise)</span>.</p><p><b>Surgical emergency:</b> exploration within 6 hours saves most testes. Don't delay for imaging. Both testes are fixed (orchidopexy), since the deformity is usually bilateral.</p></div>
+<div class="box"><h4>Hydrocele and other lumps</h4><p><span class="t">Hydrocele</span> <span class="d">(fluid collecting in the tunica vaginalis, the sac around the testis)</span>: painless, soft, <b>transilluminates</b> (a torch shines through it), and you can get above it. In infants: a patent processus vaginalis (connection to the abdomen) that usually closes. In adults: idiopathic, or <b>secondary to a tumour, infection or trauma</b>, so ultrasound to check the testis.</p><p>Also: <span class="t">varicocele</span> <span class="d">(dilated veins, "bag of worms", usually left; infertility)</span>, epididymal cyst (separate from the testis, above and behind it).</p></div>
+</div>
+<h4>Germ cell tumours</h4>
+<p>The commonest cancer in men aged 15 to 35. Over 95% arise from germ cells, from a precursor called <span class="t">germ cell neoplasia in situ (GCNIS)</span>. Risk factors: <b>cryptorchidism</b> <span class="d">(undescended testis)</span>, previous testicular cancer, family history, infertility. Presents as a <b>painless firm testicular lump</b>, sometimes with a dull ache or secondary hydrocele; metastases (back pain from para-aortic nodes, breathlessness from lungs).</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Age</th><th>Pathology</th><th>Markers</th><th>Behaviour</th></tr></thead><tbody>
+<tr><td><b>Seminoma</b></td><td>30 to 40</td><td>Sheets of uniform large cells with clear cytoplasm ("fried egg") and lymphocytes</td><td>AFP <b>never</b> raised; hCG mildly raised in some</td><td>Slower, very <b>radiosensitive</b> and chemosensitive; excellent prognosis</td></tr>
+<tr><td><b>Non-seminomatous</b>: embryonal carcinoma</td><td>20 to 30</td><td>Primitive cells in sheets and glands</td><td>May raise AFP and hCG</td><td>Aggressive</td></tr>
+<tr><td>Yolk sac tumour</td><td>Infants; also in mixed tumours</td><td><b>Schiller-Duval bodies</b> (resemble primitive glomeruli)</td><td><b>AFP</b> high</td><td>&nbsp;</td></tr>
+<tr><td>Choriocarcinoma</td><td>20s</td><td>Trophoblast cells, haemorrhagic</td><td><b>hCG very high</b> (can cause gynaecomastia and hyperthyroidism, as hCG resembles LH and TSH)</td><td>Early blood-borne spread to lungs and brain</td></tr>
+<tr><td>Teratoma</td><td>Any</td><td>Tissues from more than one germ layer</td><td>Usually negative</td><td>Post-pubertal teratoma is malignant</td></tr>
+</tbody></table></div>
+<p><b>Markers</b> (AFP, hCG, LDH) help diagnosis, staging and monitoring for relapse. <b>Never biopsy through the scrotum</b>: the testis drains to para-aortic nodes but the scrotal skin to inguinal nodes, so cutting through the scrotum opens a new spread route. Instead: <b>radical inguinal orchidectomy</b>. With cisplatin chemotherapy, over 95% are cured.</p>
+<p><b>Non-germ cell tumours:</b> sex cord-stromal tumours. <b>Leydig cell tumours</b> make testosterone or oestrogen (precocious puberty in boys, gynaecomastia in men; Reinke crystals); <b>Sertoli cell tumours</b>. In men over 60, the commonest testicular tumour is <b>lymphoma</b> (usually DLBCL).</p>
+<h3>Penile cancer</h3>
+<p>Almost all are <b>squamous cell carcinoma</b>, via two routes: <b>HPV-related</b> (mostly HPV 16; basaloid and warty types, from penile intraepithelial neoplasia) and <b>HPV-independent</b> (chronic inflammation: lichen sclerosus, <span class="t">phimosis</span> <span class="d">(tight foreskin that can't retract)</span> with poor hygiene, smoking). Neonatal circumcision is protective. Spreads first to inguinal lymph nodes.</p>
+<div class="mcq" data-q="q14"></div>
+<div class="mcq" data-q="q15"></div>
+<div class="mcq" data-q="q16"></div>
+<div class="mcq" data-q="q17"></div>
+<div class="mcq" data-q="q18"></div>
+</section>
+
+<section id="uti" class="band">
+<h2>10. Urinary tract infection and STIs</h2>
+<h3>Pathogens</h3>
+<p>Most UTIs are <b>ascending</b>: bowel bacteria colonise the perineum, travel up the urethra and stick to the bladder lining. Women's short urethra explains why they get far more UTIs.</p>
+<table class="stack"><thead><tr><th>Organism</th><th>Notes</th></tr></thead><tbody>
+<tr><td><b>Enterobacterales</b>: <i>E. coli</i> (about 80% of community UTIs), <i>Klebsiella</i>, <i>Proteus</i></td><td>Gram-negative rods. Uropathogenic <i>E. coli</i> have fimbriae (P fimbriae) that grip urothelium. <i>Proteus</i> makes urease (alkaline urine, struvite stones). ESBL producers increasingly common</td></tr>
+<tr><td><b>Enterococcus</b></td><td>Gram-positive coccus; older people, catheters, after antibiotics; resistant to cephalosporins and trimethoprim; nitrite-negative</td></tr>
+<tr><td><b><i>Staphylococcus saprophyticus</i></b></td><td>Coagulase-negative staph; second commonest cause in young sexually active women; nitrite-negative</td></tr>
+<tr><td><i>Pseudomonas</i>, <i>Candida</i></td><td>Catheters, hospital, recent antibiotics, structural abnormalities</td></tr>
+</tbody></table>
+<h3>Clinical syndromes</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Syndrome</th><th>Features</th><th>Notes</th></tr></thead><tbody>
+<tr><td><b>Cystitis</b> (lower UTI)</td><td>Dysuria, frequency, urgency, suprapubic pain, cloudy or smelly urine, haematuria; no fever</td><td>Women: 3 days of antibiotics; men and pregnancy: 7 days</td></tr>
+<tr><td><b>Pyelonephritis</b> (upper UTI)</td><td>Loin pain, <b>fever and rigors</b>, vomiting, renal angle tenderness; can cause sepsis</td><td>Urine culture and blood cultures; image if not improving (to exclude obstruction or abscess)</td></tr>
+<tr><td><b>Epididymo-orchitis</b></td><td>Gradual unilateral scrotal pain and swelling, fever; pain eased by lifting the testis</td><td><b>Under 35 / sexually active:</b> usually chlamydia or gonorrhoea. <b>Over 35:</b> usually enteric organisms from UTI or prostate obstruction. Also mumps. Torsion must be excluded in the young</td></tr>
+<tr><td><b>Acute prostatitis</b></td><td>Fever, perineal or low back pain, dysuria, retention; very tender, warm, swollen prostate</td><td>Usually <i>E. coli</i>. Needs 2 to 4 weeks of an antibiotic that penetrates the prostate (e.g. a quinolone or trimethoprim); avoid vigorous prostate examination</td></tr>
+<tr><td><b>Catheter-associated UTI</b></td><td>Fever, rigors, loin pain, delirium in a catheterised patient</td><td>Bacteria form a <span class="t">biofilm</span> <span class="d">(a slimy community stuck to the catheter, shielded from antibiotics and immunity)</span>. Almost all long-term catheters grow bacteria, so <b>don't dipstick catheter urine</b> and don't treat bacteriuria without symptoms. Change the catheter and send a sample from the new one</td></tr>
+</tbody></table></div>
+<h3>Diagnosis and sampling</h3>
+<ul>
+<li><b>Urine dipstick:</b> <span class="t">nitrite</span> <span class="d">(many Gram-negative bacteria convert dietary nitrate to nitrite)</span> is specific; <span class="t">leucocyte esterase</span> <span class="d">(an enzyme from white cells)</span> shows pyuria. Enterococci and staph don't make nitrite, so a negative nitrite doesn't exclude UTI.</li>
+<li><b>Who to dipstick:</b> useful in women under 65 with unclear symptoms. <b>Not</b> in over-65s or catheterised patients, because <span class="t">asymptomatic bacteriuria</span> <span class="d">(bacteria in urine without symptoms)</span> is common and harmless there: treat symptoms, not dipsticks.</li>
+<li><b>Urine culture</b> (clean-catch midstream urine): for men, pregnancy, pyelonephritis, treatment failure, recurrent UTI, children. Classic threshold 10<sup>5</sup> colony-forming units/mL (lower counts count with symptoms). Mixed growth suggests contamination.</li>
+<li><b>Asymptomatic bacteriuria is treated only in pregnancy</b> (risk of pyelonephritis and preterm labour) and before urological procedures.</li>
+<li><span class="t">Sterile pyuria</span> <span class="d">(white cells, no growth)</span>: partially treated UTI, chlamydia or gonorrhoea, stones, renal TB (early morning urines for TB culture), interstitial nephritis, bladder cancer.</li>
+<li><b>Further investigation:</b> men with UTI, recurrent UTI, pyelonephritis or haematuria after treatment: renal ultrasound, consider cystoscopy.</li>
+</ul>
+<h3>Empirical antimicrobial therapy (follow local guidance)</h3>
+<table class="stack"><thead><tr><th>Drug</th><th>Use and reasoning</th></tr></thead><tbody>
+<tr><td><b>Nitrofurantoin</b></td><td>First-line for lower UTI. Concentrated in urine but reaches no useful tissue or blood levels, so <b>useless in pyelonephritis</b> and needs eGFR 45 or more (otherwise not concentrated enough). Avoid at term in pregnancy</td></tr>
+<tr><td><b>Trimethoprim</b></td><td>Lower UTI if low resistance risk. A folate antagonist: avoid in the first trimester. Raises creatinine and potassium</td></tr>
+<tr><td>Pivmecillinam, fosfomycin</td><td>Alternatives for lower UTI, including ESBL organisms</td></tr>
+<tr><td><b>Cefalexin, co-amoxiclav (if sensitive), ciprofloxacin</b></td><td>Pyelonephritis (they reach the kidney tissue)</td></tr>
+<tr><td><b>IV gentamicin, ceftriaxone, piperacillin-tazobactam</b></td><td>Severe pyelonephritis or urosepsis</td></tr>
+</tbody></table>
+<h3>Pelvic inflammatory disease (PID)</h3>
+<p>Infection ascending from the cervix to the uterus, tubes, ovaries and pelvic peritoneum. Organisms: <b>chlamydia</b>, <b>gonorrhoea</b>, <i>Mycoplasma genitalium</i>, and anaerobes associated with bacterial vaginosis; often polymicrobial.</p>
+<ul><li><b>Features:</b> lower abdominal pain, deep <span class="t">dyspareunia</span> <span class="d">(pain during sex)</span>, abnormal discharge or bleeding, fever; <b>cervical motion tenderness</b> and adnexal tenderness on examination.</li><li><b>Complications</b> follow from scarring of the tubes: <b>infertility</b>, <b>ectopic pregnancy</b>, chronic pelvic pain; also tubo-ovarian abscess and <span class="t">Fitz-Hugh-Curtis syndrome</span> <span class="d">(infection spreads to the liver capsule: right upper quadrant pain; "violin-string" adhesions)</span>.</li><li><b>Diagnosis:</b> clinical; NAAT swabs for chlamydia and gonorrhoea; pregnancy test to exclude ectopic. Low threshold to treat (e.g. ceftriaxone plus doxycycline plus metronidazole), because untreated PID damages fertility.</li></ul>
+<h3>Chlamydia and gonorrhoea</h3>
+<div class="two">
+<div class="box"><h4><i>Chlamydia trachomatis</i></h4><p>An <span class="t">obligate intracellular</span> <span class="d">(can only live inside host cells, so it doesn't grow on standard culture plates)</span> bacterium. The commonest bacterial STI in the UK, especially under 25s.</p><p><b>Often silent</b> (about 70% of women, 50% of men), so it spreads unnoticed and scars tubes silently. Symptoms: urethritis, cervicitis with post-coital or intermenstrual bleeding, PID, epididymo-orchitis, proctitis; <b>reactive arthritis</b>; neonatal conjunctivitis and pneumonia (vertical). <span class="t">LGV</span> <span class="d">(lymphogranuloma venereum: invasive serovars causing severe proctitis, mainly in men who have sex with men)</span>.</p><p><b>Detection:</b> <b>NAAT</b> <span class="d">(nucleic acid amplification test: PCR-type test that finds tiny amounts of DNA)</span> on a self-taken vulvovaginal swab (women) or <b>first-void urine</b> (men, catching urethral organisms); rectal and throat swabs by exposure. Opportunistic screening for under 25s. <b>Treatment:</b> doxycycline for 7 days; partner notification.</p></div>
+<div class="box"><h4><i>Neisseria gonorrhoeae</i></h4><p>Gram-negative <b>intracellular diplococci</b>.</p><p>Men usually symptomatic: purulent urethral discharge and dysuria within days. Women often asymptomatic or with discharge. Also throat and rectum (often silent), PID, epididymitis, <span class="t">disseminated gonococcal infection</span> <span class="d">(blood spread: fever, pustular skin spots, migratory arthritis and tenosynovitis)</span>, neonatal conjunctivitis.</p><p><b>Detection:</b> NAAT for screening; <b>culture before treatment</b> (from urethra, cervix, rectum, throat) to get antibiotic sensitivities because <b>resistance is rising</b>; Gram stain of urethral discharge in symptomatic men gives a same-day diagnosis. <b>Treatment:</b> IM ceftriaxone 1 g; <b>test of cure</b>; partner notification.</p></div>
+</div>
+<p><b>Spread:</b> sexual contact (including oral and anal), vertical transmission at birth. <b>Detection strategy:</b> test all exposed sites, test for other STIs (HIV, syphilis), notify partners, and offer testing to under 25s routinely.</p>
+<div class="mcq" data-q="q19"></div>
+<div class="mcq" data-q="q20"></div>
+<div class="mcq" data-q="q21"></div>
+<div class="mcq" data-q="q22"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A frail 88-year-old woman weighing 42 kg has creatinine 85 µmol/L (within the reference range). Which statement is correct?",["Her renal function is definitely normal","Low muscle mass means creatinine may hide a significantly reduced GFR","Creatinine rises early in kidney disease","Urea is a better marker of GFR","Trimethoprim would lower her creatinine"],1,"Creatinine comes from muscle, so with little muscle it stays 'normal' even when GFR is substantially reduced. Cystatin C or measured clearance helps when muscle mass is unusual."],
+q2:["A man with gastroenteritis on ramipril and ibuprofen has creatinine up from 90 to 240 µmol/L. Urine sodium is low and FENa is 0.4%. What type of AKI is this?",["Acute tubular necrosis","Pre-renal AKI","Post-renal obstruction","Acute interstitial nephritis","Glomerulonephritis"],1,"Low FENa means working tubules are holding on to sodium: the kidney is under-perfused. Dehydration plus NSAID (afferent constriction) and ACE inhibitor (efferent dilation) drops glomerular pressure. Stop the drugs and give fluids."],
+q3:["A man with CKD stage 4 has Hb 92 g/L, MCV 88 fL, low reticulocytes and normal ferritin and B12. What is the main cause of his anaemia?",["Iron deficiency","Reduced erythropoietin production","Haemolysis","B12 deficiency","Thalassaemia trait"],1,"Peritubular interstitial cells make EPO; as kidney tissue is lost, EPO falls, giving a normocytic anaemia with a low reticulocyte count. Replete iron first, then use erythropoiesis-stimulating agents."],
+q4:["A woman with Sjögren syndrome has recurrent kidney stones, potassium 2.9 mmol/L, a normal anion gap metabolic acidosis and urine pH 6.5. What is the diagnosis?",["Type 1 (distal) RTA","Type 2 (proximal) RTA","Type 4 RTA","Diabetic ketoacidosis","Diarrhoea"],0,"The collecting duct can't secrete acid, so urine stays above pH 5.5 despite acidosis. Alkaline urine with low citrate causes calcium phosphate stones. Sjögren is a classic cause. Type 4 would cause high potassium."],
+q5:["A man with Crohn's disease and a previous ileal resection keeps forming kidney stones. Which type and why?",["Uric acid, from high cell turnover","Calcium oxalate, because unabsorbed fat binds calcium and frees oxalate to be absorbed","Cystine, from an inherited defect","Struvite, from Proteus infection","Calcium phosphate, from distal RTA"],1,"Fat malabsorption leaves fatty acids in the gut, which bind calcium. Oxalate, normally held by calcium, is then absorbed in excess and excreted in urine (enteric hyperoxaluria)."],
+q6:["A patient with an obstructing ureteric stone has fever 39°C and rigors. What is the key management?",["Oral antibiotics and analgesia at home","Urgent decompression (nephrostomy or stent) plus IV antibiotics","Watchful waiting for the stone to pass","Lithotripsy immediately","Increase fluid intake only"],1,"An obstructed infected kidney is a urological emergency: pus behind a blockage can't be cleared by antibiotics alone and rapidly causes sepsis and kidney loss."],
+q7:["A 4-year-old boy has periorbital and leg oedema, heavy frothy proteinuria, albumin 15 g/L and high cholesterol. Blood pressure, creatinine and complement are normal. What is the most likely diagnosis?",["Post-streptococcal GN","Minimal change disease","IgA nephropathy","Membranous nephropathy","Lupus nephritis"],1,"Nephrotic syndrome in a young child is usually minimal change disease: podocyte foot process effacement visible only on electron microscopy, and very steroid-responsive. Children are treated with steroids without biopsy."],
+q8:["A 20-year-old man notices cola-coloured urine 2 days after a sore throat. Complement is normal. What is the most likely diagnosis?",["Post-streptococcal GN","IgA nephropathy","Minimal change disease","Anti-GBM disease","Acute interstitial nephritis"],1,"Haematuria within a day or two of a throat infection (synpharyngitic) with normal complement suggests IgA nephropathy. Post-streptococcal GN appears 1 to 3 weeks later, with low C3."],
+q9:["A woman develops AKI, fever, a rash and blood eosinophilia 2 weeks after starting omeprazole. Urine shows white cells and white cell casts with a sterile culture. What is the likely diagnosis?",["Pyelonephritis","Acute interstitial nephritis","Acute tubular necrosis","Rapidly progressive GN","Renal stone"],1,"A drug hypersensitivity reaction inflames the interstitium: AKI with sterile pyuria, white cell casts, sometimes fever, rash and eosinophilia. PPIs, NSAIDs and antibiotics are common culprits. Stop the drug."],
+q10:["A 67-year-old smoker has painless visible haematuria with a sterile urine culture. What is the most appropriate investigation?",["Repeat dipstick in 3 months","Urgent cystoscopy and upper tract imaging","Renal biopsy","PSA only","Antibiotics and review"],1,"Painless visible haematuria in an older smoker is bladder cancer until proven otherwise. The urgent pathway includes cystoscopy and CT urography."],
+q11:["A man with CKD stage 5 has low calcium, high phosphate and very high PTH. What is the mechanism?",["Primary hyperparathyroidism","Secondary hyperparathyroidism from phosphate retention and low calcitriol","Tertiary hyperparathyroidism","Vitamin D toxicity","Malignancy with PTHrP"],1,"Falling GFR retains phosphate, raising FGF23. With less 1α-hydroxylase, calcitriol falls and calcium falls, so the parathyroids are driven to make more PTH. Tertiary disease would show high calcium."],
+q12:["A 40-year-old with hypertension and enlarged kidneys full of cysts on ultrasound has a sudden severe headache. What is the most likely cause?",["Migraine","Subarachnoid haemorrhage from a berry aneurysm","Brain metastasis","Hypertensive encephalopathy only","Meningitis"],1,"ADPKD is associated with intracranial berry aneurysms, so a thunderclap headache suggests subarachnoid haemorrhage. Screening is offered to those with a family history of SAH."],
+q13:["A 62-year-old smoker has polycythaemia, hypercalcaemia and a new left varicocele. CT shows a renal mass with tumour in the renal vein. What is the most likely diagnosis?",["Angiomyolipoma","Clear cell renal cell carcinoma","Oncocytoma","Wilms tumour","Simple renal cyst"],1,"RCC can make EPO (polycythaemia) and PTHrP (hypercalcaemia), and it grows into the renal vein. A left renal vein block causes a left varicocele because the left testicular vein drains into it."],
+q14:["A 70-year-old man has nocturia and a weak stream. DRE shows a smooth enlarged gland. His PSA is 6.8 µg/L, but he catheterised himself for retention 2 days ago. What is the best next step?",["Immediate prostate biopsy","Repeat PSA after several weeks without instrumentation, then MRI if still raised","Start androgen deprivation","Bone scan","Reassure: PSA is never raised by BPH"],1,"Retention and catheterisation (and BPH itself) raise PSA. Repeat when the gland has settled. If still raised for his age, MRI comes before any biopsy."],
+q15:["Why is there no national PSA screening programme in the UK?",["PSA can't detect prostate cancer","Screening leads to substantial overdiagnosis and overtreatment of slow cancers for a small mortality benefit","Prostate cancer is rare","Treatment of prostate cancer is ineffective","PSA is raised only by cancer"],1,"Many cancers found by PSA would never cause harm, but treating them causes incontinence and impotence. False positives also lead to biopsies. Men over 50 may choose testing after counselling."],
+q16:["A 15-year-old boy wakes with sudden severe right scrotal pain and vomiting. The testis is high and horizontal and the cremasteric reflex is absent. What should happen?",["Doppler ultrasound and review the next day","Urgent surgical exploration","Antibiotics for epididymitis","Analgesia and discharge","Tumour markers"],1,"This is testicular torsion. The testis infarcts within hours, so surgical exploration should not wait for imaging. Both testes are fixed."],
+q17:["A 25-year-old has a painless testicular lump. AFP is raised and hCG is normal. Which statement is correct?",["This is a pure seminoma","The tumour contains a non-seminomatous component such as yolk sac tumour","A scrotal biopsy should be done first","It is benign","It is a Leydig cell tumour"],1,"Pure seminoma never raises AFP. Raised AFP means a non-seminomatous germ cell tumour component (yolk sac, embryonal). Treatment starts with radical inguinal orchidectomy, never a scrotal biopsy."],
+q18:["Why is a testicular tumour removed through the groin rather than the scrotum?",["Better cosmetic result","The testis drains to para-aortic nodes but scrotal skin to inguinal nodes, so cutting the scrotum creates a new spread route","Scrotal skin is radiosensitive","The tumour is usually in the inguinal canal","It reduces tumour marker levels"],1,"Lymphatic drainage follows embryological origin: the testis descends from the abdomen, so it drains to para-aortic nodes. Breaching the scrotum risks spread to inguinal nodes."],
+q19:["An 84-year-old care home resident with a long-term catheter is well, but a routine catheter urine sample grows E. coli. What should you do?",["Treat with nitrofurantoin","Don't treat: asymptomatic bacteriuria is expected with a long-term catheter","Remove the catheter permanently","Give IV gentamicin","Repeat the dipstick daily"],1,"Biofilm on long-term catheters means bacteria are nearly always present. Treat only symptoms of infection (fever, rigors, loin pain, delirium), ideally after changing the catheter."],
+q20:["A 23-year-old woman has dysuria. Dipstick shows leucocytes but is nitrite negative; culture grows a coagulase-negative staphylococcus. Which organism is it most likely to be, and why was nitrite negative?",["Staphylococcus epidermidis contaminant","Staphylococcus saprophyticus, which does not reduce nitrate to nitrite","E. coli, a false negative","Proteus, which makes urease","Enterococcus, which is coagulase positive"],1,"S. saprophyticus is the second commonest cause of UTI in young sexually active women. Gram-positive organisms like staph and enterococci don't make nitrite, so a negative nitrite doesn't exclude UTI."],
+q21:["A 24-year-old woman with lower abdominal pain, deep dyspareunia and cervical motion tenderness also has right upper quadrant pain. Which complication explains the RUQ pain?",["Cholecystitis","Fitz-Hugh-Curtis syndrome (perihepatitis)","Ectopic pregnancy","Pyelonephritis","Hepatitis A"],1,"PID can spread to the liver capsule, causing perihepatitis with RUQ pain and 'violin-string' adhesions. Chlamydia and gonorrhoea are the usual causes."],
+q22:["A man has a purulent urethral discharge. Gram stain shows Gram-negative intracellular diplococci. Why should a culture be taken before treatment?",["Culture is more sensitive than NAAT","To test antibiotic sensitivity because gonococcal resistance is rising","To detect chlamydia","Culture is needed for partner notification","NAAT can't detect gonorrhoea"],1,"Gonorrhoea has developed resistance to many antibiotics, so culture lets the lab check sensitivity. Treatment is IM ceftriaxone, with a test of cure afterwards."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["ACR","Albumin:creatinine ratio, measuring albuminuria"],["Asymptomatic bacteriuria","Bacteria in urine without symptoms"],["Biofilm","Protected bacterial community stuck to a surface such as a catheter"],["Crescent","Cell proliferation in Bowman's space after capillary rupture; rapidly progressive GN"],["Cryptorchidism","Undescended testis"],["eGFR","Estimated GFR calculated from creatinine, age and sex"],["Fanconi syndrome","Global failure of proximal tubular reabsorption"],["FENa","Fraction of filtered sodium excreted; low in pre-renal AKI"],["Hydrocele","Fluid in the sac around the testis; transilluminates"],["Hydronephrosis","Dilated renal pelvis and calyces from obstruction"],["LUTS","Lower urinary tract symptoms"],["NAAT","Nucleic acid amplification test"],["Nephritic syndrome","Haematuria with red cell casts, hypertension, oliguria, AKI"],["Nephrotic syndrome","Heavy proteinuria, low albumin, oedema, high lipids"],["Oligohydramnios","Too little amniotic fluid"],["Podocyte","Glomerular cell whose foot processes form the filtration slit"],["PSA","Prostate-specific antigen; prostate-specific, not cancer-specific"],["Red cell cast","Red cells moulded in a tubule; proves glomerular bleeding"],["RTA","Renal tubular acidosis"],["Sterile pyuria","White cells in urine with no bacterial growth"],["Supersaturation","More dissolved solute than can stay in solution"],["Urothelium","Lining of the renal pelvis, ureter and bladder"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antimicrobials revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to antimicrobials: bacterial drug targets, bactericidal vs bacteriostatic, resistance mechanisms, penicillins, cephalosporins, carbapenems, aztreonam, vancomycin, daptomycin, aminoglycosides, tetracyclines, macrolides, clindamycin, linezolid, chloramphenicol, sulfonamides, trimethoprim, fluoroquinolones, metronidazole, nitrofurantoin, C. difficile, tuberculosis drugs, antifungals, amphotericin, azoles, echinocandins, antivirals, acyclovir, ganciclovir, foscarnet, oseltamivir, HIV antiretrovirals, hepatitis C direct-acting antivirals, antimalarials, anthelmintics, prophylaxis. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Antimicrobials, reasoned from first principles</h1>
+<p>Page 3 of the USMLE pharmacology series. A good antimicrobial hits something the <b>microbe has and you don't</b> (a cell wall, a 70S ribosome, its own folate pathway, ergosterol, viral enzymes). Know the target and you can predict the spectrum, the resistance and often the toxicity. See <a href="https://claude.ai/artifact/T3bBpYAKruUh6eGtaLhXAq" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">page 1</a> and <a href="https://claude.ai/artifact/AVhwyjjDzoTjZS7muQS1hv" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">page 2</a>.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#principles">Targets, killing and resistance</a><a href="#cellwall">Cell wall drugs</a><a href="#protein">Protein synthesis inhibitors</a><a href="#dna">DNA and folate drugs</a><a href="#tb">Tuberculosis drugs</a><a href="#fungal">Antifungals</a><a href="#viral">Antivirals</a><a href="#parasites">Antiparasitics</a><a href="#prophylaxis">Prophylaxis</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#principles">Targets, killing and resistance</a><a href="#cellwall">Cell wall drugs</a><a href="#protein">Protein synthesis inhibitors</a><a href="#dna">DNA and folate drugs</a><a href="#tb">Tuberculosis drugs</a><a href="#fungal">Antifungals</a><a href="#viral">Antivirals</a><a href="#parasites">Antiparasitics</a><a href="#prophylaxis">Prophylaxis</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="principles">
+<h2>1. Targets, killing and resistance</h2>
+<figure>
+<svg viewBox="0 0 740 340" width="100%" role="img" aria-label="Bacterial cell showing antibiotic targets">
+<rect x="180" y="30" width="340" height="280" rx="70" class="fa" opacity=".35"/>
+<rect x="194" y="44" width="312" height="252" rx="60" class="fc" stroke-width="3" style="stroke:var(--teal)"/>
+<path d="M270 140 C290 110 320 170 340 140 C360 110 390 170 410 140 C390 120 360 190 330 160 C310 140 290 180 270 140 Z" class="sr" stroke-width="2.5" fill="none"/>
+<text x="340" y="190" text-anchor="middle" class="small">DNA</text>
+<circle cx="420" cy="240" r="22" class="fr"/><circle cx="420" cy="266" r="13" class="ft"/>
+<text x="450" y="240" class="small">50S</text><text x="440" y="275" class="small">30S</text>
+<text x="230" y="250" class="small">PABA → DHF → THF</text>
+<g class="sk" stroke-width="1.2" fill="none">
+<line x1="180" y1="60" x2="140" y2="40"/><line x1="196" y1="110" x2="162" y2="110"/><line x1="290" y1="135" x2="140" y2="175"/><line x1="226" y1="246" x2="184" y2="248"/>
+<line x1="440" y1="232" x2="560" y2="210"/><line x1="426" y1="268" x2="560" y2="280"/><line x1="380" y1="140" x2="560" y2="130"/><line x1="500" y1="70" x2="560" y2="50"/></g>
+<g class="small"><text x="10" y="30" font-weight="700">Cell wall synthesis</text><text x="10" y="46">β-lactams, vancomycin</text>
+<text x="10" y="100" font-weight="700">Cell membrane</text><text x="10" y="116">daptomycin, polymyxins</text>
+<text x="10" y="168" font-weight="700">DNA gyrase / topo IV</text><text x="10" y="184">fluoroquinolones</text>
+<text x="10" y="240" font-weight="700">Folate synthesis</text><text x="10" y="256">sulfonamides → trimethoprim</text>
+<text x="565" y="40" font-weight="700">Mycolic acid (TB)</text><text x="565" y="56">isoniazid</text>
+<text x="565" y="120" font-weight="700">RNA polymerase</text><text x="565" y="136">rifampin</text><text x="565" y="152">DNA damage:</text><text x="565" y="168">metronidazole</text>
+<text x="565" y="200" font-weight="700">50S</text><text x="565" y="216">macrolides, clindamycin,</text><text x="565" y="232">chloramphenicol, linezolid</text>
+<text x="565" y="275" font-weight="700">30S</text><text x="565" y="291">aminoglycosides,</text><text x="565" y="307">tetracyclines</text></g>
+</svg>
+<figcaption>Peptidoglycan cell wall (amber) and cell membrane (green) surround the bacterial DNA and 70S ribosomes.</figcaption>
+</figure>
+<div class="two">
+<div class="box"><h4>Bactericidal vs bacteriostatic</h4><b>Bactericidal</b> (kills): β-lactams, vancomycin, daptomycin, aminoglycosides, fluoroquinolones, metronidazole. Needed when the immune system can't help: <b>endocarditis</b>, <b>meningitis</b>, neutropenia. <b>Bacteriostatic</b> (stops growth): tetracyclines, macrolides, clindamycin, linezolid, sulfonamides, chloramphenicol.</div>
+<div class="box"><h4>Time vs concentration dependent</h4><b>Time-dependent</b> (β-lactams, vancomycin): what matters is how long the level stays above the minimum inhibitory concentration (MIC), so dose frequently or by infusion. <b>Concentration-dependent</b> (aminoglycosides, fluoroquinolones, daptomycin): what matters is a high peak; they also have a <b>post-antibiotic effect</b>, so once-daily dosing works.</div>
+</div>
+<h3>How bacteria resist</h3>
+<div class="steps"><div><b>Destroy the drug</b>β-lactamases, aminoglycoside-modifying enzymes</div><div><b>Change the target</b>Altered PBPs (MRSA, resistant pneumococci), D-Ala-D-Lac (VRE), ribosomal methylation, gyrase mutations</div><div><b>Pump it out</b>Efflux pumps (tetracyclines, fluoroquinolones)</div><div><b>Keep it out</b>Lost porins in gram-negative outer membranes (carbapenem resistance in Pseudomonas)</div><div><b>Bypass the pathway</b>Alternative enzymes (sulfonamide-resistant dihydropteroate synthase)</div></div>
+<p>Resistance genes spread between bacteria on <b>plasmids</b> (conjugation), via phages (transduction) or as free DNA (transformation). Extended-spectrum β-lactamase (ESBL) and carbapenemase-producing gram-negatives are treated with carbapenems or newer combinations (ceftazidime-avibactam).</p>
+</section>
+
+<section id="cellwall" class="band">
+<h2>2. Cell wall drugs</h2>
+<div class="why"><b>Reason it out: why β-lactams are safe and selective.</b> Bacteria build a peptidoglycan wall by cross-linking chains with <b>transpeptidases</b>, also called <b>penicillin-binding proteins (PBPs)</b>. β-lactams mimic the D-Ala-D-Ala end of the chain and permanently block PBPs; the weakened wall bursts under internal pressure. Human cells have no peptidoglycan, so toxicity is mostly <b>allergic</b>. Gram-negatives have an outer membrane that some β-lactams can't cross, which shapes the spectrum.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Group</th><th>Examples</th><th>Covers (key uses)</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Group"><b>Natural penicillins</b></td><td data-l="Examples">Penicillin G (IV, IM), V (oral), benzathine penicillin (long-acting IM)</td><td data-l="Covers">Streptococci (group A), <b>syphilis</b>, meningococcus, clostridia, Actinomyces</td><td data-l="Know">Destroyed by β-lactamase</td></tr>
+<tr><td data-l="Group"><b>Aminopenicillins</b></td><td data-l="Examples">Amoxicillin, ampicillin</td><td data-l="Covers">Above plus <b>H. influenzae, E. coli, Listeria, Proteus, Salmonella, enterococci</b>; otitis media, H. pylori, Lyme in children</td><td data-l="Know">Rash in <b>EBV</b> mononucleosis; pseudomembranous colitis</td></tr>
+<tr><td data-l="Group"><b>Antistaphylococcal</b></td><td data-l="Examples">Nafcillin, oxacillin, dicloxacillin</td><td data-l="Covers"><b>MSSA</b> (bulky side chain resists penicillinase)</td><td data-l="Know">Not MRSA; nafcillin: interstitial nephritis</td></tr>
+<tr><td data-l="Group"><b>Antipseudomonal + inhibitor</b></td><td data-l="Examples">Piperacillin-tazobactam</td><td data-l="Covers">Broad: gram-negatives including <b>Pseudomonas</b>, anaerobes</td><td data-l="Know">Inhibitors (clavulanate, sulbactam, tazobactam) protect partner drugs from β-lactamase</td></tr>
+<tr><td data-l="Group"><b>Cephalosporins</b> (1st to 5th generation)</td><td data-l="Examples">1st <b>cefazolin</b>; 2nd cefuroxime, cefoxitin; 3rd <b>ceftriaxone</b>, ceftazidime; 4th <b>cefepime</b>; 5th <b>ceftaroline</b></td><td data-l="Covers">Later generations: more gram-negative. Cefazolin: surgical prophylaxis, MSSA. Ceftriaxone: <b>meningitis, gonorrhea</b>, Lyme carditis. Ceftazidime, cefepime: <b>Pseudomonas</b>. Ceftaroline: <b>MRSA</b></td><td data-l="Know">Don't cover <b>LAME</b>: Listeria, Atypicals, MRSA (except ceftaroline), Enterococci. Ceftriaxone: biliary sludge, avoid in neonates with calcium IV</td></tr>
+<tr><td data-l="Group"><b>Carbapenems</b></td><td data-l="Examples">Meropenem, imipenem (with cilastatin), ertapenem</td><td data-l="Covers">Broadest: ESBL producers, anaerobes, Pseudomonas (not ertapenem)</td><td data-l="Know"><b>Seizures</b> (imipenem); cilastatin blocks renal breakdown of imipenem</td></tr>
+<tr><td data-l="Group"><b>Monobactam</b></td><td data-l="Examples">Aztreonam</td><td data-l="Covers"><b>Gram-negatives only</b>, including Pseudomonas</td><td data-l="Know">No cross-allergy with penicillins: use in penicillin anaphylaxis</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Penicillin allergy:</b> most reported allergies aren't true IgE allergy. Cross-reactivity with cephalosporins is low (about 1 to 2%, mostly with similar side chains); with carbapenems lower still; with aztreonam essentially none (except ceftazidime, which shares a side chain).</div>
+<div class="two">
+<div class="box"><h4>Vancomycin</h4>Binds the <b>D-Ala-D-Ala</b> end of wall precursors, blocking cross-linking. Gram-positives only: <b>MRSA</b>, enterococci, and <b>oral vancomycin for C. difficile</b> (not absorbed, stays in the gut). Resistance (VRE): enterococci swap the end to <b>D-Ala-D-Lac</b>. Toxicity: nephrotoxicity, ototoxicity, and <b>vancomycin infusion reaction</b> (flushing from histamine release with fast infusion: slow it down, give antihistamines; not an allergy).</div>
+<div class="box"><h4>Daptomycin and polymyxins</h4><b>Daptomycin</b> inserts into gram-positive membranes and depolarizes them: MRSA and VRE bacteremia and endocarditis. <b>Not for pneumonia</b> (lung surfactant inactivates it). Raises CK (myopathy). <b>Polymyxins</b> (colistin) disrupt gram-negative membranes: last resort for resistant organisms; nephrotoxic and neurotoxic.</div>
+</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="protein" class="band">
+<h2>3. Protein synthesis inhibitors</h2>
+<p>Bacterial ribosomes are 70S (50S + 30S); human cytoplasmic ribosomes are 80S, which gives selectivity. But <b>mitochondrial ribosomes</b> resemble bacterial ones, which explains some toxicity (linezolid, chloramphenicol). Mnemonic: "buy <b>AT 30</b>, <b>CCEL</b> (sell) at <b>50</b>".</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Target</th><th>Uses</th><th>Toxicity and pitfalls</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Aminoglycosides</b> (gentamicin, tobramycin, amikacin)</td><td data-l="Target">30S: misreading, block initiation; <b>bactericidal</b></td><td data-l="Uses">Serious gram-negative infections; synergy with β-lactams for enterococcal endocarditis</td><td data-l="Toxicity"><b>Nephrotoxicity</b> (acute tubular necrosis), <b>ototoxicity</b> (worse with loop diuretics), neuromuscular blockade, teratogenic. <b>No anaerobic activity</b></td></tr>
+<tr><td data-l="Drug"><b>Tetracyclines</b> (doxycycline, minocycline)</td><td data-l="Target">30S: block tRNA binding</td><td data-l="Uses"><b>Rickettsia</b>, <b>Chlamydia</b>, <b>Lyme disease</b>, Mycoplasma, acne, MRSA skin infection, anthrax</td><td data-l="Toxicity">Avoid with milk, antacids, iron (bind <b>divalent cations</b>); <b>tooth discoloration</b> and bone effects in children and pregnancy; photosensitivity; pill esophagitis</td></tr>
+<tr><td data-l="Drug"><b>Macrolides</b> (azithromycin, clarithromycin, erythromycin)</td><td data-l="Target">50S: block translocation</td><td data-l="Uses"><b>Atypical pneumonia</b> (Mycoplasma, Chlamydophila, Legionella), pertussis, chlamydia, MAC, H. pylori (clarithromycin)</td><td data-l="Toxicity"><b>QT prolongation</b>, GI upset (erythromycin stimulates motilin receptors: used as a prokinetic), cholestatic hepatitis, <b>CYP3A4 inhibition</b> (not azithromycin)</td></tr>
+<tr><td data-l="Drug"><b>Clindamycin</b></td><td data-l="Target">50S</td><td data-l="Uses">Anaerobes <b>above the diaphragm</b> (aspiration pneumonia, lung abscess, dental), skin infection including some MRSA, toxic shock and necrotizing fasciitis (suppresses toxin production)</td><td data-l="Toxicity"><b>C. difficile colitis</b> (a classic cause)</td></tr>
+<tr><td data-l="Drug"><b>Linezolid</b></td><td data-l="Target">50S: blocks the initiation complex</td><td data-l="Uses"><b>MRSA</b> and <b>VRE</b>, including pneumonia</td><td data-l="Toxicity"><b>Myelosuppression</b> (thrombocytopenia), <b>serotonin syndrome</b> with SSRIs (weak MAO inhibitor), peripheral and optic neuropathy with long use</td></tr>
+<tr><td data-l="Drug"><b>Chloramphenicol</b></td><td data-l="Target">50S: blocks peptidyl transferase</td><td data-l="Uses">Rarely: meningitis in resource-poor settings</td><td data-l="Toxicity"><b>Aplastic anemia</b>, <b>gray baby syndrome</b> (newborns lack the UDP-glucuronosyltransferase to clear it)</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why aminoglycosides miss anaerobes.</b> Their uptake into bacteria is an <b>oxygen-dependent</b> active transport process. Anaerobes don't run it, so the drug never gets in. β-lactams help by damaging the wall, letting more aminoglycoside in: the basis of <b>synergy</b> in enterococcal endocarditis.</div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="dna" class="band">
+<h2>4. DNA and folate drugs</h2>
+<div class="why"><b>Reason it out: sulfonamides plus trimethoprim.</b> Bacteria must make their own folate from <b>PABA</b>; humans absorb ready-made folate from food. <b>Sulfonamides</b> mimic PABA and block dihydropteroate synthase; <b>trimethoprim</b> blocks the next step, bacterial dihydrofolate reductase. Hitting two steps in a row is synergistic and bactericidal, and makes resistance less likely.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Uses</th><th>Toxicity and pitfalls</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>TMP-SMX</b> (co-trimoxazole)</td><td data-l="Mechanism">Sequential folate block</td><td data-l="Uses">UTIs, <b>Pneumocystis</b> treatment and prophylaxis, toxoplasmosis prophylaxis, MRSA skin infections, Nocardia</td><td data-l="Toxicity">Rashes up to Stevens-Johnson; hemolysis in G6PD deficiency; <b>kernicterus</b> in newborns (displaces bilirubin from albumin); <b>hyperkalemia</b> (trimethoprim blocks ENaC like amiloride); raises creatinine; raises warfarin effect</td></tr>
+<tr><td data-l="Drug"><b>Fluoroquinolones</b> (ciprofloxacin, levofloxacin, moxifloxacin)</td><td data-l="Mechanism">Inhibit DNA gyrase and topoisomerase IV</td><td data-l="Uses">Cipro: gram-negative including <b>Pseudomonas</b>, complicated UTI. Levo and moxi: "respiratory" quinolones (pneumococcus, atypicals)</td><td data-l="Toxicity"><b>Tendon rupture</b> (Achilles; older age, steroids), QT prolongation, aortic aneurysm and dissection, <b>C. difficile</b>, dysglycemia, CNS effects, cartilage damage in children. Chelated by divalent cations</td></tr>
+<tr><td data-l="Drug"><b>Metronidazole</b></td><td data-l="Mechanism">Activated in anaerobes to free radicals that damage DNA</td><td data-l="Uses">"<b>GET GAP</b> on the Metro": Giardia, Entamoeba, Trichomonas, Gardnerella (bacterial vaginosis), Anaerobes (<b>below the diaphragm</b>), H. Pylori</td><td data-l="Toxicity"><b>Disulfiram-like reaction</b> with alcohol, metallic taste, peripheral neuropathy</td></tr>
+<tr><td data-l="Drug"><b>Nitrofurantoin</b></td><td data-l="Mechanism">Reactive intermediates damage bacterial DNA and proteins</td><td data-l="Uses">Uncomplicated <b>cystitis</b> only (concentrates in urine, not tissue)</td><td data-l="Toxicity">Pulmonary fibrosis and pneumonitis, neuropathy, hemolysis (G6PD); ineffective with poor kidney function</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>C. difficile</b> follows almost any antibiotic, classically clindamycin, fluoroquinolones, cephalosporins and penicillins. Treat with <b>oral vancomycin</b> or <b>fidaxomicin</b>; for multiple recurrences, fecal microbiota transplant. Stop the culprit antibiotic and avoid antidiarrheals.</div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+
+<section id="tb" class="band">
+<h2>5. Tuberculosis drugs</h2>
+<p>TB grows slowly and hides inside macrophages and cavities, so treatment is long (usually 6 months) and always <b>combined</b> to prevent resistance: <b>RIPE</b> (rifampin, isoniazid, pyrazinamide, ethambutol) for 2 months, then rifampin and isoniazid for 4.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Key toxicity</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Rifampin</b></td><td data-l="Mechanism">Inhibits bacterial DNA-dependent <b>RNA polymerase</b></td><td data-l="Toxicity"><b>Orange-red</b> urine, tears, sweat (stains contact lenses); hepatotoxicity; strong <b>CYP450 inducer</b> (oral contraceptives fail, warfarin and HIV drug levels fall). Also used for meningococcal and H. influenzae contact prophylaxis and leprosy</td></tr>
+<tr><td data-l="Drug"><b>Isoniazid</b></td><td data-l="Mechanism">Blocks <b>mycolic acid</b> synthesis; a prodrug activated by bacterial <b>KatG</b> (catalase-peroxidase; mutation causes resistance)</td><td data-l="Toxicity"><b>Peripheral neuropathy</b> (it depletes B6: give <b>pyridoxine</b>), <b>hepatitis</b> (higher with age and alcohol), drug-induced lupus, sideroblastic anemia, seizures in overdose (treat with B6). CYP inhibitor. Slow acetylators have more toxicity</td></tr>
+<tr><td data-l="Drug"><b>Pyrazinamide</b></td><td data-l="Mechanism">Works best in acidic environments (inside macrophages)</td><td data-l="Toxicity"><b>Hyperuricemia</b> and gout, hepatotoxicity</td></tr>
+<tr><td data-l="Drug"><b>Ethambutol</b></td><td data-l="Mechanism">Blocks arabinosyltransferase (cell wall arabinogalactan)</td><td data-l="Toxicity"><b>Optic neuritis</b>: reduced acuity and <b>red-green color blindness</b> ("<b>E</b>thambutol, <b>E</b>yes")</td></tr>
+</tbody></table></div>
+<p><b>Latent TB</b> (positive skin or blood test, normal chest X-ray, no symptoms) is treated to prevent reactivation: rifampin for 4 months, isoniazid plus rifapentine weekly for 3 months, or isoniazid for 6 to 9 months. <b>MAC</b> (Mycobacterium avium complex) in advanced HIV: a macrolide plus ethambutol.</p>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+
+<section id="fungal" class="band">
+<h2>6. Antifungals</h2>
+<div class="why"><b>Reason it out:</b> fungal membranes use <b>ergosterol</b> where ours use cholesterol, and fungal walls contain <b>β-glucan</b>, which we don't have. Almost every antifungal targets one of these. But fungi are eukaryotes like us, so selectivity is imperfect: amphotericin also binds some cholesterol (toxicity), and azoles also inhibit human CYP450 enzymes (interactions, and steroid synthesis with ketoconazole).</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Uses</th><th>Toxicity</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Amphotericin B</b></td><td data-l="Mechanism">Binds <b>ergosterol</b>, forming pores that leak ions</td><td data-l="Uses">Serious systemic fungal infections: <b>cryptococcal meningitis</b> (with flucytosine), mucormycosis, histoplasmosis, severe Candida</td><td data-l="Toxicity"><b>Nephrotoxicity</b>, <b>hypokalemia and hypomagnesemia</b> (leaky tubules), fever and rigors on infusion, anemia. Liposomal forms are less toxic; saline loading protects kidneys</td></tr>
+<tr><td data-l="Drug"><b>Azoles</b>: fluconazole, itraconazole, voriconazole, posaconazole, isavuconazole</td><td data-l="Mechanism">Inhibit <b>lanosterol 14α-demethylase</b> (a CYP450 enzyme), blocking ergosterol synthesis</td><td data-l="Uses">Fluconazole: Candida, cryptococcal maintenance. Voriconazole: <b>Aspergillus</b>. Itraconazole: dimorphic fungi (histoplasma, blastomyces). Posaconazole, isavuconazole: mucormycosis</td><td data-l="Toxicity"><b>CYP450 inhibition</b> (raises warfarin, statins, tacrolimus), QT prolongation, hepatotoxicity; voriconazole: visual disturbances, photosensitivity; ketoconazole: gynecomastia (blocks human steroid synthesis)</td></tr>
+<tr><td data-l="Drug"><b>Echinocandins</b>: caspofungin, micafungin, anidulafungin</td><td data-l="Mechanism">Block <b>β-glucan synthesis</b> in the cell wall</td><td data-l="Uses">Invasive <b>Candida</b> (first line in sick patients), Aspergillus</td><td data-l="Toxicity">Well tolerated; flushing (histamine)</td></tr>
+<tr><td data-l="Drug"><b>Flucytosine</b></td><td data-l="Mechanism">Converted to 5-FU inside fungi</td><td data-l="Uses">Cryptococcal meningitis with amphotericin</td><td data-l="Toxicity">Bone marrow suppression</td></tr>
+<tr><td data-l="Drug"><b>Terbinafine</b></td><td data-l="Mechanism">Inhibits <b>squalene epoxidase</b></td><td data-l="Uses">Dermatophytes: <b>onychomycosis</b> (nail infection), tinea</td><td data-l="Toxicity">Hepatotoxicity, taste disturbance</td></tr>
+<tr><td data-l="Drug"><b>Griseofulvin</b></td><td data-l="Mechanism">Disrupts fungal microtubules; deposits in keratin</td><td data-l="Uses"><b>Tinea capitis</b> in children</td><td data-l="Toxicity">Teratogenic, CYP450 <b>inducer</b>, disulfiram-like reaction</td></tr>
+<tr><td data-l="Drug"><b>Nystatin, topical azoles</b></td><td data-l="Mechanism">Nystatin: like amphotericin, too toxic systemically</td><td data-l="Uses">Oral thrush, skin and vaginal candidiasis</td><td data-l="Toxicity">Not absorbed</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+</section>
+
+<section id="viral" class="band">
+<h2>7. Antivirals</h2>
+<p>Viruses use our cells' machinery, so antivirals target the few steps unique to the virus: entry, the viral polymerase, viral protease, or release.</p>
+<h3>Herpesviruses</h3>
+<div class="why"><b>Reason it out: why acyclovir spares uninfected cells.</b> Acyclovir is a guanosine analog that must be phosphorylated to work, and the first phosphate is added only by the <b>viral thymidine kinase</b> of HSV and VZV. So it's activated only in infected cells, where it's incorporated into viral DNA and terminates the chain. Resistance comes from <b>thymidine kinase mutations</b>; then use <b>foscarnet</b>, which binds the viral polymerase directly and needs no activation.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Uses</th><th>Toxicity</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Acyclovir, valacyclovir, famciclovir</b></td><td data-l="Uses">HSV (cold sores, genital herpes, encephalitis), VZV (shingles, chickenpox in adults)</td><td data-l="Toxicity"><b>Crystal nephropathy</b> (keep hydrated), neurotoxicity at high doses</td></tr>
+<tr><td data-l="Drug"><b>Ganciclovir, valganciclovir</b></td><td data-l="Uses"><b>CMV</b> (activated by CMV's own kinase, UL97)</td><td data-l="Toxicity"><b>Bone marrow suppression</b> (leukopenia, neutropenia)</td></tr>
+<tr><td data-l="Drug"><b>Foscarnet</b></td><td data-l="Uses">Resistant HSV and CMV (no activation needed)</td><td data-l="Toxicity">Nephrotoxicity, <b>low calcium and magnesium</b> (it chelates them), seizures</td></tr>
+<tr><td data-l="Drug"><b>Cidofovir</b></td><td data-l="Uses">Resistant CMV</td><td data-l="Toxicity">Nephrotoxicity (given with probenecid and fluids)</td></tr>
+</tbody></table></div>
+<h3>Influenza and others</h3>
+<ul>
+<li><b>Oseltamivir</b> (oral), zanamivir (inhaled): <b>neuraminidase inhibitors</b>, stopping new virus particles from being released from infected cells. Best within 48 hours; used for hospitalized and high-risk patients at any time. <b>Baloxavir</b> blocks the viral cap-dependent endonuclease (single dose).</li>
+<li><b>Hepatitis B</b>: tenofovir, entecavir (suppress replication; rarely cure).</li>
+<li><b>Hepatitis C</b>: direct-acting antivirals, usually 8 to 12 weeks and over 95% curative: NS5B polymerase inhibitor (<b>sofosbuvir</b>, "-buvir"), NS5A inhibitors ("-asvir": velpatasvir, ledipasvir), NS3/4A protease inhibitors ("-previr": glecaprevir).</li>
+<li><b>COVID-19</b>: nirmatrelvir with ritonavir (protease inhibitor; many interactions from ritonavir's CYP3A4 inhibition), remdesivir (RNA polymerase).</li>
+</ul>
+<h3>HIV</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Class</th><th>Examples</th><th>Key toxicities</th></tr></thead><tbody>
+<tr><td data-l="Class"><b>Nucleoside/nucleotide reverse transcriptase inhibitors (NRTIs)</b></td><td data-l="Examples">Tenofovir, emtricitabine, lamivudine, abacavir, zidovudine</td><td data-l="Toxicity">Tenofovir disoproxil: kidney toxicity, bone loss (alafenamide form gentler). <b>Abacavir</b>: hypersensitivity in HLA-B*57:01 (screen first). Zidovudine: anemia. Older NRTIs: lactic acidosis (mitochondrial toxicity)</td></tr>
+<tr><td data-l="Class"><b>Integrase inhibitors</b></td><td data-l="Examples">Dolutegravir, bictegravir</td><td data-l="Toxicity">First-line backbone; weight gain, raised creatinine (blocks secretion, not true kidney damage), insomnia</td></tr>
+<tr><td data-l="Class"><b>Non-nucleoside RT inhibitors (NNRTIs)</b></td><td data-l="Examples">Efavirenz, rilpivirine, doravirine</td><td data-l="Toxicity">Efavirenz: <b>vivid dreams</b>, neuropsychiatric effects, rash</td></tr>
+<tr><td data-l="Class"><b>Protease inhibitors</b> ("-navir")</td><td data-l="Examples">Darunavir, atazanavir, boosted with ritonavir or cobicistat</td><td data-l="Toxicity">Hyperglycemia, dyslipidemia, lipodystrophy, GI upset; atazanavir: benign raised bilirubin, kidney stones. <b>Ritonavir</b> is used in low dose only to inhibit CYP3A4 and boost the partner drug, causing many interactions</td></tr>
+<tr><td data-l="Class"><b>Entry and other inhibitors</b></td><td data-l="Examples">Maraviroc (CCR5 co-receptor), enfuvirtide (gp41 fusion), lenacapavir (capsid), cabotegravir (long-acting injection)</td><td data-l="Toxicity">Maraviroc works only against CCR5-using virus (check tropism first)</td></tr>
+</tbody></table></div>
+<p>Standard treatment: <b>two NRTIs plus an integrase inhibitor</b> (e.g. bictegravir/tenofovir alafenamide/emtricitabine), started as soon as possible after diagnosis. <b>Pre-exposure prophylaxis (PrEP)</b>: tenofovir with emtricitabine daily, or long-acting injectable cabotegravir or lenacapavir. <b>Post-exposure prophylaxis</b>: three drugs for 28 days, started within 72 hours.</p>
+<div class="mcq" data-q="q15"></div>
+<div class="mcq" data-q="q16"></div>
+</section>
+
+<section id="parasites" class="band">
+<h2>8. Antiparasitics</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Use</th><th>Know</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Artemisinin combinations</b> (artemether-lumefantrine); IV artesunate</td><td data-l="Use">Uncomplicated and severe <b>falciparum malaria</b></td><td data-l="Know">Fastest-acting antimalarials</td></tr>
+<tr><td data-l="Drug"><b>Chloroquine</b>, hydroxychloroquine</td><td data-l="Use">Malaria where still sensitive; hydroxychloroquine for lupus and RA</td><td data-l="Know">Retinopathy (yearly eye checks), QT; widespread falciparum resistance</td></tr>
+<tr><td data-l="Drug"><b>Primaquine</b>, tafenoquine</td><td data-l="Use">Kill dormant liver forms (<b>hypnozoites</b>) of <b>P. vivax and P. ovale</b> to prevent relapse</td><td data-l="Know"><b>Check G6PD first</b> (hemolysis)</td></tr>
+<tr><td data-l="Drug"><b>Atovaquone-proguanil, doxycycline, mefloquine</b></td><td data-l="Use">Malaria prophylaxis for travelers</td><td data-l="Know">Mefloquine: neuropsychiatric effects</td></tr>
+<tr><td data-l="Drug"><b>Albendazole, mebendazole</b></td><td data-l="Use">Most roundworms (pinworm, ascaris, hookworm), neurocysticercosis (albendazole), echinococcus</td><td data-l="Know">Block worm microtubules; avoid in early pregnancy</td></tr>
+<tr><td data-l="Drug"><b>Ivermectin</b></td><td data-l="Use"><b>Strongyloides</b>, onchocerciasis (river blindness), <b>scabies</b>, lice</td><td data-l="Know">Opens worm chloride channels, causing paralysis</td></tr>
+<tr><td data-l="Drug"><b>Praziquantel</b></td><td data-l="Use"><b>Flukes</b> (Schistosoma) and <b>tapeworms</b> (Taenia)</td><td data-l="Know">Increases calcium permeability, causing worm paralysis</td></tr>
+<tr><td data-l="Drug"><b>Pyrimethamine + sulfadiazine</b></td><td data-l="Use">Toxoplasmosis treatment</td><td data-l="Know">Add leucovorin to protect the marrow</td></tr>
+<tr><td data-l="Drug"><b>Nifurtimox, benznidazole</b></td><td data-l="Use">Chagas disease (Trypanosoma cruzi)</td><td data-l="Know"></td></tr>
+<tr><td data-l="Drug"><b>Metronidazole, tinidazole</b></td><td data-l="Use">Giardia, Entamoeba, Trichomonas</td><td data-l="Know">Add a luminal agent (paromomycin) for amebiasis</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q17"></div>
+</section>
+
+<section id="prophylaxis" class="band">
+<h2>9. Prophylaxis</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Situation</th><th>Prophylaxis</th></tr></thead><tbody>
+<tr><td data-l="Situation">Most surgery</td><td data-l="Prophylaxis"><b>Cefazolin</b> within 60 minutes before incision</td></tr>
+<tr><td data-l="Situation">Close contacts of meningococcal disease</td><td data-l="Prophylaxis">Rifampin, ciprofloxacin or one dose of ceftriaxone</td></tr>
+<tr><td data-l="Situation">Dental work in high-risk cardiac patients (prosthetic valve, previous endocarditis, some congenital heart disease)</td><td data-l="Prophylaxis">Amoxicillin before the procedure</td></tr>
+<tr><td data-l="Situation">HIV with CD4 under 200 (or oral thrush)</td><td data-l="Prophylaxis">TMP-SMX against <b>Pneumocystis</b></td></tr>
+<tr><td data-l="Situation">HIV with CD4 under 100 and positive Toxoplasma IgG</td><td data-l="Prophylaxis">TMP-SMX against <b>toxoplasmosis</b></td></tr>
+<tr><td data-l="Situation">HIV with CD4 under 50 not starting ART promptly</td><td data-l="Prophylaxis">Azithromycin against MAC</td></tr>
+<tr><td data-l="Situation">Previous rheumatic fever</td><td data-l="Prophylaxis">Monthly benzathine penicillin G</td></tr>
+<tr><td data-l="Situation">No spleen</td><td data-l="Prophylaxis">Vaccines against encapsulated organisms (pneumococcus, meningococcus, H. influenzae b); penicillin in young children</td></tr>
+<tr><td data-l="Situation">Group B strep carrier in labor</td><td data-l="Prophylaxis">Intrapartum IV penicillin</td></tr>
+<tr><td data-l="Situation">Newborn eyes (gonococcal ophthalmia)</td><td data-l="Prophylaxis">Erythromycin ointment</td></tr>
+</tbody></table></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 68-year-old man develops fever after a hip replacement. Blood cultures grow Enterococcus faecium resistant to vancomycin. What is the mechanism of resistance?",["β-lactamase production","Change of D-Ala-D-Ala to D-Ala-D-Lac in cell wall precursors","Efflux pump","Altered penicillin-binding protein","Ribosomal methylation"],1,"Vancomycin binds D-Ala-D-Ala; VRE replace it with D-Ala-D-Lac, which vancomycin binds poorly. Altered PBPs explain MRSA; β-lactamases destroy β-lactams."],
+q2:["A Staphylococcus aureus isolate is resistant to nafcillin and all cephalosporins except one. What is the mechanism, and which cephalosporin still works?",["β-lactamase; ceftriaxone","Altered penicillin-binding protein (PBP2a); ceftaroline","Efflux pump; cefazolin","Porin loss; cefepime","Target methylation; cefoxitin"],1,"MRSA carries mecA, encoding PBP2a, which has low affinity for most β-lactams. Ceftaroline (5th generation) binds PBP2a. Nafcillin resists ordinary penicillinase, so resistance must be a target change."],
+q3:["A 72-year-old woman has fever, headache and neck stiffness. CSF shows gram-positive rods. She was started on ceftriaxone and vancomycin. Which drug must be added?",["Azithromycin","Ampicillin","Metronidazole","Gentamicin alone","Doxycycline"],1,"Gram-positive rods in CSF in an older adult suggest Listeria monocytogenes, which cephalosporins don't cover (part of 'LAME'). Ampicillin is added for meningitis in adults over 50, neonates and the immunocompromised."],
+q4:["Why are aminoglycosides ineffective against Bacteroides fragilis in an intra-abdominal abscess?",["Bacteroides produce β-lactamase","Aminoglycoside uptake requires oxygen-dependent transport","Bacteroides lack 30S ribosomes","Aminoglycosides are inactivated by low pH only","Bacteroides have efflux pumps for all antibiotics"],1,"Aminoglycosides enter bacteria by an oxygen-dependent process, so they have no activity against anaerobes. Metronidazole or a β-lactam/β-lactamase inhibitor is used for anaerobes."],
+q5:["A 19-year-old woman taking doxycycline for acne notices it isn't working. She takes it each morning with milk and an iron supplement. What is the most likely reason?",["Bacterial resistance","Chelation of doxycycline by calcium and iron, reducing absorption","Doxycycline induces its own metabolism","Iron increases renal excretion","Milk raises gastric pH, destroying the drug"],1,"Tetracyclines bind divalent and trivalent cations (calcium, iron, magnesium, aluminum), forming insoluble complexes that aren't absorbed. Separate doses from dairy, antacids and iron."],
+q6:["A 60-year-old man on sertraline is treated with linezolid for VRE bacteremia. Two days later he has agitation, fever, tremor, hyperreflexia and clonus. What explains this?",["Linezolid causes neuroleptic malignant syndrome","Linezolid weakly inhibits monoamine oxidase","Linezolid inhibits CYP2D6","Linezolid causes hyperthyroidism","Linezolid blocks dopamine receptors"],1,"Linezolid is a weak MAO inhibitor; combined with an SSRI it can cause serotonin syndrome (clonus, hyperreflexia, hyperthermia, agitation). It also causes thrombocytopenia with prolonged use."],
+q7:["A 45-year-old woman with recurrent UTIs and normal potassium starts high-dose TMP-SMX. A week later her potassium is 6.2 mEq/L. What is the mechanism?",["Sulfamethoxazole causes rhabdomyolysis","Trimethoprim blocks epithelial sodium channels in the collecting duct","Trimethoprim inhibits aldosterone synthesis","Sulfamethoxazole causes renal tubular acidosis type 1","Trimethoprim increases potassium intake"],1,"Trimethoprim blocks ENaC in the collecting duct like amiloride, reducing the electrical gradient for potassium secretion. It also reduces creatinine secretion, raising serum creatinine without true kidney injury."],
+q8:["A 70-year-old man taking prednisone for COPD is given levofloxacin for pneumonia. Two days later he feels a pop and sudden pain in the back of his heel while walking. What is the most likely cause?",["Gout","Achilles tendon rupture","Deep vein thrombosis","Plantar fasciitis","Stress fracture"],1,"Fluoroquinolones cause tendinopathy and tendon rupture, especially of the Achilles, with higher risk in older adults, people on corticosteroids and those with kidney disease."],
+q9:["A 35-year-old woman is treated for bacterial vaginosis. At a party that weekend, after a glass of wine, she develops flushing, headache, nausea and palpitations. Which drug was she prescribed?",["Clindamycin","Metronidazole","Fluconazole","Azithromycin","Doxycycline"],1,"Metronidazole inhibits aldehyde dehydrogenase, causing acetaldehyde to accumulate when alcohol is drunk: a disulfiram-like reaction. She should avoid alcohol during treatment and for 3 days after."],
+q10:["A 70-year-old man develops profuse watery diarrhea and a WBC of 18,000/μL a week after clindamycin for a dental abscess. A stool toxin test is positive. What is the first-line treatment?",["IV metronidazole alone","Oral vancomycin or fidaxomicin","IV vancomycin","Loperamide","Ciprofloxacin"],1,"C. difficile colitis is treated with oral vancomycin (not absorbed, so it acts in the colon) or fidaxomicin. IV vancomycin doesn't reach the colon; antidiarrheals are avoided; metronidazole is no longer first line."],
+q11:["A 40-year-old man starting treatment for pulmonary tuberculosis is also given vitamin B6. Which drug's toxicity does this prevent?",["Rifampin","Isoniazid","Pyrazinamide","Ethambutol","Streptomycin"],1,"Isoniazid depletes pyridoxine (B6), causing peripheral neuropathy, especially in people with malnutrition, diabetes, alcohol use, HIV or pregnancy. Pyridoxine supplementation prevents it."],
+q12:["Two months into TB treatment, a 50-year-old woman notices blurred vision and difficulty telling red from green. Which drug is responsible?",["Isoniazid","Ethambutol","Rifampin","Pyrazinamide","Moxifloxacin"],1,"Ethambutol causes optic neuritis with reduced acuity and red-green color blindness. Rifampin turns tears orange but doesn't affect color vision."],
+q13:["A patient receiving amphotericin B for cryptococcal meningitis develops muscle weakness and an arrhythmia. Which lab abnormalities are most likely?",["Hyperkalemia and hypercalcemia","Hypokalemia and hypomagnesemia","Hypernatremia and hyperphosphatemia","Hypoglycemia and hyperkalemia","Hypercalcemia and hypermagnesemia"],1,"Amphotericin forms pores in kidney tubule cell membranes as well as fungal ones, causing renal potassium and magnesium wasting along with nephrotoxicity. Electrolytes must be replaced and monitored."],
+q14:["A patient in intensive care with invasive Candida glabrata infection is treated with a drug that inhibits synthesis of β(1,3)-D-glucan. Which drug is this?",["Fluconazole","Micafungin","Amphotericin B","Terbinafine","Griseofulvin"],1,"Echinocandins (caspofungin, micafungin, anidulafungin) inhibit β-glucan synthesis in the fungal wall, a target absent in humans. Fluconazole blocks ergosterol synthesis; amphotericin binds ergosterol."],
+q15:["A patient with advanced HIV has recurrent genital herpes that hasn't responded to high-dose acyclovir. Viral testing shows a thymidine kinase mutation. Which drug is most appropriate?",["Valacyclovir","Foscarnet","Famciclovir","Ganciclovir","Oseltamivir"],1,"Acyclovir, valacyclovir and famciclovir all need viral thymidine kinase for activation, so a TK mutation causes cross-resistance; ganciclovir also needs phosphorylation. Foscarnet inhibits the viral DNA polymerase directly without activation."],
+q16:["Ritonavir is added at low dose to darunavir in an HIV regimen. What is its main purpose?",["It adds antiviral activity against reverse transcriptase","It inhibits CYP3A4, raising darunavir levels","It prevents kidney toxicity","It reduces lipodystrophy","It induces darunavir metabolism to reduce toxicity"],1,"Low-dose ritonavir is a 'booster': it strongly inhibits CYP3A4, slowing metabolism of the protease inhibitor partner so levels stay high with less frequent dosing. It also causes many drug interactions."],
+q17:["A 28-year-old woman returns from India with Plasmodium vivax malaria. After treating the blood stage, which drug is given to prevent relapse, and what must be checked first?",["Chloroquine; liver function","Primaquine; G6PD activity","Mefloquine; ECG","Doxycycline; pregnancy test only","Artemether; kidney function"],1,"P. vivax and P. ovale leave dormant hypnozoites in the liver that cause relapses; primaquine or tafenoquine kills them. Both can cause severe hemolysis in G6PD deficiency, so G6PD must be tested first."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Bactericidal","Kills bacteria"],["Bacteriostatic","Stops bacterial growth without killing"],["β-lactamase","Bacterial enzyme that breaks the β-lactam ring"],["β-lactamase inhibitor","Protects β-lactams from destruction (clavulanate, tazobactam)"],["D-Ala-D-Ala","End of cell wall precursor bound by vancomycin"],["Disulfiram-like reaction","Flushing and vomiting with alcohol from acetaldehyde buildup"],["Echinocandin","Antifungal blocking β-glucan synthesis"],["Ergosterol","Fungal membrane sterol targeted by amphotericin and azoles"],["ESBL","Extended-spectrum β-lactamase, destroying most cephalosporins"],["Hypnozoite","Dormant liver stage of P. vivax and P. ovale"],["Integrase inhibitor","HIV drug blocking insertion of viral DNA into host DNA"],["MIC","Minimum inhibitory concentration"],["MRSA","Methicillin-resistant S. aureus (altered PBP2a)"],["Neuraminidase inhibitor","Flu drug stopping release of new virus"],["NRTI","Nucleoside reverse transcriptase inhibitor"],["PBP","Penicillin-binding protein (transpeptidase)"],["Peptidoglycan","Bacterial cell wall polymer"],["Plasmid","Small circular DNA that spreads resistance genes"],["Post-antibiotic effect","Continued suppression after levels fall below MIC"],["PrEP","Pre-exposure prophylaxis against HIV"],["Synergy","Combined effect greater than the sum of each drug"],["Thymidine kinase","Viral enzyme that activates acyclovir"],["VRE","Vancomycin-resistant enterococcus"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

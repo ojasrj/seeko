@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nervous system revision</title>
+<meta name="claude:search" content="An illustrated, first-principles revision guide to nervous system pathology: head injury, intracranial haemorrhage, subarachnoid haemorrhage CSF, stroke, vascular dementia, cerebral oedema, hypoxic injury, brain tumours, raised intracranial pressure and herniation, nerve sheath tumours, neurodegeneration, multiple sclerosis, Guillain-Barré syndrome, meningitis, encephalitis and brain abscess. Reasoning boxes, diagrams and clickable MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#161113);--ink:light-dark(#1f1a1c,#f2ebee);--mut:light-dark(#5b5257,#bcb0b5);--rose:light-dark(#a3214a,#f2809f);--pink:light-dark(#fde8ee,#351a24);--teal:light-dark(#0a7775,#4fd1c5);--tealbg:light-dark(#e2f4f3,#10302f);--line:light-dark(#ecdfe4,#3a2d33);--card:light-dark(#fbf6f8,#1f181b);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--rose);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#a3214a;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#7d1838;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #ffd1dd}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#3b2a31}
+.map a text{fill:#a3214a;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>The nervous system, reasoned from first principles</h1>
+<p>Section 13 of the Lab Med syllabus. Most of neuropathology follows from three facts: the brain sits in a <b>rigid box</b> (so any extra volume raises pressure), neurons <b>can't regenerate</b> and need constant oxygen and glucose, and the CSF is a window onto the brain that the lab can sample.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#trauma">CNS trauma</a><a href="#haemorrhage">Intracranial haemorrhage</a><a href="#stroke">Stroke, TIA and related injury</a><a href="#tumours">CNS and PNS tumours, raised ICP</a><a href="#neurodegeneration">Neurodegenerative diseases</a><a href="#demyelination">Demyelination</a><a href="#cns-infection">Central nervous system infection</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:var(--rose);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:var(--rose);display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:var(--rose)}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#trauma">CNS trauma</a><a href="#haemorrhage">Intracranial haemorrhage</a><a href="#stroke">Stroke, TIA and related injury</a><a href="#tumours">CNS and PNS tumours, raised ICP</a><a href="#neurodegeneration">Neurodegenerative diseases</a><a href="#demyelination">Demyelination</a><a href="#cns-infection">Central nervous system infection</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="trauma">
+<h2>1. CNS trauma</h2>
+<ul>
+<li><span class="t">Contusion</span> <span class="d">(a bruise of the brain: bleeding into brain tissue with the surface intact)</span>. Happens where the moving brain strikes bone: <b>coup</b> injury under the point of impact and <b>contrecoup</b> on the opposite side as the brain rebounds. Worst on the crests of gyri and at the frontal and temporal poles, which sit against the rough floor of the skull.</li>
+<li><span class="t">Laceration</span> <span class="d">(a tear through the brain surface, the pia and tissue, e.g. from a skull fracture or penetrating object)</span>.</li>
+</ul>
+<h3>Diffuse axonal injury (DAI)</h3>
+<div class="why"><b>Reason it out:</b> axons are long thin cables. With rapid <b>rotational</b> acceleration and deceleration (road traffic collisions, falls, shaking), grey and white matter have different densities and move at slightly different speeds, so axons are stretched and torn, especially at the grey-white junction, the corpus callosum and the upper brainstem. Torn axons leak transported material, which builds up as <span class="t">axonal swellings ("retraction balls")</span>, shown by staining for β-amyloid precursor protein (β-APP) within hours.</div>
+<p><b>Clinically:</b> immediate unconsciousness or coma <b>without a big mass lesion</b>; CT may look nearly normal (sometimes small haemorrhages in the corpus callosum or brainstem); MRI is more sensitive. Severe DAI is a main cause of persistent vegetative state after head injury.</p>
+</section>
+
+<section id="haemorrhage" class="band">
+<h2>2. Intracranial haemorrhage</h2>
+<p>The brain is wrapped in three layers (meninges): the tough <b>dura</b> (stuck to the skull), the delicate <b>arachnoid</b>, and the <b>pia</b> on the brain surface. CSF flows between arachnoid and pia, in the <b>subarachnoid space</b>. Where blood collects depends on which vessel breaks.</p>
+<figure>
+<svg viewBox="0 0 640 300" width="100%" role="img" aria-label="Layers from skull to brain with the four types of intracranial haemorrhage">
+<rect x="20" y="30" width="600" height="34" class="fm" opacity=".5"/><text x="30" y="52" class="hd">Skull</text>
+<rect x="20" y="64" width="600" height="12" class="fr"/><text x="30" y="96" class="small">Dura (stuck to skull)</text>
+<rect x="20" y="104" width="600" height="6" class="ft"/><text x="30" y="128" class="small">Arachnoid</text>
+<rect x="20" y="136" width="600" height="36" class="ftb"/><text x="30" y="160" class="small">Subarachnoid space (CSF, arteries)</text>
+<rect x="20" y="172" width="600" height="110" class="fp"/><text x="30" y="200" class="hd">Brain</text>
+<ellipse cx="150" cy="70" rx="60" ry="14" fill="#8b1a1a" opacity=".85"/>
+<text x="230" y="25" class="small">1. Extradural: between skull and dura</text>
+<path d="M290 100 Q330 108 370 100" stroke="#8b1a1a" stroke-width="9" fill="none"/>
+<text x="300" y="92" class="small">2. Subdural</text>
+<ellipse cx="480" cy="152" rx="70" ry="10" fill="#8b1a1a" opacity=".7"/>
+<text x="430" y="130" class="small">3. Subarachnoid</text>
+<circle cx="380" cy="240" r="22" fill="#8b1a1a" opacity=".85"/>
+<text x="410" y="245" class="small">4. Intracerebral</text>
+</svg>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Vessel and cause</th><th>Clinical picture</th><th>Imaging</th></tr></thead><tbody>
+<tr><td><b>Extradural</b></td><td><b>Arterial</b>: a skull fracture at the thin temporal bone (the pterion) tears the <b>middle meningeal artery</b>. Young people, trauma</td><td>Brief knock-out, then a <span class="t">lucid interval</span> <span class="d">(hours of seeming fine)</span> while arterial blood strips the dura off the skull, then rapid decline, fixed dilated pupil on the same side. Neurosurgical emergency</td><td><b>Biconvex (lens-shaped)</b>; doesn't cross suture lines, because the dura is firmly attached there</td></tr>
+<tr><td><b>Subdural</b></td><td><b>Venous</b>: tearing of <span class="t">bridging veins</span> <span class="d">(veins crossing from the brain surface to the dural sinuses)</span>. Risk: brain atrophy stretches these veins (elderly, alcohol), anticoagulants, falls, non-accidental shaking in infants</td><td><b>Acute:</b> after major trauma, often with other brain injury. <b>Chronic:</b> weeks after a minor bump; slow venous ooze gives fluctuating confusion, headache, drowsiness, falls</td><td><b>Crescent-shaped</b>, crosses sutures (follows the brain surface). Acute is bright, chronic is dark on CT</td></tr>
+<tr><td><b>Subarachnoid (SAH)</b></td><td>Non-traumatic: rupture of a <span class="t">berry aneurysm</span> <span class="d">(a saccular bulge at a branch point of the circle of Willis, where the artery wall lacks muscle)</span>. Risks: hypertension, smoking, family history, polycystic kidney disease, connective tissue disorders. Also trauma</td><td><span class="t">Thunderclap headache</span> <span class="d">(sudden, worst ever, peaking within a minute)</span>, neck stiffness, photophobia, vomiting, collapse, reduced consciousness</td><td>Blood in the basal cisterns and sulci; CT angiography finds the aneurysm</td></tr>
+<tr><td><b>Intracerebral</b></td><td>Chronic <b>hypertension</b> damages small penetrating arteries (lenticulostriate), causing small weak spots (Charcot-Bouchard microaneurysms), so bleeds occur deep: basal ganglia, thalamus, pons, cerebellum. <b>Cerebral amyloid angiopathy</b> (amyloid in vessel walls of elderly people) causes lobar bleeds. Also anticoagulants, AVMs, tumours</td><td>Sudden focal deficit with headache, vomiting, reduced consciousness</td><td>Bright mass within the brain</td></tr>
+</tbody></table></div>
+<h3>CSF investigation of suspected subarachnoid haemorrhage</h3>
+<p>Non-contrast CT is very sensitive in the first 6 hours. If CT is negative but SAH is still suspected, do a lumbar puncture <b>at least 12 hours after the headache started</b>.</p>
+<div class="why"><b>Reason it out: why wait 12 hours?</b> Red cells in the CSF are broken down and their haemoglobin is converted to <b>bilirubin</b> (yellow) and oxyhaemoglobin. This takes several hours. Bilirubin can only be made in the body, so finding it means the blood was there before the needle went in. That yellow colour is <span class="t">xanthochromia</span>, measured by <b>spectrophotometry</b> (scanning the CSF's light absorption), not by eye. A <span class="t">traumatic tap</span> <span class="d">(the needle nicks a vein on the way in)</span> puts fresh red cells in the CSF, but not bilirubin, and the red cell count falls from the first tube to the last.</div>
+<p><b>Complications of SAH:</b> rebleeding (highest in the first day; secure the aneurysm by coiling or clipping), <b>vasospasm</b> causing delayed ischaemia at days 4 to 14 (oral nimodipine reduces it), hydrocephalus (blood blocks CSF absorption), <b>hyponatraemia</b> (SIADH or cerebral salt wasting), seizures.</p>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="stroke" class="band">
+<h2>3. Stroke, TIA and related injury</h2>
+<p><span class="t">Stroke</span> <span class="d">(sudden focal neurological loss lasting over 24 hours, or with infarction on imaging, of vascular cause)</span>. About 85% are <b>ischaemic</b> (blocked artery) and 15% <b>haemorrhagic</b>.</p>
+<div class="two">
+<div class="box"><h4>Ischaemic stroke: causes</h4><ul><li><b>Large artery atherosclerosis:</b> plaque in the carotid or vertebral artery ruptures, clot forms and either blocks the artery or embolises downstream.</li><li><b>Cardioembolic:</b> clot from the left atrium in <b>atrial fibrillation</b>, recent MI, valve disease, endocarditis, or a paradoxical embolus through a patent foramen ovale.</li><li><b>Small vessel (lacunar):</b> hypertension and diabetes thicken tiny penetrating arteries (<span class="t">lipohyalinosis</span>), causing small deep infarcts: pure motor or sensory strokes.</li><li><b>Other:</b> arterial dissection (young, neck pain), vasculitis, thrombophilia, APS, sickle cell.</li></ul></div>
+<div class="box"><h4>What happens in the brain</h4><p>The brain has no energy stores, so neurons stop working within seconds and start dying within minutes of flow stopping. The centre (<b>core</b>) dies quickly; the surrounding <span class="t">penumbra</span> <span class="d">(tissue with reduced flow that is not working but still alive)</span> can be saved if flow returns fast. That's why "time is brain": thrombolysis (alteplase or tenecteplase) within 4.5 hours and mechanical thrombectomy for large vessel occlusions.</p><p>Pathology: the brain dies by <span class="t">liquefactive necrosis</span> <span class="d">(tissue turns to fluid, unlike other organs)</span>. Hours: red, shrunken dead neurons; days: neutrophils, then macrophages eating fatty myelin; weeks to months: a fluid-filled cyst lined by glial scar.</p></div>
+</div>
+<p><span class="t">TIA (transient ischaemic attack)</span> <span class="d">(a focal deficit from ischaemia that fully resolves, with no infarct on imaging, usually within an hour)</span>. A warning: high early stroke risk, so start aspirin immediately and see a specialist within 24 hours. <span class="t">Amaurosis fugax</span> <span class="d">(brief one-eye blindness, "a curtain coming down", from emboli to the retinal artery)</span> is a TIA of the eye and points to carotid disease.</p>
+<p><b>Laboratory features:</b> labs mostly exclude mimics and find causes: <b>glucose</b> (hypoglycaemia mimics stroke), FBC (polycythaemia, thrombocytosis), clotting (before thrombolysis), lipids, HbA1c, ECG for AF. In the young: thrombophilia screen, antiphospholipid antibodies, vasculitis markers, sickle screen, cardiac echo with bubble study.</p>
+<h3>Multi-infarct (vascular) dementia</h3>
+<p>Cumulative damage from many infarcts or diffuse small vessel disease of the white matter. The second commonest dementia. Typically a <b>stepwise</b> decline (each new infarct takes a step down), with focal neurological signs, slowed thinking, gait disturbance and vascular risk factors. MRI shows multiple infarcts and white matter changes. Often coexists with Alzheimer's disease (mixed dementia). Management is risk factor control.</p>
+<h3>Cerebral oedema</h3>
+<table class="stack"><thead><tr><th>Type</th><th>Mechanism</th><th>Causes</th><th>Steroids?</th></tr></thead><tbody>
+<tr><td><b>Vasogenic</b></td><td>The blood-brain barrier leaks, so fluid escapes from vessels into the white matter around a lesion</td><td>Tumours (especially metastases), abscess, trauma, inflammation</td><td><b>Yes</b>: dexamethasone tightens the leaky barrier</td></tr>
+<tr><td><b>Cytotoxic</b></td><td>Cells run out of energy, their sodium pumps fail, and water floods into the cells themselves</td><td>Ischaemia, hypoxia, severe hyponatraemia, toxins</td><td>No</td></tr>
+<tr><td>Interstitial</td><td>CSF forced into the brain around the ventricles</td><td>Obstructive hydrocephalus</td><td>No: drain the CSF</td></tr>
+</tbody></table>
+<p><b>Significance:</b> oedema adds volume to a rigid box, so it raises intracranial pressure and can cause herniation (section 4).</p>
+<h3>Hypoxic-ischaemic injury</h3>
+<p>Global loss of oxygen or blood flow (cardiac arrest, profound hypotension, drowning, carbon monoxide). Not all neurons are equally vulnerable; the most energy-hungry die first: <b>hippocampal CA1 neurons</b> (memory loss after cardiac arrest), <b>cerebellar Purkinje cells</b> (ataxia), cortical layers 3, 5 and 6 (<span class="t">laminar necrosis</span>). In hypotension (falling pressure rather than zero flow), damage falls in <span class="t">watershed areas</span> <span class="d">(border zones between two arterial territories, which are the first to run short when pressure drops)</span>.</p>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="tumours" class="band">
+<h2>4. CNS and PNS tumours, raised ICP</h2>
+<div class="why"><b>Reason it out:</b> a brain tumour causes harm in three ways regardless of type: (1) <b>local damage</b> (focal deficits, seizures), (2) <b>mass effect</b> plus oedema raising ICP, and (3) blocking CSF flow (hydrocephalus). Even a "benign" tumour can kill if it sits in the wrong place. Location by age: in adults most primary tumours are above the tentorium (cerebral hemispheres); in children they are commonly in the posterior fossa (cerebellum, brainstem).</div>
+<table class="stack"><thead><tr><th>Tumour</th><th>Biology and pathology</th><th>Clinical</th></tr></thead><tbody>
+<tr><td><b>Metastases</b></td><td><b>The commonest brain tumour in adults.</b> From lung (commonest), breast, melanoma, kidney, colon. Tumour cells lodge where vessels narrow at the <b>grey-white junction</b>. Often multiple, well-defined, with lots of surrounding oedema</td><td>Headache, seizures, focal signs in a patient with known cancer. Ring-enhancing lesions on MRI</td></tr>
+<tr><td><b>Glioblastoma</b></td><td>The commonest primary malignant brain tumour in adults (peak 60s). Arises from glial cells (astrocyte lineage); now defined as <b>IDH-wildtype</b>, grade 4. Histology: <b>necrosis with pseudopalisading</b> <span class="d">(tumour cells lined up around areas of dead tissue, like a fence)</span> and <b>microvascular proliferation</b> <span class="d">(heaped-up new blood vessels)</span>. Infiltrates widely, can cross the corpus callosum ("butterfly glioma")</td><td>Weeks to months of headache, personality change, weakness, seizures. Ring-enhancing mass with necrotic centre. Treatment: maximal surgery, radiotherapy, temozolomide (works better if the <b>MGMT</b> repair gene is switched off by methylation). Median survival about 15 months</td></tr>
+<tr><td><b>Medulloblastoma</b></td><td>A malignant <span class="t">embryonal tumour</span> <span class="d">(made of primitive, undifferentiated cells: "small round blue cells")</span> of the <b>cerebellum</b> in <b>children</b>. Homer Wright rosettes. Molecular subgroups (WNT best prognosis, SHH, groups 3 and 4)</td><td>Ataxia; blocks the fourth ventricle, causing hydrocephalus (morning headache, vomiting). Spreads through CSF to the spine ("drop metastases"), so needs craniospinal radiotherapy plus chemo</td></tr>
+<tr><td><b>Meningioma</b></td><td>From <b>arachnoid cap cells</b> of the meninges. Mostly benign (grade 1), slow, <span class="t">extra-axial</span> <span class="d">(outside the brain tissue, pressing on it rather than invading)</span>. Commoner in women (has progesterone receptors); associated with NF2 and past radiotherapy. Histology: whorls of cells and <span class="t">psammoma bodies</span> <span class="d">(laminated calcium spheres)</span></td><td>Slowly progressive deficits or seizures; often found by chance. MRI: dural-based mass with a "dural tail". Surgery or observation</td></tr>
+</tbody></table>
+<h3>Raised intracranial pressure</h3>
+<div class="why"><b>Reason it out: the Monro-Kellie doctrine.</b> The skull holds three things: brain, blood and CSF. Its volume is fixed, so if one grows (a tumour, haematoma, oedema), the others must shrink. At first CSF is pushed into the spinal canal and veins are squeezed, so pressure barely rises. Once that buffer is used up, a small extra volume causes a steep rise in pressure, which reduces blood flow to the brain (cerebral perfusion pressure = mean arterial pressure minus ICP).</div>
+<p><b>Features:</b> headache worse lying down and in the morning (CO<sub>2</sub> rises overnight, dilating vessels), vomiting, <span class="t">papilloedema</span> <span class="d">(swollen optic discs seen with an ophthalmoscope)</span>, falling consciousness, sixth nerve palsy (a <span class="t">false localising sign</span>: the long-coursing nerve gets stretched, so it doesn't point to the lesion's site), and late <b>Cushing's triad</b>: rising blood pressure (to keep the brain perfused), slowing heart rate and irregular breathing.</p>
+<h4>Hydrocephalus</h4>
+<ul><li><b>Obstructive (non-communicating):</b> flow blocked within the ventricles, e.g. aqueduct stenosis, posterior fossa tumour, colloid cyst. Ventricles above the block enlarge.</li><li><b>Communicating:</b> CSF can't be reabsorbed by the arachnoid granulations, e.g. after SAH or meningitis. All ventricles enlarge.</li><li><b>Normal pressure hydrocephalus</b> (elderly): wobbly gait, urinary incontinence and dementia ("wet, wobbly and wacky"); improves after CSF drainage.</li></ul>
+<h4>Brain herniation</h4>
+<p><span class="t">Herniation</span> <span class="d">(brain pushed through a gap in the rigid dural partitions or skull)</span>:</p>
+<div class="steps">
+<div><b>Subfalcine</b>Cingulate gyrus pushed under the falx (the dural sheet between the hemispheres); can compress the anterior cerebral artery</div>
+<div><b>Transtentorial (uncal)</b>The uncus (medial temporal lobe) pushes over the edge of the tentorium and compresses the <b>third nerve</b>: fixed dilated pupil on the same side, then reduced consciousness and contralateral weakness</div>
+<div><b>Tonsillar (coning)</b>Cerebellar tonsils pushed through the foramen magnum compress the medulla: breathing and heart control fail, causing death</div>
+</div>
+<div class="warn"><b>Why a lumbar puncture can kill:</b> with raised ICP from a mass, removing CSF from below creates a pressure gradient that pulls the brain downwards, causing coning. Hence a CT first if there are signs of raised ICP, a focal deficit, reduced consciousness or seizures.</div>
+<h3>Peripheral nerve sheath tumours</h3>
+<div class="two">
+<div class="box"><h4>Schwannoma</h4>Benign tumour of <b>Schwann cells</b> <span class="d">(cells that make myelin around peripheral nerves)</span>. Encapsulated and sits to one side of the nerve, so it can be removed while sparing the nerve. Histology: dense (Antoni A) and loose (Antoni B) areas, Verocay bodies; S100 positive. Commonest site in the head: the vestibular nerve at the <b>cerebellopontine angle</b> (<span class="t">vestibular schwannoma</span>, "acoustic neuroma"): one-sided hearing loss and tinnitus, later facial numbness. <b>Bilateral</b> vestibular schwannomas mean <b>neurofibromatosis type 2</b> (NF2 gene, chromosome 22; also meningiomas).</div>
+<div class="box"><h4>Neurofibroma</h4>Benign tumour of mixed cells (Schwann cells, fibroblasts, perineural cells) that grows <b>through</b> the nerve, with nerve fibres running inside it, so removal sacrifices the nerve. Usually soft skin nodules. Multiple, or <span class="t">plexiform</span> <span class="d">(a large tangled growth along a nerve and its branches)</span>, means <b>neurofibromatosis type 1</b> (NF1 gene, chromosome 17; café-au-lait spots, axillary freckling, Lisch nodules in the iris). Plexiform neurofibromas can turn into a malignant peripheral nerve sheath tumour.</div>
+</div>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="neurodegeneration" class="band">
+<h2>5. Neurodegenerative diseases</h2>
+<div class="why"><b>Reason it out: one common theme.</b> In nearly all neurodegenerative diseases, a specific protein <b>misfolds</b>, clumps into aggregates that cells can't clear, and kills particular groups of neurons. The protein spreads from cell to cell along connected pathways, which is why each disease starts in one place and progresses in a predictable order. <b>Which protein</b> and <b>which neurons</b> define the disease and its symptoms.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Disease</th><th>Protein</th><th>Neurons lost</th><th>Clinical and lab</th></tr></thead><tbody>
+<tr><td><b>Parkinson's disease</b></td><td>α-synuclein, forming <span class="t">Lewy bodies</span> <span class="d">(round pink inclusions inside neurons)</span></td><td>Dopamine-making neurons of the <b>substantia nigra</b> (it looks pale at post-mortem because they contain dark neuromelanin)</td><td>Loss of dopamine in the striatum: <b>bradykinesia</b> <span class="d">(slowness, shrinking movements)</span>, rigidity, rest tremor, then postural instability. Early non-motor signs: loss of smell, constipation, REM sleep behaviour disorder. Clinical diagnosis; DaTscan shows reduced dopamine transporter. Responds to levodopa</td></tr>
+<tr><td><b>Dementia with Lewy bodies</b></td><td>α-synuclein Lewy bodies in the <b>cortex</b></td><td>Cortical and brainstem neurons</td><td>Fluctuating attention, vivid <b>visual hallucinations</b>, parkinsonism, REM sleep behaviour disorder. Dangerous sensitivity to antipsychotics (severe rigidity). Dementia comes before or within a year of the parkinsonism</td></tr>
+<tr><td><b>Alzheimer's disease</b></td><td><b>Amyloid-β plaques</b> (outside cells) and <b>neurofibrillary tangles</b> of hyperphosphorylated <b>tau</b> (inside cells)</td><td>Starts in the entorhinal cortex and <b>hippocampus</b> (memory), spreading to the temporal and parietal cortex; loss of cholinergic neurons</td><td>The commonest dementia. Gradual short-term memory loss first, then language, visuospatial and executive problems. Risks: age, <b>APOE ε4</b>, <b>Down syndrome</b> (extra APP gene on chromosome 21), rare inherited mutations (APP, presenilins). Biomarkers: CSF low Aβ42 and high tau, amyloid PET; atrophy on MRI. Cholinesterase inhibitors because of the cholinergic loss</td></tr>
+<tr><td><b>Motor neurone disease</b></td><td>TDP-43 inclusions in most; SOD1 or C9orf72 mutations in familial cases</td><td><b>Both upper</b> (motor cortex) <b>and lower</b> (anterior horn, brainstem) motor neurons</td><td>Mixed signs: wasting and <span class="t">fasciculations</span> <span class="d">(visible muscle twitches)</span> from lower neuron loss, with brisk reflexes and spasticity from upper neuron loss. <b>No sensory loss</b>; eye movements and bladder spared. EMG confirms. Some overlap with frontotemporal dementia (C9orf72). Riluzole; death usually from respiratory failure</td></tr>
+<tr><td><b>Huntington's disease</b></td><td>Huntingtin with an expanded polyglutamine tract</td><td>Striatum, especially the <b>caudate nucleus</b> (atrophies, enlarging the lateral ventricles)</td><td><b>Autosomal dominant</b>; <span class="t">CAG trinucleotide repeat expansion</span> <span class="d">(the 3-letter DNA code CAG repeated too many times; 40 or more is fully penetrant)</span> in HTT on chromosome 4. <span class="t">Anticipation</span> <span class="d">(the repeat lengthens between generations, especially from the father, so onset is earlier)</span>. Chorea (jerky dance-like movements), psychiatric change, dementia; usually 30s to 50s. Genetic test (with counselling)</td></tr>
+<tr><td><b>Prion disease</b></td><td>Misfolded prion protein (PrP<sup>Sc</sup>) that converts the normal form into more misfolded copies: an infectious protein</td><td>Widespread; <span class="t">spongiform change</span> <span class="d">(tiny holes giving a sponge-like look)</span></td><td><b>Sporadic CJD</b> (commonest, older): rapidly progressive dementia, <span class="t">myoclonus</span> <span class="d">(sudden muscle jerks)</span>, ataxia, death within months. Tests: CSF <b>RT-QuIC</b> (amplifies tiny amounts of misfolded prion), 14-3-3 protein, MRI changes in the cortex and basal ganglia, periodic EEG. <b>Variant CJD</b>: from BSE-contaminated beef; younger, psychiatric start, prion in tonsil. Prions resist normal sterilisation, so special instrument precautions</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+
+<section id="demyelination" class="band">
+<h2>6. Demyelination</h2>
+<p><span class="t">Myelin</span> <span class="d">(a fatty insulating sheath around axons that lets signals jump quickly between gaps; made by oligodendrocytes in the CNS and Schwann cells in peripheral nerves)</span>. When it's stripped, signals slow down or fail. Which cell is attacked decides which disease you get.</p>
+<div class="two">
+<div class="box"><h4>Multiple sclerosis (CNS)</h4>
+<p><b>Mechanism:</b> autoimmune T and B cells cross the blood-brain barrier and attack CNS myelin, forming <span class="t">plaques</span> <span class="d">(patches of demyelination and inflammation)</span>, typically around the ventricles, near the cortex, in the brainstem, cerebellum, optic nerves and spinal cord. Axons are lost over time, causing permanent disability. Risks: young women, low vitamin D, EBV infection, smoking, distance from the equator.</p>
+<p><b>Features</b> (plaques in different places at different times, i.e. disseminated in space and time): <b>optic neuritis</b> (painful blurred vision in one eye, poor colour vision), sensory symptoms, weakness, <span class="t">internuclear ophthalmoplegia</span> <span class="d">(one eye fails to move inwards on side gaze, from a plaque in the brainstem pathway linking the eye nuclei)</span>, bladder problems, fatigue. <span class="t">Uhthoff's phenomenon</span> <span class="d">(symptoms worse with heat, because demyelinated axons conduct poorly at higher temperature)</span>; <span class="t">Lhermitte's sign</span> <span class="d">(electric shock down the spine on bending the neck, from a cervical cord plaque)</span>.</p>
+<p><b>Lab and imaging:</b> MRI is key. CSF shows <b>oligoclonal bands</b> present in CSF but not in matched serum, meaning antibody is being made <i>inside</i> the CNS; white cells normal or mildly raised. McDonald criteria. Courses: relapsing-remitting (commonest), secondary progressive, primary progressive.</p></div>
+<div class="box"><h4>Guillain-Barré syndrome (peripheral)</h4>
+<p><b>Mechanism:</b> about two-thirds follow an infection (<b><i>Campylobacter jejuni</i></b>, CMV, EBV, influenza, Zika). Antibodies made against the microbe also recognise <span class="t">gangliosides</span> <span class="d">(sugar-lipid molecules on peripheral nerves)</span>: <b>molecular mimicry</b>. The immune system attacks peripheral myelin (commonest form in Europe) or axons.</p>
+<p><b>Features:</b> <b>ascending</b> symmetrical weakness starting in the legs over days, <b>loss of reflexes</b>, mild sensory symptoms, back pain, autonomic instability (arrhythmias, BP swings). The danger is <b>respiratory failure</b>: monitor forced vital capacity (FVC), not oxygen saturation, which falls late. <span class="t">Miller Fisher variant</span> <span class="d">(eye muscle paralysis, ataxia and areflexia; anti-GQ1b antibodies)</span>.</p>
+<p><b>Lab:</b> CSF <span class="t">albuminocytological dissociation</span> <span class="d">(high protein but normal cell count, often from the second week)</span>. Nerve conduction studies show slowed conduction. Treatment: IV immunoglobulin or plasma exchange.</p></div>
+</div>
+<div class="mcq" data-q="q13"></div>
+<div class="mcq" data-q="q14"></div>
+</section>
+
+<section id="cns-infection" class="band">
+<h2>7. Central nervous system infection</h2>
+<h3>Differential diagnosis of acute headache</h3>
+<table class="stack"><thead><tr><th>Think of</th><th>Clue</th></tr></thead><tbody>
+<tr><td>Subarachnoid haemorrhage</td><td>Thunderclap onset, worst ever</td></tr>
+<tr><td>Meningitis</td><td>Fever, neck stiffness, photophobia, rash</td></tr>
+<tr><td>Encephalitis</td><td>Fever with confusion, behaviour change, seizures</td></tr>
+<tr><td>Cerebral venous sinus thrombosis</td><td>Progressive headache, raised ICP, seizures; postpartum, oral contraceptive, thrombophilia</td></tr>
+<tr><td>Intracranial bleed or mass</td><td>Trauma, anticoagulants, focal signs, raised ICP features</td></tr>
+<tr><td>Giant cell arteritis</td><td>Over 50, scalp tenderness, jaw claudication, visual symptoms, high ESR/CRP</td></tr>
+<tr><td>Acute angle-closure glaucoma</td><td>Red painful eye, halos, fixed mid-dilated pupil</td></tr>
+<tr><td>Carbon monoxide</td><td>Several people in one house, worse at home</td></tr>
+<tr><td>Pituitary apoplexy</td><td>Sudden headache with visual loss and eye movement palsy</td></tr>
+<tr><td>Primary headaches</td><td>Migraine, cluster, tension: diagnosis after excluding the above</td></tr>
+</tbody></table>
+<h3>Meningitis</h3>
+<p><span class="t">Meningitis</span> <span class="d">(inflammation of the meninges, the brain's lining)</span>. Classic triad: fever, headache, neck stiffness; plus photophobia, vomiting, confusion, seizures. Meningococcal disease adds a <b>non-blanching petechial or purpuric rash</b> (from septicaemia and DIC). Infants: irritability, poor feeding, bulging fontanelle.</p>
+<div class="steps">
+<div><b>1. Blood cultures</b>Immediately, without delaying treatment</div>
+<div><b>2. Antibiotics and steroid</b>Within an hour (in the community, IM/IV benzylpenicillin for suspected meningococcal disease before transfer)</div>
+<div><b>3. CT first?</b>Only if there are signs of raised ICP: focal deficit, reduced or falling consciousness, papilloedema, seizures, or severe immunocompromise</div>
+<div><b>4. Lumbar puncture</b>Opening pressure, cell count, protein, glucose with a paired blood glucose, Gram stain, culture, PCR (meningococcus, pneumococcus, enterovirus, HSV); extra tests if TB or Cryptococcus suspected</div>
+</div>
+<h4>CSF interpretation, reasoned</h4>
+<div class="why"><b>Reason it out:</b> <b>bacteria</b> recruit neutrophils and consume glucose (and inflamed tissue uses more), so CSF glucose falls; inflammation makes vessels leaky, raising protein. <b>Viruses</b> recruit lymphocytes and don't consume glucose. <b>TB and fungi</b> are slow organisms that cause lymphocytic, chronic inflammation, but also eat glucose and cause intense protein leak and thick exudate at the brain base (blocking CSF flow, so opening pressure is high).</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Feature</th><th>Normal</th><th>Bacterial</th><th>Viral</th><th>TB</th><th>Cryptococcal</th></tr></thead><tbody>
+<tr><td>Appearance</td><td>Clear</td><td>Turbid</td><td>Clear</td><td>Clear or slightly cloudy, may form a fibrin web</td><td>Clear</td></tr>
+<tr><td>Cells</td><td>Under 5 lymphocytes</td><td>Many <b>neutrophils</b></td><td><b>Lymphocytes</b> (neutrophils very early)</td><td>Lymphocytes</td><td>Lymphocytes (can be few in HIV)</td></tr>
+<tr><td>Protein</td><td>Under 0.45 g/L</td><td>High</td><td>Normal or mildly raised</td><td><b>Very high</b></td><td>Raised</td></tr>
+<tr><td>Glucose (CSF:blood)</td><td>Over 0.6</td><td><b>Low</b> (under 0.4)</td><td>Normal</td><td><b>Low</b></td><td>Low or normal</td></tr>
+<tr><td>Opening pressure</td><td>Normal</td><td>Raised</td><td>Normal or mildly raised</td><td>Raised</td><td><b>Very high</b></td></tr>
+<tr><td>Special tests</td><td>&nbsp;</td><td>Gram stain, culture, PCR</td><td>Enterovirus, HSV, VZV PCR</td><td>Ziehl-Neelsen stain, TB culture (weeks), PCR</td><td>India ink, <b>cryptococcal antigen</b></td></tr>
+</tbody></table></div>
+<h4>Causes by age and host</h4>
+<table class="stack"><thead><tr><th>Group</th><th>Organisms</th><th>Why</th></tr></thead><tbody>
+<tr><td>Neonates</td><td><b>Group B streptococcus</b>, <i>E. coli</i>, <i>Listeria</i></td><td>Acquired from the birth canal; immature immunity</td></tr>
+<tr><td>Children and adults</td><td><i>Neisseria meningitidis</i> (Gram-negative diplococci), <i>Streptococcus pneumoniae</i> (Gram-positive diplococci); <i>H. influenzae</i> type b now rare thanks to vaccination</td><td>Colonise the nasopharynx, invade the blood, cross into the meninges</td></tr>
+<tr><td>Over 60, pregnant, immunocompromised, alcohol excess</td><td>Add <b><i>Listeria monocytogenes</i></b> (Gram-positive rod; from soft cheese, pâté, deli meats)</td><td>Intracellular bacterium controlled by T cells, which are weaker in these groups</td></tr>
+<tr><td>Viral (commonest overall)</td><td>Enteroviruses, HSV-2, VZV</td><td>Usually milder, self-limiting (but treat HSV/VZV)</td></tr>
+<tr><td>TB</td><td><i>M. tuberculosis</i></td><td>Subacute over weeks; cranial nerve palsies, hydrocephalus, strokes; born in high-incidence country, HIV</td></tr>
+<tr><td>Fungal</td><td><b><i>Cryptococcus neoformans</i></b></td><td>Advanced HIV (CD4 under 100) and other T cell defects; subacute headache, very high pressure (repeated LPs to relieve it)</td></tr>
+</tbody></table>
+<h4>Empirical treatment, from first principles</h4>
+<ul>
+<li><b>Ceftriaxone</b> (or cefotaxime) IV: crosses inflamed meninges well and covers meningococcus, pneumococcus and <i>H. influenzae</i>.</li>
+<li><b>Add amoxicillin</b> if <i>Listeria</i> is possible (over 60, pregnancy, immunocompromised), because <i>Listeria</i> is naturally resistant to all cephalosporins.</li>
+<li><b>Dexamethasone</b> with or just before the first antibiotic dose in suspected bacterial (especially pneumococcal) meningitis in adults: it damps the inflammatory surge caused by dying bacteria, reducing deafness and death.</li>
+<li><b>Add vancomycin</b> (or rifampicin) if penicillin-resistant pneumococcus is possible (recent travel abroad).</li>
+<li><b>Aciclovir</b> if encephalitis is possible.</li>
+<li>Notify public health; <b>close contacts</b> of meningococcal disease get prophylaxis (ciprofloxacin), which clears nasopharyngeal carriage.</li>
+</ul>
+<h4>Vaccination</h4>
+<p>The UK childhood programme includes <b>MenB</b> vaccine in infancy with a booster around 1 year (MenB was the main cause of childhood meningococcal disease), <b>MenACWY</b> in the teenage years (around 14) and for new university students, plus Hib and pneumococcal conjugate vaccines. Conjugate vaccines link the bacterial sugar capsule to a protein, so infants' immune systems (which respond poorly to sugars alone) make lasting T cell-dependent immunity.</p>
+<h3>Encephalitis</h3>
+<p><span class="t">Encephalitis</span> <span class="d">(inflammation of the brain tissue itself, not just the lining)</span>. So the features are those of brain dysfunction: <b>confusion, behaviour or personality change, seizures, reduced consciousness, focal signs</b>, with fever and headache.</p>
+<ul><li><b>Herpes simplex virus type 1</b> is the commonest identified cause in the UK. It reactivates and travels to the <b>temporal lobes</b>, causing haemorrhagic necrosis: odd behaviour, aphasia, memory problems, smell or taste hallucinations, temporal seizures.</li><li>Others: VZV, enteroviruses, arboviruses abroad, <b>autoimmune encephalitis</b> (e.g. anti-NMDA receptor, young women, sometimes with ovarian teratoma: psychiatric symptoms, seizures, abnormal movements).</li><li><b>Investigations:</b> MRI (temporal lobe changes), CSF (lymphocytes, raised protein, normal glucose, sometimes red cells from the haemorrhagic necrosis), <b>HSV PCR</b> on CSF, EEG.</li><li><b>Treatment:</b> <b>IV aciclovir immediately</b> on suspicion, without waiting for results. Untreated HSV encephalitis kills about 70%.</li></ul>
+<h3>Brain abscess</h3>
+<p>A walled-off collection of pus in the brain. <b>Routes:</b> spread from nearby infection (middle ear, mastoid, sinuses, teeth), blood-borne spread (endocarditis, lung abscess, bronchiectasis, cyanotic heart disease, where right-to-left shunts bypass the lung's filter), or after trauma or surgery.</p>
+<ul><li><b>Organisms</b> reflect the source: <i>Streptococcus anginosus</i> group and <b>anaerobes</b> (polymicrobial, from ear, sinus and teeth), <i>S. aureus</i> (trauma, endocarditis), <i>Toxoplasma</i> (HIV), <i>Nocardia</i> and fungi (immunosuppressed).</li><li><b>Features:</b> behaves like a growing mass: headache, focal deficit, seizures; fever in only about half.</li><li><b>Imaging:</b> ring-enhancing lesion with surrounding oedema. LP is <b>contraindicated</b> (mass effect, and rarely diagnostic).</li><li><b>Treatment:</b> neurosurgical aspiration or drainage (gives the organism) plus long IV antibiotics (e.g. ceftriaxone plus metronidazole), and treat the source.</li></ul>
+<div class="mcq" data-q="q15"></div>
+<div class="mcq" data-q="q16"></div>
+<div class="mcq" data-q="q17"></div>
+<div class="mcq" data-q="q18"></div>
+<div class="mcq" data-q="q19"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Oxford Laboratory Medicine syllabus 2026. Check drug choices and doses against local guidelines and the BNF.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 22-year-old is hit on the side of the head, is briefly knocked out, recovers and talks normally for 2 hours, then becomes drowsy with a dilated right pupil. CT shows a lens-shaped collection that doesn't cross sutures. What vessel is most likely torn?",["Bridging veins","Middle meningeal artery","Berry aneurysm","Lenticulostriate artery","Superior sagittal sinus"],1,"Extradural haematoma: temporal bone fracture tears the middle meningeal artery. Arterial blood strips dura off the skull after a lucid interval. The dura is fixed at sutures, so the collection is biconvex and limited by them."],
+q2:["An 82-year-old on apixaban has 3 weeks of fluctuating confusion and headache after a minor fall. What is the most likely finding on CT?",["Biconvex collection limited by sutures","Crescent-shaped collection crossing sutures","Blood in the basal cisterns","Deep basal ganglia bleed","Ring-enhancing lesion"],1,"Chronic subdural haematoma: brain atrophy stretches bridging veins, which tear with minor trauma. Slow venous bleeding (worse on anticoagulants) causes fluctuating symptoms. Blood spreads along the brain surface, crossing sutures."],
+q3:["A woman has a thunderclap headache. CT 8 hours later is normal. When should lumbar puncture be done, and what is it looking for?",["Immediately; red cells","At least 12 hours after onset; xanthochromia measured by spectrophotometry","After 2 weeks; oligoclonal bands","At least 12 hours after onset; neutrophils","Never; CT has excluded SAH"],1,"Red cells must break down to bilirubin, which takes several hours. Bilirubin can only form in the body, so its presence separates true SAH from a traumatic tap."],
+q4:["A 70-year-old man survives a cardiac arrest with 15 minutes of no circulation. He later has severe short-term memory loss. Which neurons are most selectively vulnerable?",["Spinal motor neurons","Hippocampal CA1 neurons","Substantia nigra neurons","Oligodendrocytes","Schwann cells"],1,"The most energy-demanding neurons die first in global hypoxia: hippocampal CA1 pyramidal cells (memory), cerebellar Purkinje cells and cortical layers 3, 5 and 6."],
+q5:["A lung cancer patient has a brain metastasis with extensive surrounding swelling. Why does dexamethasone help?",["It treats cytotoxic oedema from failed sodium pumps","It reduces vasogenic oedema by tightening the leaky blood-brain barrier","It kills tumour cells directly","It reduces CSF production","It treats hydrocephalus"],1,"Tumours make leaky vessels, so fluid escapes into the white matter (vasogenic oedema). Steroids reduce this leak. Cytotoxic oedema in ischaemia doesn't respond to steroids."],
+q6:["A 62-year-old has 6 weeks of headache and personality change. MRI shows a ring-enhancing mass crossing the corpus callosum. Histology would most likely show:",["Whorls and psammoma bodies","Necrosis with pseudopalisading and microvascular proliferation","Small round blue cells with Homer Wright rosettes","Antoni A and B areas","Metastatic adenocarcinoma"],1,"Glioblastoma: the commonest primary malignant brain tumour in adults. Necrosis with pseudopalisading cells and microvascular proliferation are its hallmarks, and it can spread across the corpus callosum (butterfly glioma)."],
+q7:["A 6-year-old has unsteady walking and morning vomiting. MRI shows a cerebellar midline mass with hydrocephalus. Why does treatment include radiotherapy to the whole brain and spine?",["It is always benign","Medulloblastoma spreads through the CSF to the spinal cord","It arises from the spinal cord","Chemotherapy doesn't cross into the brain","It is caused by radiation"],1,"Medulloblastoma, a malignant embryonal tumour of the cerebellum in children, seeds through the CSF (drop metastases), so the whole craniospinal axis needs treating."],
+q8:["A patient with a large temporal haematoma becomes drowsy with a fixed dilated pupil on the same side. What has happened?",["Tonsillar herniation compressing the medulla","Uncal (transtentorial) herniation compressing the third nerve","Subfalcine herniation compressing the anterior cerebral artery","Sixth nerve false localising sign","Optic neuritis"],1,"The medial temporal lobe (uncus) is pushed over the tentorial edge and compresses the third nerve, whose outer parasympathetic fibres control pupil constriction, so the pupil dilates on the same side."],
+q9:["A 30-year-old has bilateral hearing loss from bilateral cerebellopontine angle tumours and a meningioma. Which condition is most likely?",["Neurofibromatosis type 1","Neurofibromatosis type 2","Tuberous sclerosis","Von Hippel-Lindau disease","Li-Fraumeni syndrome"],1,"Bilateral vestibular schwannomas define NF2 (chromosome 22), which also causes meningiomas. NF1 causes neurofibromas, café-au-lait spots and Lisch nodules."],
+q10:["A 74-year-old has fluctuating confusion, vivid visual hallucinations of people in the room, and mild parkinsonism. He became severely rigid after haloperidol. Which protein aggregate is most likely?",["Amyloid-β and tau","α-synuclein in cortical neurons","TDP-43","Huntingtin","Prion protein"],1,"Dementia with Lewy bodies: α-synuclein in the cortex causes fluctuating cognition and hallucinations, plus parkinsonism, with dangerous sensitivity to antipsychotics."],
+q11:["A 58-year-old has wasting and fasciculations of the hands together with brisk reflexes and up-going plantars. Sensation is normal. What is the diagnosis?",["Multiple sclerosis","Motor neurone disease","Guillain-Barré syndrome","Cervical spondylosis with sensory loss","Myasthenia gravis"],1,"Mixed upper and lower motor neuron signs with no sensory loss are typical of MND. EMG confirms widespread denervation."],
+q12:["A man develops chorea and depression at 35. His father developed it at 48. Why did he become ill younger?",["Anticipation: the CAG repeat expanded when passed from his father","Imprinting","Mitochondrial inheritance","Environmental toxin exposure","Recessive inheritance"],0,"Huntington's is an autosomal dominant CAG repeat expansion. Repeats tend to lengthen between generations, especially through the father, so onset comes earlier: anticipation."],
+q13:["A 28-year-old woman has painful blurred vision in one eye. A year earlier she had numbness in her legs that resolved. CSF shows oligoclonal bands not present in serum. What does this CSF finding mean?",["Bacterial infection","Antibodies being made within the CNS","Blood contamination","A traumatic tap","Raised intracranial pressure"],1,"Bands in CSF without matching bands in serum mean B cells inside the CNS are making antibody: intrathecal synthesis, typical of MS. Two episodes in different places at different times fit MS."],
+q14:["Ten days after diarrhoea, a man develops symmetrical ascending leg weakness with absent reflexes. CSF has protein 1.8 g/L and 2 cells/µL. Which bedside test best predicts the need for ventilation?",["Oxygen saturation","Forced vital capacity","Peak flow","Arterial blood gas only","Reflex testing"],1,"Guillain-Barré syndrome after Campylobacter. The respiratory muscles weaken silently: FVC falls well before oxygen saturation does, so FVC is used to decide on ventilation."],
+q15:["A 20-year-old has fever, neck stiffness and a purpuric rash. CSF is turbid with neutrophils, high protein and CSF:blood glucose 0.2. Gram stain shows Gram-negative diplococci. What is the organism?",["Streptococcus pneumoniae","Neisseria meningitidis","Listeria monocytogenes","Haemophilus influenzae","Group B streptococcus"],1,"Gram-negative diplococci with a petechial or purpuric rash means meningococcus. Pneumococci are Gram-positive diplococci and Listeria is a Gram-positive rod."],
+q16:["A 72-year-old with suspected bacterial meningitis is started on ceftriaxone. Why add amoxicillin?",["To cover penicillin-resistant pneumococcus","To cover Listeria, which is resistant to cephalosporins","To cover HSV","To cover Cryptococcus","To prevent Clostridioides difficile"],1,"Older, pregnant and immunocompromised patients are at risk of Listeria, which is intrinsically resistant to all cephalosporins. Amoxicillin covers it."],
+q17:["A man with HIV (CD4 40) has 3 weeks of headache. CSF opening pressure is 38 cmH2O with few lymphocytes. Which test is most useful?",["Gram stain","Cryptococcal antigen","Xanthochromia","Oligoclonal bands","Enterovirus PCR"],1,"Cryptococcal meningitis is common in advanced HIV and causes very high opening pressure. CSF and serum cryptococcal antigen is highly sensitive; India ink is less sensitive."],
+q18:["A 45-year-old has 2 days of fever, strange behaviour, smelling burning that isn't there, and a seizure. MRI shows temporal lobe changes. What is the most important immediate step?",["Wait for CSF HSV PCR before treating","Start IV aciclovir immediately","Start ceftriaxone alone","Arrange EEG and review in a week","Give dexamethasone only"],1,"This is likely HSV encephalitis (temporal lobes). Untreated mortality is very high, so aciclovir is given on suspicion, with PCR used to confirm."],
+q19:["A man with chronic otitis media has headache, a new left-sided weakness and seizures. CT shows a ring-enhancing lesion with oedema. Which statement is correct?",["Lumbar puncture should be done urgently","The likely organisms include Streptococcus anginosus group and anaerobes; drainage plus antibiotics is needed","It is most likely a meningioma","Steroids alone will cure it","The likely organism is Listeria"],1,"A brain abscess from ear infection is usually polymicrobial (S. anginosus group, anaerobes). It needs drainage plus antibiotics such as ceftriaxone with metronidazole. LP is dangerous with a mass and rarely helpful."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Albuminocytological dissociation","High CSF protein with a normal cell count, typical of Guillain-Barré"],["Berry aneurysm","Saccular artery bulge at a circle of Willis branch point"],["Contusion","Bruise of the brain with the surface intact"],["Diffuse axonal injury","Shearing of axons from rotational forces"],["Encephalitis","Inflammation of the brain tissue itself"],["Extra-axial","Outside the brain tissue, e.g. meningioma"],["False localising sign","Sign caused by raised pressure, not the lesion's site (e.g. sixth nerve palsy)"],["Herniation","Brain pushed through a dural or skull opening"],["Laceration","Tear through the brain surface"],["Lewy body","α-synuclein inclusion in neurons"],["Liquefactive necrosis","Dead tissue turning to fluid, typical of the brain"],["Neurofibrillary tangle","Clump of hyperphosphorylated tau inside neurons"],["Oligoclonal bands","Antibody bands showing antibody production within the CNS"],["Papilloedema","Swollen optic discs from raised ICP"],["Penumbra","Under-perfused but still salvageable brain around an infarct"],["Psammoma body","Laminated calcium sphere, e.g. in meningioma"],["Spongiform change","Tiny holes in the brain, typical of prion disease"],["Watershed area","Border zone between arterial territories"],["Xanthochromia","Yellow CSF from bilirubin after a subarachnoid bleed"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>
