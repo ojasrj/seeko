@@ -355,5 +355,9 @@
  "usmle/33-respiratory-pathology-pharmacology.html": {
   "nav": "Respiratory pathology and drugs",
   "description": "Lung development, PE and pulmonary hypertension, COPD, asthma, bronchiectasis, interstitial disease, pneumoconioses, effusions, pneumothorax, pneumonia, lung cancer and respiratory drugs."
+ },
+ "usmle/34-renal-pathology.html": {
+  "nav": "Renal pathology",
+  "description": "Urinary casts, nephritic and nephrotic diseases, deposit locations, AKI and FENa, interstitial nephritis, CKD, stones, infection, cystic disease, kidney and bladder tumors, diuretic effects."
  }
 }

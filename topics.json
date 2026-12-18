@@ -43,7 +43,8 @@
       "color": "#8e44ad",
       "blurb": "Filtration, nephron transport, water and potassium balance, acid-base interpretation.",
       "pages": [
-       "renal-physiology-acid-base"
+       "renal-physiology-acid-base",
+       "renal-pathology"
       ]
      },
      {
@@ -203,7 +204,8 @@
       "pages": [
        "general-pathology",
        "cardiovascular-pathology",
-       "respiratory-pathology-pharmacology"
+       "respiratory-pathology-pharmacology",
+       "renal-pathology"
       ],
       "soon": [
        "Organ system pathology pages"
