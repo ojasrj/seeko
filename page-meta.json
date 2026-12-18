@@ -407,5 +407,9 @@
  "usmle/46-cross-system-essentials.html": {
   "nav": "Cross-system essentials",
   "description": "Gap-filling topics: lac operon, mutation and inheritance terms, nondisjunction, cytoskeleton, lymph node and spleen, culture media, sterilization, ectoparasites, drug interactions, hypothalamic nuclei, appetite hormones, Müllerian anomalies, communication skills and lower limb nerves."
+ },
+ "usmle/47-loose-ends-part-2.html": {
+  "nav": "Loose ends, part 2",
+  "description": "Organelles, mitosis, the genetic code, DNA repair, lab tools, population genetics, cancer hallmarks, brain vesicles, refractive errors, croup and epiglottitis, salivary and anal disorders, smear and toxin clues, fractures and soft tissue problems, and missed drugs."
  }
 }
