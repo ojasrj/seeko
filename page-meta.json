@@ -327,5 +327,17 @@
  "usmle/26-limb-anatomy.html": {
   "nav": "Limb anatomy",
   "description": "Brachial plexus, where arm and leg nerves get injured, claw hands, rotator cuff, knee ligaments, dermatome landmarks and compartment syndrome."
+ },
+ "usmle/27-bacteriology.html": {
+  "nav": "Bacteriology",
+  "description": "Cell walls and Gram stain, toxins, identification algorithms for cocci and rods, key organisms, mycobacteria, atypicals, spirochetes and zoonoses."
+ },
+ "usmle/28-viruses-fungi-parasites.html": {
+  "nav": "Viruses, fungi and parasites",
+  "description": "Virus families, herpesviruses, hepatitis B serology, the HIV life cycle and drug targets, opportunistic infections, fungi, protozoa and worms."
+ },
+ "usmle/29-immunology-in-depth.html": {
+  "nav": "Immunology",
+  "description": "MHC pathways, T-cell activation and checkpoints, T helper subsets, antibodies, cytokines, complement, hypersensitivity, immunodeficiencies and transplants."
  }
 }

@@ -111,13 +111,11 @@
       "title": "Blood, immune and cancer",
       "icon": "drop",
       "color": "#a93226",
-      "blurb": "Heme and nucleotide metabolism, chemotherapy and immunosuppression.",
+      "blurb": "Immunology in depth, heme and nucleotide metabolism, chemotherapy and immunosuppression.",
       "pages": [
+       "immunology-in-depth",
        "heme-purines-pyrimidines",
        "cancer-drugs-immunosuppressants"
-      ],
-      "soon": [
-       "Immunology in depth"
       ]
      },
      {
@@ -125,13 +123,11 @@
       "title": "Microbiology and infection",
       "icon": "bug",
       "color": "#18794e",
-      "blurb": "Antimicrobials by mechanism, spectrum and toxicity.",
+      "blurb": "Bacteria, viruses, fungi and parasites, then the drugs that treat them.",
       "pages": [
+       "bacteriology",
+       "viruses-fungi-parasites",
        "antimicrobials"
-      ],
-      "soon": [
-       "Bacteria",
-       "Viruses, fungi and parasites"
       ]
      },
      {
@@ -244,12 +240,10 @@
       "color": "#18794e",
       "blurb": "Organisms, host defense and how drugs target them.",
       "pages": [
+       "bacteriology",
+       "viruses-fungi-parasites",
+       "immunology-in-depth",
        "antimicrobials"
-      ],
-      "soon": [
-       "Bacteria",
-       "Viruses, fungi and parasites",
-       "Immunology in depth"
       ]
      },
      {
