@@ -379,5 +379,9 @@
  "usmle/39-hematologic-malignancies-cancer-drugs.html": {
   "nav": "Blood cancers and cancer drugs",
   "description": "Lymphomas, plasma cell disorders, leukemias, myeloproliferative and myelodysplastic disorders, tumor lysis, and chemotherapy, targeted and immune cancer drugs with their toxicities."
+ },
+ "usmle/40-neuropathology.html": {
+  "nav": "Neuropathology",
+  "description": "Stroke territories, intracranial bleeds, aneurysms, headaches, seizures, Parkinson, Huntington, dementias, hydrocephalus, demyelinating and motor neuron disease, neurocutaneous syndromes and brain tumors."
  }
 }

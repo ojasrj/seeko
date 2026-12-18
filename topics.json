@@ -93,7 +93,8 @@
        "neurophysiology",
        "special-senses",
        "autonomic-pharmacology",
-       "cns-pharmacology"
+       "cns-pharmacology",
+       "neuropathology"
       ]
      },
      {
@@ -215,7 +216,8 @@
        "gi-anatomy-pathology",
        "liver-biliary-pancreas-gi-drugs",
        "red-cells-anemia-hemostasis",
-       "hematologic-malignancies-cancer-drugs"
+       "hematologic-malignancies-cancer-drugs",
+       "neuropathology"
       ],
       "soon": [
        "Organ system pathology pages"
