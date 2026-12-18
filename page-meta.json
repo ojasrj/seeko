@@ -339,5 +339,13 @@
  "usmle/29-immunology-in-depth.html": {
   "nav": "Immunology",
   "description": "MHC pathways, T-cell activation and checkpoints, T helper subsets, antibodies, cytokines, complement, hypersensitivity, immunodeficiencies and transplants."
+ },
+ "usmle/30-pregnancy-newborn-development.html": {
+  "nav": "Pregnancy, newborn and development",
+  "description": "Placenta and amniotic fluid, twins, prenatal screening, pregnancy complications, molar pregnancy, the newborn, TORCH, milestones, puberty and aging."
+ },
+ "usmle/31-general-pathology.html": {
+  "nav": "General pathology",
+  "description": "Cell adaptation and injury, necrosis and apoptosis, amyloidosis, inflammation and repair, and neoplasia: oncogenes, carcinogens, tumor markers and paraneoplastic syndromes."
  }
 }

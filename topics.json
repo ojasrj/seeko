@@ -34,7 +34,7 @@
        "respiratory-physiology"
       ],
       "soon": [
-       "Respiratory pathology"
+       "Respiratory pathology and drugs"
       ]
      },
      {
@@ -65,10 +65,8 @@
       "blurb": "Sexual differentiation, the menstrual cycle, pregnancy and reproductive drugs.",
       "pages": [
        "reproductive-physiology",
-       "embryology"
-      ],
-      "soon": [
-       "Pregnancy, newborn and development"
+       "embryology",
+       "pregnancy-newborn-development"
       ]
      },
      {
@@ -137,7 +135,8 @@
       "color": "#0e7c86",
       "blurb": "Metabolism, inheritance, nutrition and molecular biology, with four deep dives.",
       "pages": [
-       "biochemistry-genetics-nutrition"
+       "biochemistry-genetics-nutrition",
+       "general-pathology"
       ]
      },
      {
@@ -192,7 +191,21 @@
        "endocrine-physiology",
        "reproductive-physiology",
        "gi-physiology",
-       "neurophysiology"
+       "neurophysiology",
+       "pregnancy-newborn-development"
+      ]
+     },
+     {
+      "id": "path",
+      "title": "Pathology",
+      "icon": "drop",
+      "color": "#a93226",
+      "blurb": "What goes wrong in each organ system, reasoned from mechanism.",
+      "pages": [
+       "general-pathology"
+      ],
+      "soon": [
+       "Organ system pathology pages"
       ]
      },
      {
@@ -254,7 +267,8 @@
       "blurb": "Psychiatry, development, ethics and communication.",
       "pages": [
        "behavioral-health",
-       "ethics-communication-patient-safety"
+       "ethics-communication-patient-safety",
+       "pregnancy-newborn-development"
       ]
      },
      {
