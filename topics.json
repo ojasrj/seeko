@@ -32,10 +32,8 @@
       "color": "#1d7fa0",
       "blurb": "Lung mechanics, gas exchange, hypoxemia, oxygen carriage and control of breathing.",
       "pages": [
-       "respiratory-physiology"
-      ],
-      "soon": [
-       "Respiratory pathology and drugs"
+       "respiratory-physiology",
+       "respiratory-pathology-pharmacology"
       ]
      },
      {
@@ -204,7 +202,8 @@
       "blurb": "What goes wrong in each organ system, reasoned from mechanism.",
       "pages": [
        "general-pathology",
-       "cardiovascular-pathology"
+       "cardiovascular-pathology",
+       "respiratory-pathology-pharmacology"
       ],
       "soon": [
        "Organ system pathology pages"
@@ -222,7 +221,8 @@
        "antimicrobials",
        "cardiovascular-pharmacology",
        "cancer-drugs-immunosuppressants",
-       "cns-pharmacology"
+       "cns-pharmacology",
+       "respiratory-pathology-pharmacology"
       ]
      },
      {
