@@ -403,5 +403,9 @@
  "usmle/45-thorax-abdomen-pelvis-anatomy.html": {
   "nav": "Thorax, abdomen and pelvis anatomy",
   "description": "Heart surfaces and coronary territories, airways and lungs, diaphragm openings, vertebral landmarks, retroperitoneum, kidneys and ureters, pelvic ligaments, gonadal drainage, erection and ejaculation, pudendal nerve and urethral injuries."
+ },
+ "usmle/46-cross-system-essentials.html": {
+  "nav": "Cross-system essentials",
+  "description": "Gap-filling topics: lac operon, mutation and inheritance terms, nondisjunction, cytoskeleton, lymph node and spleen, culture media, sterilization, ectoparasites, drug interactions, hypothalamic nuclei, appetite hormones, Müllerian anomalies, communication skills and lower limb nerves."
  }
 }

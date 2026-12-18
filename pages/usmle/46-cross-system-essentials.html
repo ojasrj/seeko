@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cross-system essentials and loose ends revision (USMLE Step 1)</title>
+<meta name="claude:search" content="A USMLE Step 1 gap-filler page covering topics that fall between systems: the lac operon, mutation types, microRNA and siRNA, codominance, epistasis and other inheritance terms, aneuploidy and nondisjunction, microarrays, the cytoskeleton (microfilaments, intermediate filaments, microtubules), lymph node and spleen structure, bacterial structures, culture media, sterilization and disinfection, extra parasites and ectoparasites (Trichuris, Brugia, scabies, lice, bed bugs), drug interaction terms (additive, synergistic, permissive, potentiation, antagonism, tachyphylaxis), mixed opioid agonist-antagonists, newer antidepressants, appetite hormones (ghrelin, leptin), hypothalamic and thalamic nuclei, Müllerian duct anomalies, methylmercury and other teratogens, communication skills and difficult patient scenarios, adoption and twin studies, osteoblastoma, common hand, knee and ankle problems, lower limb nerve injuries. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Cross-system essentials and loose ends</h1>
+<p>Page 37 of the USMLE Step 1 series. After building the main pages, I checked every First Aid topic heading against the whole site. This page fills the gaps that turned up: topics that sit between systems or were too small for their own page. Each section points back to the page it belongs with.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#genes">Gene regulation, mutations and inheritance terms</a><a href="#immune">Lymph nodes and spleen</a><a href="#micro">Microbiology odds and ends</a><a href="#pharm">Pharmacology odds and ends</a><a href="#phys">Hypothalamus, thalamus and appetite</a><a href="#embryo">Müllerian anomalies and teratogens</a><a href="#comm">Communication skills and study designs</a><a href="#msk">Bones, joints and nerves of the lower limb</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#genes">Gene regulation, mutations and inheritance terms</a><a href="#immune">Lymph nodes and spleen</a><a href="#micro">Microbiology odds and ends</a><a href="#pharm">Pharmacology odds and ends</a><a href="#phys">Hypothalamus, thalamus and appetite</a><a href="#embryo">Müllerian anomalies and teratogens</a><a href="#comm">Communication skills and study designs</a><a href="#msk">Bones, joints and nerves of the lower limb</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="genes">
+<h2>1. Gene regulation, mutations and inheritance terms</h2>
+<p>Belongs with <a href="https://claude.ai/artifact/2oC3uhVwL1qKsUmhox8bGQ" target="_blank" rel="noopener">molecular and cell biology</a> and <a href="https://claude.ai/artifact/YGRA4Ptr8QSy8sA7i6xw7e" target="_blank" rel="noopener">biochemistry and genetics</a>.</p>
+<figure>
+<svg viewBox="0 0 1000 380" width="100%" role="img" aria-label="The lac operon: E. coli makes lactose enzymes only when lactose is present and glucose is absent"><defs><marker id="mk_x1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs><text x="40" y="40" text-anchor="start" class="small" font-weight="700" style="fill:#a93226">Glucose present (lactose absent or present)</text><rect x="40" y="100" width="920" height="26" rx="6" fill="#d6eaf8" stroke="#5d6d7e"/><rect x="40" y="100" width="140" height="26" fill="#7f8c9b" fill-opacity=".85" stroke="#fff"/><text x="110.0" y="118" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">lacI</text><rect x="200" y="100" width="90" height="26" fill="#c27c0e" fill-opacity=".85" stroke="#fff"/><text x="245.0" y="118" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">CAP site</text><rect x="290" y="100" width="90" height="26" fill="#117a65" fill-opacity=".85" stroke="#fff"/><text x="335.0" y="118" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">promoter</text><rect x="380" y="100" width="90" height="26" fill="#a93226" fill-opacity=".85" stroke="#fff"/><text x="425.0" y="118" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">operator</text><rect x="470" y="100" width="160" height="26" fill="#1d5fa0" fill-opacity=".85" stroke="#fff"/><text x="550.0" y="118" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">lacZ</text><rect x="630" y="100" width="160" height="26" fill="#1d5fa0" fill-opacity=".85" stroke="#fff"/><text x="710.0" y="118" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">lacY</text><rect x="790" y="100" width="170" height="26" fill="#1d5fa0" fill-opacity=".85" stroke="#fff"/><text x="875.0" y="118" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">lacA</text><path d="M395 98 C395 68 455 68 455 98 Z" fill="#a93226"/><text x="425" y="68" text-anchor="middle" class="small" font-weight="700" style="fill:#a93226">repressor</text><path d="M480 142 L940 142" stroke="#bbb" stroke-width="3" stroke-dasharray="6 6"/><text x="700" y="160" text-anchor="middle" class="small" style="fill:#7f8c9b">no lacZYA mRNA</text><text x="40" y="186" text-anchor="start" class="small" style="fill:#7f8c9b">Repressor sits on the operator; little cAMP so CAP is off: almost no transcription</text><text x="40" y="210" text-anchor="start" class="small" font-weight="700" style="fill:#1d5fa0">Lactose present, glucose absent</text><rect x="40" y="270" width="920" height="26" rx="6" fill="#d6eaf8" stroke="#5d6d7e"/><rect x="40" y="270" width="140" height="26" fill="#7f8c9b" fill-opacity=".85" stroke="#fff"/><text x="110.0" y="288" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">lacI</text><rect x="200" y="270" width="90" height="26" fill="#c27c0e" fill-opacity=".85" stroke="#fff"/><text x="245.0" y="288" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">CAP site</text><rect x="290" y="270" width="90" height="26" fill="#117a65" fill-opacity=".85" stroke="#fff"/><text x="335.0" y="288" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">promoter</text><rect x="380" y="270" width="90" height="26" fill="#a93226" fill-opacity=".85" stroke="#fff"/><text x="425.0" y="288" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">operator</text><rect x="470" y="270" width="160" height="26" fill="#1d5fa0" fill-opacity=".85" stroke="#fff"/><text x="550.0" y="288" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">lacZ</text><rect x="630" y="270" width="160" height="26" fill="#1d5fa0" fill-opacity=".85" stroke="#fff"/><text x="710.0" y="288" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">lacY</text><rect x="790" y="270" width="170" height="26" fill="#1d5fa0" fill-opacity=".85" stroke="#fff"/><text x="875.0" y="288" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">lacA</text><ellipse cx="245" cy="260" rx="36" ry="14" fill="#c27c0e"/><text x="245" y="240" text-anchor="middle" class="small" font-weight="700" style="fill:#c27c0e">cAMP-CAP</text><ellipse cx="345" cy="258" rx="44" ry="18" fill="#117a65"/><text x="345" y="263" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">RNA pol</text><path d="M480 312 C600 320 800 304 950 312" stroke="#1d5fa0" stroke-width="4" fill="none"/><text x="700" y="334" text-anchor="middle" class="small" style="fill:#1d5fa0">lacZ (β-galactosidase), lacY (permease), lacA (transacetylase) mRNA</text><path d="M560 240 C580 220 610 220 620 240 Z" fill="#a93226" fill-opacity=".5"/><text x="640" y="236" text-anchor="start" class="small" style="fill:#a93226">repressor + allolactose: released</text><text x="40" y="356" text-anchor="start" class="small" style="fill:#7f8c9b">Allolactose pulls the repressor off; low glucose raises cAMP, cAMP-CAP binds and recruits RNA polymerase: high transcription</text></svg>
+<figcaption>Logic: making lactose enzymes is wasteful unless lactose is around (negative control by the repressor) and glucose, the preferred fuel, is scarce (positive control by cAMP-CAP). Prokaryotic genes for one pathway sit together in one operon and are transcribed as one polycistronic mRNA.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Mutation</th><th>What changes</th><th>Example</th></tr></thead><tbody>
+<tr><td data-l="Mutation"><b>Silent</b></td><td data-l="Changes">New codon codes the same amino acid (often the third base, "wobble")</td><td data-l="Example">Usually no effect</td></tr>
+<tr><td data-l="Mutation"><b>Missense</b></td><td data-l="Changes">Different amino acid (conservative if similar chemistry)</td><td data-l="Example">Sickle cell (glutamate to valine)</td></tr>
+<tr><td data-l="Mutation"><b>Nonsense</b></td><td data-l="Changes">Early stop codon (UAA, UAG, UGA): truncated protein, often destroyed by nonsense-mediated decay</td><td data-l="Example">Some β-thalassemia and Duchenne cases</td></tr>
+<tr><td data-l="Mutation"><b>Frameshift</b></td><td data-l="Changes">Insertion or deletion not a multiple of 3 shifts every codon after it</td><td data-l="Example">Duchenne (vs in-frame Becker), Tay-Sachs</td></tr>
+<tr><td data-l="Mutation"><b>Splice site</b></td><td data-l="Changes">Retained intron or lost exon</td><td data-l="Example">Some β-thalassemias</td></tr>
+<tr><td data-l="Mutation"><b>Transition vs transversion</b></td><td data-l="Changes">Purine to purine (or pyrimidine to pyrimidine) vs purine to pyrimidine</td><td data-l="Example">Transitions are commoner</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th><th>Example</th></tr></thead><tbody>
+<tr><td data-l="Term"><b>MicroRNA</b></td><td data-l="Meaning">Small endogenous RNA that binds partly matching mRNAs and blocks their translation or speeds their decay; one miRNA can silence many genes; abnormal miRNAs act like oncogenes or tumor suppressors</td><td data-l="Example">Cancer biology</td></tr>
+<tr><td data-l="Term"><b>Small interfering RNA</b></td><td data-l="Meaning">Double-stranded RNA (often synthetic) that perfectly matches one mRNA and triggers its cleavage</td><td data-l="Example">Patisiran for transthyretin amyloidosis; research gene knockdown</td></tr>
+<tr><td data-l="Term"><b>Codominance</b></td><td data-l="Meaning">Both alleles are fully expressed in a heterozygote</td><td data-l="Example">AB blood group, α1-antitrypsin alleles, HLA</td></tr>
+<tr><td data-l="Term"><b>Incomplete dominance</b></td><td data-l="Meaning">Heterozygote is intermediate between the two homozygotes</td><td data-l="Example">Familial hypercholesterolemia</td></tr>
+<tr><td data-l="Term"><b>Epistasis</b></td><td data-l="Meaning">One gene's alleles change how another gene shows itself</td><td data-l="Example">Albinism masks hair color genes</td></tr>
+<tr><td data-l="Term"><b>Pleiotropy</b>, <b>locus heterogeneity</b>, <b>allelic heterogeneity</b></td><td data-l="Meaning">One gene affects many traits; mutations in different genes give one phenotype; different mutations in one gene give one phenotype</td><td data-l="Example">PKU; albinism; β-thalassemia</td></tr>
+<tr><td data-l="Term"><b>Aneuploidy</b></td><td data-l="Meaning">Gain or loss of whole chromosomes (not a multiple of the full set) from nondisjunction</td><td data-l="Example">Trisomy 21, 18, 13; Turner (45,X)</td></tr>
+<tr><td data-l="Term"><b>Microarrays</b></td><td data-l="Meaning">Thousands of DNA probes on a chip: labeled sample DNA or cDNA binds where it matches; measures gene expression or finds copy number changes and SNPs</td><td data-l="Example">Detecting microdeletions</td></tr>
+</tbody></table></div>
+<figure>
+<svg viewBox="0 0 1000 380" width="100%" role="img" aria-label="Nondisjunction: an error in meiosis I or meiosis II gives gametes with an extra or missing chromosome"><defs><marker id="mk_x3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs><text x="250" y="24" text-anchor="middle" class="hd" font-weight="700">Error in meiosis I</text><circle cx="250" cy="70" r="34" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><rect x="228.0" y="56" width="8" height="28" rx="4" fill="#1d5fa0"/><rect x="240.0" y="56" width="8" height="28" rx="4" fill="#1d5fa0"/><rect x="252.0" y="56" width="8" height="28" rx="4" fill="#c0392b"/><rect x="264.0" y="56" width="8" height="28" rx="4" fill="#c0392b"/><circle cx="150" cy="170" r="30" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><rect x="128.0" y="156" width="8" height="28" rx="4" fill="#1d5fa0"/><rect x="140.0" y="156" width="8" height="28" rx="4" fill="#1d5fa0"/><rect x="152.0" y="156" width="8" height="28" rx="4" fill="#c0392b"/><rect x="164.0" y="156" width="8" height="28" rx="4" fill="#c0392b"/><circle cx="350" cy="170" r="30" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><path d="M230 100 L160 140" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><path d="M270 100 L340 140" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><path d="M150 200 L100 250" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><circle cx="100" cy="280" r="26" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><rect x="90.0" y="266" width="8" height="28" rx="4" fill="#1d5fa0"/><rect x="102.0" y="266" width="8" height="28" rx="4" fill="#c0392b"/><text x="100" y="330" text-anchor="middle" class="small" font-weight="700" style="fill:#a93226">n+1</text><path d="M150 200 L200 250" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><circle cx="200" cy="280" r="26" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><rect x="190.0" y="266" width="8" height="28" rx="4" fill="#1d5fa0"/><rect x="202.0" y="266" width="8" height="28" rx="4" fill="#c0392b"/><text x="200" y="330" text-anchor="middle" class="small" font-weight="700" style="fill:#a93226">n+1</text><path d="M350 200 L300 250" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><circle cx="300" cy="280" r="26" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><text x="300" y="330" text-anchor="middle" class="small" font-weight="700" style="fill:#a93226">n−1</text><path d="M350 200 L400 250" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><circle cx="400" cy="280" r="26" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><text x="400" y="330" text-anchor="middle" class="small" font-weight="700" style="fill:#a93226">n−1</text><text x="750" y="24" text-anchor="middle" class="hd" font-weight="700">Error in meiosis II</text><circle cx="750" cy="70" r="34" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><rect x="728.0" y="56" width="8" height="28" rx="4" fill="#1d5fa0"/><rect x="740.0" y="56" width="8" height="28" rx="4" fill="#1d5fa0"/><rect x="752.0" y="56" width="8" height="28" rx="4" fill="#c0392b"/><rect x="764.0" y="56" width="8" height="28" rx="4" fill="#c0392b"/><circle cx="650" cy="170" r="30" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><rect x="640.0" y="156" width="8" height="28" rx="4" fill="#1d5fa0"/><rect x="652.0" y="156" width="8" height="28" rx="4" fill="#1d5fa0"/><circle cx="850" cy="170" r="30" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><rect x="840.0" y="156" width="8" height="28" rx="4" fill="#c0392b"/><rect x="852.0" y="156" width="8" height="28" rx="4" fill="#c0392b"/><path d="M730 100 L660 140" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><path d="M770 100 L840 140" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><path d="M650 200 L600 250" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><circle cx="600" cy="280" r="26" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><rect x="596.0" y="266" width="8" height="28" rx="4" fill="#1d5fa0"/><text x="600" y="330" text-anchor="middle" class="small" font-weight="700" style="fill:#18794e">n</text><path d="M650 200 L700 250" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><circle cx="700" cy="280" r="26" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><rect x="696.0" y="266" width="8" height="28" rx="4" fill="#1d5fa0"/><text x="700" y="330" text-anchor="middle" class="small" font-weight="700" style="fill:#18794e">n</text><path d="M850 200 L800 250" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><circle cx="800" cy="280" r="26" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><rect x="790.0" y="266" width="8" height="28" rx="4" fill="#c0392b"/><rect x="802.0" y="266" width="8" height="28" rx="4" fill="#c0392b"/><text x="800" y="330" text-anchor="middle" class="small" font-weight="700" style="fill:#a93226">n+1</text><path d="M850 200 L900 250" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_x3)" stroke-linecap="round"/><circle cx="900" cy="280" r="26" fill="#fdfefe" stroke="#7f8c9b" stroke-width="1.5"/><text x="900" y="330" text-anchor="middle" class="small" font-weight="700" style="fill:#a93226">n−1</text><text x="250" y="360" text-anchor="middle" class="small" style="fill:#7f8c9b">all four gametes abnormal; trisomies carry both parental homologs</text><text x="750" y="360" text-anchor="middle" class="small" style="fill:#7f8c9b">half normal; extra chromosome is two copies of one homolog</text></svg>
+<figcaption>Most trisomy 21 comes from maternal meiosis I nondisjunction, which rises with maternal age because oocytes wait in meiosis I for decades.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Cytoskeleton</th><th>Structure</th><th>Clinical links</th></tr></thead><tbody>
+<tr><td data-l="Element"><b>Microfilaments</b></td><td data-l="Structure">Actin; muscle contraction, cell movement, microvilli, cytokinesis, adherens junctions</td><td data-l="Links">Wiskott-Aldrich (actin regulation)</td></tr>
+<tr><td data-l="Element"><b>Intermediate filaments</b></td><td data-l="Structure">Structural; type marks the cell of origin in tumors (immunohistochemistry)</td><td data-l="Links">Vimentin (mesenchyme), desmin (muscle), cytokeratin (epithelium), GFAP (glia), neurofilaments (neurons), lamins (nucleus)</td></tr>
+<tr><td data-l="Element"><b>Microtubules</b></td><td data-l="Structure">Hollow tubes of α and β tubulin heterodimers (13 protofilaments); mitotic spindle, cilia and flagella (9+2), axon transport by dynein (toward the cell center, retrograde) and kinesin (outward, anterograde)</td><td data-l="Links">Drugs: vincristine, vinblastine, paclitaxel, colchicine, griseofulvin, mebendazole. Kartagener (dynein arm defect): infertility, bronchiectasis, situs inversus</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="immune" class="band">
+<h2>2. Lymph nodes and spleen</h2>
+<p>Belongs with <a href="https://claude.ai/artifact/NFqBoYhk3kUDWfNUVfTTVf" target="_blank" rel="noopener">immunology</a>.</p>
+<figure>
+<svg viewBox="0 0 1000 400" width="100%" role="img" aria-label="Where B and T cells live: lymph node and spleen"><path d="M60 200 C60 50 420 50 420 200 C420 350 60 350 60 200 Z" fill="#fdebd0" stroke="#ca6f1e" stroke-width="2"/><path d="M100 200 C100 100 380 100 380 200 C380 300 100 300 100 200 Z" fill="#d6eaf8" stroke="#2e86c1" stroke-dasharray="5 4"/><ellipse cx="240" cy="210" rx="60" ry="40" fill="#e8daef" stroke="#7d3c98"/><circle cx="390" cy="200" r="18" fill="#f5b041" stroke="#ca6f1e"/><circle cx="390" cy="200" r="8" fill="#fdebd0"/><circle cx="355" cy="267" r="18" fill="#f5b041" stroke="#ca6f1e"/><circle cx="355" cy="267" r="8" fill="#fdebd0"/><circle cx="266" cy="303" r="18" fill="#f5b041" stroke="#ca6f1e"/><circle cx="266" cy="303" r="8" fill="#fdebd0"/><circle cx="165" cy="291" r="18" fill="#f5b041" stroke="#ca6f1e"/><circle cx="165" cy="291" r="8" fill="#fdebd0"/><circle cx="99" cy="236" r="18" fill="#f5b041" stroke="#ca6f1e"/><circle cx="99" cy="236" r="8" fill="#fdebd0"/><circle cx="99" cy="164" r="18" fill="#f5b041" stroke="#ca6f1e"/><circle cx="99" cy="164" r="8" fill="#fdebd0"/><circle cx="165" cy="109" r="18" fill="#f5b041" stroke="#ca6f1e"/><circle cx="165" cy="109" r="8" fill="#fdebd0"/><circle cx="266" cy="97" r="18" fill="#f5b041" stroke="#ca6f1e"/><circle cx="266" cy="97" r="8" fill="#fdebd0"/><circle cx="355" cy="133" r="18" fill="#f5b041" stroke="#ca6f1e"/><circle cx="355" cy="133" r="8" fill="#fdebd0"/><text x="240" y="30" text-anchor="middle" class="hd" font-weight="700">Lymph node</text><text x="240" y="215" text-anchor="middle" class="small" font-weight="700" style="fill:#7d3c98">medulla</text><text x="240" y="150" text-anchor="middle" class="small" font-weight="700" style="fill:#2e86c1">paracortex: T cells</text><text x="240" y="375" text-anchor="middle" class="small" font-weight="700" style="fill:#ca6f1e">cortex follicles: B cells (germinal centers)</text><text x="500" y="40" text-anchor="start" class="small" font-weight="700" style="fill:#1d5fa0">Follicles (cortex)</text><text x="500" y="60" text-anchor="start" class="small">B cells; germinal centers form when activated;</text><text x="500" y="78" text-anchor="start" class="small">poorly developed in X-linked agammaglobulinemia</text><text x="500" y="112" text-anchor="start" class="small" font-weight="700" style="fill:#1d5fa0">Paracortex</text><text x="500" y="132" text-anchor="start" class="small">T cells and high endothelial venules where</text><text x="500" y="150" text-anchor="start" class="small">lymphocytes enter; underdeveloped in DiGeorge;</text><text x="500" y="168" text-anchor="start" class="small">expands in viral infections</text><text x="500" y="202" text-anchor="start" class="small" font-weight="700" style="fill:#1d5fa0">Medulla</text><text x="500" y="222" text-anchor="start" class="small">cords (plasma cells) and sinuses (macrophages)</text><text x="500" y="240" text-anchor="start" class="small">drain lymph out through the efferent vessel</text><text x="500" y="274" text-anchor="start" class="small" font-weight="700" style="fill:#1d5fa0">Spleen white pulp</text><text x="500" y="294" text-anchor="start" class="small">T cells around arterioles (PALS) and B cells in</text><text x="500" y="312" text-anchor="start" class="small">follicles; marginal zone traps blood antigens</text><text x="500" y="346" text-anchor="start" class="small" font-weight="700" style="fill:#1d5fa0">Spleen red pulp</text><text x="500" y="366" text-anchor="start" class="small">sinusoids where macrophages remove old red cells</text><text x="500" y="384" text-anchor="start" class="small">and encapsulated bacteria (lost in asplenia)</text></svg>
+<figcaption>After splenectomy: Howell-Jolly bodies, target cells and thrombocytosis on the smear, and lifelong risk from encapsulated bacteria (vaccinate against pneumococcus, meningococcus and Hib).</figcaption>
+</figure>
+</section>
+
+<section id="micro" class="band">
+<h2>3. Microbiology odds and ends</h2>
+<p>Belongs with <a href="https://claude.ai/artifact/Nmo11oj8cneikgWPe4RSvz" target="_blank" rel="noopener">bacteriology</a> and <a href="https://claude.ai/artifact/AC17hG2q4qq11id8hSvwbZ" target="_blank" rel="noopener">viruses, fungi and parasites</a>.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Structure</th><th>Job</th></tr></thead><tbody>
+<tr><td data-l="Structure"><b>Flagellum</b></td><td data-l="Job">Motility (H antigen); Proteus swarming, Salmonella, Vibrio</td></tr>
+<tr><td data-l="Structure"><b>Pilus (fimbria)</b></td><td data-l="Job">Attachment to host cells (E. coli P fimbriae in the urinary tract, gonococcal pili with antigenic variation); sex pilus transfers plasmids in conjugation</td></tr>
+<tr><td data-l="Structure"><b>Capsule</b></td><td data-l="Job">Blocks phagocytosis; antibody plus complement opsonize it; basis of conjugate vaccines</td></tr>
+<tr><td data-l="Structure"><b>Biofilm</b></td><td data-l="Job">Slime on devices and damaged tissue that shields bacteria from antibiotics (S. epidermidis on catheters, Pseudomonas in cystic fibrosis, viridans strep on valves, dental plaque)</td></tr>
+<tr><td data-l="Structure"><b>Spores</b></td><td data-l="Job">Dormant, heat-resistant forms (Bacillus, Clostridium) killed only by autoclaving</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Organism</th><th>Culture medium</th></tr></thead><tbody>
+<tr><td data-l="Organism"><b>H. influenzae</b></td><td data-l="Medium">Chocolate agar with factors V (NAD) and X (hematin); or grows around S. aureus on blood agar (satellite growth)</td></tr>
+<tr><td data-l="Organism"><b>N. gonorrhoeae, N. meningitidis</b></td><td data-l="Medium">Thayer-Martin agar (antibiotics suppress normal flora)</td></tr>
+<tr><td data-l="Organism"><b>Bordetella pertussis</b></td><td data-l="Medium">Bordet-Gengou or Regan-Lowe agar</td></tr>
+<tr><td data-l="Organism"><b>Corynebacterium diphtheriae</b></td><td data-l="Medium">Tellurite agar (black colonies), Loeffler medium</td></tr>
+<tr><td data-l="Organism"><b>M. tuberculosis</b></td><td data-l="Medium">Löwenstein-Jensen agar or liquid broth (slow, weeks)</td></tr>
+<tr><td data-l="Organism"><b>Mycoplasma pneumoniae</b></td><td data-l="Medium">Eaton agar (needs cholesterol)</td></tr>
+<tr><td data-l="Organism"><b>Lactose fermenters</b></td><td data-l="Medium">MacConkey agar (pink colonies); E. coli shows a green sheen on eosin-methylene blue</td></tr>
+<tr><td data-l="Organism"><b>Legionella</b></td><td data-l="Medium">Buffered charcoal yeast extract with iron and cysteine</td></tr>
+<tr><td data-l="Organism"><b>Fungi</b></td><td data-l="Medium">Sabouraud agar</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Sterilization or disinfection</th><th>Mechanism</th><th>Kills spores?</th></tr></thead><tbody>
+<tr><td data-l="Method"><b>Autoclave</b></td><td data-l="Mechanism">Steam under pressure (121°C) denatures proteins</td><td data-l="Spores">Yes (not prions reliably)</td></tr>
+<tr><td data-l="Method"><b>Alcohols</b></td><td data-l="Mechanism">Disrupt membranes, denature proteins</td><td data-l="Spores">No (so wash hands with soap for C. difficile)</td></tr>
+<tr><td data-l="Method"><b>Chlorhexidine</b></td><td data-l="Mechanism">Disrupts membranes</td><td data-l="Spores">No</td></tr>
+<tr><td data-l="Method"><b>Hydrogen peroxide</b></td><td data-l="Mechanism">Free radical oxidation</td><td data-l="Spores">Yes</td></tr>
+<tr><td data-l="Method"><b>Iodine and iodophors</b></td><td data-l="Mechanism">Halogenation of proteins and nucleic acids</td><td data-l="Spores">Yes</td></tr>
+<tr><td data-l="Method"><b>Sodium hypochlorite (bleach)</b></td><td data-l="Mechanism">Oxidizes and denatures proteins</td><td data-l="Spores">Yes</td></tr>
+<tr><td data-l="Method"><b>Quaternary amines</b></td><td data-l="Mechanism">Disrupt membranes</td><td data-l="Spores">No</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Parasite</th><th>Clues</th><th>Treatment</th></tr></thead><tbody>
+<tr><td data-l="Parasite"><b>Trichuris trichiura</b> (whipworm)</td><td data-l="Clues">Eggs swallowed; diarrhea, rectal prolapse in children</td><td data-l="Treatment">Albendazole, mebendazole</td></tr>
+<tr><td data-l="Parasite"><b>Brugia malayi</b>, <b>Wuchereria bancrofti</b></td><td data-l="Clues">Mosquito-borne filariae block lymphatics: elephantiasis</td><td data-l="Treatment">Diethylcarbamazine</td></tr>
+<tr><td data-l="Parasite"><b>Sarcoptes scabiei</b> (scabies)</td><td data-l="Clues">Mites burrow in skin: intensely itchy burrows in finger webs, wrists, waistline, worse at night; spreads by close contact</td><td data-l="Treatment">Permethrin cream for patient and contacts, oral ivermectin; wash bedding</td></tr>
+<tr><td data-l="Parasite"><b>Pediculus humanus</b>, <b>Pthirus pubis</b> (lice)</td><td data-l="Clues">Head lice (nits on hair shafts in children), body lice (live in clothing; carry epidemic typhus, trench fever), pubic lice</td><td data-l="Treatment">Permethrin, malathion, ivermectin lotion; nit combing</td></tr>
+<tr><td data-l="Parasite"><b>Cimex</b> (bed bugs)</td><td data-l="Clues">Itchy bites in lines or clusters ("breakfast, lunch and dinner") on exposed skin; hide in mattresses</td><td data-l="Treatment">Symptomatic; professional extermination</td></tr>
+</tbody></table></div>
+<p><b>Bunyaviruses</b> (now several families): segmented negative-sense RNA viruses spread by arthropods or rodents. Hantavirus (rodent droppings: hemorrhagic fever with kidney failure, or pulmonary syndrome in the US Southwest), California encephalitis, sandfly fever, Crimean-Congo hemorrhagic fever.</p>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="pharm" class="band">
+<h2>4. Pharmacology odds and ends</h2>
+<p>Belongs with <a href="https://claude.ai/artifact/T3bBpYAKruUh6eGtaLhXAq" target="_blank" rel="noopener">pharmacology principles</a> and <a href="https://claude.ai/artifact/JxeC7DUmpFronfzwQ2EAPE" target="_blank" rel="noopener">CNS pharmacology</a>.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Interaction</th><th>Meaning</th><th>Example</th></tr></thead><tbody>
+<tr><td data-l="Term"><b>Additive</b></td><td data-l="Meaning">Combined effect equals the sum (2 + 2 = 4)</td><td data-l="Example">Aspirin plus acetaminophen</td></tr>
+<tr><td data-l="Term"><b>Synergistic</b></td><td data-l="Meaning">Combined effect is greater than the sum (2 + 2 = 6)</td><td data-l="Example">Benzodiazepines plus alcohol; β-lactam plus aminoglycoside</td></tr>
+<tr><td data-l="Term"><b>Permissive</b></td><td data-l="Meaning">One drug or hormone is needed for another to work fully</td><td data-l="Example">Cortisol lets catecholamines constrict vessels</td></tr>
+<tr><td data-l="Term"><b>Potentiation</b></td><td data-l="Meaning">A drug with no effect of its own boosts another</td><td data-l="Example">Clavulanate with amoxicillin</td></tr>
+<tr><td data-l="Term"><b>Antagonistic</b></td><td data-l="Meaning">Combined effect is less than either alone</td><td data-l="Example">Bacteriostatic plus bactericidal antibiotic; naloxone with morphine</td></tr>
+<tr><td data-l="Term"><b>Tachyphylaxis</b></td><td data-l="Meaning">Rapid loss of response to repeated doses (receptor desensitization or depleted stores)</td><td data-l="Example">Nitrates, ephedrine, nasal decongestants</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Notes</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Butorphanol, nalbuphine</b></td><td data-l="Mechanism">κ-opioid agonists and partial μ agonists (mixed agonist-antagonists)</td><td data-l="Notes">Pain, labor and migraine (butorphanol); less respiratory depression; can precipitate withdrawal in people dependent on full agonists; overdose not easily reversed by naloxone</td></tr>
+<tr><td data-l="Drug"><b>Buprenorphine</b></td><td data-l="Mechanism">High-affinity partial μ agonist</td><td data-l="Notes">Opioid use disorder; ceiling on respiratory depression</td></tr>
+<tr><td data-l="Drug"><b>Vilazodone</b></td><td data-l="Mechanism">SSRI plus 5-HT1A partial agonist</td><td data-l="Notes">Depression; GI upset, serotonin syndrome risk</td></tr>
+<tr><td data-l="Drug"><b>Vortioxetine</b></td><td data-l="Mechanism">Serotonin reuptake inhibitor plus multiple 5-HT receptor actions</td><td data-l="Notes">Depression; nausea, sexual dysfunction</td></tr>
+<tr><td data-l="Drug"><b>Smoking cessation</b></td><td data-l="Mechanism">Nicotine replacement; varenicline (partial nicotinic agonist); bupropion (NE and dopamine reuptake inhibitor)</td><td data-l="Notes">Varenicline: vivid dreams; bupropion: lowers seizure threshold (avoid in bulimia, anorexia)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="phys" class="band">
+<h2>5. Hypothalamus, thalamus and appetite</h2>
+<p>Belongs with <a href="https://claude.ai/artifact/5mAignsRFGNQa6vpa2StjW" target="_blank" rel="noopener">neuroanatomy</a> and <a href="https://claude.ai/artifact/QW13dk33frw8bW1M2eaWDr" target="_blank" rel="noopener">endocrine physiology</a>.</p>
+<div class="two">
+<div class="box"><b>Hypothalamic nuclei</b><br><b>Lateral</b>: hunger (destroyed: anorexia, starvation; stimulated by ghrelin, inhibited by leptin). <b>Ventromedial</b>: satiety (destroyed: obesity, as in craniopharyngioma; stimulated by leptin). <b>Anterior</b>: cooling, parasympathetic ("A/C"). <b>Posterior</b>: heating, sympathetic. <b>Suprachiasmatic</b>: circadian rhythm (receives retinal input). <b>Supraoptic and paraventricular</b>: ADH and oxytocin. <b>Preoptic</b>: thermoregulation, sexual behavior, GnRH. <b>Arcuate</b>: GnRH, dopamine (inhibits prolactin), GHRH.</div>
+<div class="box"><b>Thalamic relay nuclei</b><br><b>VPL</b>: body sensation (spinothalamic, dorsal columns). <b>VPM</b>: face sensation and taste (trigeminal). <b>LGN</b>: vision (lateral = light). <b>MGN</b>: hearing (medial = music). <b>VA and VL</b>: motor (basal ganglia, cerebellum). Thalamic stroke can cause contralateral sensory loss followed by severe pain (Dejerine-Roussy).</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Appetite signal</th><th>Source</th><th>Effect</th></tr></thead><tbody>
+<tr><td data-l="Signal"><b>Ghrelin</b></td><td data-l="Source">Stomach, rises before meals and with sleep deprivation</td><td data-l="Effect">Hunger, growth hormone release; high in Prader-Willi (hyperphagia)</td></tr>
+<tr><td data-l="Signal"><b>Leptin</b></td><td data-l="Source">Fat cells, proportional to fat mass</td><td data-l="Effect">Satiety; leptin gene or receptor mutations cause severe obesity; low leptin in starvation and amenorrhea in athletes</td></tr>
+<tr><td data-l="Signal"><b>Endocannabinoids</b></td><td data-l="Source">Brain and periphery</td><td data-l="Effect">Increase appetite (the "munchies" with cannabis)</td></tr>
+<tr><td data-l="Signal"><b>GLP-1, PYY, CCK</b></td><td data-l="Source">Gut after meals</td><td data-l="Effect">Satiety; GLP-1 agonists for diabetes and obesity</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Pupil size.</b> <b>Mydriasis</b> (dilation) comes from the sympathetic dilator muscle (α1) or loss of the parasympathetic sphincter (CN III palsy, muscarinic blockers such as atropine and tropicamide). <b>Miosis</b> comes from the parasympathetic sphincter (M3; opioids, pilocarpine, organophosphates) or loss of sympathetic tone (Horner syndrome).</div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="embryo" class="band">
+<h2>6. Müllerian anomalies and teratogens</h2>
+<p>Belongs with <a href="https://claude.ai/artifact/4vuXPNgrPLaQMvn6ZESRFE" target="_blank" rel="noopener">embryology</a>.</p>
+<figure>
+<svg viewBox="0 0 1000 250" width="100%" role="img" aria-label="Müllerian duct anomalies: the paired ducts fail to fuse, or the wall between them fails to dissolve"><path d="M50 40 C50 25 150 25 150 40 L140 120 C130 140 70 140 60 120 Z" fill="#e8a0a8" stroke="#b0545f" stroke-width="2"/><path d="M70 45 L130 45 L100 125 Z" fill="#fbe3e6"/><text x="100" y="180" text-anchor="middle" class="small" font-weight="700">Normal</text><text x="100" y="200" text-anchor="middle" class="small" style="fill:#7f8c9b">fused, septum resorbed</text><path d="M250 40 C250 25 350 25 350 40 L340 120 C330 140 270 140 260 120 Z" fill="#e8a0a8" stroke="#b0545f" stroke-width="2"/><path d="M270 45 L330 45 L300 125 Z" fill="#fbe3e6"/><path d="M300 45 L300 110" stroke="#b0545f" stroke-width="6"/><text x="300" y="180" text-anchor="middle" class="small" font-weight="700">Septate uterus</text><text x="300" y="200" text-anchor="middle" class="small" style="fill:#7f8c9b">septum not resorbed;</text><text x="300" y="218" text-anchor="middle" class="small" style="fill:#7f8c9b">commonest; miscarriage</text><path d="M440 30 C440 15 490 15 494 50 C498 30 502 30 506 50 C510 15 560 15 560 30 L540 120 C530 140 470 140 460 120 Z" fill="#e8a0a8" stroke="#b0545f" stroke-width="2"/><path d="M460 40 L488 60 L500 125 Z M540 40 L512 60 L500 125 Z" fill="#fbe3e6"/><text x="500" y="180" text-anchor="middle" class="small" font-weight="700">Bicornuate</text><text x="500" y="200" text-anchor="middle" class="small" style="fill:#7f8c9b">incomplete fusion; heart-shaped;</text><text x="500" y="218" text-anchor="middle" class="small" style="fill:#7f8c9b">preterm labor, malpresentation</text><path d="M638 35 C638 20 688 20 688 35 L682 150 L644 150 Z" fill="#e8a0a8" stroke="#b0545f" stroke-width="2"/><path d="M712 35 C712 20 762 20 762 35 L756 150 L718 150 Z" fill="#e8a0a8" stroke="#b0545f" stroke-width="2"/><text x="700" y="180" text-anchor="middle" class="small" font-weight="700">Uterus didelphys</text><text x="700" y="200" text-anchor="middle" class="small" style="fill:#7f8c9b">no fusion: two uteri,</text><text x="700" y="218" text-anchor="middle" class="small" style="fill:#7f8c9b">two cervices</text><path d="M860 120 L940 120" stroke="#b0545f" stroke-width="2" stroke-dasharray="5 4"/><text x="900" y="90" text-anchor="middle" class="small" fill="#7f8c9b">no uterus or</text><text x="900" y="106" text-anchor="middle" class="small" fill="#7f8c9b">upper vagina</text><text x="900" y="180" text-anchor="middle" class="small" font-weight="700">Müllerian agenesis</text><text x="900" y="200" text-anchor="middle" class="small" style="fill:#7f8c9b">primary amenorrhea, normal</text><text x="900" y="218" text-anchor="middle" class="small" style="fill:#7f8c9b">breasts and ovaries (MRKH)</text></svg>
+<figcaption>Müllerian agenesis (Mayer-Rokitansky-Küster-Hauser) gives a 46,XX girl with normal ovaries, normal breasts and pubic hair, but no uterus: primary amenorrhea. Compare androgen insensitivity: also no uterus, but 46,XY, testes and scant pubic hair.</figcaption>
+</figure>
+<p><b>Methylmercury</b> from contaminated fish (shark, swordfish, king mackerel, tilefish) crosses the placenta and damages the developing brain: cerebral palsy-like disorder, intellectual disability, deafness and blindness. Pregnant people should limit high-mercury fish. Other environmental teratogens: alcohol, cigarette smoke (low birth weight), vitamin A excess, X-rays.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Urachal remnant</th><th>Clue</th></tr></thead><tbody>
+<tr><td data-l="Remnant"><b>Patent urachus</b></td><td data-l="Clue">Urine leaks from the umbilicus</td></tr>
+<tr><td data-l="Remnant"><b>Urachal cyst</b></td><td data-l="Clue">Fluid-filled cyst between umbilicus and bladder; can become infected</td></tr>
+<tr><td data-l="Remnant"><b>Vesicourachal diverticulum</b></td><td data-l="Clue">Outpouching of the bladder dome; urachal adenocarcinoma risk</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="comm" class="band">
+<h2>7. Communication skills and study designs</h2>
+<p>Belongs with <a href="https://claude.ai/artifact/4WEHn1kiwM3UmGijbpNvch" target="_blank" rel="noopener">ethics and communication</a> and <a href="https://claude.ai/artifact/W6jsndFdVqDUhXCNANZiU8" target="_blank" rel="noopener">epidemiology</a>.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Skill</th><th>What it looks like</th></tr></thead><tbody>
+<tr><td data-l="Skill"><b>Agenda setting</b></td><td data-l="Looks">"What would you like to cover today?" Then agree on priorities together</td></tr>
+<tr><td data-l="Skill"><b>Open-ended questions</b></td><td data-l="Looks">Start broad ("Tell me about the pain"), then narrow</td></tr>
+<tr><td data-l="Skill"><b>Reflection</b>, <b>validation</b></td><td data-l="Looks">Name the emotion you hear and normalize it ("It makes sense you'd feel scared")</td></tr>
+<tr><td data-l="Skill"><b>Recapitulation</b></td><td data-l="Looks">Summarize what you heard so the patient can correct you</td></tr>
+<tr><td data-l="Skill"><b>Partnership</b>, <b>legitimization</b>, <b>respect</b>, <b>support</b></td><td data-l="Looks">"Let's work on this together"; acknowledge concerns are valid; praise efforts; offer continued help (the NURSE and PEARLS tools)</td></tr>
+<tr><td data-l="Skill"><b>Teach-back</b></td><td data-l="Looks">Ask the patient to explain the plan in their own words</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Difficult situation</th><th>Best response</th></tr></thead><tbody>
+<tr><td data-l="Situation"><b>Patient wants an unnecessary test or drug</b></td><td data-l="Response">Explore why they want it and their underlying worry, explain the reasoning; you are not obliged to provide it</td></tr>
+<tr><td data-l="Situation"><b>Terminally ill patient asks for help to die</b></td><td data-l="Response">Explore the reasons (pain, depression, fear of being a burden), optimize symptom control, offer palliative care; follow local law</td></tr>
+<tr><td data-l="Situation"><b>Patient says you are attractive or asks you out</b></td><td data-l="Response">Set a clear professional boundary, use a chaperone, keep caring for the patient if possible; romantic relationships with patients are never acceptable</td></tr>
+<tr><td data-l="Situation"><b>Angry or upset patient</b></td><td data-l="Response">Acknowledge the emotion, listen, apologize for their experience without blaming others, focus on next steps</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Separating genes from environment.</b> <b>Twin studies</b> compare concordance in identical (monozygotic) vs fraternal (dizygotic) twins: a trait more concordant in identical twins is more heritable. <b>Adoption studies</b> compare adopted children with their biological vs adoptive parents: resemblance to biological parents points to genes, to adoptive parents to environment.</div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="msk" class="band">
+<h2>8. Bones, joints and nerves of the lower limb</h2>
+<p>Belongs with <a href="https://claude.ai/artifact/4Cy3YqbedA3Ft18D3iobgK" target="_blank" rel="noopener">limb anatomy</a> and <a href="https://claude.ai/artifact/5K7z2L3YqKemMkybCruMxC" target="_blank" rel="noopener">bones and joints</a>.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Nerve</th><th>Injury</th><th>Deficit</th></tr></thead><tbody>
+<tr><td data-l="Nerve"><b>Iliohypogastric</b> (T12 to L1)</td><td data-l="Injury">Abdominal surgery</td><td data-l="Deficit">Burning or numbness over the suprapubic area and lateral gluteal skin</td></tr>
+<tr><td data-l="Nerve"><b>Ilioinguinal</b></td><td data-l="Injury">Hernia repair</td><td data-l="Deficit">Numbness of the medial upper thigh, base of penis or mons and labia</td></tr>
+<tr><td data-l="Nerve"><b>Genitofemoral</b> (L1 to L2)</td><td data-l="Injury">Laparoscopic surgery</td><td data-l="Deficit">Reduced sensation of the scrotum or labia majora and medial thigh; lost cremasteric reflex</td></tr>
+<tr><td data-l="Nerve"><b>Lateral femoral cutaneous</b></td><td data-l="Injury">Tight clothing, obesity, pregnancy (meralgia paresthetica)</td><td data-l="Deficit">Numbness and burning of the anterolateral thigh, no weakness</td></tr>
+<tr><td data-l="Nerve"><b>Obturator</b> (L2 to L4)</td><td data-l="Injury">Pelvic surgery</td><td data-l="Deficit">Medial thigh numbness, weak hip adduction</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Condition</th><th>Clues</th></tr></thead><tbody>
+<tr><td data-l="Condition"><b>Ankle sprain</b></td><td data-l="Clues">Commonest is an inversion injury tearing the <b>anterior talofibular ligament</b> (weakest), then the calcaneofibular ligament. High ankle sprains tear the tibiofibular syndesmosis</td></tr>
+<tr><td data-l="Condition"><b>Patellofemoral pain syndrome</b></td><td data-l="Clues">Anterior knee pain in young athletes, worse going downstairs or after sitting long ("theater sign"); overuse</td></tr>
+<tr><td data-l="Condition"><b>Osteoblastoma</b></td><td data-l="Clues">Like osteoid osteoma but larger (over 2 cm), in the vertebrae, pain not relieved by NSAIDs</td></tr>
+<tr><td data-l="Condition"><b>Trigger finger</b>, <b>Dupuytren contracture</b></td><td data-l="Clues">Flexor tendon catches in its sheath, the finger locks then snaps straight; palmar fascia thickens and pulls the 4th and 5th fingers into flexion (older men, alcohol, diabetes)</td></tr>
+</tbody></table></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["E. coli grows in a medium containing both glucose and lactose. Which best describes lac operon activity?",["High, because lactose releases the repressor","Low, because low cAMP leaves CAP inactive","High, because CAP is active","Low, because allolactose binds the operator","High, because glucose induces it"],1,"With glucose present, cAMP is low and CAP cannot recruit RNA polymerase, so transcription stays low even though lactose removes the repressor."],
+q2:["A tumor biopsy stains strongly for desmin. What is the most likely cell of origin?",["Epithelial","Muscle","Glial","Neuronal","Mesenchymal fibroblast"],1,"Desmin is the intermediate filament of muscle cells; keratin marks epithelium, GFAP glia, vimentin mesenchyme."],
+q3:["A nurse caring for a patient with C. difficile cleans her hands with alcohol gel. Why is this inadequate?",["Alcohol does not kill vegetative bacteria","Alcohol does not kill spores","Alcohol inactivates the toxin","Alcohol damages skin","Alcohol is too slow"],1,"Clostridioides difficile forms spores, which resist alcohol; soap and water physically remove them and bleach kills them on surfaces."],
+q4:["A patient dependent on heroin is given butorphanol for pain and develops sweating, yawning and diarrhea. Why?",["Butorphanol is a full μ agonist","Butorphanol is a mixed agonist-antagonist that displaces heroin from μ receptors","Allergic reaction","Serotonin syndrome","Butorphanol inhibits CYP2D6"],1,"Mixed agonist-antagonists act as partial agonists at μ receptors, so in a dependent patient they lower μ stimulation and precipitate withdrawal."],
+q5:["A child with a craniopharyngioma becomes very hungry and gains weight rapidly. Which nucleus is damaged?",["Lateral hypothalamus","Ventromedial hypothalamus","Suprachiasmatic","Supraoptic","Anterior hypothalamus"],1,"The ventromedial nucleus mediates satiety; damage leaves hunger unchecked, causing hyperphagia and obesity."],
+q6:["A researcher compares the rates of schizophrenia in adopted children with those of their biological and adoptive parents. What does this design measure?",["Drug efficacy","The relative contribution of genes and environment","Incidence","Lead-time bias","Pretest probability"],1,"Adoption studies separate genetic and environmental influences by comparing children with biological versus adoptive families."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Aneuploidy","Abnormal number of individual chromosomes"],["Biofilm","Protective slime layer of bacterial communities"],["Codominance","Both alleles fully expressed"],["Epistasis","One gene masking another's effect"],["Intermediate filament","Structural filament identifying cell type"],["Lac operon","Bacterial gene cluster for lactose use"],["MicroRNA","Small RNA that silences many mRNAs"],["Mydriasis","Pupil dilation"],["Nondisjunction","Failure of chromosomes to separate"],["PALS","Periarteriolar lymphoid sheath of T cells in spleen"],["Paracortex","T-cell zone of a lymph node"],["siRNA","RNA that cleaves one matching mRNA"],["Synergism","Combined effect greater than the sum"],["Tachyphylaxis","Rapid loss of drug effect with repeated doses"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

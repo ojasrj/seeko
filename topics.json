@@ -1,321 +1,325 @@
 {
-  "_help": "Controls the USMLE topic picker on the home page. 'parents' makes a page a deep dive of another page (child slug: parent slug). Each group lists page slugs; deep dives appear nested under their parent automatically when the parent is listed. Any USMLE page not listed anywhere still appears in an 'Other topics' group. 'soon' lists planned pages shown as greyed chips; remove an item once its page exists.",
-  "parents": {
-    "metabolic-pathways": "biochemistry-genetics-nutrition",
-    "lipids-lipoproteins": "biochemistry-genetics-nutrition",
-    "heme-purines-pyrimidines": "biochemistry-genetics-nutrition",
-    "molecular-cell-biology": "biochemistry-genetics-nutrition"
-  },
-  "usmle": {
-    "views": [
-      {
-        "id": "sys",
-        "label": "By organ system",
-        "groups": [
-          {
-            "id": "cardio",
-            "title": "Cardiovascular",
-            "icon": "heart",
-            "color": "#c0392b",
-            "blurb": "Pressures, the cardiac cycle, murmurs, blood pressure control and the drugs that act on them.",
-            "pages": [
-              "cardiovascular-physiology",
-              "cardiovascular-pharmacology",
-              "embryology",
-              "cardiovascular-pathology",
-              "thorax-abdomen-pelvis-anatomy"
-            ]
-          },
-          {
-            "id": "resp",
-            "title": "Respiratory",
-            "icon": "lungs",
-            "color": "#1d7fa0",
-            "blurb": "Lung mechanics, gas exchange, hypoxemia, oxygen carriage and control of breathing.",
-            "pages": [
-              "respiratory-physiology",
-              "respiratory-pathology-pharmacology",
-              "thorax-abdomen-pelvis-anatomy"
-            ]
-          },
-          {
-            "id": "renal",
-            "title": "Renal and acid-base",
-            "icon": "kidney",
-            "color": "#8e44ad",
-            "blurb": "Filtration, nephron transport, water and potassium balance, acid-base interpretation.",
-            "pages": [
-              "renal-physiology-acid-base",
-              "renal-pathology"
-            ]
-          },
-          {
-            "id": "endo",
-            "title": "Endocrine",
-            "icon": "gland",
-            "color": "#c27c0e",
-            "blurb": "Pituitary, adrenal, thyroid, calcium and pancreatic hormones, reasoned through feedback loops.",
-            "pages": [
-              "endocrine-physiology",
-              "endocrine-pathology-pharmacology"
-            ]
-          },
-          {
-            "id": "repro",
-            "title": "Reproductive",
-            "icon": "repro",
-            "color": "#b03a77",
-            "blurb": "Sexual differentiation, the menstrual cycle, pregnancy and reproductive drugs.",
-            "pages": [
-              "reproductive-physiology",
-              "embryology",
-              "pregnancy-newborn-development",
-              "reproductive-pathology-pharmacology",
-              "thorax-abdomen-pelvis-anatomy"
-            ]
-          },
-          {
-            "id": "gi",
-            "title": "Gastrointestinal",
-            "icon": "stomach",
-            "color": "#6b8e23",
-            "blurb": "GI hormones, acid secretion, bile and bilirubin, absorption and diarrhea.",
-            "pages": [
-              "gi-physiology",
-              "gi-anatomy-pathology",
-              "liver-biliary-pancreas-gi-drugs"
-            ]
-          },
-          {
-            "id": "neuro",
-            "title": "Nervous system",
-            "icon": "brain",
-            "color": "#2c6fbb",
-            "blurb": "Tracts, cranial nerves, stroke syndromes, how neurons fire, vision and hearing, plus autonomic and CNS drugs.",
-            "pages": [
-              "neuroanatomy",
-              "neurophysiology",
-              "special-senses",
-              "autonomic-pharmacology",
-              "cns-pharmacology",
-              "neuropathology"
-            ]
-          },
-          {
-            "id": "behav",
-            "title": "Behavioral health",
-            "icon": "people",
-            "color": "#5b6abf",
-            "blurb": "Psychiatric disorders, development, sleep, substance use and psychopharmacology.",
-            "pages": [
-              "behavioral-health",
-              "cns-pharmacology"
-            ]
-          },
-          {
-            "id": "heme",
-            "title": "Blood, immune and cancer",
-            "icon": "drop",
-            "color": "#a93226",
-            "blurb": "Immunology in depth, heme and nucleotide metabolism, chemotherapy and immunosuppression.",
-            "pages": [
-              "immunology-in-depth",
-              "heme-purines-pyrimidines",
-              "cancer-drugs-immunosuppressants",
-              "red-cells-anemia-hemostasis",
-              "hematologic-malignancies-cancer-drugs"
-            ]
-          },
-          {
-            "id": "infect",
-            "title": "Microbiology and infection",
-            "icon": "bug",
-            "color": "#18794e",
-            "blurb": "Bacteria, viruses, fungi and parasites, then the drugs that treat them.",
-            "pages": [
-              "bacteriology",
-              "viruses-fungi-parasites",
-              "antimicrobials",
-              "infections-by-organ-system"
-            ]
-          },
-          {
-            "id": "gen",
-            "title": "Biochemistry and genetics",
-            "icon": "dna",
-            "color": "#0e7c86",
-            "blurb": "Metabolism, inheritance, nutrition and molecular biology, with four deep dives.",
-            "pages": [
-              "biochemistry-genetics-nutrition",
-              "general-pathology"
-            ]
-          },
-          {
-            "id": "pharm",
-            "title": "Drug principles",
-            "icon": "pill",
-            "color": "#1d5fa0",
-            "blurb": "How drugs move, act and interact, and the autonomic receptors that most drugs touch.",
-            "pages": [
-              "pharmacology-principles",
-              "autonomic-pharmacology"
-            ]
-          },
-          {
-            "id": "pop",
-            "title": "Population health and ethics",
-            "icon": "chart",
-            "color": "#7a5c1e",
-            "blurb": "Biostatistics, study design, screening, ethics, communication and patient safety.",
-            "pages": [
-              "biostatistics",
-              "epidemiology",
-              "ethics-communication-patient-safety"
-            ]
-          },
-          {
-            "id": "msk",
-            "title": "Musculoskeletal and skin",
-            "icon": "bone",
-            "color": "#7f6a4f",
-            "blurb": "Brachial plexus, nerve injuries, the rotator cuff and knee, dermatomes.",
-            "pages": [
-              "limb-anatomy",
-              "musculoskeletal-rheumatology",
-              "dermatology"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "disc",
-        "label": "By discipline",
-        "groups": [
-          {
-            "id": "phys",
-            "title": "Physiology",
-            "icon": "heart",
-            "color": "#c0392b",
-            "blurb": "How each organ system works, from first principles.",
-            "pages": [
-              "cardiovascular-physiology",
-              "renal-physiology-acid-base",
-              "respiratory-physiology",
-              "endocrine-physiology",
-              "reproductive-physiology",
-              "gi-physiology",
-              "neurophysiology",
-              "pregnancy-newborn-development"
-            ]
-          },
-          {
-            "id": "path",
-            "title": "Pathology",
-            "icon": "drop",
-            "color": "#a93226",
-            "blurb": "What goes wrong in each organ system, reasoned from mechanism.",
-            "pages": [
-              "general-pathology",
-              "cardiovascular-pathology",
-              "respiratory-pathology-pharmacology",
-              "renal-pathology",
-              "endocrine-pathology-pharmacology",
-              "gi-anatomy-pathology",
-              "liver-biliary-pancreas-gi-drugs",
-              "red-cells-anemia-hemostasis",
-              "hematologic-malignancies-cancer-drugs",
-              "neuropathology",
-              "musculoskeletal-rheumatology",
-              "dermatology",
-              "reproductive-pathology-pharmacology"
-            ]
-          },
-          {
-            "id": "pharm",
-            "title": "Pharmacology",
-            "icon": "pill",
-            "color": "#1d5fa0",
-            "blurb": "Principles first, then each drug class by mechanism, use and adverse effects.",
-            "pages": [
-              "pharmacology-principles",
-              "autonomic-pharmacology",
-              "antimicrobials",
-              "cardiovascular-pharmacology",
-              "cancer-drugs-immunosuppressants",
-              "cns-pharmacology",
-              "respiratory-pathology-pharmacology",
-              "endocrine-pathology-pharmacology",
-              "liver-biliary-pancreas-gi-drugs",
-              "red-cells-anemia-hemostasis",
-              "hematologic-malignancies-cancer-drugs",
-              "musculoskeletal-rheumatology",
-              "reproductive-pathology-pharmacology"
-            ]
-          },
-          {
-            "id": "biochem",
-            "title": "Biochemistry and genetics",
-            "icon": "dna",
-            "color": "#0e7c86",
-            "blurb": "The overview page plus four deep dives.",
-            "pages": [
-              "biochemistry-genetics-nutrition"
-            ]
-          },
-          {
-            "id": "anat",
-            "title": "Anatomy, neuroscience and embryology",
-            "icon": "brain",
-            "color": "#2c6fbb",
-            "blurb": "Localizing lesions and the structures that matter.",
-            "pages": [
-              "neuroanatomy",
-              "special-senses",
-              "limb-anatomy",
-              "embryology",
-              "gi-anatomy-pathology",
-              "thorax-abdomen-pelvis-anatomy"
-            ]
-          },
-          {
-            "id": "micro",
-            "title": "Microbiology and immunology",
-            "icon": "bug",
-            "color": "#18794e",
-            "blurb": "Organisms, host defense and how drugs target them.",
-            "pages": [
-              "bacteriology",
-              "viruses-fungi-parasites",
-              "immunology-in-depth",
-              "antimicrobials",
-              "infections-by-organ-system"
-            ]
-          },
-          {
-            "id": "behsci",
-            "title": "Behavioral science",
-            "icon": "people",
-            "color": "#5b6abf",
-            "blurb": "Psychiatry, development, ethics and communication.",
-            "pages": [
-              "behavioral-health",
-              "ethics-communication-patient-safety",
-              "pregnancy-newborn-development"
-            ]
-          },
-          {
-            "id": "stats",
-            "title": "Biostatistics and epidemiology",
-            "icon": "chart",
-            "color": "#7a5c1e",
-            "blurb": "Test interpretation, study design, bias and rates.",
-            "pages": [
-              "biostatistics",
-              "epidemiology"
-            ]
-          }
-        ]
-      }
+ "_help": "Controls the USMLE topic picker on the home page. 'parents' makes a page a deep dive of another page (child slug: parent slug). Each group lists page slugs; deep dives appear nested under their parent automatically when the parent is listed. Any USMLE page not listed anywhere still appears in an 'Other topics' group. 'soon' lists planned pages shown as greyed chips; remove an item once its page exists.",
+ "parents": {
+  "metabolic-pathways": "biochemistry-genetics-nutrition",
+  "lipids-lipoproteins": "biochemistry-genetics-nutrition",
+  "heme-purines-pyrimidines": "biochemistry-genetics-nutrition",
+  "molecular-cell-biology": "biochemistry-genetics-nutrition"
+ },
+ "usmle": {
+  "views": [
+   {
+    "id": "sys",
+    "label": "By organ system",
+    "groups": [
+     {
+      "id": "cardio",
+      "title": "Cardiovascular",
+      "icon": "heart",
+      "color": "#c0392b",
+      "blurb": "Pressures, the cardiac cycle, murmurs, blood pressure control and the drugs that act on them.",
+      "pages": [
+       "cardiovascular-physiology",
+       "cardiovascular-pharmacology",
+       "embryology",
+       "cardiovascular-pathology",
+       "thorax-abdomen-pelvis-anatomy"
+      ]
+     },
+     {
+      "id": "resp",
+      "title": "Respiratory",
+      "icon": "lungs",
+      "color": "#1d7fa0",
+      "blurb": "Lung mechanics, gas exchange, hypoxemia, oxygen carriage and control of breathing.",
+      "pages": [
+       "respiratory-physiology",
+       "respiratory-pathology-pharmacology",
+       "thorax-abdomen-pelvis-anatomy"
+      ]
+     },
+     {
+      "id": "renal",
+      "title": "Renal and acid-base",
+      "icon": "kidney",
+      "color": "#8e44ad",
+      "blurb": "Filtration, nephron transport, water and potassium balance, acid-base interpretation.",
+      "pages": [
+       "renal-physiology-acid-base",
+       "renal-pathology"
+      ]
+     },
+     {
+      "id": "endo",
+      "title": "Endocrine",
+      "icon": "gland",
+      "color": "#c27c0e",
+      "blurb": "Pituitary, adrenal, thyroid, calcium and pancreatic hormones, reasoned through feedback loops.",
+      "pages": [
+       "endocrine-physiology",
+       "endocrine-pathology-pharmacology"
+      ]
+     },
+     {
+      "id": "repro",
+      "title": "Reproductive",
+      "icon": "repro",
+      "color": "#b03a77",
+      "blurb": "Sexual differentiation, the menstrual cycle, pregnancy and reproductive drugs.",
+      "pages": [
+       "reproductive-physiology",
+       "embryology",
+       "pregnancy-newborn-development",
+       "reproductive-pathology-pharmacology",
+       "thorax-abdomen-pelvis-anatomy"
+      ]
+     },
+     {
+      "id": "gi",
+      "title": "Gastrointestinal",
+      "icon": "stomach",
+      "color": "#6b8e23",
+      "blurb": "GI hormones, acid secretion, bile and bilirubin, absorption and diarrhea.",
+      "pages": [
+       "gi-physiology",
+       "gi-anatomy-pathology",
+       "liver-biliary-pancreas-gi-drugs"
+      ]
+     },
+     {
+      "id": "neuro",
+      "title": "Nervous system",
+      "icon": "brain",
+      "color": "#2c6fbb",
+      "blurb": "Tracts, cranial nerves, stroke syndromes, how neurons fire, vision and hearing, plus autonomic and CNS drugs.",
+      "pages": [
+       "neuroanatomy",
+       "neurophysiology",
+       "special-senses",
+       "autonomic-pharmacology",
+       "cns-pharmacology",
+       "neuropathology"
+      ]
+     },
+     {
+      "id": "behav",
+      "title": "Behavioral health",
+      "icon": "people",
+      "color": "#5b6abf",
+      "blurb": "Psychiatric disorders, development, sleep, substance use and psychopharmacology.",
+      "pages": [
+       "behavioral-health",
+       "cns-pharmacology"
+      ]
+     },
+     {
+      "id": "heme",
+      "title": "Blood, immune and cancer",
+      "icon": "drop",
+      "color": "#a93226",
+      "blurb": "Immunology in depth, heme and nucleotide metabolism, chemotherapy and immunosuppression.",
+      "pages": [
+       "immunology-in-depth",
+       "heme-purines-pyrimidines",
+       "cancer-drugs-immunosuppressants",
+       "red-cells-anemia-hemostasis",
+       "hematologic-malignancies-cancer-drugs"
+      ]
+     },
+     {
+      "id": "infect",
+      "title": "Microbiology and infection",
+      "icon": "bug",
+      "color": "#18794e",
+      "blurb": "Bacteria, viruses, fungi and parasites, then the drugs that treat them.",
+      "pages": [
+       "bacteriology",
+       "viruses-fungi-parasites",
+       "antimicrobials",
+       "infections-by-organ-system"
+      ]
+     },
+     {
+      "id": "gen",
+      "title": "Biochemistry and genetics",
+      "icon": "dna",
+      "color": "#0e7c86",
+      "blurb": "Metabolism, inheritance, nutrition and molecular biology, with four deep dives.",
+      "pages": [
+       "biochemistry-genetics-nutrition",
+       "general-pathology",
+       "cross-system-essentials"
+      ]
+     },
+     {
+      "id": "pharm",
+      "title": "Drug principles",
+      "icon": "pill",
+      "color": "#1d5fa0",
+      "blurb": "How drugs move, act and interact, and the autonomic receptors that most drugs touch.",
+      "pages": [
+       "pharmacology-principles",
+       "autonomic-pharmacology"
+      ]
+     },
+     {
+      "id": "pop",
+      "title": "Population health and ethics",
+      "icon": "chart",
+      "color": "#7a5c1e",
+      "blurb": "Biostatistics, study design, screening, ethics, communication and patient safety.",
+      "pages": [
+       "biostatistics",
+       "epidemiology",
+       "ethics-communication-patient-safety"
+      ]
+     },
+     {
+      "id": "msk",
+      "title": "Musculoskeletal and skin",
+      "icon": "bone",
+      "color": "#7f6a4f",
+      "blurb": "Brachial plexus, nerve injuries, the rotator cuff and knee, dermatomes.",
+      "pages": [
+       "limb-anatomy",
+       "musculoskeletal-rheumatology",
+       "dermatology"
+      ]
+     }
     ]
-  }
+   },
+   {
+    "id": "disc",
+    "label": "By discipline",
+    "groups": [
+     {
+      "id": "phys",
+      "title": "Physiology",
+      "icon": "heart",
+      "color": "#c0392b",
+      "blurb": "How each organ system works, from first principles.",
+      "pages": [
+       "cardiovascular-physiology",
+       "renal-physiology-acid-base",
+       "respiratory-physiology",
+       "endocrine-physiology",
+       "reproductive-physiology",
+       "gi-physiology",
+       "neurophysiology",
+       "pregnancy-newborn-development"
+      ]
+     },
+     {
+      "id": "path",
+      "title": "Pathology",
+      "icon": "drop",
+      "color": "#a93226",
+      "blurb": "What goes wrong in each organ system, reasoned from mechanism.",
+      "pages": [
+       "general-pathology",
+       "cardiovascular-pathology",
+       "respiratory-pathology-pharmacology",
+       "renal-pathology",
+       "endocrine-pathology-pharmacology",
+       "gi-anatomy-pathology",
+       "liver-biliary-pancreas-gi-drugs",
+       "red-cells-anemia-hemostasis",
+       "hematologic-malignancies-cancer-drugs",
+       "neuropathology",
+       "musculoskeletal-rheumatology",
+       "dermatology",
+       "reproductive-pathology-pharmacology"
+      ]
+     },
+     {
+      "id": "pharm",
+      "title": "Pharmacology",
+      "icon": "pill",
+      "color": "#1d5fa0",
+      "blurb": "Principles first, then each drug class by mechanism, use and adverse effects.",
+      "pages": [
+       "pharmacology-principles",
+       "autonomic-pharmacology",
+       "antimicrobials",
+       "cardiovascular-pharmacology",
+       "cancer-drugs-immunosuppressants",
+       "cns-pharmacology",
+       "respiratory-pathology-pharmacology",
+       "endocrine-pathology-pharmacology",
+       "liver-biliary-pancreas-gi-drugs",
+       "red-cells-anemia-hemostasis",
+       "hematologic-malignancies-cancer-drugs",
+       "musculoskeletal-rheumatology",
+       "reproductive-pathology-pharmacology"
+      ]
+     },
+     {
+      "id": "biochem",
+      "title": "Biochemistry and genetics",
+      "icon": "dna",
+      "color": "#0e7c86",
+      "blurb": "The overview page plus four deep dives.",
+      "pages": [
+       "biochemistry-genetics-nutrition",
+       "cross-system-essentials"
+      ]
+     },
+     {
+      "id": "anat",
+      "title": "Anatomy, neuroscience and embryology",
+      "icon": "brain",
+      "color": "#2c6fbb",
+      "blurb": "Localizing lesions and the structures that matter.",
+      "pages": [
+       "neuroanatomy",
+       "special-senses",
+       "limb-anatomy",
+       "embryology",
+       "gi-anatomy-pathology",
+       "thorax-abdomen-pelvis-anatomy"
+      ]
+     },
+     {
+      "id": "micro",
+      "title": "Microbiology and immunology",
+      "icon": "bug",
+      "color": "#18794e",
+      "blurb": "Organisms, host defense and how drugs target them.",
+      "pages": [
+       "bacteriology",
+       "viruses-fungi-parasites",
+       "immunology-in-depth",
+       "antimicrobials",
+       "infections-by-organ-system",
+       "cross-system-essentials"
+      ]
+     },
+     {
+      "id": "behsci",
+      "title": "Behavioral science",
+      "icon": "people",
+      "color": "#5b6abf",
+      "blurb": "Psychiatry, development, ethics and communication.",
+      "pages": [
+       "behavioral-health",
+       "ethics-communication-patient-safety",
+       "pregnancy-newborn-development",
+       "cross-system-essentials"
+      ]
+     },
+     {
+      "id": "stats",
+      "title": "Biostatistics and epidemiology",
+      "icon": "chart",
+      "color": "#7a5c1e",
+      "blurb": "Test interpretation, study design, bias and rates.",
+      "pages": [
+       "biostatistics",
+       "epidemiology"
+      ]
+     }
+    ]
+   }
+  ]
+ }
 }
