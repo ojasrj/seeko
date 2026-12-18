@@ -21,7 +21,8 @@
       "pages": [
        "cardiovascular-physiology",
        "cardiovascular-pharmacology",
-       "embryology"
+       "embryology",
+       "cardiovascular-pathology"
       ]
      },
      {
@@ -202,7 +203,8 @@
       "color": "#a93226",
       "blurb": "What goes wrong in each organ system, reasoned from mechanism.",
       "pages": [
-       "general-pathology"
+       "general-pathology",
+       "cardiovascular-pathology"
       ],
       "soon": [
        "Organ system pathology pages"

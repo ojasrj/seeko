@@ -347,5 +347,9 @@
  "usmle/31-general-pathology.html": {
   "nav": "General pathology",
   "description": "Cell adaptation and injury, necrosis and apoptosis, amyloidosis, inflammation and repair, and neoplasia: oncogenes, carcinogens, tumor markers and paraneoplastic syndromes."
+ },
+ "usmle/32-cardiovascular-pathology.html": {
+  "nav": "Cardiovascular pathology",
+  "description": "Hypertension, atherosclerosis, aortic disease, MI timeline and complications, ECG territories, heart blocks and arrhythmias, heart failure, cardiomyopathies, valves, pericardium and vasculitis."
  }
 }
