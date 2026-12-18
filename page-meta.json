@@ -387,5 +387,9 @@
  "usmle/41-musculoskeletal-rheumatology.html": {
   "nav": "Bones, joints and rheumatology",
   "description": "Bone remodeling and metabolic bone disease, childhood conditions, bone tumors, OA, RA, gout, spondyloarthropathies, lupus and connective tissue disease, myasthenia, dystrophies, and NSAIDs, bone, gout and DMARD drugs."
+ },
+ "usmle/42-dermatology.html": {
+  "nav": "Dermatology",
+  "description": "Skin layers and junctions, lesion terms, pigment disorders, common rashes, vascular tumors, skin infections, blistering diseases, drug reactions, skin cancers, burns and ulcers."
  }
 }
