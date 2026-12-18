@@ -359,5 +359,9 @@
  "usmle/34-renal-pathology.html": {
   "nav": "Renal pathology",
   "description": "Urinary casts, nephritic and nephrotic diseases, deposit locations, AKI and FENa, interstitial nephritis, CKD, stones, infection, cystic disease, kidney and bladder tumors, diuretic effects."
+ },
+ "usmle/35-endocrine-pathology-pharmacology.html": {
+  "nav": "Endocrine pathology and drugs",
+  "description": "Thyroid disease and cancers, pituitary tumors, aldosteronism, adrenal crisis, pheochromocytoma, neuroblastoma, MEN, neuroendocrine tumors, diabetes complications, hypoglycemia and endocrine drugs."
  }
 }

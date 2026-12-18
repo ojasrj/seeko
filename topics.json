@@ -54,7 +54,8 @@
       "color": "#c27c0e",
       "blurb": "Pituitary, adrenal, thyroid, calcium and pancreatic hormones, reasoned through feedback loops.",
       "pages": [
-       "endocrine-physiology"
+       "endocrine-physiology",
+       "endocrine-pathology-pharmacology"
       ]
      },
      {
@@ -205,7 +206,8 @@
        "general-pathology",
        "cardiovascular-pathology",
        "respiratory-pathology-pharmacology",
-       "renal-pathology"
+       "renal-pathology",
+       "endocrine-pathology-pharmacology"
       ],
       "soon": [
        "Organ system pathology pages"
@@ -224,7 +226,8 @@
        "cardiovascular-pharmacology",
        "cancer-drugs-immunosuppressants",
        "cns-pharmacology",
-       "respiratory-pathology-pharmacology"
+       "respiratory-pathology-pharmacology",
+       "endocrine-pathology-pharmacology"
       ]
      },
      {
