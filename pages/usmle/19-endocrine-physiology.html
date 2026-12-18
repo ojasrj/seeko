@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Endocrine physiology revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to endocrine physiology: hormone receptor signaling (Gs, Gi, Gq, tyrosine kinase, JAK-STAT, nuclear receptors), hypothalamic-pituitary axes, prolactin, growth hormone and IGF-1, acromegaly, adrenal cortex zones, steroid synthesis, congenital adrenal hyperplasia (21-hydroxylase, 11β-hydroxylase, 17α-hydroxylase), cortisol actions, Cushing syndrome workup, adrenal insufficiency, thyroid hormone synthesis and actions, hyperthyroidism and hypothyroidism labs, calcium, PTH and vitamin D patterns, insulin secretion and action, glucagon, diabetes drugs. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Endocrine physiology, reasoned from first principles</h1>
+<p>Page 10 of the USMLE Step 1 series. Every endocrine axis is a <b>thermostat</b>: a sensor, a signal, a target, and negative feedback that turns the signal down. To work out any disorder, ask where the fault sits, then follow the feedback: if the gland at the end fails, everything above it rises; if the top drives too hard, everything below rises together. Inborn steroid defects connect to the <a href="https://claude.ai/artifact/YGRA4Ptr8QSy8sA7i6xw7e" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">biochemistry, genetics and nutrition</a> page.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#signaling">How hormones signal</a><a href="#pituitary">Hypothalamus and pituitary</a><a href="#adrenal">The adrenal gland</a><a href="#thyroid">The thyroid</a><a href="#calcium">Calcium, PTH and vitamin D</a><a href="#pancreas">Insulin and glucagon</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#signaling">How hormones signal</a><a href="#pituitary">Hypothalamus and pituitary</a><a href="#adrenal">The adrenal gland</a><a href="#thyroid">The thyroid</a><a href="#calcium">Calcium, PTH and vitamin D</a><a href="#pancreas">Insulin and glucagon</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="signaling">
+<h2>1. How hormones signal</h2>
+<p>Water-soluble hormones (peptides, catecholamines) can't cross membranes, so they bind <b>surface receptors</b> and use second messengers: fast, short-lived effects. Fat-soluble hormones (steroids, thyroid hormone, vitamin D) cross membranes, bind <b>intracellular receptors</b> and change gene transcription: slower, longer-lasting effects.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Mechanism</th><th>Hormones</th></tr></thead><tbody>
+<tr><td data-l="Mechanism"><b>cAMP (Gs)</b></td><td data-l="Hormones">FSH, LH, ACTH, TSH, CRH, hCG, ADH (V2), MSH, PTH, calcitonin, glucagon, GHRH, β receptors</td></tr>
+<tr><td data-l="Mechanism"><b>IP3 / calcium (Gq)</b></td><td data-l="Hormones">GnRH, oxytocin, ADH (V1), TRH, histamine (H1), angiotensin II, gastrin, α1 receptors</td></tr>
+<tr><td data-l="Mechanism"><b>cGMP</b></td><td data-l="Hormones">ANP, BNP (receptor guanylyl cyclase), nitric oxide (soluble guanylyl cyclase)</td></tr>
+<tr><td data-l="Mechanism"><b>Receptor tyrosine kinase</b> (MAP kinase, PI3K)</td><td data-l="Hormones">Insulin, IGF-1, FGF, PDGF, EGF</td></tr>
+<tr><td data-l="Mechanism"><b>JAK-STAT</b> (receptor recruits a separate tyrosine kinase)</td><td data-l="Hormones">GH, prolactin, cytokines (IL-2, IL-6, interferons), erythropoietin, G-CSF, thrombopoietin</td></tr>
+<tr><td data-l="Mechanism"><b>Intracellular (nuclear) receptor</b></td><td data-l="Hormones">Cortisol, aldosterone, estrogen, progesterone, testosterone, T3/T4, vitamin D (calcitriol)</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Shared α subunit.</b> TSH, LH, FSH and hCG share an identical α subunit; the β subunit gives specificity. Very high hCG (molar pregnancy, choriocarcinoma) can stimulate the TSH receptor and cause hyperthyroidism.</div>
+<div class="mcq" data-q="q1"></div>
+</section>
+
+<section id="pituitary" class="band">
+<h2>2. Hypothalamus and pituitary</h2>
+<figure>
+<svg viewBox="0 0 700 330" width="100%" role="img" aria-label="Hypothalamic-pituitary axes with feedback">
+<rect x="230" y="10" width="240" height="40" rx="10" class="fc"/><text x="350" y="35" text-anchor="middle" class="hd">Hypothalamus</text>
+<rect x="230" y="110" width="240" height="40" rx="10" class="fp"/><text x="350" y="135" text-anchor="middle" class="hd">Anterior pituitary</text>
+<g class="small" text-anchor="middle"><text x="70" y="85">CRH</text><text x="185" y="85">TRH</text><text x="300" y="85">GnRH</text><text x="420" y="85">GHRH</text><text x="560" y="85">dopamine</text><text x="560" y="100">(inhibits)</text></g>
+<g class="small" text-anchor="middle" font-weight="700"><text x="70" y="190">ACTH</text><text x="185" y="190">TSH</text><text x="300" y="190">LH, FSH</text><text x="420" y="190">GH</text><text x="560" y="190">Prolactin</text></g>
+<g class="small" text-anchor="middle"><text x="80" y="250">Adrenal:</text><text x="80" y="266">cortisol</text><text x="185" y="250">Thyroid:</text><text x="185" y="266">T4, T3</text><text x="300" y="250">Gonads:</text><text x="300" y="266">sex steroids</text><text x="420" y="250">Liver:</text><text x="420" y="266">IGF-1</text><text x="560" y="250">Breast:</text><text x="560" y="266">milk; ↓ GnRH</text></g>
+<g class="sk" stroke-width="2"><line x1="70" y1="196" x2="70" y2="236"/><line x1="185" y1="196" x2="185" y2="236"/><line x1="300" y1="196" x2="300" y2="236"/><line x1="420" y1="196" x2="420" y2="236"/><line x1="560" y1="196" x2="560" y2="236"/></g>
+<g class="sm" stroke-width="1.5"><line x1="300" y1="50" x2="80" y2="70"/><line x1="320" y1="50" x2="190" y2="70"/><line x1="350" y1="50" x2="300" y2="70"/><line x1="380" y1="50" x2="420" y2="70"/><line x1="420" y1="50" x2="550" y2="70"/><line x1="80" y1="92" x2="250" y2="112"/><line x1="190" y1="92" x2="280" y2="110"/><line x1="300" y1="92" x2="320" y2="110"/><line x1="420" y1="92" x2="400" y2="110"/><line x1="550" y1="106" x2="450" y2="118"/><line x1="280" y1="150" x2="70" y2="176"/><line x1="310" y1="150" x2="185" y2="176"/><line x1="340" y1="150" x2="300" y2="176"/><line x1="380" y1="150" x2="420" y2="176"/><line x1="420" y1="150" x2="560" y2="176"/></g><path d="M28 268 Q-4 150 226 22" class="sr" stroke-width="2" fill="none" stroke-dasharray="6 4"/><text x="16" y="310" class="small">negative feedback (hormones at the end inhibit both levels above)</text>
+<text x="600" y="30" class="small">Posterior pituitary</text><text x="600" y="46" class="small">(nerve endings):</text><text x="600" y="62" class="small">ADH, oxytocin</text>
+</svg>
+<figcaption>Hypothalamic hormones reach the anterior pituitary through a portal blood system. Prolactin is the exception: it's held down by dopamine, so cutting the pituitary stalk raises prolactin while every other anterior hormone falls.</figcaption>
+</figure>
+<div class="two">
+<div class="box"><h4>Prolactin</h4>Raised by pregnancy, nipple stimulation, TRH (so <b>hypothyroidism</b> raises it), stalk compression, <b>dopamine antagonists</b> (antipsychotics, metoclopramide), estrogen. Excess suppresses GnRH: amenorrhea, galactorrhea, infertility, low libido, osteoporosis. Prolactinoma is the commonest pituitary adenoma: treat with cabergoline or bromocriptine (dopamine agonists).</div>
+<div class="box"><h4>Growth hormone</h4>Pulsatile, highest in deep sleep. Raised by GHRH, sleep, exercise, hypoglycemia, puberty; suppressed by somatostatin, glucose, IGF-1. Acts largely via <b>IGF-1</b> from the liver. Opposes insulin (raises glucose). <b>Acromegaly</b>: screen with IGF-1; confirm with failure of GH to suppress after oral glucose; treat with surgery, octreotide, pegvisomant (GH receptor antagonist). Death mostly from heart failure.</div>
+</div>
+<div class="pearl"><b>Pituitary apoplexy and Sheehan syndrome.</b> Sudden hemorrhage into an adenoma gives headache, visual loss and ophthalmoplegia with acute adrenal insufficiency. Postpartum hemorrhage can infarct a pregnancy-enlarged pituitary (Sheehan): failure to lactate is the first clue, then hypothyroidism and adrenal insufficiency.</div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="adrenal" class="band">
+<h2>3. The adrenal gland</h2>
+<div class="rule2"><div><b>Glomerulosa</b>Aldosterone (driven by angiotensin II, K⁺)</div><div><b>Fasciculata</b>Cortisol (driven by ACTH)</div><div><b>Reticularis</b>Androgens (DHEA; ACTH)</div><div><b>Medulla</b>Epinephrine, norepinephrine (sympathetic nerves)</div></div>
+<p>"Salt, sugar, sex": the deeper you go, the sweeter it gets. The medulla's chromaffin cells come from neural crest; the cortex from mesoderm. Cortisol from the cortex flows through the medulla, inducing PNMT, the enzyme that turns norepinephrine into epinephrine.</p>
+<figure>
+<svg viewBox="0 0 700 300" width="100%" role="img" aria-label="Simplified adrenal steroid synthesis with enzymes">
+<rect x="250" y="10" width="200" height="32" rx="8" class="fc"/><text x="350" y="31" text-anchor="middle" class="hd">Cholesterol</text>
+<text x="360" y="60" class="small">desmolase (ACTH stimulates)</text>
+<rect x="250" y="70" width="200" height="32" rx="8" class="fc"/><text x="350" y="91" text-anchor="middle" class="hd">Pregnenolone</text>
+<g class="small" text-anchor="middle" font-weight="700"><text x="110" y="135">Mineralocorticoid</text><text x="350" y="135">Glucocorticoid</text><text x="590" y="135">Androgen</text></g>
+<g class="small" text-anchor="middle"><text x="110" y="165">progesterone</text><text x="350" y="165">17-OH progesterone</text><text x="590" y="165">DHEA, androstenedione</text>
+<text x="110" y="205">11-deoxycorticosterone</text><text x="350" y="205">11-deoxycortisol</text><text x="590" y="205">testosterone</text>
+<text x="110" y="245">corticosterone</text><text x="350" y="245">cortisol</text><text x="590" y="245">(estrogen via aromatase)</text>
+<text x="110" y="280" font-weight="700">aldosterone</text></g>
+<g class="small"><text x="160" y="186">21-hydroxylase</text><text x="400" y="186">21-hydroxylase</text><text x="160" y="226">11β-hydroxylase</text><text x="400" y="226">11β-hydroxylase</text><text x="160" y="264">aldosterone synthase</text></g>
+<text x="230" y="150" class="small">17α-hydroxylase →</text><text x="460" y="150" class="small">17α-hydroxylase →</text>
+<g class="sk" stroke-width="2"><line x1="350" y1="42" x2="350" y2="68"/><line x1="320" y1="102" x2="140" y2="122"/><line x1="350" y1="102" x2="350" y2="122"/><line x1="380" y1="102" x2="560" y2="122"/>
+<line x1="110" y1="170" x2="110" y2="192"/><line x1="350" y1="170" x2="350" y2="192"/><line x1="110" y1="210" x2="110" y2="232"/><line x1="350" y1="210" x2="350" y2="232"/><line x1="110" y1="250" x2="110" y2="268"/><line x1="590" y1="170" x2="590" y2="192"/></g>
+</svg>
+<figcaption>Block an enzyme and the products before it pile up and spill into whichever branch is still open; the products after it fall. Low cortisol removes feedback, so ACTH rises and the adrenals enlarge (hyperplasia).</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Congenital adrenal hyperplasia</th><th>BP and K⁺</th><th>Androgens</th><th>Clues</th></tr></thead><tbody>
+<tr><td data-l="CAH"><b>21-hydroxylase</b> (over 90%)</td><td data-l="BP/K"><b>Low BP, high K⁺</b> (no aldosterone): salt wasting</td><td data-l="Androgens"><b>↑</b></td><td data-l="Clues">Ambiguous genitalia in girls; boys present with salt-wasting crisis at 1 to 2 weeks or early puberty. ↑ <b>17-OH progesterone</b> (newborn screen), ↑ renin</td></tr>
+<tr><td data-l="CAH"><b>11β-hydroxylase</b></td><td data-l="BP/K"><b>High BP, low K⁺</b> (11-deoxycorticosterone is a mineralocorticoid)</td><td data-l="Androgens"><b>↑</b></td><td data-l="Clues">Virilization with hypertension; ↓ renin and aldosterone</td></tr>
+<tr><td data-l="CAH"><b>17α-hydroxylase</b></td><td data-l="BP/K"><b>High BP, low K⁺</b></td><td data-l="Androgens"><b>↓</b></td><td data-l="Clues">Both sexes look phenotypically female (XY: undescended testes, no uterus); XX: primary amenorrhea, no puberty</td></tr>
+</tbody></table></div>
+<h3>Cortisol</h3>
+<p>Raises blood glucose (gluconeogenesis, insulin resistance), breaks down protein and fat, raises blood pressure (upregulates α1 receptors on arterioles), suppresses immunity and inflammation (blocks phospholipase A2 and NF-κB; lowers eosinophils and lymphocytes but raises neutrophils by demargination), lowers bone formation, and reduces fibroblast activity (thin skin, striae, poor wound healing).</p>
+<div class="two">
+<div class="box"><h4>Cushing syndrome: working it out</h4>Screen with 24-hour urine free cortisol, late-night salivary cortisol, or low-dose dexamethasone suppression. Then measure <b>ACTH</b>.<br>• <b>Low ACTH</b>: adrenal tumor or <b>exogenous steroids</b> (the commonest cause).<br>• <b>High ACTH</b>: pituitary adenoma (Cushing <i>disease</i>) <b>suppresses on high-dose dexamethasone</b> and responds to CRH; <b>ectopic ACTH</b> (small cell lung cancer, carcinoid) doesn't suppress.</div>
+<div class="box"><h4>Adrenal insufficiency</h4><b>Primary</b> (Addison: autoimmune in the US, TB worldwide, Waterhouse-Friderichsen from meningococcal sepsis): low cortisol <b>and</b> aldosterone, so hypotension, <b>hyperkalemia</b>, hyponatremia, and high ACTH causes <b>skin hyperpigmentation</b> (ACTH shares a precursor with MSH, POMC).<br><b>Secondary or tertiary</b> (pituitary disease, stopping long-term steroids): aldosterone intact (driven by renin), so no hyperkalemia and no pigmentation.</div>
+</div>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="thyroid" class="band">
+<h2>4. The thyroid</h2>
+<figure>
+<svg viewBox="0 0 700 250" width="100%" role="img" aria-label="Steps of thyroid hormone synthesis in the follicular cell">
+<rect x="20" y="40" width="660" height="170" rx="14" class="fc"/><text x="30" y="30" class="small">blood</text><text x="640" y="30" class="small">colloid</text>
+<rect x="520" y="60" width="150" height="130" rx="12" class="fa" opacity=".35"/>
+<g class="small"><text x="40" y="80" font-weight="700">1. Uptake</text><text x="40" y="96">Na⁺/I⁻ symporter</text><text x="40" y="112">(blocked by perchlorate,</text><text x="40" y="128">pertechnetate)</text>
+<text x="200" y="80" font-weight="700">2. Oxidation</text><text x="200" y="96">I⁻ → I2 by</text><text x="200" y="112">thyroid peroxidase</text>
+<text x="360" y="80" font-weight="700">3. Organification</text><text x="360" y="96">and 4. Coupling</text><text x="360" y="112">on thyroglobulin</text><text x="360" y="128">(TPO again)</text>
+<text x="530" y="90" font-weight="700">MIT + DIT → T3</text><text x="530" y="106" font-weight="700">DIT + DIT → T4</text><text x="530" y="130">stored in colloid</text>
+<text x="40" y="170" font-weight="700">6. Release</text><text x="40" y="186">mostly T4 into blood</text><text x="200" y="170" font-weight="700">5. Endocytosis</text><text x="200" y="186">and proteolysis</text><text x="360" y="170" font-weight="700">Peripheral activation:</text><text x="360" y="186">5′-deiodinase T4 → T3</text></g>
+<text x="350" y="235" text-anchor="middle" class="small">PTU and methimazole block thyroid peroxidase (steps 2 to 4); PTU also blocks peripheral 5′-deiodinase</text>
+</svg>
+<figcaption>TSH drives every step. Excess iodine briefly shuts organification down (Wolff-Chaikoff effect), which is why iodine is used before thyroid surgery.</figcaption>
+</figure>
+<p>T3 is the active form. Thyroid hormone raises basal metabolic rate (more Na⁺/K⁺-ATPase), increases β1 receptors in the heart (tachycardia, high output), drives brain maturation and bone growth (cretinism without it), and raises lipolysis and gluconeogenesis. Most circulating hormone is bound to <b>thyroxine-binding globulin</b>; TBG rises in pregnancy and with oral contraceptives (total T4 up, free T4 and TSH normal).</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Pattern</th><th>TSH</th><th>Free T4</th><th>Causes</th></tr></thead><tbody>
+<tr><td data-l="Pattern"><b>Primary hyperthyroidism</b></td><td data-l="TSH">↓</td><td data-l="T4">↑</td><td data-l="Causes">Graves (TSH receptor antibodies: diffuse high uptake, eye and skin signs), toxic multinodular goiter (patchy uptake), toxic adenoma (single hot nodule), thyroiditis (<b>low uptake</b>: painful subacute de Quervain, painless postpartum), exogenous T4 (low uptake, <b>low thyroglobulin</b>)</td></tr>
+<tr><td data-l="Pattern"><b>Primary hypothyroidism</b></td><td data-l="TSH">↑</td><td data-l="T4">↓</td><td data-l="Causes">Hashimoto (anti-TPO; commonest in iodine-sufficient areas), iodine deficiency (worldwide), post-ablation, drugs (lithium, amiodarone)</td></tr>
+<tr><td data-l="Pattern"><b>Subclinical hypothyroidism</b></td><td data-l="TSH">↑</td><td data-l="T4">Normal</td><td data-l="Causes">Early Hashimoto</td></tr>
+<tr><td data-l="Pattern"><b>Central (secondary) hypothyroidism</b></td><td data-l="TSH">↓ or normal</td><td data-l="T4">↓</td><td data-l="Causes">Pituitary or hypothalamic disease: <b>TSH alone can't be used to monitor these patients</b></td></tr>
+<tr><td data-l="Pattern"><b>Sick euthyroid</b></td><td data-l="TSH">Normal or ↓</td><td data-l="T4">Normal or ↓; T3 ↓, reverse T3 ↑</td><td data-l="Causes">Severe illness lowers peripheral conversion; don't treat</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="calcium" class="band">
+<h2>5. Calcium, PTH and vitamin D</h2>
+<div class="two">
+<div class="box"><h4>PTH: raises calcium, lowers phosphate</h4>Bone: stimulates osteoblasts to release RANKL, which activates osteoclasts (continuous PTH breaks bone down; intermittent PTH, teriparatide, builds it). Kidney: ↑ Ca²⁺ reabsorption in the DCT, ↓ phosphate reabsorption in the PCT, ↑ 1α-hydroxylase. Needs <b>magnesium</b> to be secreted: very low Mg causes hypoparathyroidism.</div>
+<div class="box"><h4>Vitamin D: raises both calcium and phosphate</h4>Skin (UVB) or diet → 25-hydroxylation in the liver (25-OH D, the storage form measured to assess status) → 1α-hydroxylation in the kidney (1,25-(OH)2 D, calcitriol, the active form) → ↑ gut absorption of calcium and phosphate. <b>Granulomas</b> (sarcoidosis, TB) and some lymphomas make their own 1α-hydroxylase, causing hypercalcemia.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Ca²⁺</th><th>Phosphate</th><th>PTH</th><th>Notes</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Primary hyperparathyroidism</b></td><td data-l="Ca">↑</td><td data-l="PO4">↓</td><td data-l="PTH">↑ (or inappropriately normal)</td><td data-l="Notes">Adenoma (usually); stones, bone pain, abdominal groans, psychiatric overtones; osteitis fibrosa cystica; MEN1, MEN2A</td></tr>
+<tr><td data-l="Disorder"><b>Secondary hyperparathyroidism</b></td><td data-l="Ca">↓ or normal</td><td data-l="PO4">↑ in CKD (↓ in vitamin D deficiency)</td><td data-l="PTH">↑</td><td data-l="Notes">Appropriate response to low calcium: CKD (no 1α-hydroxylation, phosphate retained), vitamin D deficiency</td></tr>
+<tr><td data-l="Disorder"><b>Tertiary hyperparathyroidism</b></td><td data-l="Ca">↑</td><td data-l="PO4">↑</td><td data-l="PTH">↑↑</td><td data-l="Notes">Long-standing CKD: the glands become autonomous</td></tr>
+<tr><td data-l="Disorder"><b>Hypoparathyroidism</b></td><td data-l="Ca">↓</td><td data-l="PO4">↑</td><td data-l="PTH">↓</td><td data-l="Notes">After thyroid surgery, autoimmune, DiGeorge (no parathyroids). Tetany: Chvostek and Trousseau signs, long QT</td></tr>
+<tr><td data-l="Disorder"><b>Pseudohypoparathyroidism type 1A</b></td><td data-l="Ca">↓</td><td data-l="PO4">↑</td><td data-l="PTH">↑</td><td data-l="Notes">Kidney can't respond (Gs defect; maternal GNAS): short stature, short 4th and 5th metacarpals, round face (Albright hereditary osteodystrophy)</td></tr>
+<tr><td data-l="Disorder"><b>Hypercalcemia of malignancy</b></td><td data-l="Ca">↑</td><td data-l="PO4">↓ (PTHrP) or variable</td><td data-l="PTH">↓</td><td data-l="Notes"><b>PTHrP</b> from squamous cell lung, renal, breast cancers; or bone metastases; or calcitriol from lymphoma</td></tr>
+<tr><td data-l="Disorder"><b>Familial hypocalciuric hypercalcemia</b></td><td data-l="Ca">Mildly ↑</td><td data-l="PO4">Normal</td><td data-l="PTH">Normal or mildly ↑</td><td data-l="Notes">Defective calcium-sensing receptor sets the thermostat high; <b>low urinary calcium</b> distinguishes it from hyperparathyroidism. Benign: no surgery</td></tr>
+</tbody></table></div>
+<p><b>Calcitonin</b> (thyroid parafollicular C cells) lowers calcium by inhibiting osteoclasts; it plays little role normally but is a tumor marker for medullary thyroid cancer. About 40% of serum calcium is bound to albumin: <b>alkalosis</b> makes albumin bind more calcium, so ionized calcium falls (tingling and cramps during hyperventilation) even though total calcium is unchanged.</p>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="pancreas" class="band">
+<h2>6. Insulin and glucagon</h2>
+<figure>
+<svg viewBox="0 0 700 220" width="100%" role="img" aria-label="Steps of insulin secretion in the beta cell">
+<defs><marker id="ia" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<g text-anchor="middle">
+<rect x="10" y="60" width="110" height="70" rx="10" class="fc"/><text x="65" y="88" class="hd">Glucose</text><text x="65" y="108" class="small">enters via GLUT2</text>
+<rect x="145" y="60" width="110" height="70" rx="10" class="fc"/><text x="200" y="88" class="hd">Glycolysis</text><text x="200" y="108" class="small">ATP rises</text>
+<rect x="280" y="60" width="130" height="70" rx="10" class="fp"/><text x="345" y="88" class="hd">K⁺ATP closes</text><text x="345" y="108" class="small">sulfonylureas do this</text>
+<rect x="435" y="60" width="110" height="70" rx="10" class="fc"/><text x="490" y="88" class="hd">Depolarization</text><text x="490" y="108" class="small">Ca²⁺ channels open</text>
+<rect x="570" y="60" width="120" height="70" rx="10" class="fr"/><text x="630" y="88" class="hd" style="fill:#fff">Ca²⁺ in</text><text x="630" y="108" class="small" style="fill:#fff">insulin exocytosis</text></g>
+<g class="sk" stroke-width="2" marker-end="url(#ia)"><line x1="120" y1="95" x2="142" y2="95"/><line x1="255" y1="95" x2="277" y2="95"/><line x1="410" y1="95" x2="432" y2="95"/><line x1="545" y1="95" x2="567" y2="95"/></g>
+<text x="350" y="170" text-anchor="middle" class="small">Diazoxide opens K⁺ATP (blocks secretion; used for insulinoma). GLP-1 (incretin, from gut L cells) amplifies secretion via cAMP,</text>
+<text x="350" y="188" text-anchor="middle" class="small">which is why oral glucose releases more insulin than the same glucose given IV.</text>
+</svg>
+<figcaption>Insulin is made as proinsulin; cleavage releases insulin plus <b>C-peptide</b> in equal amounts. Injected insulin has no C-peptide, which separates factitious from endogenous hyperinsulinism.</figcaption>
+</figure>
+<div class="two">
+<div class="box"><h4>Insulin (fed state)</h4>Moves glucose into muscle and fat via <b>GLUT4</b> (brain, red cells, liver, kidney, beta cells use insulin-independent GLUT1, 2 or 3). Builds glycogen, fat and protein; blocks lipolysis, ketogenesis and gluconeogenesis; drives K⁺ into cells.</div>
+<div class="box"><h4>Glucagon (fasted state)</h4>From alpha cells, released by low glucose and amino acids. Acts mainly on the <b>liver</b>: glycogenolysis, gluconeogenesis, ketogenesis. Counter-regulatory hormones (glucagon, epinephrine, cortisol, GH) all raise glucose.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Diabetes drug</th><th>How it works</th><th>Key adverse effects</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Metformin</b> (biguanide)</td><td data-l="Mechanism">↓ hepatic gluconeogenesis (activates AMP kinase), ↑ insulin sensitivity</td><td data-l="Adverse">GI upset, <b>lactic acidosis</b> (avoid in severe kidney disease, contrast), B12 deficiency; no hypoglycemia or weight gain</td></tr>
+<tr><td data-l="Drug"><b>Sulfonylureas</b> (glipizide, glyburide)</td><td data-l="Mechanism">Close K⁺ATP channels: insulin release (needs working beta cells)</td><td data-l="Adverse"><b>Hypoglycemia</b>, weight gain; disulfiram-like reaction (first generation)</td></tr>
+<tr><td data-l="Drug"><b>Thiazolidinediones</b> (pioglitazone)</td><td data-l="Mechanism">Activate PPAR-γ: ↑ insulin sensitivity, ↑ adiponectin</td><td data-l="Adverse">Weight gain, <b>edema, heart failure</b>, fractures, bladder cancer risk</td></tr>
+<tr><td data-l="Drug"><b>GLP-1 agonists</b> (semaglutide, liraglutide)</td><td data-l="Mechanism">Glucose-dependent insulin release, ↓ glucagon, slower gastric emptying, satiety</td><td data-l="Adverse">Nausea, pancreatitis, medullary thyroid cancer in rodents (avoid in MEN2); weight loss</td></tr>
+<tr><td data-l="Drug"><b>DPP-4 inhibitors</b> (sitagliptin)</td><td data-l="Mechanism">Block breakdown of endogenous GLP-1</td><td data-l="Adverse">Mild; nasopharyngitis, pancreatitis</td></tr>
+<tr><td data-l="Drug"><b>SGLT2 inhibitors</b> (empagliflozin)</td><td data-l="Mechanism">Block glucose reabsorption in the PCT</td><td data-l="Adverse">Genital fungal infections, UTIs, volume depletion, <b>euglycemic DKA</b>; protect heart and kidneys</td></tr>
+<tr><td data-l="Drug"><b>Insulin</b></td><td data-l="Mechanism">Replaces it (type 1, advanced type 2, DKA, hyperkalemia)</td><td data-l="Adverse">Hypoglycemia, weight gain, lipodystrophy at injection sites, hypokalemia</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: DKA vs HHS.</b> In <b>type 1 diabetes</b> there's no insulin at all, so fat breakdown runs unchecked and the liver turns fatty acids into ketoacids: <b>DKA</b> (high anion gap acidosis, Kussmaul breathing, fruity breath, abdominal pain). In <b>type 2</b> there's still enough insulin to block ketogenesis but not to control glucose: glucose climbs very high (often over 600 mg/dL), causing massive osmotic diuresis, dehydration and confusion: <b>hyperosmolar hyperglycemic state</b>. In DKA total body potassium is low even if serum K⁺ is high (acidosis and lack of insulin push it out of cells), so insulin unmasks hypokalemia: give potassium alongside.</div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["Which hormone acts through a receptor that recruits JAK kinases rather than having intrinsic tyrosine kinase activity?",["Insulin","Growth hormone","IGF-1","Glucagon","Cortisol"],1,"GH, prolactin, erythropoietin and many cytokines use the JAK-STAT pathway. Insulin and IGF-1 receptors are themselves tyrosine kinases; glucagon uses Gs-cAMP; cortisol uses a nuclear receptor."],
+q2:["A 28-year-old woman taking risperidone for schizophrenia has amenorrhea and galactorrhea. MRI of the pituitary is normal. What is the mechanism?",["TRH excess","Dopamine D2 blockade removes inhibition of lactotrophs","Estrogen excess","Prolactinoma","Pituitary stalk compression"],1,"Dopamine from the hypothalamus tonically inhibits prolactin secretion. Antipsychotics block D2 receptors, so prolactin rises, suppressing GnRH (amenorrhea) and causing galactorrhea."],
+q3:["A newborn girl has ambiguous genitalia. At 2 weeks she develops vomiting, hypotension, sodium 126 mEq/L and potassium 6.8 mEq/L. Which lab finding is expected?",["Low 17-hydroxyprogesterone","High 17-hydroxyprogesterone","High 11-deoxycorticosterone","Low ACTH","Low renin"],1,"21-hydroxylase deficiency: blocked conversion of 17-OH progesterone (the screening marker) and progesterone means no cortisol or aldosterone (salt wasting), with precursors diverted to androgens (virilization). ACTH and renin are high."],
+q4:["A 50-year-old man has central obesity, purple striae and hypertension. Late-night salivary cortisol is high. ACTH is high and cortisol does not suppress with high-dose dexamethasone. A chest CT is ordered. What is the most likely diagnosis?",["Pituitary adenoma","Ectopic ACTH from small cell lung carcinoma","Adrenal adenoma","Exogenous steroid use","Adrenal carcinoma"],1,"High ACTH means an ACTH-driven cause; failure to suppress on high-dose dexamethasone points to an ectopic source (small cell lung cancer, bronchial carcinoid). A pituitary adenoma usually suppresses; adrenal or exogenous causes have low ACTH."],
+q5:["A 35-year-old woman has fatigue, weight loss, darkening of her palmar creases and gums, blood pressure 88/56, Na 128 and K 5.9 mEq/L. What explains the skin change?",["Low cortisol directly darkens skin","High ACTH from loss of feedback, which stimulates melanocortin receptors","Iron deposition","Aldosterone deficiency","High catecholamines"],1,"Primary adrenal insufficiency (Addison disease): low cortisol removes feedback, so POMC is upregulated and ACTH (with MSH activity) stimulates melanocytes. Hyperkalemia reflects loss of aldosterone, which is absent in secondary insufficiency."],
+q6:["A 40-year-old woman has palpitations, weight loss and a tender neck after a viral illness. TSH is low, free T4 high, ESR high, and radioactive iodine uptake is very low. What is the diagnosis?",["Graves disease","Subacute granulomatous (de Quervain) thyroiditis","Toxic multinodular goiter","Toxic adenoma","Hashimoto thyroiditis"],1,"Painful thyroid after a viral illness with high ESR and low uptake (hormone leaks from damaged follicles rather than being made) is de Quervain thyroiditis. Graves, toxic goiter and adenoma all have high uptake. Treat with NSAIDs and β-blockers."],
+q7:["A woman with a known pituitary macroadenoma treated with surgery is on levothyroxine. Which test should guide her dose?",["TSH","Free T4","Reverse T3","Thyroglobulin","Anti-TPO antibodies"],1,"In central hypothyroidism the pituitary can't produce TSH appropriately, so TSH is unreliable; dose by free T4. TSH guides dosing in primary hypothyroidism."],
+q8:["A 55-year-old woman has kidney stones and calcium 11.6 mg/dL, phosphate 2.1 mg/dL, PTH high and urinary calcium high. What is the most likely cause?",["Familial hypocalciuric hypercalcemia","Parathyroid adenoma","Squamous cell lung carcinoma","Sarcoidosis","Vitamin D toxicity"],1,"High calcium with high (unsuppressed) PTH and low phosphate is primary hyperparathyroidism, usually a single adenoma. FHH has low urinary calcium; PTHrP, granulomas and vitamin D excess all suppress PTH."],
+q9:["A 62-year-old man with end-stage kidney disease has bone pain. Which pattern is expected?",["High calcium, low phosphate, low PTH","Low or normal calcium, high phosphate, high PTH","High calcium, high phosphate, low PTH","Low calcium, low phosphate, low PTH","Normal calcium, low phosphate, normal PTH"],1,"Secondary hyperparathyroidism of CKD: failing kidneys retain phosphate and can't make calcitriol, so calcium falls and PTH rises (renal osteodystrophy)."],
+q10:["A 30-year-old nurse has recurrent hypoglycemia with high insulin and low C-peptide. What is the likely cause?",["Insulinoma","Surreptitious insulin injection","Sulfonylurea ingestion","Adrenal insufficiency","Glucagonoma"],1,"Commercial insulin lacks C-peptide, so high insulin with low C-peptide means exogenous insulin. Insulinoma and sulfonylureas raise both insulin and C-peptide (sulfonylurea screen distinguishes them)."],
+q11:["Which diabetes drug acts by binding a nuclear receptor to increase insulin sensitivity, and should be avoided in heart failure?",["Metformin","Pioglitazone","Glipizide","Empagliflozin","Sitagliptin"],1,"Thiazolidinediones activate PPAR-γ, a nuclear transcription factor, improving insulin sensitivity; they cause fluid retention and can worsen heart failure."],
+q12:["A 19-year-old with type 1 diabetes presents with DKA. Serum potassium is 5.6 mEq/L. Which statement is correct?",["Total body potassium is high","Total body potassium is depleted and insulin will lower serum potassium","Potassium should never be given","Hyperkalemia is due to kidney failure","Acidosis drives potassium into cells"],1,"Insulin deficiency and acidosis shift potassium out of cells while osmotic diuresis loses it in urine. Serum K⁺ looks normal or high, but stores are low; insulin drives K⁺ back into cells, so potassium replacement is started once K⁺ is below about 5.2 (and insulin withheld if below 3.3)."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["ACTH","Adrenocorticotropic hormone: drives cortisol secretion"],["Addison disease","Primary adrenal insufficiency"],["C-peptide","Fragment released with endogenous insulin"],["CAH","Congenital adrenal hyperplasia: inherited steroid enzyme defect"],["Calcitriol","1,25-dihydroxyvitamin D, the active form"],["Cushing disease","Cushing syndrome from a pituitary ACTH adenoma"],["DKA","Diabetic ketoacidosis"],["FHH","Familial hypocalciuric hypercalcemia"],["GLUT4","Insulin-regulated glucose transporter in muscle and fat"],["Hashimoto thyroiditis","Autoimmune hypothyroidism (anti-TPO)"],["HHS","Hyperosmolar hyperglycemic state"],["IGF-1","Insulin-like growth factor 1, mediator of GH"],["JAK-STAT","Signaling via receptor-associated tyrosine kinases"],["PNMT","Enzyme converting norepinephrine to epinephrine"],["POMC","Precursor of ACTH and MSH"],["PTHrP","PTH-related peptide made by some cancers"],["Sheehan syndrome","Postpartum pituitary infarction"],["TBG","Thyroxine-binding globulin"],["Thyroid peroxidase","Enzyme oxidizing and coupling iodine"],["Wolff-Chaikoff effect","Iodine excess temporarily blocks hormone synthesis"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

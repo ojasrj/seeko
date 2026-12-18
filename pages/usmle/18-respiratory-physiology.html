@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Respiratory physiology revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to respiratory physiology: lung volumes and capacities, spirometry, FEV1/FVC, obstructive vs restrictive disease, dead space and alveolar ventilation, compliance and surfactant, airway resistance, flow-volume loops, alveolar gas equation, A-a gradient, causes of hypoxemia, V/Q mismatch and shunt, lung zones, oxygen content, hemoglobin dissociation curve and shifts, carbon monoxide, methemoglobin, cyanide, CO2 transport and Haldane effect, control of breathing, high altitude, exercise, pulmonary circulation. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Respiratory physiology, reasoned from first principles</h1>
+<p>Page 9 of the USMLE Step 1 series. The lung has one job: bring air and blood close together so oxygen can diffuse in and CO2 diffuse out. Every exam question is about where that breaks: getting air in (mechanics), matching air to blood (V/Q), crossing the membrane (diffusion), or carrying the gas (hemoglobin). Its acid-base consequences are on the <a href="https://claude.ai/artifact/VMaNVL5g6orzyAFA6k2YZS" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">renal physiology and acid-base</a> page.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#volumes">Lung volumes and spirometry</a><a href="#ventilation">Dead space, compliance and resistance</a><a href="#gasexchange">Gas exchange and hypoxemia</a><a href="#oxygen">Carrying oxygen</a><a href="#control">Control of breathing, altitude and exercise</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#volumes">Lung volumes and spirometry</a><a href="#ventilation">Dead space, compliance and resistance</a><a href="#gasexchange">Gas exchange and hypoxemia</a><a href="#oxygen">Carrying oxygen</a><a href="#control">Control of breathing, altitude and exercise</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="volumes">
+<h2>1. Lung volumes and spirometry</h2>
+<figure>
+<svg viewBox="0 0 700 350" width="100%" role="img" aria-label="Spirometry trace showing lung volumes and capacities">
+<line x1="40" y1="320" x2="690" y2="320" class="sk"/>
+<path d="M40 190 Q55 170 70 190 Q85 210 100 190 Q115 170 130 190 Q145 210 160 190 Q190 40 220 40 Q250 40 270 190 Q290 290 320 290 Q340 290 350 200 Q365 175 380 190 Q395 205 410 190" class="sr" stroke-width="3" fill="none"/>
+<g class="sm" stroke-dasharray="4 4"><line x1="40" y1="40" x2="690" y2="40"/><line x1="40" y1="175" x2="690" y2="175"/><line x1="40" y1="205" x2="690" y2="205"/><line x1="40" y1="290" x2="690" y2="290"/></g>
+<g class="small"><text x="45" y="342">Residual volume can't be exhaled, so spirometry can't measure it (or FRC, TLC)</text></g>
+<g stroke-width="2" class="sk">
+<line x1="440" y1="40" x2="440" y2="175"/><line x1="440" y1="175" x2="440" y2="205"/><line x1="440" y1="205" x2="440" y2="290"/><line x1="440" y1="290" x2="440" y2="320"/>
+<line x1="530" y1="40" x2="530" y2="290"/><line x1="600" y1="205" x2="600" y2="320"/><line x1="660" y1="40" x2="660" y2="320"/><line x1="570" y1="40" x2="570" y2="205"/></g>
+<g class="small"><text x="447" y="110">IRV</text><text x="447" y="194">TV</text><text x="447" y="252">ERV</text><text x="447" y="310">RV</text>
+<text x="535" y="160">VC</text><text x="574" y="125">IC</text><text x="604" y="258">FRC</text><text x="664" y="175">TLC</text></g>
+</svg>
+<figcaption>Volumes are single compartments: tidal (TV, about 500 mL), inspiratory reserve (IRV), expiratory reserve (ERV), residual (RV). Capacities add two or more: inspiratory (IC = IRV + TV), functional residual (FRC = ERV + RV), vital (VC = IRV + TV + ERV), total lung (TLC = all four).</figcaption>
+</figure>
+<div class="why"><b>Reason it out: why FRC is where breathing rests.</b> The lung, being elastic, always wants to collapse inward; the chest wall wants to spring outward. At FRC these two pulls exactly balance, so no muscle effort is needed, and airway pressure is zero. Intrapleural pressure there is slightly negative (about −5 cmH2O), holding the lung open. Puncture the pleura (pneumothorax) and the lung collapses inward while the chest wall springs out.</div>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Obstructive (COPD, asthma, bronchiectasis)</th><th>Restrictive (fibrosis, neuromuscular, obesity)</th></tr></thead><tbody>
+<tr><td data-l=""><b>Problem</b></td><td data-l="Obstructive">Air gets in but can't get out quickly (narrowed or collapsing airways)</td><td data-l="Restrictive">Lungs can't expand fully (stiff lung or weak, stiff chest wall)</td></tr>
+<tr><td data-l=""><b>FEV1</b></td><td data-l="Obstructive">↓↓</td><td data-l="Restrictive">↓</td></tr>
+<tr><td data-l=""><b>FVC</b></td><td data-l="Obstructive">↓</td><td data-l="Restrictive">↓</td></tr>
+<tr><td data-l=""><b>FEV1/FVC</b></td><td data-l="Obstructive"><b>↓ (below 0.7)</b></td><td data-l="Restrictive">Normal or ↑</td></tr>
+<tr><td data-l=""><b>TLC, RV</b></td><td data-l="Obstructive">↑ (air trapping, hyperinflation)</td><td data-l="Restrictive"><b>↓</b></td></tr>
+<tr><td data-l=""><b>DLCO</b></td><td data-l="Obstructive">↓ in emphysema (alveolar walls destroyed); normal or ↑ in asthma</td><td data-l="Restrictive">↓ in interstitial lung disease; <b>normal</b> in chest wall or neuromuscular causes (lung itself is fine)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q1"></div>
+</section>
+
+<section id="ventilation" class="band">
+<h2>2. Dead space, compliance and resistance</h2>
+<p>Not all inhaled air reaches alveoli. <b>Anatomic dead space</b> (conducting airways, about 150 mL) never exchanges gas. <b>Physiologic dead space</b> adds alveoli that are ventilated but not perfused (pulmonary embolism, emphysema). Bohr equation: <b>V<sub>D</sub> = V<sub>T</sub> × (PaCO2 − PECO2) ÷ PaCO2</b> (expired air has less CO2 than arterial blood to the extent that it's diluted by dead space air).</p>
+<div class="rule2"><div><b>V̇E = VT × RR</b>Minute ventilation</div><div><b>V̇A = (VT − VD) × RR</b>Alveolar ventilation: what actually exchanges gas</div></div>
+<div class="why"><b>Reason it out: why rapid shallow breathing fails.</b> Breathing 500 mL at 12/min (6 L/min) gives (500 − 150) × 12 = 4.2 L/min of alveolar ventilation. Breathing 250 mL at 24/min is the same 6 L/min of minute ventilation, but only (250 − 150) × 24 = 2.4 L/min reaches alveoli. The dead space is "paid" with every breath, so deep slow breaths are more efficient. PaCO2 is inversely proportional to alveolar ventilation: halve it and PaCO2 doubles.</div>
+<div class="two">
+<div class="box"><h4>Compliance (stretchiness)</h4>Change in volume per change in pressure. <b>↓ compliance</b> (stiff): fibrosis, pulmonary edema, ARDS, surfactant deficiency, pneumonia. <b>↑ compliance</b>: emphysema (elastic tissue destroyed, so the lung inflates easily but recoils poorly), aging. <b>Elastance</b> is the inverse: the tendency to recoil.</div>
+<div class="box"><h4>Surfactant</h4>Made by <b>type II pneumocytes</b> (mainly dipalmitoylphosphatidylcholine, lecithin). By the <span class="t">law of Laplace</span> <span class="d">(collapsing pressure = 2 × surface tension ÷ radius)</span>, small alveoli would empty into large ones; surfactant lowers surface tension more in small alveoli, keeping them all open. Matures from about week 26, adequate by about 35 weeks; lecithin:sphingomyelin ratio over 2 in amniotic fluid means mature. Glucocorticoids speed it up; maternal diabetes (fetal insulin) delays it.</div>
+</div>
+<p><b>Airway resistance</b> is highest in the <b>medium-sized bronchi</b>, not the small airways: although each small airway is narrow, there are so many in parallel that their combined resistance is low. Bronchoconstriction (parasympathetic M3, histamine, leukotrienes) and mucus raise resistance; β2 stimulation lowers it. Lung volume matters too: at high volumes, the surrounding lung tissue pulls airways open (radial traction), which is why patients with COPD breathe at high volumes and pursed lips (back-pressure keeps airways from collapsing).</p>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="gasexchange" class="band">
+<h2>3. Gas exchange and hypoxemia</h2>
+<p><b>Alveolar gas equation</b>: PAO2 = FiO2 × (Patm − PH2O) − PaCO2 ÷ R. At sea level on room air: 0.21 × (760 − 47) − PaCO2 ÷ 0.8 ≈ <b>150 − 1.25 × PaCO2</b>, so about 100 mmHg when PaCO2 is 40. The <b>A-a gradient</b> (PAO2 − PaO2) is normally 10 to 15 mmHg (rises with age: roughly age ÷ 4 + 4). A normal gradient means the lung itself is transferring gas properly; a raised gradient means the problem is in the lung.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Cause of hypoxemia</th><th>A-a gradient</th><th>Fixed by 100% O2?</th><th>Examples</th></tr></thead><tbody>
+<tr><td data-l="Cause"><b>Hypoventilation</b></td><td data-l="A-a">Normal</td><td data-l="O2">Yes</td><td data-l="Examples">Opioids, sedatives, neuromuscular weakness, obesity hypoventilation. High PaCO2 displaces O2 in alveoli</td></tr>
+<tr><td data-l="Cause"><b>Low inspired O2</b></td><td data-l="A-a">Normal</td><td data-l="O2">Yes</td><td data-l="Examples">High altitude</td></tr>
+<tr><td data-l="Cause"><b>V/Q mismatch</b></td><td data-l="A-a">↑</td><td data-l="O2">Yes</td><td data-l="Examples">The most common cause: COPD, asthma, pulmonary embolism, pneumonia</td></tr>
+<tr><td data-l="Cause"><b>Diffusion limitation</b></td><td data-l="A-a">↑</td><td data-l="O2">Yes</td><td data-l="Examples">Interstitial fibrosis, emphysema; worse on exercise (less transit time)</td></tr>
+<tr><td data-l="Cause"><b>Right-to-left shunt</b></td><td data-l="A-a">↑</td><td data-l="O2"><b>No</b></td><td data-l="Examples">Blood bypasses ventilated alveoli: ARDS, lobar collapse, alveoli filled with fluid or pus, congenital heart disease, AV malformations</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why a shunt ignores extra oxygen.</b> In V/Q mismatch, poorly ventilated alveoli still get <i>some</i> air, so raising its oxygen concentration eventually saturates the blood passing them. In a shunt, the blood passes alveoli that receive <i>no</i> air at all, so no amount of inhaled oxygen reaches it, and it mixes deoxygenated into the arterial blood. That's why ARDS needs PEEP (pressure to reopen collapsed alveoli), not just oxygen.</div>
+<h3>V/Q from top to bottom of the upright lung</h3>
+<figure>
+<svg viewBox="0 0 660 270" width="100%" role="img" aria-label="Ventilation and perfusion from apex to base of the lung">
+<path d="M140 30 C60 60 40 160 50 250 L250 250 C260 160 230 60 140 30 Z" class="fc" stroke-width="2" style="stroke:var(--rose)"/>
+<line x1="40" y1="100" x2="260" y2="100" class="sm" stroke-dasharray="4 4"/><line x1="40" y1="175" x2="260" y2="175" class="sm" stroke-dasharray="4 4"/>
+<text x="150" y="75" text-anchor="middle" class="small" font-weight="700">Apex</text><text x="150" y="235" text-anchor="middle" class="small" font-weight="700">Base</text>
+<g class="small"><text x="290" y="58" font-weight="700">Apex: V/Q about 3</text><text x="290" y="76">Wasted ventilation (dead-space-like), high PAO2</text><text x="290" y="92">Favors TB (aerobic), reactivated TB lesions</text>
+<text x="290" y="132" font-weight="700">Middle: V/Q about 1</text><text x="290" y="150">Well matched</text>
+<text x="290" y="200" font-weight="700">Base: V/Q about 0.6</text><text x="290" y="218">Both ventilation and perfusion are highest here,</text><text x="290" y="234">but perfusion rises more (gravity): shunt-like</text></g>
+</svg>
+<figcaption>Gravity increases both ventilation and blood flow toward the base, but blood flow increases more. In exercise, apical capillaries open and V/Q becomes more even.</figcaption>
+</figure>
+<ul><li><b>V/Q = 0</b>: airway obstruction (perfusion with no ventilation) = shunt. <b>V/Q = ∞</b>: blood flow obstruction (pulmonary embolism) = dead space.</li>
+<li>The lung protects itself: <b>hypoxic vasoconstriction</b> diverts blood away from poorly ventilated alveoli. Chronic widespread hypoxia (COPD, altitude) causes widespread vasoconstriction, pulmonary hypertension and right heart failure (<b>cor pulmonale</b>).</li>
+<li><b>Diffusion</b> follows Fick's law: rate ∝ area × pressure difference ÷ thickness. Normally oxygen equilibrates within the first third of capillary transit (<b>perfusion-limited</b>), so more flow means more uptake. Carbon monoxide binds so avidly that its uptake is <b>diffusion-limited</b>, which is why it's used to measure DLCO.</li></ul>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="oxygen" class="band">
+<h2>4. Carrying oxygen</h2>
+<p><b>O2 content = (1.34 × Hb × SaO2) + (0.003 × PaO2)</b>, in mL O2 per dL. Almost all oxygen rides on hemoglobin; dissolved oxygen (the PaO2 part) is tiny. <b>O2 delivery</b> = cardiac output × O2 content.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Condition</th><th>Hb</th><th>PaO2</th><th>SaO2</th><th>O2 content</th></tr></thead><tbody>
+<tr><td data-l="Condition"><b>Anemia</b></td><td data-l="Hb">↓</td><td data-l="PaO2">Normal</td><td data-l="SaO2">Normal</td><td data-l="Content">↓</td></tr>
+<tr><td data-l="Condition"><b>Polycythemia</b></td><td data-l="Hb">↑</td><td data-l="PaO2">Normal</td><td data-l="SaO2">Normal</td><td data-l="Content">↑</td></tr>
+<tr><td data-l="Condition"><b>CO poisoning</b></td><td data-l="Hb">Normal</td><td data-l="PaO2">Normal</td><td data-l="SaO2">↓ (pulse oximeter reads falsely normal)</td><td data-l="Content">↓</td></tr>
+<tr><td data-l="Condition"><b>Methemoglobinemia</b></td><td data-l="Hb">Normal</td><td data-l="PaO2">Normal</td><td data-l="SaO2">↓ (oximeter reads about 85%)</td><td data-l="Content">↓</td></tr>
+<tr><td data-l="Condition"><b>Lung disease, altitude</b></td><td data-l="Hb">Normal (↑ chronically)</td><td data-l="PaO2">↓</td><td data-l="SaO2">↓</td><td data-l="Content">↓</td></tr>
+</tbody></table></div>
+<figure>
+<svg viewBox="0 0 660 300" width="100%" role="img" aria-label="Oxygen-hemoglobin dissociation curve with left and right shifts">
+<line x1="60" y1="260" x2="630" y2="260" class="sk"/><line x1="60" y1="260" x2="60" y2="20" class="sk"/>
+<path d="M60 258 C110 250 140 200 170 150 C200 100 240 60 320 45 C420 35 520 33 620 32" class="sr" stroke-width="3" fill="none"/>
+<path d="M60 255 C95 230 110 150 135 105 C165 60 220 42 320 36 C420 32 520 31 620 31" class="st" stroke-width="3" fill="none" stroke-dasharray="7 4"/>
+<path d="M60 259 C130 252 170 215 210 160 C245 110 290 72 360 56 C450 44 530 40 620 38" stroke-width="3" fill="none" stroke-dasharray="7 4" style="stroke:var(--amb)"/>
+<line x1="60" y1="140" x2="182" y2="140" class="sm" stroke-dasharray="3 3"/><line x1="182" y1="140" x2="182" y2="260" class="sm" stroke-dasharray="3 3"/><text x="186" y="276" class="small">P50 ≈ 26 mmHg</text>
+<g class="small"><text x="400" y="100" font-weight="700">Right shift (↓ affinity, unloads O2):</text><text x="400" y="116">↑ CO2, ↑ H⁺ (↓ pH), ↑ 2,3-BPG,</text><text x="400" y="132">↑ temperature, exercise, altitude</text>
+<text x="400" y="170" font-weight="700">Left shift (↑ affinity, holds O2):</text><text x="400" y="186">fetal Hb, CO, methemoglobin,</text><text x="400" y="202">↓ CO2, alkalosis, cold, ↓ 2,3-BPG</text></g>
+<text x="345" y="292" text-anchor="middle" class="small">PO2 (mmHg)</text><text x="22" y="140" class="small" transform="rotate(-90 22 140)" text-anchor="middle">Hb saturation (%)</text>
+<text x="66" y="40" class="small">100%</text><text x="125" y="100" class="small">left</text><text x="215" y="185" class="small">right</text>
+</svg>
+<figcaption>Sigmoid because of cooperative binding: once one heme binds O2, the others bind more easily. The flat top means saturation stays high even if PaO2 falls moderately; the steep middle means tissues can pull off lots of oxygen for a small fall in PO2.</figcaption>
+</figure>
+<div class="why"><b>Reason it out: why the right shift makes sense.</b> Working muscle is hot, acidic and full of CO2. Each of these nudges hemoglobin to let go of oxygen (the <b>Bohr effect</b>), so oxygen is unloaded exactly where it's needed. Fetal hemoglobin (two γ chains instead of β) binds 2,3-BPG poorly, so it sits left of maternal hemoglobin and pulls oxygen across the placenta.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Poisoning</th><th>Mechanism</th><th>Clues</th><th>Treatment</th></tr></thead><tbody>
+<tr><td data-l="Poisoning"><b>Carbon monoxide</b></td><td data-l="Mechanism">Binds Hb about 200× more tightly than O2, and left-shifts the curve (remaining O2 won't unload); inhibits cytochrome oxidase</td><td data-l="Clues">Fires, faulty heaters, several family members with headache, "cherry-red" skin (rare); normal pulse oximetry; bilateral globus pallidus damage</td><td data-l="Treatment">100% O2, hyperbaric O2</td></tr>
+<tr><td data-l="Poisoning"><b>Methemoglobinemia</b></td><td data-l="Mechanism">Iron oxidized from Fe²⁺ to Fe³⁺, which can't bind O2</td><td data-l="Clues"><b>Chocolate-brown blood</b>, cyanosis unresponsive to O2, after <b>dapsone</b>, local anesthetics (benzocaine), nitrites, primaquine</td><td data-l="Treatment"><b>Methylene blue</b> (not in G6PD deficiency), vitamin C</td></tr>
+<tr><td data-l="Poisoning"><b>Cyanide</b></td><td data-l="Mechanism">Blocks cytochrome c oxidase: cells can't use O2</td><td data-l="Clues">House fires (burning plastics), nitroprusside, bitter almond smell; <b>high venous O2</b> (tissues don't extract it), lactic acidosis</td><td data-l="Treatment">Hydroxocobalamin; nitrites (deliberately make methemoglobin, which binds cyanide) plus thiosulfate</td></tr>
+</tbody></table></div>
+<h3>Carrying CO2</h3>
+<p>About 70% travels as <b>bicarbonate</b>: in red cells, carbonic anhydrase turns CO2 and water into H⁺ and HCO3⁻; HCO3⁻ leaves the cell in exchange for Cl⁻ (the <b>chloride shift</b>), and H⁺ is buffered by hemoglobin. About 20% binds hemoglobin as <b>carbaminohemoglobin</b>, and 5 to 10% is dissolved. <b>Haldane effect</b>: in the lungs, oxygen binding makes hemoglobin release H⁺ and CO2, promoting CO2 offloading. (Bohr is CO2 affecting O2 binding in tissues; Haldane is O2 affecting CO2 binding in lungs.) This is why giving high-flow oxygen to a CO2-retaining COPD patient can raise PaCO2, along with worsened V/Q from releasing hypoxic vasoconstriction.</p>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="control" class="band">
+<h2>5. Control of breathing, altitude and exercise</h2>
+<div class="two">
+<div class="box"><h4>Central chemoreceptors (medulla)</h4>Sense <b>pH of CSF</b>, which tracks <b>PaCO2</b> (CO2 crosses the blood-brain barrier, H⁺ doesn't). The main minute-to-minute driver of breathing. In chronic CO2 retention, CSF bicarbonate rises and the response blunts.</div>
+<div class="box"><h4>Peripheral chemoreceptors (carotid and aortic bodies)</h4>Respond to <b>low PaO2</b> (below about 60 mmHg), high PaCO2 and low pH. The only sensors of hypoxemia. Carotid bodies signal via the glossopharyngeal nerve.</div>
+</div>
+<p>The rhythm comes from the <b>medulla</b> (dorsal group: inspiration; ventral group: forced expiration), modified by the <b>pons</b> (pneumotaxic center limits inspiration; apneustic center prolongs it). Lung stretch receptors stop inspiration (Hering-Breuer reflex).</p>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>High altitude</th><th>Exercise</th></tr></thead><tbody>
+<tr><td data-l=""><b>PaO2</b></td><td data-l="Altitude">↓ (low inspired PO2)</td><td data-l="Exercise">Normal</td></tr>
+<tr><td data-l=""><b>PaCO2</b></td><td data-l="Altitude">↓ (hypoxia drives hyperventilation)</td><td data-l="Exercise">Normal (ventilation rises to match CO2 production)</td></tr>
+<tr><td data-l=""><b>Venous PCO2</b></td><td data-l="Altitude">↓</td><td data-l="Exercise">↑</td></tr>
+<tr><td data-l=""><b>Acid-base</b></td><td data-l="Altitude">Respiratory alkalosis, compensated by renal HCO3⁻ excretion (acetazolamide speeds this)</td><td data-l="Exercise">Metabolic acidosis only at very high intensity (lactate)</td></tr>
+<tr><td data-l=""><b>Adaptation</b></td><td data-l="Altitude">↑ EPO and hematocrit, ↑ 2,3-BPG (right shift), ↑ mitochondria, pulmonary vasoconstriction (risk of high altitude pulmonary edema, right ventricular hypertrophy)</td><td data-l="Exercise">↑ cardiac output, apical capillaries recruited (V/Q more even), right shift in muscle</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 60-year-old man has dyspnea. Spirometry: FEV1 55% predicted, FVC 80% predicted, FEV1/FVC 0.55. TLC is 120% predicted and DLCO is low. Which diagnosis fits?",["Idiopathic pulmonary fibrosis","Emphysema","Asthma","Myasthenia gravis","Obesity"],1,"Obstruction (low FEV1/FVC) with hyperinflation (high TLC) and low DLCO from destroyed alveolar walls means emphysema. Asthma typically has normal or high DLCO; fibrosis and neuromuscular disease are restrictive."],
+q2:["A patient's tidal volume is 600 mL, respiratory rate 10/min, PaCO2 40 mmHg and mixed expired PCO2 30 mmHg. What is the physiologic dead space?",["100 mL","150 mL","200 mL","300 mL","450 mL"],1,"Bohr: VD = VT × (PaCO2 − PECO2) ÷ PaCO2 = 600 × (40 − 30) ÷ 40 = 150 mL."],
+q3:["A baby born at 28 weeks develops grunting, nasal flaring and a ground-glass chest X-ray within hours of birth. Which cell type's product is deficient?",["Type I pneumocytes","Type II pneumocytes","Club cells","Alveolar macrophages","Goblet cells"],1,"Neonatal respiratory distress syndrome: type II pneumocytes haven't made enough surfactant, so surface tension collapses small alveoli (low compliance, atelectasis). Maternal steroids before preterm delivery speed maturation."],
+q4:["A 45-year-old woman breathing room air at sea level has PaO2 60 mmHg and PaCO2 40 mmHg. What is the A-a gradient?",["10 mmHg","40 mmHg","50 mmHg","90 mmHg","25 mmHg"],1,"PAO2 = 150 − 40 ÷ 0.8 = 150 − 50 = 100 mmHg. A-a gradient = 100 − 60 = 40 mmHg: raised, so the problem is in the lung (V/Q mismatch, diffusion or shunt)."],
+q5:["A 30-year-old man is found unresponsive after a heroin overdose. ABG on room air: PaO2 55 mmHg, PaCO2 76 mmHg. What is the mechanism of hypoxemia?",["Shunt","Hypoventilation","Diffusion limitation","V/Q mismatch","Low inspired oxygen"],1,"PAO2 = 150 − 76 ÷ 0.8 = 55, so the A-a gradient is about 0. Normal gradient with high CO2 means pure hypoventilation: opioids depress the respiratory center."],
+q6:["A patient with ARDS remains severely hypoxemic despite 100% oxygen by face mask. Which mechanism explains this?",["V/Q mismatch","Right-to-left shunt","Hypoventilation","Low hemoglobin","Diffusion limitation"],1,"Fluid-filled, collapsed alveoli receive no ventilation, so blood passing them is shunted. Supplemental oxygen can't reach it; recruiting alveoli with PEEP helps."],
+q7:["A family of four comes in with headache, nausea and confusion on a winter morning. Pulse oximetry reads 99% in all of them. Which finding is expected?",["Low PaO2","Low oxygen content with normal PaO2","Chocolate-brown blood","High venous oxygen from mitochondrial block only","Right shift of the dissociation curve"],1,"Carbon monoxide poisoning: PaO2 (dissolved O2) is normal, but CO occupies hemoglobin, so oxygen content falls; standard pulse oximeters can't distinguish carboxyhemoglobin. The curve shifts left. Treat with 100% or hyperbaric oxygen."],
+q8:["A man given dapsone for dermatitis herpetiformis develops cyanosis that doesn't improve with oxygen. His blood is brown. What is the best treatment, assuming normal G6PD?",["Hydroxocobalamin","Methylene blue","Hyperbaric oxygen","Sodium thiosulfate","N-acetylcysteine"],1,"Methemoglobinemia: oxidized Fe³⁺ can't carry oxygen. Methylene blue reduces it back to Fe²⁺ via NADPH-methemoglobin reductase; it fails and can cause hemolysis in G6PD deficiency."],
+q9:["Which change shifts the hemoglobin dissociation curve to the right?",["Fetal hemoglobin","Increased 2,3-BPG","Hypothermia","Alkalosis","Carbon monoxide"],1,"2,3-BPG binds deoxyhemoglobin and stabilizes it, lowering affinity and favoring unloading (rises with chronic hypoxia and altitude). The others shift the curve left."],
+q10:["A climber ascends rapidly to 4,500 m. Which acid-base change occurs within the first hours?",["Metabolic acidosis","Respiratory alkalosis","Respiratory acidosis","Metabolic alkalosis","No change"],1,"Low inspired PO2 stimulates peripheral chemoreceptors, causing hyperventilation and low PaCO2: respiratory alkalosis. Over days, the kidneys excrete bicarbonate to compensate (acetazolamide accelerates this)."],
+q11:["A patient with severe chronic COPD and PaCO2 of 65 mmHg is given high-flow oxygen and becomes drowsy with PaCO2 rising to 85 mmHg. Which mechanism contributes most?",["Increased central chemoreceptor sensitivity","Release of hypoxic vasoconstriction worsening V/Q, plus the Haldane effect","Increased surfactant production","Left shift of the dissociation curve from alkalosis","Increased dead space from bronchodilation"],1,"Oxygen relaxes hypoxic vasoconstriction, sending blood to poorly ventilated areas (more effective dead space), and the Haldane effect releases CO2 from oxygenated hemoglobin. Loss of 'hypoxic drive' plays a smaller role. Hence target saturations of 88 to 92% in CO2 retainers."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["A-a gradient","Difference between alveolar and arterial PO2"],["Alveolar gas equation","PAO2 = FiO2(Patm − 47) − PaCO2/0.8"],["Bohr effect","Acid and CO2 lower hemoglobin's O2 affinity"],["Carbaminohemoglobin","CO2 bound to hemoglobin's amino groups"],["Compliance","Change in lung volume per change in pressure"],["Cor pulmonale","Right heart failure from lung disease"],["Dead space","Ventilated air that takes no part in gas exchange"],["DLCO","Diffusing capacity for carbon monoxide"],["FEV1","Volume forcibly exhaled in 1 second"],["FRC","Functional residual capacity: volume at rest after normal exhalation"],["FVC","Forced vital capacity: total forcibly exhaled after full inhalation"],["Haldane effect","Oxygenation of hemoglobin releases CO2"],["Hypoxic vasoconstriction","Pulmonary arterioles constrict in poorly ventilated areas"],["Methemoglobin","Hemoglobin with ferric (Fe³⁺) iron that can't carry O2"],["P50","PO2 at which hemoglobin is 50% saturated"],["Shunt","Blood passing unventilated alveoli (V/Q = 0)"],["Surfactant","Type II pneumocyte phospholipid reducing surface tension"],["Tidal volume","Air moved in a normal breath (about 500 mL)"],["V/Q ratio","Ventilation-to-perfusion ratio"],["2,3-BPG","Red cell metabolite lowering O2 affinity"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

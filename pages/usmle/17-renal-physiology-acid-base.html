@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Renal physiology and acid-base revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to renal physiology and acid-base: body fluid compartments, plasma osmolality, glomerular filtration and Starling forces, afferent and efferent arteriole effects, filtration fraction, clearance, inulin, PAH, creatinine, glucose threshold and transport maximum, nephron segment transport, Fanconi, Bartter, Gitelman and Liddle syndromes, renin, aldosterone, ADH, ANP, concentrating urine, diabetes insipidus, SIADH, potassium shifts, hyperkalemia ECG, acid-base interpretation, Winter's formula, anion gap, GOLDMARK, metabolic alkalosis, renal tubular acidosis. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Renal physiology and acid-base, reasoned from first principles</h1>
+<p>Page 8 of the USMLE Step 1 series. The kidney filters about 180 L of plasma a day and then <b>takes back almost all of it</b>, segment by segment, adjusting what it keeps to hold volume, salt, potassium and pH constant. Learn what each segment does and every syndrome, diuretic and acid-base disorder becomes a broken step. Diuretics themselves are on the <a href="https://claude.ai/artifact/AYTTd4nVtpaJHwUnvJvwAy" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">cardiovascular pharmacology</a> page.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#fluids">Body fluid compartments</a><a href="#gfr">Glomerular filtration and clearance</a><a href="#nephron">What each segment does</a><a href="#water">Concentrating urine, DI and SIADH</a><a href="#potassium">Potassium</a><a href="#acidbase">Acid-base interpretation</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#fluids">Body fluid compartments</a><a href="#gfr">Glomerular filtration and clearance</a><a href="#nephron">What each segment does</a><a href="#water">Concentrating urine, DI and SIADH</a><a href="#potassium">Potassium</a><a href="#acidbase">Acid-base interpretation</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="fluids">
+<h2>1. Body fluid compartments</h2>
+<figure>
+<svg viewBox="0 0 660 170" width="100%" role="img" aria-label="Body water compartments as fractions of body weight">
+<rect x="20" y="30" width="620" height="40" rx="8" class="fc"/>
+<rect x="20" y="30" width="372" height="40" rx="8" class="fr"/><rect x="392" y="30" width="186" height="40" class="ft"/><rect x="578" y="30" width="62" height="40" rx="8" class="fa"/>
+<g class="hd"><text x="30" y="56" style="fill:#fff">Intracellular fluid: 40% of body weight</text><text x="400" y="56" style="fill:#fff">Interstitial: 15%</text></g><text x="609" y="55" text-anchor="middle" class="small" font-weight="700">Plasma 5%</text><g></g>
+<line x1="392" y1="85" x2="640" y2="85" class="sk" stroke-width="2"/><text x="516" y="104" text-anchor="middle" class="small">Extracellular fluid: 20% (⅓ of body water)</text>
+<line x1="20" y1="125" x2="640" y2="125" class="sk" stroke-width="2"/><text x="330" y="146" text-anchor="middle" class="small">Total body water: 60% of body weight (about 42 L in a 70 kg man; less in women, older adults and obesity)</text>
+<text x="20" y="20" class="small">The 60-40-20 rule</text>
+</svg>
+<figcaption>Water moves freely between compartments to equalize osmolality; sodium stays mostly outside cells, potassium inside. So sodium determines ECF volume, and water balance determines sodium concentration.</figcaption>
+</figure>
+<p><b>Plasma osmolality</b> ≈ 2 × Na + glucose/18 + BUN/2.8 (normal about 285 to 295 mOsm/kg). A measured osmolality well above the calculated one (an <b>osmolar gap</b>) means an unmeasured solute: methanol, ethylene glycol, mannitol.</p>
+<div class="why"><b>Reason it out: where fluid goes.</b> Give 1 L of <b>normal saline</b> (isotonic): it stays in the ECF, no water shifts, so it's good for volume. Give 1 L of <b>5% dextrose</b>: glucose is metabolized, leaving free water that spreads across all body water, so only about a twelfth stays in plasma: good for water deficit, useless for resuscitation. <b>Hypertonic saline</b> draws water out of cells (shrinking swollen brain cells in severe hyponatremia).</div>
+</section>
+
+<section id="gfr" class="band">
+<h2>2. Glomerular filtration and clearance</h2>
+<p>Filtration across the glomerulus follows the same Starling forces as any capillary: <b>GFR = Kf × [(P<sub>GC</sub> − P<sub>BS</sub>) − π<sub>GC</sub>]</b>, where P<sub>GC</sub> is glomerular capillary pressure, P<sub>BS</sub> Bowman's space pressure and π<sub>GC</sub> the oncotic pressure of glomerular plasma. Because the glomerulus sits <b>between two arterioles</b>, each can be adjusted to tune pressure.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Change</th><th>RPF</th><th>GFR</th><th>Filtration fraction (GFR/RPF)</th></tr></thead><tbody>
+<tr><td data-l="Change"><b>Afferent constriction</b> (NSAIDs block dilating prostaglandins)</td><td data-l="RPF">↓</td><td data-l="GFR">↓</td><td data-l="FF">no change</td></tr>
+<tr><td data-l="Change"><b>Efferent constriction</b> (angiotensin II)</td><td data-l="RPF">↓</td><td data-l="GFR">↑</td><td data-l="FF">↑</td></tr>
+<tr><td data-l="Change"><b>Efferent dilation</b> (ACE inhibitors, ARBs)</td><td data-l="RPF">↑</td><td data-l="GFR">↓</td><td data-l="FF">↓</td></tr>
+<tr><td data-l="Change"><b>↑ Plasma protein</b> (dehydration, myeloma)</td><td data-l="RPF">no change</td><td data-l="GFR">↓</td><td data-l="FF">↓</td></tr>
+<tr><td data-l="Change"><b>Ureteral obstruction</b> (↑ Bowman's pressure)</td><td data-l="RPF">no change</td><td data-l="GFR">↓</td><td data-l="FF">↓</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: the "triple whammy".</b> In a dehydrated patient, the kidney defends GFR by dilating the afferent arteriole (prostaglandins) and constricting the efferent one (angiotensin II). An <b>NSAID</b> removes the first, an <b>ACE inhibitor or ARB</b> removes the second, and a <b>diuretic</b> worsens the dehydration: acute kidney injury.</div>
+<h3>Clearance</h3>
+<p><b>Clearance = U × V ÷ P</b> (urine concentration × urine flow ÷ plasma concentration): the volume of plasma completely cleared of a substance per minute.</p>
+<ul>
+<li><b>Inulin</b> is filtered but neither reabsorbed nor secreted, so its clearance <b>equals GFR</b> (about 120 mL/min). <b>Creatinine</b> is close (slightly overestimates GFR because a little is secreted); trimethoprim and cimetidine block that secretion, raising creatinine without true kidney damage.</li>
+<li><b>PAH</b> (para-aminohippurate) is filtered <b>and</b> almost completely secreted, so its clearance ≈ <b>effective renal plasma flow</b> (about 600 mL/min). Renal blood flow = RPF ÷ (1 − hematocrit).</li>
+<li>Filtration fraction = GFR ÷ RPF ≈ 120/600 = <b>20%</b>.</li>
+<li>If a substance's clearance is <b>less</b> than GFR, it's being reabsorbed (glucose, sodium); if <b>more</b>, it's being secreted (PAH, penicillin).</li>
+</ul>
+<div class="why"><b>Reason it out: glucose in the urine.</b> Filtered glucose = GFR × plasma glucose. PCT transporters (SGLT2) reabsorb it all until they start to saturate at about <b>200 mg/dL</b> (the threshold, where glucose first appears in urine) and are fully saturated by about 375 mg/min (the transport maximum). Above that, everything extra spills into urine. Pregnancy raises GFR, so glucosuria can appear at normal blood glucose. SGLT2 inhibitors deliberately cause it.</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="nephron" class="band">
+<h2>3. What each segment does</h2>
+<figure>
+<svg viewBox="0 0 800 360" width="100%" role="img" aria-label="Nephron segments with transport functions and associated syndromes">
+<path d="M90 60 H320 V290 Q320 320 350 320 H410 Q440 320 440 290 V90 H600 V330" class="sm" stroke-width="18" fill="none" stroke-linecap="round" opacity=".5"/>
+<circle cx="70" cy="60" r="28" class="fp"/><text x="70" y="104" text-anchor="middle" class="small">glomerulus</text>
+<g class="small"><text x="110" y="35" font-weight="700">Proximal tubule: the bulk reabsorber</text>
+<text x="100" y="100">~65% of Na and water (isotonic)</text><text x="100" y="116">all glucose and amino acids</text><text x="100" y="132">most HCO3⁻ (carbonic anhydrase)</text><text x="100" y="148">phosphate (PTH blocks)</text><text x="100" y="164">secretes drugs, urate, makes NH3</text><text x="100" y="184" font-weight="700">Fanconi syndrome</text>
+<text x="330" y="210" font-weight="700">Thin</text><text x="330" y="226">descending:</text><text x="330" y="242">water out</text>
+<text x="452" y="200" font-weight="700">Thick ascending</text><text x="452" y="216">NKCC2; no water</text><text x="452" y="232">Ca²⁺, Mg²⁺ between cells</text><text x="452" y="248" font-weight="700">Bartter</text>
+<text x="452" y="30" font-weight="700">Distal tubule: NCC</text><text x="452" y="46">PTH → Ca²⁺ reabsorption</text><text x="452" y="62" font-weight="700">Gitelman</text>
+<text x="612" y="150" font-weight="700">Collecting duct</text><text x="612" y="166">principal: ENaC, K⁺ out</text><text x="612" y="182">(aldosterone)</text><text x="612" y="198">aquaporin-2 (ADH)</text><text x="612" y="214">α-intercalated: H⁺ out</text><text x="612" y="230">β-intercalated: HCO3⁻ out</text><text x="612" y="250" font-weight="700">Liddle</text></g>
+</svg>
+<figcaption>Each inherited syndrome mimics a diuretic acting at the same place: Bartter = loop diuretic, Gitelman = thiazide, Liddle = the opposite of amiloride.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Syndrome</th><th>Defect</th><th>Picture</th></tr></thead><tbody>
+<tr><td data-l="Syndrome"><b>Fanconi syndrome</b></td><td data-l="Defect">Generalized proximal tubule failure</td><td data-l="Picture">Glucose, amino acids, phosphate, bicarbonate and urate lost in urine: type 2 RTA, hypophosphatemic rickets or osteomalacia. Causes: multiple myeloma, tenofovir, ifosfamide, lead, Wilson disease, cystinosis, expired tetracyclines</td></tr>
+<tr><td data-l="Syndrome"><b>Bartter syndrome</b></td><td data-l="Defect">Thick ascending limb (NKCC2 or related), AR</td><td data-l="Picture">Like taking furosemide: hypokalemic metabolic alkalosis, <b>hypercalciuria</b>, normal BP, high renin and aldosterone; presents in childhood</td></tr>
+<tr><td data-l="Syndrome"><b>Gitelman syndrome</b></td><td data-l="Defect">Distal tubule NCC, AR</td><td data-l="Picture">Like a thiazide: hypokalemic metabolic alkalosis, <b>hypocalciuria</b>, <b>hypomagnesemia</b>, normal BP; milder, adolescents and adults</td></tr>
+<tr><td data-l="Syndrome"><b>Liddle syndrome</b></td><td data-l="Defect">ENaC stuck "on" (gain of function), AD</td><td data-l="Picture"><b>Hypertension</b>, hypokalemia, metabolic alkalosis with <b>low renin and aldosterone</b> (looks like hyperaldosteronism without the aldosterone). Treat with amiloride</td></tr>
+<tr><td data-l="Syndrome"><b>SAME</b> (apparent mineralocorticoid excess)</td><td data-l="Defect">11β-HSD2 deficiency, or <b>licorice</b> (inhibits it)</td><td data-l="Picture">Cortisol, normally inactivated in the kidney, activates aldosterone receptors: hypertension, hypokalemia, low renin and aldosterone</td></tr>
+</tbody></table></div>
+<h3>The hormones that adjust the segments</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Hormone</th><th>Trigger</th><th>Action</th></tr></thead><tbody>
+<tr><td data-l="Hormone"><b>Renin</b> (juxtaglomerular cells)</td><td data-l="Trigger">↓ renal perfusion pressure, β1 stimulation, ↓ NaCl at the macula densa</td><td data-l="Action">Starts the angiotensin cascade</td></tr>
+<tr><td data-l="Hormone"><b>Angiotensin II</b></td><td data-l="Trigger">Renin + ACE</td><td data-l="Action">Efferent arteriole constriction (keeps GFR), ↑ Na/H exchange in PCT, aldosterone, ADH, thirst, vasoconstriction</td></tr>
+<tr><td data-l="Hormone"><b>Aldosterone</b></td><td data-l="Trigger">Angiotensin II, <b>high potassium</b></td><td data-l="Action">Principal cells: more ENaC and ROMK (Na in, K out); α-intercalated cells: more H⁺ secretion</td></tr>
+<tr><td data-l="Hormone"><b>ADH</b> (vasopressin)</td><td data-l="Trigger">↑ plasma osmolality (main), large ↓ in volume</td><td data-l="Action">V2 receptors insert <b>aquaporin-2</b> in the collecting duct, and increase urea permeability in the inner medulla</td></tr>
+<tr><td data-l="Hormone"><b>ANP, BNP</b></td><td data-l="Trigger">Atrial and ventricular stretch</td><td data-l="Action">Afferent dilation and efferent constriction (↑ GFR), less Na reabsorption, less renin</td></tr>
+<tr><td data-l="Hormone"><b>PTH</b></td><td data-l="Trigger">↓ ionized calcium</td><td data-l="Action">↑ Ca reabsorption (DCT), ↓ phosphate reabsorption (PCT), ↑ 1α-hydroxylase (activates vitamin D)</td></tr>
+<tr><td data-l="Hormone"><b>Erythropoietin</b></td><td data-l="Trigger">Low O2 delivery to the kidney</td><td data-l="Action">Made by interstitial cells of the cortex; ↑ red cell production. Falls in CKD (anemia)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="water" class="band">
+<h2>4. Concentrating urine, DI and SIADH</h2>
+<div class="why"><b>Reason it out: the countercurrent multiplier.</b> The thick ascending limb pumps salt out but lets no water follow, so the medulla around it becomes salty, and progressively saltier toward the tip of the loop (up to about 1,200 mOsm/kg), helped by <b>urea</b> recycled from the collecting duct. Urine then passes back down through this salty medulla in the collecting duct. If <b>ADH</b> has opened aquaporins, water leaves by osmosis and urine becomes concentrated; without ADH, the dilute fluid leaving the loop is passed as dilute urine. Loop diuretics destroy the gradient, which is why they can't produce concentrated urine.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Condition</th><th>Serum Na and osm</th><th>Urine osm</th><th>Water deprivation test</th><th>Treatment</th></tr></thead><tbody>
+<tr><td data-l="Condition"><b>Central DI</b> (no ADH: pituitary surgery, trauma, tumor)</td><td data-l="Serum">High or high-normal</td><td data-l="Urine">Very dilute</td><td data-l="Test">Stays dilute; <b>rises over 50% with desmopressin</b></td><td data-l="Treatment">Desmopressin</td></tr>
+<tr><td data-l="Condition"><b>Nephrogenic DI</b> (no response: lithium, demeclocycline, hypercalcemia, hypokalemia, V2 mutation)</td><td data-l="Serum">High or high-normal</td><td data-l="Urine">Very dilute</td><td data-l="Test">Little change, even with desmopressin</td><td data-l="Treatment">Treat cause, thiazides, amiloride (lithium), low salt</td></tr>
+<tr><td data-l="Condition"><b>Primary polydipsia</b></td><td data-l="Serum"><b>Low</b> or low-normal</td><td data-l="Urine">Dilute</td><td data-l="Test">Concentrates with deprivation</td><td data-l="Treatment">Reduce intake</td></tr>
+<tr><td data-l="Condition"><b>SIADH</b></td><td data-l="Serum"><b>Low</b> (euvolemic)</td><td data-l="Urine">Inappropriately concentrated (over 100); urine Na high</td><td data-l="Test">Not used</td><td data-l="Treatment">Fluid restriction, salt tablets, hypertonic saline if severe, tolvaptan, demeclocycline</td></tr>
+</tbody></table></div>
+<p>SIADH causes: small cell lung cancer (ectopic ADH), CNS disease (stroke, meningitis, trauma), lung disease (pneumonia), drugs (<b>SSRIs</b>, carbamazepine, cyclophosphamide, vincristine), postoperative pain and nausea. Correct chronic hyponatremia slowly (no more than about 8 to 10 mEq/L in 24 hours): rapid correction pulls water out of adapted brain cells, causing <b>osmotic demyelination</b> (pons: quadriplegia, dysarthria, "locked in").</p>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="potassium" class="band">
+<h2>5. Potassium</h2>
+<p>98% of potassium is inside cells, so <b>shifts</b> between cells and blood change serum levels quickly, and the kidney adjusts total body potassium over hours (aldosterone, flow and sodium delivery to the collecting duct).</p>
+<div class="two">
+<div class="box"><h4>Drive K⁺ into cells (↓ serum)</h4><b>Insulin</b>, <b>β2-agonists</b>, <b>alkalosis</b> (H⁺ leaves cells in exchange for K⁺), hypo-osmolarity. These are the emergency treatments for hyperkalemia.</div>
+<div class="box"><h4>Push K⁺ out (↑ serum): "DO LAB(S)"</h4><b>D</b>igoxin (blocks Na⁺/K⁺-ATPase), hyper<b>O</b>smolarity (water leaves cells, dragging K⁺), <b>L</b>ysis (rhabdomyolysis, tumor lysis, hemolysis), <b>A</b>cidosis, <b>B</b>-blockers, high blood <b>S</b>ugar with no insulin (DKA), <b>S</b>uccinylcholine.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Hyperkalemia</th><th>Hypokalemia</th></tr></thead><tbody>
+<tr><td data-l=""><b>ECG</b></td><td data-l="Hyper"><b>Peaked T waves</b> → PR prolongation, flattened P → wide QRS → sine wave → VF or asystole</td><td data-l="Hypo">Flat T waves, <b>U waves</b>, ST depression, arrhythmias (worse with digoxin)</td></tr>
+<tr><td data-l=""><b>Muscle</b></td><td data-l="Hyper">Weakness</td><td data-l="Hypo">Weakness, cramps, ileus, rhabdomyolysis</td></tr>
+<tr><td data-l=""><b>Treatment</b></td><td data-l="Hyper">1. <b>Calcium gluconate</b> (stabilizes cardiac membranes, doesn't lower K). 2. Shift in: insulin with glucose, albuterol, bicarbonate if acidotic. 3. Remove: loop diuretics, potassium binders (patiromer, sodium zirconium cyclosilicate), dialysis</td><td data-l="Hypo">Replace potassium; <b>correct magnesium</b> too (low Mg keeps ROMK channels leaking K⁺, so hypokalemia won't correct)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="acidbase" class="band">
+<h2>6. Acid-base interpretation</h2>
+<p>Henderson-Hasselbalch: pH = 6.1 + log(HCO3⁻ ÷ 0.03 × PCO2). In words: <b>pH depends on the ratio of bicarbonate (kidney) to CO2 (lungs)</b>. A primary change in one is partly compensated by the other, but compensation never fully restores pH. Normal: pH 7.35 to 7.45, PaCO2 35 to 45 mmHg, HCO3⁻ 22 to 26 mEq/L.</p>
+<figure>
+<svg viewBox="0 0 700 330" width="100%" role="img" aria-label="Flowchart for interpreting acid-base disorders">
+<defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="280" y="10" width="140" height="36" rx="9" class="fc"/><text x="350" y="33" text-anchor="middle" class="hd">Look at pH</text>
+<rect x="80" y="80" width="200" height="36" rx="9" class="fp"/><text x="180" y="103" text-anchor="middle" class="hd">Below 7.35: acidemia</text>
+<rect x="420" y="80" width="200" height="36" rx="9" class="fp"/><text x="520" y="103" text-anchor="middle" class="hd">Above 7.45: alkalemia</text>
+<rect x="10" y="150" width="160" height="50" rx="9" class="fr"/><text x="90" y="171" text-anchor="middle" class="hd" style="fill:#fff">HCO3⁻ low</text><text x="90" y="189" text-anchor="middle" class="small" style="fill:#fff">metabolic acidosis</text>
+<rect x="190" y="150" width="150" height="50" rx="9" class="ftb"/><text x="265" y="171" text-anchor="middle" class="hd">PCO2 high</text><text x="265" y="189" text-anchor="middle" class="small">respiratory acidosis</text>
+<rect x="360" y="150" width="160" height="50" rx="9" class="fr"/><text x="440" y="171" text-anchor="middle" class="hd" style="fill:#fff">HCO3⁻ high</text><text x="440" y="189" text-anchor="middle" class="small" style="fill:#fff">metabolic alkalosis</text>
+<rect x="540" y="150" width="150" height="50" rx="9" class="ftb"/><text x="615" y="171" text-anchor="middle" class="hd">PCO2 low</text><text x="615" y="189" text-anchor="middle" class="small">respiratory alkalosis</text>
+<rect x="10" y="230" width="160" height="90" rx="9" class="fc"/><text x="20" y="250" class="small" font-weight="700">1. Winter's formula:</text><text x="20" y="266" class="small">expected PCO2 =</text><text x="20" y="282" class="small">1.5 × HCO3⁻ + 8 ± 2</text><text x="20" y="300" class="small" font-weight="700">2. Anion gap:</text><text x="20" y="316" class="small">Na − (Cl + HCO3⁻)</text>
+<rect x="360" y="230" width="160" height="90" rx="9" class="fc"/><text x="370" y="250" class="small" font-weight="700">Urine chloride:</text><text x="370" y="268" class="small">below 20: vomiting,</text><text x="370" y="284" class="small">past diuretics</text><text x="370" y="302" class="small">above 20: aldosterone,</text><text x="370" y="318" class="small">current diuretics</text>
+<g class="sk" stroke-width="2" marker-end="url(#ab)"><line x1="320" y1="46" x2="220" y2="77"/><line x1="380" y1="46" x2="480" y2="77"/><line x1="150" y1="116" x2="100" y2="147"/><line x1="210" y1="116" x2="255" y2="147"/><line x1="490" y1="116" x2="445" y2="147"/><line x1="550" y1="116" x2="605" y2="147"/><line x1="90" y1="200" x2="90" y2="227"/><line x1="440" y1="200" x2="440" y2="227"/></g>
+<text x="190" y="230" class="small">Then check compensation:</text><text x="190" y="246" class="small">if PCO2 is higher than Winter's</text><text x="190" y="262" class="small">predicts, there's also a</text><text x="190" y="278" class="small">respiratory acidosis (and so on)</text>
+</svg>
+<figcaption>Step 1: pH. Step 2: which value moved in the matching direction (the primary disorder). Step 3: is compensation appropriate? Step 4: for metabolic acidosis, calculate the anion gap.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Expected compensation</th></tr></thead><tbody>
+<tr><td data-l="Disorder">Metabolic acidosis</td><td data-l="Compensation">PCO2 = 1.5 × HCO3⁻ + 8 (± 2) (Winter's formula)</td></tr>
+<tr><td data-l="Disorder">Metabolic alkalosis</td><td data-l="Compensation">PCO2 rises about 0.7 per 1 mEq/L rise in HCO3⁻</td></tr>
+<tr><td data-l="Disorder">Respiratory acidosis</td><td data-l="Compensation">HCO3⁻ rises 1 per 10 mmHg PCO2 (acute); 3.5 per 10 (chronic, kidneys have had days)</td></tr>
+<tr><td data-l="Disorder">Respiratory alkalosis</td><td data-l="Compensation">HCO3⁻ falls 2 per 10 mmHg PCO2 (acute); 4 to 5 per 10 (chronic)</td></tr>
+</tbody></table></div>
+<div class="two">
+<div class="box"><h4>High anion gap (over about 12): "GOLDMARK"</h4><b>G</b>lycols (ethylene, propylene), <b>O</b>xoproline (chronic acetaminophen), <b>L</b>-lactate (shock, sepsis, metformin), <b>D</b>-lactate (short bowel), <b>M</b>ethanol, <b>A</b>spirin, <b>R</b>enal failure, <b>K</b>etoacidosis (diabetic, alcoholic, starvation). An unmeasured acid's anion replaces bicarbonate, widening the gap. Correct the gap for low albumin (it falls about 2.5 per 1 g/dL drop).</div>
+<div class="box"><h4>Normal anion gap (hyperchloremic): "HARDASS"</h4><b>H</b>yperalimentation, <b>A</b>ddison disease, <b>R</b>enal tubular acidosis, <b>D</b>iarrhea (bicarbonate lost in stool), <b>A</b>cetazolamide, <b>S</b>pironolactone, <b>S</b>aline in large volumes. Bicarbonate is lost and chloride rises to replace it, so the gap stays normal.</div>
+</div>
+<div class="two">
+<div class="box"><h4>Respiratory acidosis: hypoventilation</h4>Opioids, sedatives, COPD, obesity hypoventilation, neuromuscular disease (myasthenia, Guillain-Barré, ALS), airway obstruction, chest wall deformity.</div>
+<div class="box"><h4>Respiratory alkalosis: hyperventilation</h4>Anxiety and panic, pain, hypoxemia (pulmonary embolism, altitude, pneumonia), early salicylate poisoning, sepsis, pregnancy (progesterone), liver failure.</div>
+</div>
+<h3>Renal tubular acidosis (normal gap)</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Defect</th><th>Urine pH</th><th>Serum K⁺</th><th>Causes and features</th></tr></thead><tbody>
+<tr><td data-l="Type"><b>Type 1 (distal)</b></td><td data-l="Defect">α-intercalated cells can't secrete H⁺</td><td data-l="Urine pH"><b>Over 5.5</b> always</td><td data-l="K">Low</td><td data-l="Causes">Sjögren, SLE, amphotericin B, lithium, analgesic nephropathy. <b>Calcium phosphate stones</b> (alkaline urine, low citrate)</td></tr>
+<tr><td data-l="Type"><b>Type 2 (proximal)</b></td><td data-l="Defect">PCT can't reclaim HCO3⁻</td><td data-l="Urine pH">Below 5.5 once serum HCO3⁻ has fallen</td><td data-l="K">Low</td><td data-l="Causes">Fanconi syndrome, multiple myeloma, acetazolamide, tenofovir; rickets or osteomalacia</td></tr>
+<tr><td data-l="Type"><b>Type 4</b></td><td data-l="Defect">Low aldosterone, or resistance to it</td><td data-l="Urine pH">Below 5.5</td><td data-l="K"><b>High</b></td><td data-l="Causes">Diabetic nephropathy, ACE inhibitors, ARBs, spironolactone, trimethoprim, NSAIDs, heparin. High K⁺ suppresses ammonia production, limiting acid excretion</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A man's urine inulin concentration is 30 mg/mL, plasma inulin is 0.25 mg/mL and urine flow is 1 mL/min. What is his GFR?",["30 mL/min","120 mL/min","7.5 mL/min","250 mL/min","60 mL/min"],1,"Inulin clearance = GFR = U × V ÷ P = 30 × 1 ÷ 0.25 = 120 mL/min."],
+q2:["A drug selectively constricts the efferent arteriole. What happens to GFR, renal plasma flow and filtration fraction?",["GFR ↓, RPF ↓, FF no change","GFR ↑, RPF ↓, FF ↑","GFR ↓, RPF ↑, FF ↓","GFR ↑, RPF ↑, FF no change","GFR no change, RPF ↓, FF ↓"],1,"Constricting the outflow raises glomerular capillary pressure (GFR rises) while total flow through the kidney falls, so the fraction filtered rises. This is how angiotensin II defends GFR when perfusion is low."],
+q3:["A 28-year-old pregnant woman has glucose in her urine, but her plasma glucose is 88 mg/dL and HbA1c is normal. What explains this?",["Gestational diabetes","Increased GFR raises filtered glucose load above reabsorptive capacity","SGLT2 overexpression","Fanconi syndrome","Insulin resistance from placental hormones"],1,"GFR rises by about 50% in pregnancy, so the filtered glucose load can exceed proximal tubule reabsorption even at normal plasma glucose. Gestational diabetes would raise plasma glucose."],
+q4:["A 16-year-old girl has cramps and fatigue. Potassium is 2.9 mEq/L, magnesium is low, bicarbonate 32 mEq/L, urinary calcium low and blood pressure normal. Which transporter is defective?",["NKCC2 in the thick ascending limb","Na⁺-Cl⁻ cotransporter in the distal tubule","ENaC in the collecting duct","Na⁺/H⁺ exchanger in the proximal tubule","Aquaporin-2"],1,"Gitelman syndrome mimics a thiazide: hypokalemic metabolic alkalosis with hypomagnesemia and low urinary calcium. Bartter (NKCC2) mimics a loop diuretic with high urinary calcium; Liddle (ENaC gain) causes hypertension."],
+q5:["A 25-year-old man has severe hypertension, hypokalemia and metabolic alkalosis. Plasma renin and aldosterone are both very low. His father had the same. Which treatment targets the defect?",["Spironolactone","Amiloride","Furosemide","Hydrochlorothiazide","Licorice avoidance only"],1,"Liddle syndrome: ENaC is stuck open, so sodium is retained without aldosterone (renin and aldosterone suppressed). Amiloride blocks ENaC directly; spironolactone fails because aldosterone isn't driving it."],
+q6:["After pituitary surgery, a patient passes 6 L of dilute urine daily. During water deprivation, urine osmolality stays at 120 mOsm/kg; after desmopressin it rises to 450. What is the diagnosis?",["Nephrogenic diabetes insipidus","Central diabetes insipidus","Primary polydipsia","SIADH","Osmotic diuresis"],1,"No concentration with deprivation but a large rise with desmopressin means the kidney responds but ADH is missing: central DI. Nephrogenic DI wouldn't respond to desmopressin; primary polydipsia would concentrate with deprivation."],
+q7:["A 65-year-old smoker has confusion and a sodium of 118 mEq/L. He is euvolemic, urine osmolality is 520 mOsm/kg and urine sodium 60 mEq/L. Chest imaging shows a central lung mass. Sodium is corrected by 20 mEq/L in 24 hours, and 3 days later he can't speak or move his limbs. What happened?",["Cerebral edema","Osmotic demyelination syndrome","Brain metastasis","Stroke","Hyponatremic seizure"],1,"SIADH from small cell lung cancer. Rapid correction of chronic hyponatremia pulls water out of brain cells adapted to low osmolality, causing demyelination in the pons (quadriplegia, dysarthria, locked-in). Limit correction to about 8 to 10 mEq/L per 24 hours."],
+q8:["A 70-year-old man with kidney disease has potassium 7.1 mEq/L with peaked T waves and a widening QRS. What should be given first?",["Insulin with glucose","Calcium gluconate","Sodium polystyrene sulfonate","Furosemide","Albuterol"],1,"Calcium immediately stabilizes the cardiac membrane against arrhythmia, buying time; it doesn't lower potassium. Insulin and albuterol then shift potassium into cells, and binders, diuretics or dialysis remove it."],
+q9:["A patient's ABG shows pH 7.28, PaCO2 25 mmHg and HCO3⁻ 12 mEq/L. Is the respiratory compensation appropriate?",["No: there is an additional respiratory acidosis","Yes: PaCO2 matches Winter's formula","No: there is an additional respiratory alkalosis","No: there is an additional metabolic alkalosis","Can't be determined"],1,"Winter's formula: expected PCO2 = 1.5 × 12 + 8 = 26 ± 2 (24 to 28). The measured 25 is within range, so this is a simple metabolic acidosis with appropriate compensation."],
+q10:["A 22-year-old with type 1 diabetes has Na 136, Cl 100 and HCO3⁻ 10 mEq/L. What is the anion gap, and which disorder fits?",["12; diarrhea","26; diabetic ketoacidosis","36; renal tubular acidosis","16; saline infusion","26; renal tubular acidosis"],1,"Anion gap = 136 − (100 + 10) = 26, high. Ketoacids (β-hydroxybutyrate, acetoacetate) are the unmeasured anions. RTA and diarrhea cause normal anion gap acidosis."],
+q11:["A 30-year-old woman has been vomiting for 4 days. Labs: pH 7.52, HCO3⁻ 36, K⁺ 2.8, urine chloride 8 mEq/L. Which treatment corrects the alkalosis?",["Spironolactone","IV normal saline with potassium","Acetazolamide alone","Furosemide","Hydrochlorothiazide"],1,"Vomiting loses HCl; volume depletion makes the kidney avidly reabsorb sodium with bicarbonate and secrete H⁺ and K⁺. Low urine chloride means it's saline-responsive: restoring volume and chloride (with potassium) lets the kidney excrete the excess bicarbonate."],
+q12:["A 40-year-old woman with Sjögren syndrome has a normal anion gap metabolic acidosis, potassium 3.1 mEq/L, urine pH 6.6 and calcium phosphate kidney stones. Which type of RTA is present?",["Type 2 (proximal)","Type 1 (distal)","Type 4","Fanconi syndrome","Lactic acidosis"],1,"Distal (type 1) RTA: α-intercalated cells can't secrete H⁺, so urine pH stays above 5.5 despite acidemia; alkaline urine and low citrate cause calcium phosphate stones. Sjögren is a classic cause. Type 4 has high potassium."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Anion gap","Na − (Cl + HCO3⁻): estimates unmeasured anions"],["Aquaporin-2","Water channel inserted by ADH in the collecting duct"],["Bartter syndrome","Inherited loop-diuretic-like salt wasting"],["Clearance","Plasma volume cleared of a substance per minute: UV/P"],["Countercurrent multiplier","Loop of Henle mechanism building a salty medulla"],["Diabetes insipidus","Large volumes of dilute urine from absent or ineffective ADH"],["Fanconi syndrome","Generalized proximal tubule reabsorption failure"],["Filtration fraction","GFR ÷ renal plasma flow (about 20%)"],["GFR","Glomerular filtration rate"],["Gitelman syndrome","Inherited thiazide-like salt wasting with low magnesium"],["Inulin","Marker filtered but not reabsorbed or secreted; measures GFR"],["Juxtaglomerular cells","Afferent arteriole cells that release renin"],["Liddle syndrome","ENaC gain of function causing low-renin hypertension"],["Macula densa","Distal tubule cells sensing NaCl delivery"],["Osmotic demyelination","Brain injury from correcting hyponatremia too fast"],["PAH","Marker filtered and secreted; measures renal plasma flow"],["RTA","Renal tubular acidosis: kidney can't excrete acid or keep bicarbonate"],["SIADH","Inappropriate ADH causing euvolemic hyponatremia"],["Transport maximum","Rate at which all transporters for a solute are saturated"],["Winter's formula","Expected PCO2 in metabolic acidosis: 1.5 × HCO3⁻ + 8 ± 2"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

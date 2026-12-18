@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cardiovascular physiology revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to cardiovascular physiology: cardiac output, stroke volume, preload, afterload, contractility, Fick principle, mean arterial pressure, Frank-Starling curve, cardiac cycle and Wiggers diagram, pressure-volume loops, heart sounds, S3 and S4, splitting of S2, jugular venous pulse, murmurs and maneuvers, baroreceptor reflex, Cushing reflex, Starling forces and edema, Poiseuille's law, autoregulation, shock types, exercise. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Cardiovascular physiology, reasoned from first principles</h1>
+<p>Page 7 of the USMLE Step 1 series. The heart is a pump that fills under low pressure and empties against high pressure; valves open and close purely because of <b>which side has the higher pressure</b>. Follow the pressures and the cardiac cycle, heart sounds, murmurs and pressure-volume loops all fall out. Drugs that act on these levers are on the <a href="https://claude.ai/artifact/AYTTd4nVtpaJHwUnvJvwAy" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">cardiovascular pharmacology</a> page.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#output">Cardiac output and blood pressure</a><a href="#cycle">The cardiac cycle</a><a href="#pvloop">Pressure-volume loops</a><a href="#murmurs">Splitting of S2 and murmurs</a><a href="#regulation">Regulating blood pressure</a><a href="#vessels">Vessels, resistance and fluid exchange</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#output">Cardiac output and blood pressure</a><a href="#cycle">The cardiac cycle</a><a href="#pvloop">Pressure-volume loops</a><a href="#murmurs">Splitting of S2 and murmurs</a><a href="#regulation">Regulating blood pressure</a><a href="#vessels">Vessels, resistance and fluid exchange</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="output">
+<h2>1. Cardiac output and blood pressure</h2>
+<div class="rule2"><div><b>CO = HR × SV</b>Cardiac output: about 5 L/min at rest</div><div><b>MAP = CO × TPR</b>Ohm's law for blood: pressure = flow × resistance</div><div><b>EF = SV ÷ EDV</b>Ejection fraction: normally 55 to 70%</div></div>
+<p><b>Stroke volume</b> (SV = end-diastolic volume − end-systolic volume) depends on three things:</p>
+<ul>
+<li><b>Preload</b>: how full and stretched the ventricle is before it contracts (end-diastolic volume). Raised by venous return, fluids, volume overload; lowered by hemorrhage, venodilators (nitrates), standing.</li>
+<li><b>Afterload</b>: the pressure the ventricle must push against (roughly aortic pressure, or wall stress by the <span class="t">law of Laplace</span> <span class="d">(wall tension ∝ pressure × radius ÷ wall thickness)</span>). Raised by hypertension and aortic stenosis; lowered by arteriolar dilators.</li>
+<li><b>Contractility</b>: the strength of contraction at a given preload. Raised by catecholamines (β1), digoxin, higher heart rate; lowered by heart failure, β-blockers, non-DHP CCBs, acidosis, hypoxia, hyperkalemia.</li>
+</ul>
+<p><b>Fick principle</b>: oxygen consumed per minute = blood flow × oxygen extracted, so <b>CO = O2 consumption ÷ (arterial O2 content − venous O2 content)</b>. <b>MAP ≈ diastolic + ⅓ pulse pressure</b> (the heart spends about two-thirds of the cycle in diastole). <b>Pulse pressure</b> (systolic − diastolic) rises with stroke volume and with stiffer arteries (aging, aortic regurgitation, hyperthyroidism).</p>
+<div class="why"><b>Worked example.</b> A patient consumes 250 mL O2 per minute. Arterial O2 content is 200 mL/L and pulmonary artery (mixed venous) content is 150 mL/L. CO = 250 ÷ (200 − 150) = <b>5 L/min</b>. With a heart rate of 70, SV = 5,000 ÷ 70 ≈ 71 mL. If EDV is 120 mL, EF = 71 ÷ 120 ≈ 59%.</div>
+<h3>The Frank-Starling curve</h3>
+<figure>
+<svg viewBox="0 0 660 260" width="100%" role="img" aria-label="Frank-Starling curves for normal, increased and decreased contractility">
+<line x1="60" y1="220" x2="640" y2="220" class="sk"/><line x1="60" y1="220" x2="60" y2="20" class="sk"/>
+<path d="M60 220 C200 110 350 80 620 70" class="sr" stroke-width="3" fill="none"/>
+<path d="M60 220 C180 70 330 45 620 40" class="st" stroke-width="3" fill="none"/>
+<path d="M60 220 C220 160 380 135 620 128" stroke-width="3" fill="none" style="stroke:var(--amb)"/>
+<text x="470" y="34" class="small">↑ contractility (sympathetic, digoxin)</text><text x="470" y="64" class="small">normal</text><text x="470" y="122" class="small">↓ contractility (heart failure)</text>
+<text x="350" y="245" text-anchor="middle" class="small">Preload (end-diastolic volume)</text><text x="22" y="130" class="small" transform="rotate(-90 22 130)" text-anchor="middle">Stroke volume</text>
+<circle cx="300" cy="96" r="6" class="fi"/><circle cx="420" cy="80" r="6" class="fi"/><text x="300" y="118" class="small">more filling, more output</text>
+</svg>
+<figcaption>Moving <b>along</b> a curve = change in preload. Moving <b>between</b> curves = change in contractility.</figcaption>
+</figure>
+<div class="why"><b>Reason it out: why stretch strengthens contraction.</b> Within the normal range, stretching a sarcomere improves overlap between actin and myosin and makes troponin more sensitive to calcium. So a fuller ventricle automatically pumps harder. That's how the two ventricles stay matched: if the right pumps a little more, the left receives more and pumps more next beat. In a failing, overstretched heart the curve flattens: extra filling raises pressures (congestion) without raising output.</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="cycle" class="band">
+<h2>2. The cardiac cycle</h2>
+<figure>
+<svg viewBox="0 0 700 420" width="100%" role="img" aria-label="Wiggers diagram of aortic, left ventricular and left atrial pressure and ventricular volume">
+<g class="sm" stroke-dasharray="4 4"><line x1="120" y1="30" x2="120" y2="390"/><line x1="150" y1="30" x2="150" y2="390"/><line x1="290" y1="30" x2="290" y2="390"/><line x1="340" y1="30" x2="340" y2="390"/></g>
+<g class="small" text-anchor="middle"><text x="86" y="48">atrial</text><text x="135" y="14">isovol.</text><text x="135" y="26">contraction</text><text x="220" y="22">ejection</text><text x="315" y="14">isovol.</text><text x="315" y="26">relaxation</text><text x="500" y="22">filling (diastole)</text></g>
+<path d="M60 136 C100 140 130 144 150 142 C175 80 195 60 215 62 C245 66 270 82 288 100 L294 106 L300 98 C380 110 520 132 660 140" class="sr" stroke-width="3" fill="none"/>
+<path d="M60 284 L95 280 L120 278 C130 270 140 200 150 140 C175 80 195 60 215 60 C245 62 270 80 290 100 C300 150 320 270 340 290 L360 292 C400 288 500 286 660 284" class="st" stroke-width="3" fill="none"/>
+<path d="M60 284 C80 284 85 276 95 276 C105 276 110 284 120 284 L150 280 C160 286 170 288 190 288 C250 286 310 272 335 270 C345 272 355 282 370 286 C420 288 500 287 660 284" stroke-width="2.5" fill="none" style="stroke:var(--amb)"/>
+<path d="M60 328 L90 326 L120 320 L150 320 C190 330 250 365 290 375 L340 375 C360 350 380 338 420 335 C500 332 600 330 660 328" class="sk" stroke-width="2.5" fill="none"/>
+<g class="small"><text x="560" y="126">aortic pressure</text><text x="225" y="52">LV pressure</text><text x="560" y="276">LA pressure</text><text x="560" y="320">LV volume</text>
+<text x="92" y="264">a</text><text x="152" y="272">c</text><text x="318" y="262">v</text><text x="296" y="92">dicrotic notch</text></g>
+<g class="small" font-weight="700"><text x="118" y="408" text-anchor="middle">S1</text><text x="290" y="408" text-anchor="middle">S2</text><text x="380" y="408" text-anchor="middle">(S3)</text><text x="92" y="408" text-anchor="middle">(S4)</text></g>
+<g class="small"><text x="104" y="355">mitral</text><text x="104" y="368">closes</text><text x="152" y="355">aortic</text><text x="152" y="368">opens</text><text x="252" y="345">aortic closes</text><text x="345" y="372">mitral opens</text></g>
+</svg>
+<figcaption>Blue = aorta, green = left ventricle, amber = left atrium, black = ventricular volume. Each valve event happens exactly where two pressure lines cross.</figcaption>
+</figure>
+<div class="steps"><div><b>Isovolumetric contraction</b>Ventricle contracts with both valves shut: pressure soars, volume fixed. Mitral closes (<b>S1</b>). Highest O2 use</div><div><b>Ejection</b>LV pressure exceeds aortic: aortic valve opens, blood leaves</div><div><b>Isovolumetric relaxation</b>LV pressure falls below aortic: aortic valve shuts (<b>S2</b>, dicrotic notch); both valves shut again</div><div><b>Rapid filling</b>LV pressure falls below LA: mitral opens, blood rushes in (<b>S3</b> if abnormal)</div><div><b>Atrial contraction</b>"Atrial kick" adds the last 10 to 20% of filling (<b>S4</b> if the ventricle is stiff)</div></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Sound</th><th>Cause</th><th>Meaning</th></tr></thead><tbody>
+<tr><td data-l="Sound"><b>S1</b></td><td data-l="Cause">Mitral and tricuspid valves closing</td><td data-l="Meaning">Start of systole; loudest at the apex</td></tr>
+<tr><td data-l="Sound"><b>S2</b></td><td data-l="Cause">Aortic (A2) and pulmonic (P2) valves closing</td><td data-l="Meaning">End of systole; loudest at the left upper sternal border</td></tr>
+<tr><td data-l="Sound"><b>S3</b> (after S2)</td><td data-l="Cause">Blood rushing into a full, compliant ventricle during rapid filling</td><td data-l="Meaning"><b>Volume overload</b>: heart failure with dilated ventricle, mitral or aortic regurgitation; normal in children, athletes and pregnancy</td></tr>
+<tr><td data-l="Sound"><b>S4</b> (before S1)</td><td data-l="Cause">Atrium forcing blood into a <b>stiff</b> ventricle</td><td data-l="Meaning">Concentric LVH (hypertension, aortic stenosis), hypertrophic cardiomyopathy, acute MI. Never present in atrial fibrillation (no atrial contraction)</td></tr>
+</tbody></table></div>
+<h3>Jugular venous pulse</h3>
+<p>The right atrium's pressure shows in the neck: <b>a wave</b> (atrial contraction; absent in AF, giant "cannon" a waves when the atrium contracts against a closed tricuspid valve in complete heart block), <b>c wave</b> (tricuspid bulging into the atrium as the RV contracts), <b>x descent</b> (atrial relaxation), <b>v wave</b> (atrium filling against a closed tricuspid; giant in tricuspid regurgitation), <b>y descent</b> (tricuspid opens and the atrium empties; prominent in constrictive pericarditis, absent in tamponade).</p>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="pvloop" class="band">
+<h2>3. Pressure-volume loops</h2>
+<figure>
+<svg viewBox="0 0 660 330" width="100%" role="img" aria-label="Left ventricular pressure-volume loop">
+<line x1="60" y1="290" x2="640" y2="290" class="sk"/><line x1="60" y1="290" x2="60" y2="20" class="sk"/>
+<path d="M235 276 C300 280 420 278 480 272 L480 147 C440 90 330 70 235 111 L235 276 Z" class="fp" stroke-width="3" style="stroke:var(--rose)"/>
+<line x1="95" y1="290" x2="300" y2="28" class="sm" stroke-width="2" stroke-dasharray="6 4"/><text x="300" y="24" class="small">ESPVR: slope = contractility</text>
+<path d="M95 288 C250 286 420 280 560 230" class="sm" stroke-width="2" stroke-dasharray="6 4" fill="none"/><text x="520" y="214" class="small">EDPVR (compliance)</text>
+<g class="small" font-weight="700"><text x="222" y="290">A</text><text x="488" y="278">B</text><text x="488" y="146">C</text><text x="220" y="108">D</text></g>
+<g class="small"><text x="300" y="268">filling (A → B)</text><text x="490" y="215">isovolumetric</text><text x="490" y="231">contraction</text><text x="330" y="70">ejection (C → D)</text><text x="80" y="170">isovolumetric</text><text x="80" y="186">relaxation</text></g>
+<line x1="235" y1="305" x2="480" y2="305" class="sk" stroke-width="2"/><text x="357" y="322" text-anchor="middle" class="small">stroke volume = EDV − ESV</text>
+<text x="20" y="150" class="small" transform="rotate(-90 20 150)" text-anchor="middle">LV pressure</text><text x="620" y="284" class="small" text-anchor="end">LV volume</text>
+</svg>
+<figcaption>A: mitral opens. B: mitral closes (end-diastolic volume). C: aortic opens. D: aortic closes (end-systolic volume). The loop runs counterclockwise; its area is the work done per beat.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Change</th><th>What the loop does</th><th>Why</th></tr></thead><tbody>
+<tr><td data-l="Change"><b>↑ Preload</b> (fluids)</td><td data-l="Loop">Wider to the right: ↑ EDV, ↑ SV</td><td data-l="Why">Starling: more filling, more output</td></tr>
+<tr><td data-l="Change"><b>↑ Afterload</b> (hypertension)</td><td data-l="Loop">Taller and narrower: ↑ ESV, ↓ SV</td><td data-l="Why">The ventricle stops ejecting sooner against high pressure</td></tr>
+<tr><td data-l="Change"><b>↑ Contractility</b> (catecholamines)</td><td data-l="Loop">Steeper ESPVR; loop extends left: ↓ ESV, ↑ SV, ↑ EF</td><td data-l="Why">Empties more completely</td></tr>
+<tr><td data-l="Change"><b>Aortic stenosis</b></td><td data-l="Loop">Very high peak systolic pressure, smaller SV</td><td data-l="Why">LV must exceed a large gradient to eject</td></tr>
+<tr><td data-l="Change"><b>Mitral regurgitation</b></td><td data-l="Loop">No true isovolumetric contraction (blood leaks back early); larger EDV</td><td data-l="Why">Backward leak to the atrium during systole</td></tr>
+<tr><td data-l="Change"><b>Aortic regurgitation</b></td><td data-l="Loop">No true isovolumetric relaxation; huge EDV, wide pulse pressure</td><td data-l="Why">Aorta leaks back during diastole</td></tr>
+<tr><td data-l="Change"><b>Mitral stenosis</b></td><td data-l="Loop">Smaller EDV, smaller SV</td><td data-l="Why">Ventricle can't fill; LA pressure high</td></tr>
+<tr><td data-l="Change"><b>Systolic heart failure</b></td><td data-l="Loop">Shifted right, ESPVR flatter, ↓ EF</td><td data-l="Why">Weak contraction, dilated ventricle</td></tr>
+<tr><td data-l="Change"><b>Diastolic failure</b> (stiff LV)</td><td data-l="Loop">Steeper EDPVR: high filling pressure at normal volume; EF preserved</td><td data-l="Why">Poor compliance</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="murmurs" class="band">
+<h2>4. Splitting of S2 and murmurs</h2>
+<div class="why"><b>Reason it out: why S2 splits on inspiration.</b> Breathing in lowers chest pressure, drawing more blood into the right heart and holding more in the expanded lungs. The right ventricle has more to eject, so the <b>pulmonic valve closes later</b> (P2 after A2): normal "physiologic splitting". Any condition that delays P2 further, or delays A2, changes the pattern.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Split</th><th>Pattern</th><th>Causes</th></tr></thead><tbody>
+<tr><td data-l="Split"><b>Physiologic</b></td><td data-l="Pattern">Split on inspiration, single on expiration</td><td data-l="Causes">Normal</td></tr>
+<tr><td data-l="Split"><b>Wide</b></td><td data-l="Pattern">Split in both phases, wider on inspiration</td><td data-l="Causes">Anything delaying RV emptying: pulmonic stenosis, right bundle branch block</td></tr>
+<tr><td data-l="Split"><b>Fixed</b></td><td data-l="Pattern">Same split in both phases</td><td data-l="Causes"><b>Atrial septal defect</b>: left-to-right shunt keeps the RV overloaded regardless of breathing</td></tr>
+<tr><td data-l="Split"><b>Paradoxical</b></td><td data-l="Pattern">Split on <b>expiration</b>, single on inspiration (A2 comes after P2)</td><td data-l="Causes">Anything delaying LV emptying: <b>aortic stenosis</b>, <b>left bundle branch block</b>, right ventricular pacing</td></tr>
+</tbody></table></div>
+<figure>
+<svg viewBox="0 0 700 340" width="100%" role="img" aria-label="Timing and shape of common murmurs between S1 and S2">
+<g class="sk" stroke-width="3"><line x1="200" y1="20" x2="200" y2="320"/><line x1="420" y1="20" x2="420" y2="320"/><line x1="640" y1="20" x2="640" y2="320"/></g>
+<g class="small" font-weight="700" text-anchor="middle"><text x="200" y="335">S1</text><text x="420" y="335">S2</text><text x="640" y="335">S1</text><text x="310" y="15">systole</text><text x="530" y="15">diastole</text></g>
+<g class="small"><text x="10" y="56">Aortic stenosis</text><text x="10" y="106">MR, TR, VSD</text><text x="10" y="156">Mitral valve prolapse</text><text x="10" y="206">Aortic regurgitation</text><text x="10" y="256">Mitral stenosis</text><text x="10" y="306">Patent ductus</text></g>
+<g class="fr" opacity=".75">
+<polygon points="212,52 300,30 408,52 300,74"/>
+<rect x="206" y="88" width="208" height="30"/>
+<rect x="306" y="142" width="108" height="24"/>
+<polygon points="426,182 426,228 600,210 600,200"/>
+<rect x="470" y="246" width="130" height="16"/><polygon points="600,236 634,232 634,272 600,268"/>
+<polygon points="206,300 420,280 420,328 206,310"/><polygon points="420,280 634,300 634,310 420,328"/>
+</g>
+<line x1="300" y1="135" x2="300" y2="172" class="sk" stroke-width="3"/><text x="270" y="134" class="small">click</text>
+<line x1="456" y1="236" x2="456" y2="272" class="sk" stroke-width="3"/><text x="440" y="286" class="small">opening snap</text>
+</svg>
+<figcaption>Shapes show loudness over time. AS: crescendo-decrescendo after S1. MR, TR and VSD: holosystolic. MVP: midsystolic click then late murmur. AR: decrescendo after S2. MS: opening snap, rumble, presystolic accentuation. PDA: continuous "machine-like", peaking at S2.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Murmur</th><th>Where and features</th></tr></thead><tbody>
+<tr><td data-l="Murmur"><b>Aortic stenosis</b></td><td data-l="Features">Right upper sternal border, radiates to carotids; slow-rising weak pulse (pulsus parvus et tardus); syncope, angina, dyspnea on exertion. Often calcific in older adults or bicuspid valve in younger</td></tr>
+<tr><td data-l="Murmur"><b>Mitral regurgitation</b></td><td data-l="Features">Apex, radiates to axilla; blowing holosystolic. Causes: MVP, ischemic papillary muscle dysfunction or rupture, LV dilation, rheumatic, endocarditis</td></tr>
+<tr><td data-l="Murmur"><b>Ventricular septal defect</b></td><td data-l="Features">Left lower sternal border, harsh holosystolic; small defects are loudest</td></tr>
+<tr><td data-l="Murmur"><b>Mitral valve prolapse</b></td><td data-l="Features">Apex; midsystolic click (chordae snapping taut) then late systolic murmur. Myxomatous degeneration; Marfan, Ehlers-Danlos</td></tr>
+<tr><td data-l="Murmur"><b>Aortic regurgitation</b></td><td data-l="Features">Left sternal border, early diastolic, high-pitched blowing; <b>wide pulse pressure</b> with bounding pulses, head bobbing. Aortic root dilation, bicuspid valve, endocarditis, rheumatic</td></tr>
+<tr><td data-l="Murmur"><b>Mitral stenosis</b></td><td data-l="Features">Apex; opening snap then low rumble. Almost always <b>rheumatic</b>. LA enlargement: atrial fibrillation, hoarseness (recurrent laryngeal nerve), dysphagia</td></tr>
+<tr><td data-l="Murmur"><b>Patent ductus arteriosus</b></td><td data-l="Features">Left infraclavicular, continuous machine-like. Congenital rubella, prematurity; closed with indomethacin</td></tr>
+<tr><td data-l="Murmur"><b>Hypertrophic cardiomyopathy</b></td><td data-l="Features">Left sternal border, systolic, from dynamic outflow obstruction; louder with <b>less</b> preload</td></tr>
+</tbody></table></div>
+<h3>Bedside maneuvers</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Maneuver</th><th>Hemodynamic effect</th><th>Murmurs louder</th><th>Murmurs softer</th></tr></thead><tbody>
+<tr><td data-l="Maneuver"><b>Inspiration</b></td><td data-l="Effect">↑ venous return to the right heart</td><td data-l="Louder">Right-sided murmurs (TR, PS)</td><td data-l="Softer">Left-sided (slightly)</td></tr>
+<tr><td data-l="Maneuver"><b>Valsalva (strain), standing</b></td><td data-l="Effect">↓ preload</td><td data-l="Louder"><b>HCM</b>; MVP click and murmur come <b>earlier</b></td><td data-l="Softer">Most others (AS, MR, AR, VSD)</td></tr>
+<tr><td data-l="Maneuver"><b>Squatting, passive leg raise</b></td><td data-l="Effect">↑ preload (squatting also ↑ afterload)</td><td data-l="Louder">Most murmurs (AS, MR, AR, VSD)</td><td data-l="Softer"><b>HCM</b>; MVP click later</td></tr>
+<tr><td data-l="Maneuver"><b>Handgrip</b></td><td data-l="Effect">↑ afterload</td><td data-l="Louder">MR, AR, VSD (more backward flow)</td><td data-l="Softer">AS, HCM (smaller gradient)</td></tr>
+<tr><td data-l="Maneuver"><b>Amyl nitrite</b></td><td data-l="Effect">↓ afterload</td><td data-l="Louder">AS, HCM</td><td data-l="Softer">MR, AR, VSD</td></tr>
+</tbody></table></div>
+<div class="why"><b>Reason it out: why HCM is the odd one out.</b> In hypertrophic cardiomyopathy, the thick septum and the mitral leaflet (pulled forward, "SAM") narrow the outflow tract. A smaller, emptier ventricle narrows it further, so anything that <b>lowers preload</b> (Valsalva, standing, dehydration) <b>worsens</b> the obstruction and the murmur, while filling the ventricle (squatting, leg raise) eases it. For every other murmur, more blood flowing across the lesion makes it louder.</div>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+</section>
+
+<section id="regulation" class="band">
+<h2>5. Regulating blood pressure</h2>
+<div class="two">
+<div class="box"><h4>Baroreceptors (fast, seconds)</h4>Stretch receptors in the <b>carotid sinus</b> (signal via the glossopharyngeal nerve, IX; respond to both rises and falls) and <b>aortic arch</b> (via the vagus, X; mainly rises). Fall in BP → less stretch → fewer impulses → brainstem raises sympathetic output (↑ HR, contractility, vasoconstriction) and lowers vagal tone. <b>Carotid massage</b> stretches the sinus: vagal slowing, used to stop SVT.</div>
+<div class="box"><h4>Hormones (slower, hours to days)</h4><b>RAAS</b> (renin release from low renal perfusion, β1 stimulation, low sodium at the macula densa) → angiotensin II and aldosterone: vasoconstriction and salt retention. <b>ADH</b>: water retention, vasoconstriction (V1). <b>ANP and BNP</b> (released from stretched atria and ventricles): sodium excretion, vasodilation; BNP is a heart failure marker.</div>
+</div>
+<ul>
+<li><b>Peripheral chemoreceptors</b> (carotid and aortic bodies) respond to low O2, high CO2 and low pH. <b>Central chemoreceptors</b> respond to CSF pH (CO2). Cerebral ischemia triggers a powerful sympathetic response.</li>
+<li><b>Cushing reflex</b>: raised intracranial pressure compresses arterioles, causing brain ischemia: the body raises blood pressure to perfuse the brain (<b>hypertension</b>); baroreceptors then slow the heart (<b>bradycardia</b>); brainstem compression gives <b>irregular breathing</b>. A sign of impending herniation.</li>
+<li><b>Hemorrhage</b>: ↓ MAP → baroreceptor reflex (tachycardia, vasoconstriction, cool pale skin), RAAS, ADH, and fluid shift from interstitium into capillaries (low capillary hydrostatic pressure).</li>
+</ul>
+<div class="mcq" data-q="q10"></div>
+</section>
+
+<section id="vessels" class="band">
+<h2>6. Vessels, resistance and fluid exchange</h2>
+<div class="why"><b>Reason it out: Poiseuille's law.</b> Resistance = 8 × viscosity × length ÷ (π × radius⁴). Because radius is raised to the <b>fourth power</b>, halving a vessel's radius increases resistance <b>16-fold</b>. That's why the arterioles, whose smooth muscle controls their radius, are the main site of resistance and the main control point for blood pressure and organ flow. Viscosity rises with hematocrit (polycythemia) and paraproteins (myeloma, Waldenström). Resistances in series add; in parallel (organs), adding branches lowers total resistance. Capillaries have the largest total cross-sectional area, so blood moves slowest there, giving time for exchange.</div>
+<h3>Starling forces and edema</h3>
+<p>Fluid movement across a capillary = Kf × [(P<sub>c</sub> − P<sub>i</sub>) − σ(π<sub>c</sub> − π<sub>i</sub>)], where P is <b>hydrostatic</b> pressure (pushes fluid out of the capillary), π is <b>oncotic</b> pressure (proteins, mainly albumin, pull fluid in), Kf is the leakiness of the wall, and lymphatics return the excess.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Mechanism</th><th>Examples</th></tr></thead><tbody>
+<tr><td data-l="Mechanism"><b>↑ Capillary hydrostatic pressure</b></td><td data-l="Examples">Heart failure (pulmonary edema from left failure, leg edema from right), venous thrombosis, salt and fluid retention, dihydropyridine CCBs</td></tr>
+<tr><td data-l="Mechanism"><b>↓ Plasma oncotic pressure</b></td><td data-l="Examples">Low albumin: nephrotic syndrome, cirrhosis, protein malnutrition (kwashiorkor)</td></tr>
+<tr><td data-l="Mechanism"><b>↑ Capillary permeability</b> (Kf)</td><td data-l="Examples">Burns, sepsis, inflammation, ARDS, toxins</td></tr>
+<tr><td data-l="Mechanism"><b>↓ Lymphatic drainage</b></td><td data-l="Examples">Lymph node removal or radiation (breast cancer surgery), filariasis, tumors (non-pitting lymphedema)</td></tr>
+</tbody></table></div>
+<h3>Local control of blood flow</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Organ</th><th>Main local control</th></tr></thead><tbody>
+<tr><td data-l="Organ"><b>Heart</b></td><td data-l="Control">Metabolites: adenosine, NO, CO2, low O2. Flow mostly during diastole for the LV (compressed in systole), so tachycardia shortens perfusion time</td></tr>
+<tr><td data-l="Organ"><b>Brain</b></td><td data-l="Control"><b>CO2</b> (and pH): high CO2 dilates, low CO2 constricts, which is why hyperventilation briefly lowers intracranial pressure</td></tr>
+<tr><td data-l="Organ"><b>Kidney</b></td><td data-l="Control">Myogenic response and tubuloglomerular feedback keep GFR steady across a wide BP range</td></tr>
+<tr><td data-l="Organ"><b>Lungs</b></td><td data-l="Control"><b>Hypoxia constricts</b> pulmonary vessels (the opposite of everywhere else), diverting blood to ventilated areas</td></tr>
+<tr><td data-l="Organ"><b>Skeletal muscle</b></td><td data-l="Control">At rest, sympathetic tone; in exercise, local metabolites (lactate, adenosine, K⁺) dominate</td></tr>
+<tr><td data-l="Organ"><b>Skin</b></td><td data-l="Control">Sympathetic control for temperature regulation</td></tr>
+</tbody></table></div>
+<h3>Shock: low perfusion, four mechanisms</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Type</th><th>Cardiac output</th><th>SVR</th><th>Wedge pressure (PCWP)</th><th>Skin</th></tr></thead><tbody>
+<tr><td data-l="Type"><b>Hypovolemic</b> (bleeding, dehydration)</td><td data-l="CO">↓</td><td data-l="SVR">↑</td><td data-l="PCWP">↓</td><td data-l="Skin">Cold, clammy</td></tr>
+<tr><td data-l="Type"><b>Cardiogenic</b> (MI, failure)</td><td data-l="CO">↓</td><td data-l="SVR">↑</td><td data-l="PCWP">↑</td><td data-l="Skin">Cold, clammy</td></tr>
+<tr><td data-l="Type"><b>Obstructive</b> (tamponade, massive PE, tension pneumothorax)</td><td data-l="CO">↓</td><td data-l="SVR">↑</td><td data-l="PCWP">↑ in tamponade, ↓ or normal in PE</td><td data-l="Skin">Cold</td></tr>
+<tr><td data-l="Type"><b>Distributive</b> (sepsis, anaphylaxis)</td><td data-l="CO">↑ (early)</td><td data-l="SVR"><b>↓</b></td><td data-l="PCWP">↓</td><td data-l="Skin">Warm, flushed (early)</td></tr>
+<tr><td data-l="Type"><b>Neurogenic</b> (spinal cord injury)</td><td data-l="CO">↓</td><td data-l="SVR">↓</td><td data-l="PCWP">↓</td><td data-l="Skin">Warm; <b>bradycardia</b> (lost sympathetic tone)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q11"></div>
+<div class="mcq" data-q="q12"></div>
+<div class="mcq" data-q="q13"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A patient's oxygen consumption is 300 mL/min. Arterial oxygen content is 200 mL/L and pulmonary artery oxygen content is 140 mL/L. What is the cardiac output?",["3 L/min","5 L/min","6 L/min","2 L/min","8 L/min"],1,"Fick principle: CO = O2 consumption ÷ (arterial − venous O2 content) = 300 ÷ (200 − 140) = 300 ÷ 60 = 5 L/min."],
+q2:["A patient with heart failure is given an infusion of dobutamine. On the Frank-Starling diagram, what happens?",["Movement along the same curve to the right","Shift to a higher curve","Shift to a lower curve","Movement along the curve to the left","No change"],1,"Dobutamine increases contractility (β1), so stroke volume is higher at every preload: a shift to a higher curve. Fluids would move along the same curve to the right; diuretics or nitrates to the left."],
+q3:["During which phase of the cardiac cycle does the left ventricle consume the most oxygen?",["Rapid filling","Isovolumetric contraction","Reduced ejection","Isovolumetric relaxation","Atrial systole"],1,"Isovolumetric contraction builds pressure with both valves shut, generating the highest wall tension, the main determinant of myocardial oxygen demand."],
+q4:["A 72-year-old woman with long-standing hypertension has a heart sound heard just before S1 at the apex. Which is the mechanism?",["Rapid filling of a dilated ventricle","Atrial contraction against a stiff, hypertrophied ventricle","Mitral valve prolapse","Opening of a stenotic mitral valve","Pericardial friction"],1,"An S4 is produced as the atrium forces blood into a noncompliant ventricle (concentric LVH from hypertension or aortic stenosis). An S3 comes after S2 and reflects volume overload. S4 can't occur in atrial fibrillation."],
+q5:["On a left ventricular pressure-volume loop, which change is expected after a large increase in afterload with unchanged contractility?",["Decreased end-systolic volume","Increased end-systolic volume and decreased stroke volume","Increased end-diastolic volume only","Decreased peak systolic pressure","Steeper ESPVR"],1,"Against higher pressure, the ventricle stops ejecting at a larger volume (it reaches the ESPVR line sooner), so ESV rises and SV falls. A steeper ESPVR would mean increased contractility."],
+q6:["A pressure-volume loop shows no true isovolumetric relaxation phase and a markedly increased end-diastolic volume. The patient has bounding pulses and a widened pulse pressure. Which valve lesion is present?",["Aortic stenosis","Aortic regurgitation","Mitral stenosis","Mitral regurgitation","Tricuspid stenosis"],1,"In aortic regurgitation blood leaks back into the ventricle as soon as the aortic valve 'closes', so volume rises during relaxation, the ventricle dilates (huge EDV and SV) and diastolic pressure falls (wide pulse pressure). Mitral regurgitation removes true isovolumetric contraction instead."],
+q7:["A 40-year-old man has a heart sound split on expiration that becomes single on inspiration. Which condition is most likely?",["Atrial septal defect","Left bundle branch block","Right bundle branch block","Pulmonic stenosis","Normal finding"],1,"Paradoxical splitting means A2 is delayed beyond P2: left bundle branch block or aortic stenosis. ASD causes fixed splitting; RBBB and pulmonic stenosis cause wide splitting."],
+q8:["A 19-year-old athlete has a systolic murmur at the left sternal border that becomes louder when he stands from squatting and quieter with passive leg raise. What is the diagnosis?",["Aortic stenosis","Hypertrophic cardiomyopathy","Ventricular septal defect","Mitral regurgitation","Innocent flow murmur"],1,"Lowering preload (standing) worsens dynamic outflow obstruction in HCM, so the murmur gets louder, and increasing preload softens it. Aortic stenosis and most other murmurs do the opposite."],
+q9:["A 58-year-old woman who had rheumatic fever as a child has an opening snap followed by a low-pitched diastolic rumble at the apex, and new atrial fibrillation. Which lesion is present?",["Aortic regurgitation","Mitral stenosis","Mitral valve prolapse","Tricuspid regurgitation","Aortic stenosis"],1,"Rheumatic mitral stenosis: the stiff valve snaps open in early diastole, followed by turbulent flow into the LV. The enlarged left atrium predisposes to atrial fibrillation."],
+q10:["A 60-year-old man with a large intracranial hemorrhage develops a blood pressure of 210/110 mmHg, heart rate of 44/min and irregular respirations. What explains the heart rate?",["Direct vagal nerve compression","Baroreceptor response to the rise in blood pressure","Hypothyroidism","β-blocker effect","Hypokalemia"],1,"Cushing reflex: raised intracranial pressure causes brain ischemia, triggering sympathetic hypertension; baroreceptors sense the high pressure and slow the heart via the vagus. Irregular breathing reflects brainstem compression."],
+q11:["If the radius of an arteriole falls by half while all else stays constant, what happens to resistance to flow?",["Doubles","Increases 16-fold","Increases 4-fold","Halves","Increases 8-fold"],1,"Poiseuille's law: resistance is inversely proportional to radius to the fourth power. (1/0.5)^4 = 16."],
+q12:["A 50-year-old woman with nephrotic syndrome has generalized edema. Which Starling force is primarily altered?",["Increased capillary hydrostatic pressure","Decreased plasma oncotic pressure","Increased capillary permeability","Lymphatic obstruction","Increased interstitial hydrostatic pressure"],1,"Massive urinary loss of albumin lowers plasma oncotic pressure, so less fluid is drawn back into capillaries. Heart failure raises hydrostatic pressure; burns raise permeability."],
+q13:["A 67-year-old woman with pneumonia has blood pressure of 78/40 mmHg, a heart rate of 120, warm extremities and bounding pulses. Which hemodynamic profile is expected?",["↓ CO, ↑ SVR, ↑ PCWP","↑ CO, ↓ SVR, ↓ PCWP","↓ CO, ↑ SVR, ↓ PCWP","↓ CO, ↓ SVR, ↑ PCWP","Normal CO, ↑ SVR, ↑ PCWP"],1,"Early septic (distributive) shock: widespread vasodilation lowers SVR and filling pressures, while cardiac output rises (high heart rate, low afterload), giving warm skin. Cardiogenic shock is ↓ CO, ↑ SVR, ↑ PCWP; hypovolemic is ↓ CO, ↑ SVR, ↓ PCWP."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Afterload","Pressure or wall stress the ventricle must overcome to eject"],["Baroreceptor","Stretch sensor in the carotid sinus or aortic arch"],["Cardiac output","Blood pumped per minute: heart rate × stroke volume"],["Contractility","Force of contraction at a given preload"],["Cushing reflex","Hypertension, bradycardia and irregular breathing from raised ICP"],["Dicrotic notch","Small dip in aortic pressure when the aortic valve closes"],["EDPVR","End-diastolic pressure-volume relation: reflects compliance"],["Ejection fraction","Stroke volume ÷ end-diastolic volume"],["ESPVR","End-systolic pressure-volume relation: reflects contractility"],["Fick principle","CO = O2 consumption ÷ arteriovenous O2 difference"],["Frank-Starling law","Greater stretch produces stronger contraction"],["Isovolumetric","Phase when the ventricle changes pressure with all valves shut"],["Jugular venous pulse","Right atrial pressure waves seen in the neck"],["Laplace's law","Wall tension ∝ pressure × radius ÷ thickness"],["Oncotic pressure","Pull of plasma proteins drawing water into capillaries"],["Paradoxical splitting","S2 split on expiration; delayed A2"],["PCWP","Pulmonary capillary wedge pressure: estimate of left atrial pressure"],["Poiseuille's law","Resistance ∝ viscosity × length ÷ radius⁴"],["Preload","Ventricular filling (end-diastolic volume) before contraction"],["Pulse pressure","Systolic minus diastolic pressure"],["S3","Early diastolic sound of volume overload"],["S4","Late diastolic sound of a stiff ventricle"],["Stroke volume","Blood ejected per beat: EDV − ESV"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>
