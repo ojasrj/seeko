@@ -22,7 +22,8 @@
        "cardiovascular-physiology",
        "cardiovascular-pharmacology",
        "embryology",
-       "cardiovascular-pathology"
+       "cardiovascular-pathology",
+       "thorax-abdomen-pelvis-anatomy"
       ]
      },
      {
@@ -33,7 +34,8 @@
       "blurb": "Lung mechanics, gas exchange, hypoxemia, oxygen carriage and control of breathing.",
       "pages": [
        "respiratory-physiology",
-       "respiratory-pathology-pharmacology"
+       "respiratory-pathology-pharmacology",
+       "thorax-abdomen-pelvis-anatomy"
       ]
      },
      {
@@ -68,7 +70,8 @@
        "reproductive-physiology",
        "embryology",
        "pregnancy-newborn-development",
-       "reproductive-pathology-pharmacology"
+       "reproductive-pathology-pharmacology",
+       "thorax-abdomen-pelvis-anatomy"
       ]
      },
      {
@@ -273,7 +276,8 @@
        "special-senses",
        "limb-anatomy",
        "embryology",
-       "gi-anatomy-pathology"
+       "gi-anatomy-pathology",
+       "thorax-abdomen-pelvis-anatomy"
       ]
      },
      {

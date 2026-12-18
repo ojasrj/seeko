@@ -399,5 +399,9 @@
  "usmle/44-infections-by-organ-system.html": {
   "nav": "Infections by organ system",
   "description": "Pneumonia by risk group, meningitis and CSF, endocarditis, diarrhea and food poisoning, UTI, STIs, vaginitis, PID, TORCH, childhood rashes, HIV by CD4 count, immune defects, hospital infections and vector-borne disease."
+ },
+ "usmle/45-thorax-abdomen-pelvis-anatomy.html": {
+  "nav": "Thorax, abdomen and pelvis anatomy",
+  "description": "Heart surfaces and coronary territories, airways and lungs, diaphragm openings, vertebral landmarks, retroperitoneum, kidneys and ureters, pelvic ligaments, gonadal drainage, erection and ejaculation, pudendal nerve and urethral injuries."
  }
 }
