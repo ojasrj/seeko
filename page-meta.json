@@ -371,5 +371,9 @@
  "usmle/37-liver-biliary-pancreas-gi-drugs.html": {
   "nav": "Liver, gallbladder, pancreas and GI drugs",
   "description": "Liver zones and tests, cirrhosis and portal hypertension, alcohol, NAFLD, acetaminophen, hemochromatosis, Wilson, PBC, PSC, liver tumors, gallstones, pancreatitis, pancreatic cancer and GI drugs."
+ },
+ "usmle/38-red-cells-anemia-hemostasis.html": {
+  "nav": "Red cells, anemia and hemostasis",
+  "description": "Blood cells, smear morphology, microcytic, macrocytic and hemolytic anemias, porphyrias, platelet and clotting disorders, thrombophilias, transfusion and anticoagulant drugs."
  }
 }
