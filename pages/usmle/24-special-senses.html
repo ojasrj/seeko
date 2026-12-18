@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Special senses revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to the special senses: visual pathway and visual field defects (bitemporal hemianopia, homonymous hemianopia, quadrantanopia, macular sparing), pupillary light reflex, relative afferent pupillary defect, Horner syndrome, Argyll Robertson pupil, extraocular muscles and cranial nerves, refractive errors, glaucoma, macular degeneration, diabetic retinopathy, retinal artery and vein occlusion, retinal detachment, papilledema, uveitis, cataract, hearing physiology, Weber and Rinne tests, conductive vs sensorineural hearing loss, vestibular disorders (BPPV, Ménière disease, vestibular neuritis), smell and taste. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Special senses, reasoned from first principles</h1>
+<p>Page 15 of the USMLE Step 1 series. Vision questions are almost always localization puzzles: each eye sends half its fibers across the midline, so the shape of a field defect tells you exactly where the lesion is. Hearing questions turn on one distinction: is sound failing to <b>reach</b> the inner ear, or is the inner ear or nerve failing to <b>sense</b> it? Background on the wiring is on the <a href="https://claude.ai/artifact/5mAignsRFGNQa6vpa2StjW" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">neuroanatomy</a> page.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#fields">The visual pathway and field defects</a><a href="#pupils">Pupils and eye movements</a><a href="#eye">The eye itself</a><a href="#ear">Hearing and balance</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#fields">The visual pathway and field defects</a><a href="#pupils">Pupils and eye movements</a><a href="#eye">The eye itself</a><a href="#ear">Hearing and balance</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="fields">
+<h2>1. The visual pathway and field defects</h2>
+<div class="why"><b>Reason it out: why the nasal fibers cross.</b> The lens flips the image, so the <b>nasal</b> half of each retina sees the <b>temporal</b> (outer) field. Nasal fibers cross at the chiasm; temporal fibers don't. The result: everything you see to your <b>left</b> (both eyes' left fields) ends up in the <b>right</b> optic tract and right occipital cortex. So a lesion behind the chiasm always gives a <b>homonymous</b> defect (same side in both eyes), opposite to the lesion. The image is also flipped top to bottom, so <b>lower</b> fibers (looping through the temporal lobe, Meyer loop) carry the <b>upper</b> field.</div>
+<figure>
+<svg viewBox="0 0 780 520" width="100%" role="img" aria-label="Visual pathway from the eyes to the occipital cortex with six lesion sites and the visual field defect each causes"><text x="120" y="14" text-anchor="middle" class="small" font-weight="700">Left eye</text><text x="260" y="14" text-anchor="middle" class="small" font-weight="700">Right eye</text><circle cx="120" cy="44" r="26" class="fc" stroke-width="2" style="stroke:var(--mut)"/><circle cx="120" cy="44" r="9" class="fi" opacity=".75"/><circle cx="260" cy="44" r="26" class="fc" stroke-width="2" style="stroke:var(--mut)"/><circle cx="260" cy="44" r="9" class="fi" opacity=".75"/><path d="M100 64 L168 150 L150 212 L132 258" fill="none" stroke="#c27c0e" stroke-width="4" stroke-linecap="round"/><path d="M242 66 L196 150 L156 212 L136 258" fill="none" stroke="#c27c0e" stroke-width="4" stroke-linecap="round"/><path d="M138 66 L184 150 L224 212 L244 258" fill="none" stroke="#1d5fa0" stroke-width="4" stroke-linecap="round"/><path d="M280 64 L212 150 L230 212 L248 258" fill="none" stroke="#1d5fa0" stroke-width="4" stroke-linecap="round"/><ellipse cx="134" cy="266" rx="20" ry="12" class="fp" stroke-width="2" style="stroke:var(--mut)"/><ellipse cx="246" cy="266" rx="20" ry="12" class="fp" stroke-width="2" style="stroke:var(--mut)"/><path d="M126 276 C40 300 46 392 104 452" fill="none" stroke="#c27c0e" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4"/><path d="M140 276 C150 340 126 400 112 452" fill="none" stroke="#c27c0e" stroke-width="3" stroke-linecap="round"/><path d="M254 276 C340 300 334 392 276 452" fill="none" stroke="#1d5fa0" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4"/><path d="M240 276 C230 340 254 400 268 452" fill="none" stroke="#1d5fa0" stroke-width="3" stroke-linecap="round"/><rect x="70" y="450" width="80" height="44" rx="16" class="fc" stroke-width="2" style="stroke:var(--mut)"/><rect x="230" y="450" width="80" height="44" rx="16" class="fc" stroke-width="2" style="stroke:var(--mut)"/><text x="110" y="477" text-anchor="middle" class="small">L occipital</text><text x="270" y="477" text-anchor="middle" class="small">R occipital</text><g class="small"><text x="2" y="154">optic chiasm</text><text x="6" y="222">optic tract</text><text x="56" y="270" text-anchor="end">LGN</text><text x="2" y="360">Meyer loop</text><text x="2" y="374">(temporal)</text><text x="312" y="404">Baum loop</text><text x="312" y="418">(parietal)</text><text x="2" y="104">optic nerve</text></g><line x1="300" y1="402" x2="258" y2="380" class="sm"/><rect x="120" y="96" width="44" height="8" rx="3" fill="#c0392b"/><circle cx="108" cy="100" r="11" fill="#c0392b"/><text x="108" y="104" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">1</text><rect x="176" y="146" width="28" height="8" rx="3" fill="#c0392b"/><circle cx="154" cy="150" r="11" fill="#c0392b"/><text x="154" y="154" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">2</text><rect x="214" y="218" width="28" height="8" rx="3" fill="#c0392b"/><circle cx="252" cy="222" r="11" fill="#c0392b"/><text x="252" y="226" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">3</text><rect x="316" y="352" width="28" height="8" rx="3" fill="#c0392b"/><circle cx="354" cy="356" r="11" fill="#c0392b"/><text x="354" y="360" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">4</text><rect x="232" y="346" width="28" height="8" rx="3" fill="#c0392b"/><circle cx="270" cy="350" r="11" fill="#c0392b"/><text x="270" y="354" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">5</text><rect x="256" y="432" width="28" height="8" rx="3" fill="#c0392b"/><circle cx="296" cy="436" r="11" fill="#c0392b"/><text x="296" y="440" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">6</text><text x="470" y="20" text-anchor="middle" class="small" font-weight="700">L eye field</text><text x="540" y="20" text-anchor="middle" class="small" font-weight="700">R eye field</text><circle cx="470" cy="58" r="24" class="fc"/><circle cx="470" cy="58" r="24" fill="#c0392b" opacity=".85"/><circle cx="470" cy="58" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="470" y1="34" x2="470" y2="82" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="540" cy="58" r="24" class="fc"/><circle cx="540" cy="58" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="540" y1="34" x2="540" y2="82" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="420" cy="58" r="11" fill="#c0392b"/><text x="420" y="62" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">1</text><text x="578" y="54" class="small" font-weight="700">Left optic nerve</text><text x="578" y="71" class="small">Total loss, left eye</text><circle cx="470" cy="138" r="24" class="fc"/><path d="M470 114 A24 24 0 0 0 470 162 Z" fill="#c0392b" opacity=".85"/><circle cx="470" cy="138" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="470" y1="114" x2="470" y2="162" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="540" cy="138" r="24" class="fc"/><path d="M540 114 A24 24 0 0 1 540 162 Z" fill="#c0392b" opacity=".85"/><circle cx="540" cy="138" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="540" y1="114" x2="540" y2="162" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="420" cy="138" r="11" fill="#c0392b"/><text x="420" y="142" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">2</text><text x="578" y="134" class="small" font-weight="700">Optic chiasm</text><text x="578" y="151" class="small">Bitemporal hemianopia</text><circle cx="470" cy="218" r="24" class="fc"/><path d="M470 194 A24 24 0 0 0 470 242 Z" fill="#c0392b" opacity=".85"/><circle cx="470" cy="218" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="470" y1="194" x2="470" y2="242" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="540" cy="218" r="24" class="fc"/><path d="M540 194 A24 24 0 0 0 540 242 Z" fill="#c0392b" opacity=".85"/><circle cx="540" cy="218" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="540" y1="194" x2="540" y2="242" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="420" cy="218" r="11" fill="#c0392b"/><text x="420" y="222" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">3</text><text x="578" y="214" class="small" font-weight="700">Right optic tract</text><text x="578" y="231" class="small">Left homonymous hemianopia</text><circle cx="470" cy="298" r="24" class="fc"/><path d="M470 298 L470 274 A24 24 0 0 0 446 298 Z" fill="#c0392b" opacity=".85"/><circle cx="470" cy="298" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="470" y1="274" x2="470" y2="322" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="540" cy="298" r="24" class="fc"/><path d="M540 298 L540 274 A24 24 0 0 0 516 298 Z" fill="#c0392b" opacity=".85"/><circle cx="540" cy="298" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="540" y1="274" x2="540" y2="322" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="420" cy="298" r="11" fill="#c0392b"/><text x="420" y="302" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">4</text><text x="578" y="294" class="small" font-weight="700">Right Meyer loop</text><text x="578" y="311" class="small">Left upper quadrantanopia</text><circle cx="470" cy="378" r="24" class="fc"/><path d="M470 378 L446 378 A24 24 0 0 0 470 402 Z" fill="#c0392b" opacity=".85"/><circle cx="470" cy="378" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="470" y1="354" x2="470" y2="402" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="540" cy="378" r="24" class="fc"/><path d="M540 378 L516 378 A24 24 0 0 0 540 402 Z" fill="#c0392b" opacity=".85"/><circle cx="540" cy="378" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="540" y1="354" x2="540" y2="402" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="420" cy="378" r="11" fill="#c0392b"/><text x="420" y="382" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">5</text><text x="578" y="374" class="small" font-weight="700">Right parietal radiation</text><text x="578" y="391" class="small">Left lower quadrantanopia</text><circle cx="470" cy="458" r="24" class="fc"/><path d="M470 434 A24 24 0 0 0 470 482 Z" fill="#c0392b" opacity=".85"/><circle cx="470" cy="458" r="8" class="fc"/><circle cx="470" cy="458" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="470" y1="434" x2="470" y2="482" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="540" cy="458" r="24" class="fc"/><path d="M540 434 A24 24 0 0 0 540 482 Z" fill="#c0392b" opacity=".85"/><circle cx="540" cy="458" r="8" class="fc"/><circle cx="540" cy="458" r="24" fill="none" stroke-width="1.5" style="stroke:var(--mut)"/><line x1="540" y1="434" x2="540" y2="482" stroke-width=".8" style="stroke:var(--mut)" stroke-dasharray="2 2"/><circle cx="420" cy="458" r="11" fill="#c0392b"/><text x="420" y="462" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">6</text><text x="578" y="454" class="small" font-weight="700">Right occipital cortex</text><text x="578" y="471" class="small">Left hemianopia, macula spared</text></svg>
+<figcaption>Amber fibers carry the right visual field (to the left brain), blue the left field (to the right brain); dashed lines are Meyer loop. Red bars mark lesions; red shading in the field circles is the lost vision, drawn as the patient sees it. Pituitary adenoma (2) presses on the crossing nasal fibers from below, so it often starts as an upper bitemporal defect; craniopharyngioma presses from above, starting lower.</figcaption>
+</figure>
+<div class="pearl"><b>Why macular sparing in occipital strokes?</b> The occipital pole, where central vision maps, gets a dual blood supply from the posterior and middle cerebral arteries, so a PCA infarct often spares it. <b>Central scotoma</b> (a hole in central vision) points to the macula or optic nerve: macular degeneration, optic neuritis (multiple sclerosis).</div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="pupils" class="band">
+<h2>2. Pupils and eye movements</h2>
+<div class="two">
+<div class="box"><h4>Light reflex: in on II, out on III</h4>Light → optic nerve (CN II, afferent) → pretectal nuclei, which project to <b>both</b> Edinger-Westphal nuclei → CN III parasympathetic fibers (efferent) → ciliary ganglion → pupillary sphincter. Because the signal is shared, light in one eye constricts both pupils (direct and consensual response).</div>
+<div class="box"><h4>Relative afferent pupillary defect (Marcus Gunn)</h4>Swing a light between the eyes. A damaged optic nerve (optic neuritis, severe retinal disease) sends a weaker signal, so when the light reaches that eye <b>both pupils dilate</b>. Afferent defect = II. A CN III lesion instead gives an efferent defect: that pupil doesn't constrict whichever eye is lit.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Pupil</th><th>Mechanism</th><th>Causes and clues</th></tr></thead><tbody>
+<tr><td data-l="Pupil"><b>Horner syndrome</b>: ptosis, miosis, anhidrosis</td><td data-l="Mechanism">Loss of sympathetic supply along a three-neuron path: hypothalamus → T1 spinal cord (ciliospinal center) → over the lung apex → superior cervical ganglion → along the internal carotid → eye</td><td data-l="Causes">1st order: lateral medullary stroke, syringomyelia. 2nd: <b>Pancoast tumor</b>, neck surgery. 3rd: <b>carotid dissection</b> (with neck pain), cluster headache. Anhidrosis spared in 3rd order (facial sweat fibers follow the external carotid)</td></tr>
+<tr><td data-l="Pupil"><b>CN III palsy</b></td><td data-l="Mechanism">Parasympathetic fibers on the nerve's surface</td><td data-l="Causes">Compression (posterior communicating aneurysm, uncal herniation): dilated pupil. Ischemia (diabetes): pupil spared</td></tr>
+<tr><td data-l="Pupil"><b>Argyll Robertson pupil</b></td><td data-l="Mechanism">Lesion near the pretectal area spares the separate accommodation pathway</td><td data-l="Causes">Small irregular pupils that <b>accommodate but don't react</b> to light ("prostitute's pupil"): neurosyphilis, diabetes</td></tr>
+<tr><td data-l="Pupil"><b>Adie tonic pupil</b></td><td data-l="Mechanism">Ciliary ganglion damage (often viral)</td><td data-l="Causes">Large pupil, slow to react, constricts with dilute pilocarpine (denervation supersensitivity); young women, reduced knee reflexes</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Muscle</th><th>Nerve</th><th>Action</th><th>If paralyzed</th></tr></thead><tbody>
+<tr><td data-l="Muscle"><b>Lateral rectus</b></td><td data-l="Nerve">VI</td><td data-l="Action">Abduction</td><td data-l="Paralyzed">Eye turned in, horizontal diplopia worse looking toward the lesion</td></tr>
+<tr><td data-l="Muscle"><b>Superior oblique</b></td><td data-l="Nerve">IV</td><td data-l="Action">Depression (best in adduction), intorsion</td><td data-l="Paralyzed">Eye drifts up; diplopia reading or going downstairs; head tilts away</td></tr>
+<tr><td data-l="Muscle"><b>Medial, superior, inferior rectus; inferior oblique; levator</b></td><td data-l="Nerve">III</td><td data-l="Action">Everything else</td><td data-l="Paralyzed">Eye "down and out", ptosis</td></tr>
+</tbody></table></div>
+<p>"LR6 SO4, all the rest 3." The superior oblique runs through a pulley (trochlea), so its pull is easiest to understand from where the tendon attaches behind the eye's center: it rotates the front of the eye down.</p>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="eye" class="band">
+<h2>3. The eye itself</h2>
+<div class="two">
+<div class="box"><h4>Focusing</h4><b>Myopia</b> (nearsighted): eye too long, image falls in front of the retina; corrected with a concave (diverging) lens. <b>Hyperopia</b>: eye too short, image behind; convex lens. <b>Astigmatism</b>: unequal corneal curvature. <b>Presbyopia</b>: the lens stiffens with age and can't round up for near vision. Near focus (accommodation) needs ciliary muscle contraction (parasympathetic, M3), which slackens the zonules so the lens rounds up.</div>
+<div class="box"><h4>Aqueous humor and glaucoma</h4>Made by the ciliary body epithelium, flows through the pupil into the anterior chamber and drains at the iridocorneal angle (trabecular meshwork, canal of Schlemm). <b>Open-angle</b>: slow, painless peripheral (tunnel) vision loss and cupping of the optic disc; older, Black patients, myopia. <b>Closed-angle</b>: the iris blocks the angle: sudden painful red eye, halos, fixed mid-dilated pupil, hard eye; emergency. Avoid dilating drugs (anticholinergics, sympathomimetics).</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Glaucoma drug</th><th>How it lowers pressure</th><th>Notes</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Prostaglandin analogs</b> (latanoprost)</td><td data-l="How">↑ uveoscleral outflow</td><td data-l="Notes">Darkens the iris, lengthens lashes</td></tr>
+<tr><td data-l="Drug"><b>β-blockers</b> (timolol)</td><td data-l="How">↓ aqueous production</td><td data-l="Notes">Can cause bronchospasm and bradycardia systemically</td></tr>
+<tr><td data-l="Drug"><b>α2 agonists</b> (brimonidine)</td><td data-l="How">↓ production, ↑ outflow</td><td data-l="Notes">Avoid in children (apnea)</td></tr>
+<tr><td data-l="Drug"><b>Carbonic anhydrase inhibitors</b> (acetazolamide, dorzolamide)</td><td data-l="How">↓ production</td><td data-l="Notes">Systemic: metabolic acidosis, sulfa</td></tr>
+<tr><td data-l="Drug"><b>Cholinomimetics</b> (pilocarpine)</td><td data-l="How">Contract ciliary muscle and pupil, opening the meshwork</td><td data-l="Notes">Used in closed-angle; miosis, brow ache</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Key features</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Age-related macular degeneration</b></td><td data-l="Features"><b>Dry</b> (most): drusen (yellow deposits), slow central vision loss. <b>Wet</b>: new leaky vessels (VEGF), rapid distortion (straight lines look wavy, Amsler grid); treat with anti-VEGF injections</td></tr>
+<tr><td data-l="Disorder"><b>Diabetic retinopathy</b></td><td data-l="Features">Nonproliferative: microaneurysms, dot-blot hemorrhages, hard exudates, cotton wool spots (microinfarcts). Proliferative: hypoxia drives new vessels (VEGF) that bleed and scar. Macular edema threatens vision at any stage</td></tr>
+<tr><td data-l="Disorder"><b>Central retinal artery occlusion</b></td><td data-l="Features">Sudden painless monocular blindness, pale retina with a <b>cherry-red spot</b> at the fovea (thin retina shows the intact choroid); carotid embolus, giant cell arteritis</td></tr>
+<tr><td data-l="Disorder"><b>Central retinal vein occlusion</b></td><td data-l="Features">Sudden painless loss; "blood and thunder" retina with widespread hemorrhages and swollen veins</td></tr>
+<tr><td data-l="Disorder"><b>Retinal detachment</b></td><td data-l="Features">Floaters, flashes, then a curtain over vision; myopia and trauma are risks. Emergency</td></tr>
+<tr><td data-l="Disorder"><b>Papilledema</b></td><td data-l="Features">Bilateral disc swelling from raised intracranial pressure (tumor, idiopathic intracranial hypertension); enlarged blind spot, vision preserved early</td></tr>
+<tr><td data-l="Disorder"><b>Anterior uveitis</b></td><td data-l="Features">Painful red eye, photophobia, small pupil, pus in the anterior chamber (hypopyon); HLA-B27 diseases, sarcoidosis, juvenile arthritis</td></tr>
+<tr><td data-l="Disorder"><b>Cataract</b></td><td data-l="Features">Painless lens opacity, glare, loss of red reflex. Age, smoking, steroids, diabetes, galactosemia (infants), congenital rubella</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q6"></div>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="ear" class="band">
+<h2>4. Hearing and balance</h2>
+<p>Sound waves are collected by the outer ear, vibrate the <b>tympanic membrane</b>, and are amplified by the middle ear bones (malleus, incus, stapes) onto the <b>oval window</b>. Pressure waves in the cochlea move the <b>basilar membrane</b>, bending hair cell stereocilia against the tectorial membrane, which opens K⁺ channels (endolymph is K⁺-rich) and depolarizes the cell. The basilar membrane is narrow and stiff at the <b>base</b> (high frequencies) and wide and floppy at the <b>apex</b> (low frequencies): "the base hears high". Noise and aging (<b>presbycusis</b>) damage high frequencies first.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Finding</th><th>Weber (fork on forehead)</th><th>Rinne (air vs bone)</th></tr></thead><tbody>
+<tr><td data-l="Finding"><b>Normal</b></td><td data-l="Weber">Middle</td><td data-l="Rinne">Air louder than bone, both ears</td></tr>
+<tr><td data-l="Finding"><b>Conductive loss</b>, left ear</td><td data-l="Weber">Louder in the <b>affected</b> (left) ear: room noise is masked from it, so bone sound stands out</td><td data-l="Rinne">Bone louder than air in the left ear (abnormal)</td></tr>
+<tr><td data-l="Finding"><b>Sensorineural loss</b>, left ear</td><td data-l="Weber">Louder in the <b>normal</b> (right) ear</td><td data-l="Rinne">Air louder than bone (normal pattern, both reduced)</td></tr>
+</tbody></table></div>
+<div class="two">
+<div class="box"><h4>Conductive causes</h4>Ear wax, otitis media and effusion, perforation, <b>otosclerosis</b> (stapes fixed by abnormal bone; young adults, family history), <b>cholesteatoma</b> (keratin-filled growth eroding the ossicles; chronic foul discharge).</div>
+<div class="box"><h4>Sensorineural causes</h4>Presbycusis, noise, ototoxic drugs (<b>aminoglycosides</b>, loop diuretics, cisplatin), Ménière disease, <b>vestibular schwannoma</b> (unilateral, with tinnitus; bilateral in NF2), congenital CMV or rubella, Alport syndrome.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Vertigo</th><th>Timing</th><th>Clues</th></tr></thead><tbody>
+<tr><td data-l="Vertigo"><b>BPPV</b> (benign paroxysmal positional vertigo)</td><td data-l="Timing">Seconds, with head movement</td><td data-l="Clues">Loose otoconia in a semicircular canal; Dix-Hallpike test positive; treat with Epley maneuver. No hearing loss</td></tr>
+<tr><td data-l="Vertigo"><b>Vestibular neuritis</b></td><td data-l="Timing">Days, constant</td><td data-l="Clues">After a viral illness; no hearing loss. <b>Labyrinthitis</b> is the same plus hearing loss</td></tr>
+<tr><td data-l="Vertigo"><b>Ménière disease</b></td><td data-l="Timing">Episodes of hours</td><td data-l="Clues">Excess endolymph: vertigo, fluctuating low-frequency hearing loss, tinnitus, ear fullness; low salt diet, diuretics</td></tr>
+<tr><td data-l="Vertigo"><b>Central (brainstem, cerebellum)</b></td><td data-l="Timing">Variable</td><td data-l="Clues">Vertical or direction-changing nystagmus, other neurological signs, can't walk; stroke or MS. Peripheral nystagmus is horizontal, fatigues, and is suppressed by fixing the gaze</td></tr>
+</tbody></table></div>
+<p><b>Smell</b> is the only sense that reaches the cortex without relaying in the thalamus; olfactory neurons pass through the cribriform plate (anosmia after head injury, Kallmann syndrome, early Parkinson and Alzheimer disease, COVID-19). <b>Taste</b>: anterior two-thirds of the tongue by CN VII (chorda tympani), posterior third by IX, epiglottis by X, all relaying in the nucleus solitarius then the thalamus (VPM). Zinc deficiency impairs taste.</p>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 45-year-old woman has headaches, galactorrhea and bumps into door frames on both sides. Which visual field defect is expected?",["Left homonymous hemianopia","Bitemporal hemianopia","Right superior quadrantanopia","Central scotoma","Binasal hemianopia"],1,"A pituitary adenoma (here a prolactinoma) expands upward into the chiasm, compressing the crossing nasal fibers that carry both temporal fields."],
+q2:["After a right temporal lobectomy for epilepsy, a man notices he can't see objects in the upper left part of his vision in either eye. Which structure was damaged?",["Right optic tract","Right Meyer loop","Left Meyer loop","Right parietal optic radiation","Optic chiasm"],1,"Meyer loop fibers sweep through the temporal lobe carrying the contralateral upper field ('pie in the sky'). Right-sided damage gives a left upper quadrantanopia."],
+q3:["A 28-year-old woman with blurred vision in the left eye has pain on moving it. When a light is swung from the right to the left eye, both pupils dilate. Where is the lesion?",["Left oculomotor nerve","Left optic nerve","Right optic tract","Edinger-Westphal nucleus","Left ciliary ganglion"],1,"A relative afferent pupillary defect means the left optic nerve sends a weaker light signal; optic neuritis (often multiple sclerosis) is the classic cause."],
+q4:["A 55-year-old smoker has right shoulder pain, wasting of the right hand muscles, a drooping right eyelid and a small right pupil. Where is the lesion?",["Lateral medulla","Lung apex affecting the sympathetic chain","Cavernous sinus","Midbrain","Internal carotid artery in the neck"],1,"Pancoast tumor at the lung apex invades the brachial plexus (C8, T1: hand wasting, shoulder pain) and the second-order sympathetic neuron, causing Horner syndrome."],
+q5:["A patient has vertical double vision that worsens when walking downstairs and tilts his head away from the affected side. Which nerve is damaged?",["Oculomotor","Trochlear","Abducens","Optic","Facial"],1,"CN IV supplies the superior oblique, which depresses the eye, especially in adduction (looking down when reading or descending stairs). The head tilt compensates for lost intorsion."],
+q6:["A 70-year-old woman notices straight lines look wavy and central vision has blurred over two weeks. Fundoscopy shows subretinal fluid and hemorrhage. What is the best treatment?",["Laser trabeculoplasty","Intravitreal anti-VEGF injection","Topical timolol","Cataract surgery","Oral acetazolamide"],1,"Wet macular degeneration: choroidal neovascularization leaks fluid and blood under the macula. Anti-VEGF agents (ranibizumab, bevacizumab, aflibercept) stop the new vessels."],
+q7:["A 65-year-old woman watching a film in a dark theater develops sudden eye pain, headache, nausea and halos around lights. The eye is red and the pupil is mid-dilated and unreactive. Which drug should be avoided?",["Pilocarpine","Atropine","Timolol","Acetazolamide","Mannitol"],1,"Acute angle-closure glaucoma: a dilated pupil pushes the iris into the drainage angle. Anticholinergics such as atropine dilate the pupil further and worsen the block; pilocarpine constricts it."],
+q8:["A 40-year-old woman has gradual hearing loss in the left ear. A tuning fork on her forehead is heard louder in the left ear, and on the left bone conduction is louder than air conduction. What is the most likely cause?",["Vestibular schwannoma","Otosclerosis","Presbycusis","Ménière disease","Aminoglycoside toxicity"],1,"Weber lateralizing to the affected ear with a negative Rinne (bone louder than air) means conductive loss. Otosclerosis fixes the stapes, typically in young to middle-aged adults."],
+q9:["A 52-year-old woman has episodes of severe spinning vertigo lasting several hours, with ringing, fullness and fluctuating hearing loss in the right ear. What is the underlying problem?",["Loose otoconia in the posterior canal","Excess endolymph in the membranous labyrinth","Viral inflammation of the vestibular nerve","Cerebellar infarction","Schwann cell tumor of CN VIII"],1,"Ménière disease (endolymphatic hydrops): hours-long vertigo attacks with hearing loss, tinnitus and aural fullness. BPPV lasts seconds; vestibular neuritis lasts days without hearing loss."],
+q10:["A patient on gentamicin for 2 weeks develops high-frequency hearing loss. Which part of the cochlea is damaged first?",["Apex","Base","Helicotrema","Round window","Semicircular canals"],1,"The base of the basilar membrane (near the oval window) is narrow and stiff and responds to high frequencies; it is damaged first by aminoglycosides, noise and aging."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Accommodation","Lens rounding up to focus on near objects"],["Argyll Robertson pupil","Pupil that accommodates but doesn't react to light"],["Bitemporal hemianopia","Loss of both outer visual fields from chiasm compression"],["BPPV","Brief positional vertigo from loose otoconia"],["Conductive hearing loss","Sound fails to reach the cochlea"],["Homonymous hemianopia","Same-side field loss in both eyes from a lesion behind the chiasm"],["Horner syndrome","Ptosis, miosis and anhidrosis from sympathetic loss"],["Macular sparing","Preserved central vision in occipital strokes"],["Ménière disease","Endolymph excess causing vertigo, tinnitus and hearing loss"],["Meyer loop","Temporal optic radiation carrying the upper field"],["Optic chiasm","Where nasal retinal fibers cross"],["Papilledema","Optic disc swelling from raised intracranial pressure"],["Quadrantanopia","Loss of one quarter of the visual field"],["RAPD","Relative afferent pupillary defect: optic nerve damage"],["Rinne test","Compares air and bone conduction in one ear"],["Sensorineural hearing loss","Cochlea or auditory nerve damage"],["Weber test","Fork on the forehead; lateralizes hearing loss"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embryology revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to embryology: weeks 1 to 8 timeline, implantation, bilaminar and trilaminar disc, gastrulation, germ layer derivatives, neural crest derivatives, sonic hedgehog, WNT7, FGF and HOX genes, neural tube defects and AFP, teratogens, heart development, fetal circulation and its shunts, congenital heart defects (tetralogy of Fallot, transposition, truncus arteriosus, VSD, ASD, PDA, coarctation), pharyngeal arches, pouches and clefts, DiGeorge syndrome, tracheoesophageal fistula, GI rotation and abdominal wall defects, Meckel diverticulum, kidney development, Potter sequence, horseshoe kidney, genital homologs. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Embryology, reasoned from first principles</h1>
+<p>Page 16 of the USMLE Step 1 series. Embryology is easiest as a story told in order: a ball of cells forms layers, the layers fold into tubes, the tubes bend, divide and fuse. Almost every congenital anomaly is one of those steps happening too little, too much, or at the wrong time. Sexual differentiation is covered on the <a href="https://claude.ai/artifact/FXfyKE7g1WVrEmYo8RiNWo" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">reproductive physiology</a> page.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#timeline">The first eight weeks</a><a href="#neural">The neural tube and teratogens</a><a href="#heart">The heart and fetal circulation</a><a href="#arches">Pharyngeal apparatus</a><a href="#gigu">Gut, kidneys and genitalia</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#timeline">The first eight weeks</a><a href="#neural">The neural tube and teratogens</a><a href="#heart">The heart and fetal circulation</a><a href="#arches">Pharyngeal apparatus</a><a href="#gigu">Gut, kidneys and genitalia</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="timeline">
+<h2>1. The first eight weeks</h2>
+<figure>
+<svg viewBox="0 0 760 300" width="100%" role="img" aria-label="Timeline of key events in weeks 1 to 10 of development with sensitive periods">
+<rect x="40" y="130" width="132" height="34" rx="6" style="fill:#18794e" opacity=".85"/>
+<rect x="172" y="130" width="396" height="34" rx="0" style="fill:#c0392b" opacity=".85"/>
+<rect x="568" y="130" width="172" height="34" rx="6" style="fill:#1d5fa0" opacity=".85"/>
+<g class="small" font-weight="700" style="fill:#fff"><text x="48" y="152" style="fill:#fff">All or none</text><text x="180" y="152" style="fill:#fff">Embryonic period: organs form; most sensitive to teratogens</text><text x="576" y="152" style="fill:#fff">Fetal period: growth</text></g>
+<g class="sk" stroke-width="2"><line x1="40" y1="180" x2="740" y2="180"/></g>
+<g class="small" text-anchor="middle">
+<text x="40" y="198">0</text><text x="106" y="198">1</text><text x="172" y="198">2</text><text x="238" y="198">3</text><text x="304" y="198">4</text><text x="370" y="198">5</text><text x="436" y="198">6</text><text x="502" y="198">7</text><text x="568" y="198">8</text><text x="634" y="198">9</text><text x="700" y="198">10</text></g>
+<text x="390" y="216" text-anchor="middle" class="small">weeks after fertilization</text>
+<g class="sm" stroke-width="1.5">
+<line x1="40" y1="130" x2="40" y2="110"/><line x1="96" y1="130" x2="96" y2="64"/><line x1="150" y1="130" x2="150" y2="110"/><line x1="230" y1="130" x2="230" y2="64"/>
+<line x1="300" y1="180" x2="300" y2="236"/><line x1="320" y1="180" x2="320" y2="268"/><line x1="568" y1="180" x2="568" y2="236"/><line x1="700" y1="130" x2="700" y2="106"/></g>
+<g class="small">
+<text x="46" y="100" font-weight="700">Day 0</text><text x="46" y="116">fertilization</text>
+<text x="102" y="38" font-weight="700">Day 6: implantation</text><text x="102" y="54">hCG starts</text>
+<text x="156" y="100" font-weight="700">Week 2: two layers</text><text x="156" y="116">(bilaminar disc)</text>
+<text x="236" y="38" font-weight="700">Week 3: gastrulation</text><text x="236" y="54">three layers, notochord, neural plate</text>
+<text x="306" y="252" font-weight="700">Week 4: heart beats, limb buds</text>
+<text x="326" y="284">neural tube closes (days 25 to 28)</text>
+<text x="572" y="252" font-weight="700">Week 8: fetal movement</text>
+<text x="740" y="98" text-anchor="end">Week 10: genitalia distinct</text></g>
+</svg>
+<figcaption>A teratogen in weeks 0 to 2 either kills the embryo or does nothing ("all or none"). Weeks 3 to 8 are when organs form, so structural defects come from exposures then. Later exposures affect growth and function.</figcaption>
+</figure>
+<div class="pearl"><b>Rules of 2s and 3s.</b> Week 2: <b>2</b> layers (epiblast, hypoblast), <b>2</b> cavities (amniotic, yolk sac), <b>2</b> parts of the trophoblast (cytotrophoblast, syncytiotrophoblast, which makes hCG). Week 3: <b>3</b> germ layers (gastrulation from the epiblast through the primitive streak). Week 4: <b>4</b> limbs and <b>4</b> heart chambers forming.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Germ layer</th><th>Becomes</th></tr></thead><tbody>
+<tr><td data-l="Layer"><b>Surface ectoderm</b></td><td data-l="Becomes">Epidermis, hair, nails, lens, anterior pituitary (Rathke pouch), parotid gland, enamel, inner ear sensory organs, olfactory epithelium</td></tr>
+<tr><td data-l="Layer"><b>Neuroectoderm</b> (neural tube)</td><td data-l="Becomes">Brain and spinal cord (CNS neurons, oligodendrocytes, astrocytes, ependyma), retina, optic nerve, posterior pituitary, pineal gland</td></tr>
+<tr><td data-l="Layer"><b>Neural crest</b></td><td data-l="Becomes">PNS (dorsal root and autonomic ganglia, Schwann cells), adrenal medulla, melanocytes, enterochromaffin cells, parafollicular C cells, pia and arachnoid, skull bones, odontoblasts, aorticopulmonary septum, endocardial cushions (partly)</td></tr>
+<tr><td data-l="Layer"><b>Mesoderm</b></td><td data-l="Becomes">Muscle, bone, connective tissue, heart, blood vessels, blood cells, lymphatics, kidneys and ureters, gonads, adrenal cortex, spleen, serous linings, dura. Notochord → nucleus pulposus</td></tr>
+<tr><td data-l="Layer"><b>Endoderm</b></td><td data-l="Becomes">Gut epithelium and glands, liver, pancreas, lungs, thyroid follicular cells, parathyroids, thymus, bladder and urethra epithelium, eustachian tube</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Gene</th><th>Where</th><th>Job, and what a defect causes</th></tr></thead><tbody>
+<tr><td data-l="Gene"><b>Sonic hedgehog (SHH)</b></td><td data-l="Where">Zone of polarizing activity, limb base; notochord</td><td data-l="Job">Front-back (thumb to little finger) patterning, CNS midline. Defect: <b>holoprosencephaly</b> (hemispheres fail to separate; cyclopia in severe cases; trisomy 13, fetal alcohol)</td></tr>
+<tr><td data-l="Gene"><b>WNT7</b></td><td data-l="Where">Dorsal ectoderm of the limb</td><td data-l="Job">Back-palm (dorsal-ventral) patterning</td></tr>
+<tr><td data-l="Gene"><b>FGF</b></td><td data-l="Where">Apical ectodermal ridge</td><td data-l="Job">Lengthens the limb (proximal-distal growth)</td></tr>
+<tr><td data-l="Gene"><b>HOX genes</b></td><td data-l="Where">Along the body axis</td><td data-l="Job">Segment identity; defects put structures in the wrong place. Retinoic acid (isotretinoin) disturbs HOX expression</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="neural" class="band">
+<h2>2. The neural tube and teratogens</h2>
+<p>The neural plate folds into the neural tube, which must close by <b>day 28</b>, often before a woman knows she's pregnant. Failure to close leaves an opening for <b>AFP</b> (alpha-fetoprotein, made by the fetal liver) to leak into amniotic fluid and maternal blood, and lets <b>acetylcholinesterase</b> from neural tissue into amniotic fluid. Folic acid before conception reduces the risk; valproate, carbamazepine, diabetes and obesity raise it.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Defect</th><th>What's open</th><th>Features</th></tr></thead><tbody>
+<tr><td data-l="Defect"><b>Spina bifida occulta</b></td><td data-l="Open">Vertebral arch only; cord and meninges normal</td><td data-l="Features">Tuft of hair or dimple over the lower back; AFP normal</td></tr>
+<tr><td data-l="Defect"><b>Meningocele</b></td><td data-l="Open">Meninges herniate</td><td data-l="Features">Cord normal; AFP may rise</td></tr>
+<tr><td data-l="Defect"><b>Myelomeningocele</b></td><td data-l="Open">Meninges and cord herniate</td><td data-l="Features">Leg paralysis, bladder and bowel dysfunction; associated <b>Chiari II</b> and hydrocephalus; ↑ AFP</td></tr>
+<tr><td data-l="Defect"><b>Anencephaly</b></td><td data-l="Open">Rostral tube fails: no forebrain or skull vault</td><td data-l="Features">↑ AFP, polyhydramnios (the fetus can't swallow); incompatible with life</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Teratogen</th><th>Effect</th></tr></thead><tbody>
+<tr><td data-l="Teratogen"><b>ACE inhibitors, ARBs</b></td><td data-l="Effect">Renal damage, oligohydramnios, skull defects</td></tr>
+<tr><td data-l="Teratogen"><b>Alcohol</b></td><td data-l="Effect">Fetal alcohol syndrome (commonest cause of preventable intellectual disability): smooth philtrum, thin upper lip, small eyes, growth restriction, heart defects</td></tr>
+<tr><td data-l="Teratogen"><b>Isotretinoin, vitamin A excess</b></td><td data-l="Effect">Craniofacial, cardiac and CNS defects; requires two forms of contraception</td></tr>
+<tr><td data-l="Teratogen"><b>Valproate, carbamazepine</b></td><td data-l="Effect">Neural tube defects (folate antagonism)</td></tr>
+<tr><td data-l="Teratogen"><b>Phenytoin</b></td><td data-l="Effect">Fetal hydantoin syndrome: small head, nail and finger hypoplasia, cleft palate</td></tr>
+<tr><td data-l="Teratogen"><b>Warfarin</b></td><td data-l="Effect">Nasal hypoplasia, stippled epiphyses; use heparin in pregnancy</td></tr>
+<tr><td data-l="Teratogen"><b>Lithium</b></td><td data-l="Effect">Ebstein anomaly (tricuspid leaflets displaced into the RV)</td></tr>
+<tr><td data-l="Teratogen"><b>Tetracyclines</b></td><td data-l="Effect">Discolored teeth, impaired bone growth</td></tr>
+<tr><td data-l="Teratogen"><b>Methotrexate</b></td><td data-l="Effect">Neural tube, limb and craniofacial defects; miscarriage</td></tr>
+<tr><td data-l="Teratogen"><b>Maternal diabetes</b></td><td data-l="Effect">Caudal regression syndrome, transposition of the great arteries, macrosomia, neonatal hypoglycemia</td></tr>
+<tr><td data-l="Teratogen"><b>Diethylstilbestrol (DES)</b></td><td data-l="Effect">Vaginal clear cell adenocarcinoma, uterine anomalies in daughters</td></tr>
+<tr><td data-l="Teratogen"><b>Thalidomide</b></td><td data-l="Effect">Limb defects (phocomelia)</td></tr>
+<tr><td data-l="Teratogen"><b>Smoking</b></td><td data-l="Effect">Low birth weight, preterm birth, placental problems, SIDS</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q3"></div>
+<div class="mcq" data-q="q4"></div>
+</section>
+
+<section id="heart" class="band">
+<h2>3. The heart and fetal circulation</h2>
+<div class="why"><b>Reason it out: why the fetus needs shunts.</b> Before birth the lungs are fluid-filled and their vessels are clamped down, so pulmonary resistance is high and the placenta, not the lungs, oxygenates blood. Three shunts route the best blood past the organs that don't need it: the <b>ductus venosus</b> lets placental blood skip the liver, the <b>foramen ovale</b> sends it from the right to the left atrium so it reaches the brain, and the <b>ductus arteriosus</b> sends the right ventricle's output past the lungs into the aorta. At birth the first breath drops pulmonary resistance and raises left atrial pressure, closing the foramen ovale; rising O2 and falling prostaglandins close the ductus.</div>
+<figure>
+<svg viewBox="0 0 760 430" width="100%" role="img" aria-label="Fetal circulation with the three shunts">
+<defs><marker id="fo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<g text-anchor="middle">
+<rect x="20" y="180" width="120" height="60" rx="14" style="fill:#c0392b"/><text x="80" y="207" class="hd" style="fill:#fff">Placenta</text><text x="80" y="226" class="small" style="fill:#fff">O2 picked up</text>
+<rect x="180" y="96" width="110" height="44" rx="12" class="fc" stroke-width="1.5" style="stroke:var(--mut)"/><text x="235" y="123" class="small" font-weight="700">Liver</text>
+<rect x="320" y="180" width="96" height="50" rx="12" style="fill:#8e44ad"/><text x="368" y="210" class="hd" style="fill:#fff">RA</text>
+<rect x="470" y="180" width="96" height="50" rx="12" style="fill:#b03a6a"/><text x="518" y="210" class="hd" style="fill:#fff">LA</text>
+<rect x="320" y="266" width="96" height="50" rx="12" style="fill:#5b4bb0"/><text x="368" y="296" class="hd" style="fill:#fff">RV</text>
+<rect x="470" y="266" width="96" height="50" rx="12" style="fill:#b03a6a"/><text x="518" y="296" class="hd" style="fill:#fff">LV</text>
+<rect x="360" y="20" width="200" height="44" rx="12" style="fill:#b03a6a"/><text x="460" y="47" class="small" font-weight="700" style="fill:#fff">Head, heart, arms</text>
+<rect x="320" y="352" width="96" height="40" rx="12" style="fill:#5b4bb0"/><text x="368" y="377" class="small" font-weight="700" style="fill:#fff">Pulmonary trunk</text>
+<rect x="150" y="352" width="110" height="40" rx="12" class="fc" stroke-width="1.5" style="stroke:var(--mut)"/><text x="205" y="377" class="small" font-weight="700">Lungs (~10%)</text>
+<rect x="480" y="352" width="110" height="40" rx="12" style="fill:#6a4aa8"/><text x="535" y="377" class="small" font-weight="700" style="fill:#fff">Descending aorta</text>
+<rect x="620" y="352" width="120" height="40" rx="12" style="fill:#1d5fa0"/><text x="680" y="377" class="small" font-weight="700" style="fill:#fff">Lower body</text></g>
+<g stroke-width="3" fill="none" marker-end="url(#fo)">
+<path d="M140 205 L316 205" style="stroke:#c0392b"/>
+<path d="M158 205 L205 143" style="stroke:#c0392b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<path d="M416 196 L466 196" style="stroke:#b03a6a"/>
+<path d="M518 230 L518 262" style="stroke:#b03a6a"/>
+<path d="M566 291 L610 291 L610 42 L564 42" style="stroke:#b03a6a"/>
+<path d="M400 64 L380 176" style="stroke:#1d5fa0"/>
+<path d="M368 230 L368 262" style="stroke:#5b4bb0"/>
+<path d="M368 316 L368 348" style="stroke:#5b4bb0"/>
+<path d="M320 372 L264 372" style="stroke:#5b4bb0" stroke-width="1.5"/>
+<path d="M416 372 L476 372" style="stroke:#5b4bb0" stroke-width="4"/>
+<path d="M590 372 L616 372" style="stroke:#6a4aa8"/>
+<path d="M680 392 L680 418 L80 418 L80 244" style="stroke:#1d5fa0"/></g>
+<g class="small">
+<text x="170" y="196" font-weight="700">umbilical vein (highest O2)</text>
+<text x="150" y="226" font-weight="700" style="fill:#c0392b">ductus venosus: skips liver</text><text x="244" y="240" style="fill:#c0392b">→ IVC</text>
+<text x="390" y="170" font-weight="700" style="fill:#b03a6a">foramen ovale</text>
+<text x="616" y="160">ascending</text><text x="616" y="176">aorta: best</text><text x="616" y="192">blood to</text><text x="616" y="208">brain</text>
+<text x="398" y="130">SVC</text>
+<text x="420" y="346" font-weight="700" style="fill:#5b4bb0">ductus arteriosus</text>
+<text x="300" y="412">umbilical arteries (low O2) back to placenta</text></g>
+</svg>
+<figcaption>Red = most oxygenated, purple = mixed, blue = least oxygenated. IVC blood (carrying placental blood) is directed through the foramen ovale; SVC blood goes to the right ventricle and mostly out through the ductus arteriosus.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Fetal structure</th><th>Adult remnant</th></tr></thead><tbody>
+<tr><td data-l="Fetal"><b>Ductus arteriosus</b></td><td data-l="Adult">Ligamentum arteriosum (hooked by the left recurrent laryngeal nerve)</td></tr>
+<tr><td data-l="Fetal"><b>Ductus venosus</b></td><td data-l="Adult">Ligamentum venosum</td></tr>
+<tr><td data-l="Fetal"><b>Foramen ovale</b></td><td data-l="Adult">Fossa ovalis</td></tr>
+<tr><td data-l="Fetal"><b>Umbilical vein</b></td><td data-l="Adult">Ligamentum teres hepatis (in the falciform ligament)</td></tr>
+<tr><td data-l="Fetal"><b>Umbilical arteries</b></td><td data-l="Adult">Medial umbilical ligaments</td></tr>
+<tr><td data-l="Fetal"><b>Allantois → urachus</b></td><td data-l="Adult">Median umbilical ligament (patent urachus: urine from the umbilicus)</td></tr>
+<tr><td data-l="Fetal"><b>Notochord</b></td><td data-l="Adult">Nucleus pulposus</td></tr>
+</tbody></table></div>
+<p>Indomethacin (NSAID) closes a patent ductus; <b>prostaglandin E1 keeps it open</b> in duct-dependent lesions (transposition, severe coarctation, hypoplastic left heart) until surgery.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Defect</th><th>Embryologic error</th><th>Clues</th></tr></thead><tbody>
+<tr><td data-l="Defect"><b>Tetralogy of Fallot</b></td><td data-l="Error">Aorticopulmonary septum displaced forward and up (neural crest)</td><td data-l="Clues">Pulmonary stenosis (determines severity), RVH, overriding aorta, VSD. "Tet spells" relieved by squatting (↑ SVR pushes blood into the lungs); boot-shaped heart</td></tr>
+<tr><td data-l="Defect"><b>Transposition of the great arteries</b></td><td data-l="Error">Aorticopulmonary septum fails to spiral</td><td data-l="Clues">Aorta from RV, pulmonary artery from LV: two parallel circuits; needs a mixing shunt; maternal diabetes; "egg on a string"</td></tr>
+<tr><td data-l="Defect"><b>Persistent truncus arteriosus</b></td><td data-l="Error">Septum fails to form</td><td data-l="Clues">One great vessel, with a VSD; DiGeorge syndrome</td></tr>
+<tr><td data-l="Defect"><b>VSD</b></td><td data-l="Error">Usually membranous septum</td><td data-l="Clues">Commonest congenital heart defect; holosystolic murmur; fetal alcohol, Down</td></tr>
+<tr><td data-l="Defect"><b>ASD</b></td><td data-l="Error">Ostium secundum (septum primum or secundum defect) or ostium primum (endocardial cushion; Down syndrome)</td><td data-l="Clues">Fixed split S2; paradoxical emboli</td></tr>
+<tr><td data-l="Defect"><b>PDA</b></td><td data-l="Error">Ductus fails to close</td><td data-l="Clues">Continuous machine-like murmur; prematurity, congenital rubella</td></tr>
+<tr><td data-l="Defect"><b>Coarctation of the aorta</b></td><td data-l="Error">Narrowing near the ductus</td><td data-l="Clues">Arm hypertension, weak delayed femoral pulses, rib notching (collateral intercostals); <b>Turner</b> syndrome, bicuspid valve</td></tr>
+<tr><td data-l="Defect"><b>Eisenmenger syndrome</b></td><td data-l="Error">Late consequence of any untreated left-to-right shunt</td><td data-l="Clues">Pulmonary hypertension reverses the shunt: late cyanosis, clubbing, polycythemia</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Associations.</b> Down: endocardial cushion (AV septal) defects. DiGeorge (22q11): truncus arteriosus, tetralogy. Turner: coarctation, bicuspid aortic valve. Marfan: aortic root dilation, MVP. Congenital rubella: PDA, pulmonary artery stenosis. Williams: supravalvular aortic stenosis. Maternal lupus (anti-Ro): complete heart block.</div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="arches" class="band">
+<h2>4. Pharyngeal apparatus</h2>
+<p>The neck and face are built from paired <b>pharyngeal arches</b> (mesoderm and neural crest, giving muscle, cartilage, arteries and a nerve), separated on the outside by <b>clefts</b> (ectoderm) and on the inside by <b>pouches</b> (endoderm). The rule: <b>each arch brings its own nerve</b>, and every muscle it forms is supplied by that nerve.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Arch</th><th>Nerve</th><th>Muscles</th><th>Cartilage</th><th>Defects</th></tr></thead><tbody>
+<tr><td data-l="Arch"><b>1st</b></td><td data-l="Nerve">V2, V3</td><td data-l="Muscles">Mastication (masseter, temporalis, pterygoids), mylohyoid, anterior digastric, tensor tympani, tensor veli palatini</td><td data-l="Cartilage">Meckel: mandible, malleus, incus</td><td data-l="Defects">Treacher Collins (neural crest): small jaw, ear and zygoma defects; Pierre Robin</td></tr>
+<tr><td data-l="Arch"><b>2nd</b></td><td data-l="Nerve">VII</td><td data-l="Muscles">Facial expression, stapedius, stylohyoid, posterior digastric</td><td data-l="Cartilage">Reichert: stapes, styloid, lesser horn of hyoid</td><td data-l="Defects">Branchial cleft cyst (2nd cleft persists): lateral neck, in front of the sternocleidomastoid, doesn't move with swallowing</td></tr>
+<tr><td data-l="Arch"><b>3rd</b></td><td data-l="Nerve">IX</td><td data-l="Muscles">Stylopharyngeus</td><td data-l="Cartilage">Greater horn of hyoid</td><td data-l="Defects"></td></tr>
+<tr><td data-l="Arch"><b>4th and 6th</b></td><td data-l="Nerve">X (superior laryngeal for 4th, recurrent laryngeal for 6th)</td><td data-l="Muscles">Pharyngeal constrictors, soft palate (except tensor), cricothyroid (4th); all other intrinsic laryngeal muscles (6th)</td><td data-l="Cartilage">Laryngeal cartilages</td><td data-l="Defects"></td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Pouch</th><th>Becomes</th></tr></thead><tbody>
+<tr><td data-l="Pouch"><b>1st</b></td><td data-l="Becomes">Middle ear, eustachian tube, mastoid air cells</td></tr>
+<tr><td data-l="Pouch"><b>2nd</b></td><td data-l="Becomes">Palatine tonsil lining</td></tr>
+<tr><td data-l="Pouch"><b>3rd</b></td><td data-l="Becomes">Thymus (ventral) and <b>inferior</b> parathyroids (dorsal); they migrate lower than the 4th pouch's glands</td></tr>
+<tr><td data-l="Pouch"><b>4th</b></td><td data-l="Becomes">Superior parathyroids, ultimobranchial body (parafollicular C cells)</td></tr>
+</tbody></table></div>
+<p><b>DiGeorge syndrome</b> (22q11.2 deletion): 3rd and 4th pouches fail: no thymus (T-cell deficiency, infections), no parathyroids (hypocalcemia, tetany), conotruncal heart defects, cleft palate, abnormal face. <b>Thyroid</b> starts at the foramen cecum on the tongue and descends; remnants of the track form a <b>thyroglossal duct cyst</b>, a midline neck lump that moves up with swallowing or tongue protrusion. <b>Cleft lip</b> is failed fusion of the maxillary and medial nasal processes; <b>cleft palate</b> is failed fusion of the palatine shelves.</p>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="gigu" class="band">
+<h2>5. Gut, kidneys and genitalia</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Anomaly</th><th>Error</th><th>Clues</th></tr></thead><tbody>
+<tr><td data-l="Anomaly"><b>Tracheoesophageal fistula</b></td><td data-l="Error">Foregut fails to separate into trachea and esophagus</td><td data-l="Clues">Commonest type: esophageal atresia with distal fistula: drooling, choking with first feeds, can't pass a feeding tube, gas in the stomach, polyhydramnios; VACTERL association</td></tr>
+<tr><td data-l="Anomaly"><b>Duodenal atresia</b></td><td data-l="Error">Failed recanalization</td><td data-l="Clues">Bilious vomiting, "double bubble"; <b>Down syndrome</b>; polyhydramnios</td></tr>
+<tr><td data-l="Anomaly"><b>Jejunal, ileal atresia</b></td><td data-l="Error">Vascular accident in utero</td><td data-l="Clues">"Apple peel" atresia; bilious vomiting</td></tr>
+<tr><td data-l="Anomaly"><b>Hypertrophic pyloric stenosis</b></td><td data-l="Error">Thickened pyloric muscle (not truly congenital)</td><td data-l="Clues">Projectile non-bilious vomiting at 2 to 6 weeks, olive-shaped mass, hypochloremic hypokalemic metabolic alkalosis; firstborn boys, macrolides</td></tr>
+<tr><td data-l="Anomaly"><b>Malrotation</b></td><td data-l="Error">Midgut fails to complete its 270° counterclockwise rotation around the SMA</td><td data-l="Clues">Ladd bands cause obstruction; volvulus: bilious vomiting in a newborn, surgical emergency</td></tr>
+<tr><td data-l="Anomaly"><b>Omphalocele</b></td><td data-l="Error">Gut fails to return from the umbilical cord after normal herniation (weeks 6 to 10)</td><td data-l="Clues">Midline, <b>covered by peritoneum</b>; associated chromosomal anomalies (trisomy 13, 18), Beckwith-Wiedemann</td></tr>
+<tr><td data-l="Anomaly"><b>Gastroschisis</b></td><td data-l="Error">Abdominal wall fails to close (lateral fold defect)</td><td data-l="Clues">Right of the umbilicus, <b>not covered</b>; usually isolated; young mothers</td></tr>
+<tr><td data-l="Anomaly"><b>Meckel diverticulum</b></td><td data-l="Error">Persistent vitelline duct (true diverticulum)</td><td data-l="Clues">Rule of 2s: 2% of people, 2 feet from the ileocecal valve, 2 inches long, 2 tissue types (gastric, pancreatic), presents by age 2. Painless rectal bleeding; technetium scan</td></tr>
+<tr><td data-l="Anomaly"><b>Hirschsprung disease</b></td><td data-l="Error">Neural crest cells fail to migrate to the distal colon</td><td data-l="Clues">Failure to pass meconium in 48 hours, distended abdomen, explosive stool on rectal exam; <b>RET</b> mutation; Down; diagnose by rectal suction biopsy</td></tr>
+<tr><td data-l="Anomaly"><b>Annular pancreas</b></td><td data-l="Error">Ventral pancreatic bud wraps around the duodenum</td><td data-l="Clues">Duodenal narrowing. <b>Pancreas divisum</b>: buds fail to fuse</td></tr>
+</tbody></table></div>
+<div class="two">
+<div class="box"><h4>Kidneys</h4>Pronephros (week 4, regresses) → mesonephros (interim kidney; its duct becomes the male Wolffian duct) → <b>metanephros</b> (week 5, the permanent kidney), formed from the <b>ureteric bud</b> (collecting system: ureter to collecting ducts) and <b>metanephric mesenchyme</b> (nephron: glomerulus to distal tubule). The fetal kidney makes amniotic fluid from week 16. <b>Potter sequence</b>: no urine (bilateral renal agenesis, ARPKD, obstruction) → oligohydramnios → compression: flat face, limb deformities, and <b>pulmonary hypoplasia</b> (the cause of death). <b>Horseshoe kidney</b>: lower poles fuse and get caught under the <b>inferior mesenteric artery</b>; Turner, trisomies.</div>
+<div class="box"><h4>Genital homologs</h4>The same tissue becomes male or female structures: <b>genital tubercle</b> → glans penis or clitoris (DHT); <b>urogenital folds</b> → ventral shaft of penis or labia minora; <b>labioscrotal swellings</b> → scrotum or labia majora; urogenital sinus → prostate or Skene glands, bulbourethral or Bartholin glands. <b>Hypospadias</b>: urethral folds fail to fuse (opening on the underside). <b>Epispadias</b>: misplaced genital tubercle (opening on top; bladder exstrophy).</div>
+</div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+<div class="mcq" data-q="q11"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["Which structure is derived from neural crest cells?",["Posterior pituitary","Adrenal medulla","Adrenal cortex","Thyroid follicular cells","Retina"],1,"Adrenal medulla chromaffin cells derive from neural crest. The adrenal cortex is mesoderm, posterior pituitary and retina are neuroectoderm, and thyroid follicular cells are endoderm."],
+q2:["A newborn has a single central eye, absence of the midline nose and fused cerebral hemispheres. A mutation in which pathway is most likely?",["WNT7","Sonic hedgehog","FGF","HOX","RET"],1,"Sonic hedgehog defines the CNS midline; loss causes holoprosencephaly with midline facial defects, also seen in trisomy 13 and fetal alcohol exposure."],
+q3:["Prenatal screening shows raised maternal serum AFP, and amniotic fluid has raised acetylcholinesterase. Which defect is most likely?",["Down syndrome","Open neural tube defect","Spina bifida occulta","Trisomy 18","Turner syndrome"],1,"An open neural tube defect lets AFP and neural acetylcholinesterase leak into amniotic fluid and maternal blood. Spina bifida occulta is skin-covered with normal AFP; Down syndrome lowers AFP."],
+q4:["A woman with bipolar disorder takes a drug throughout pregnancy. The baby has the tricuspid valve displaced into the right ventricle. Which drug?",["Valproate","Lithium","Lamotrigine","Carbamazepine","Quetiapine"],1,"Lithium exposure is linked to Ebstein anomaly. Valproate and carbamazepine are linked mainly to neural tube defects."],
+q5:["A cyanotic newborn has a single S2 and an 'egg on a string' chest X-ray. The mother has poorly controlled diabetes. What keeps the baby alive until surgery?",["Indomethacin","Prostaglandin E1 to keep the ductus arteriosus open","Supplemental oxygen alone","Digoxin","Propranolol"],1,"Transposition of the great arteries creates two parallel circuits; survival needs mixing via a PDA, ASD or VSD. Prostaglandin E1 maintains ductal patency; indomethacin would close it."],
+q6:["A 4-year-old with a known heart murmur squats after running and his lips turn less blue. Why does squatting help?",["It reduces venous return","It raises systemic vascular resistance, reducing right-to-left flow through the VSD","It lowers pulmonary vascular resistance directly","It closes the ductus arteriosus","It increases heart rate"],1,"In tetralogy of Fallot, squatting kinks the femoral arteries and raises SVR, so less deoxygenated blood crosses the VSD into the aorta and more goes to the lungs."],
+q7:["A 3-month-old has recurrent viral and fungal infections, seizures from hypocalcemia and truncus arteriosus. Which embryonic structures failed to develop?",["1st and 2nd pharyngeal arches","3rd and 4th pharyngeal pouches","2nd pharyngeal cleft","Thyroglossal duct","1st pharyngeal pouch"],1,"DiGeorge syndrome (22q11.2 deletion): the 3rd and 4th pouches give rise to the thymus and parathyroids. Absent thymus causes T-cell deficiency and absent parathyroids cause hypocalcemia."],
+q8:["A 20-year-old has a painless midline neck mass that moves up when she sticks out her tongue. What is it?",["Branchial cleft cyst","Thyroglossal duct cyst","Cystic hygroma","Dermoid cyst","Parathyroid adenoma"],1,"The thyroid descends from the foramen cecum on the tongue; a persisting track forms a midline cyst attached to the tongue base that rises with tongue protrusion. Branchial cleft cysts are lateral."],
+q9:["A newborn has an abdominal wall defect to the right of the umbilicus with uncovered bowel. Which statement is true?",["It's covered by peritoneum","It's usually not associated with chromosomal abnormalities","It results from failed return of physiologic herniation","It's strongly associated with trisomy 18","It always involves the liver"],1,"Gastroschisis is a lateral wall closure defect, uncovered, usually isolated. Omphalocele is midline, covered by peritoneum, and associated with trisomies and Beckwith-Wiedemann."],
+q10:["A 2-year-old has painless bright red rectal bleeding. A technetium-99m scan shows uptake in the right lower abdomen. What embryologic failure explains this?",["Failed neural crest migration","Persistent vitelline (omphalomesenteric) duct","Failed midgut rotation","Failed recanalization of the duodenum","Persistent urachus"],1,"Meckel diverticulum is a remnant of the vitelline duct; ectopic gastric mucosa secretes acid, ulcerating adjacent ileum, and takes up pertechnetate on the scan."],
+q11:["A stillborn infant has a flat face, clubbed feet and small lungs. The pregnancy had severe oligohydramnios. What is the most likely cause?",["Esophageal atresia","Bilateral renal agenesis","Anencephaly","Duodenal atresia","Maternal diabetes"],1,"Potter sequence: no fetal urine means little amniotic fluid, causing compression deformities and pulmonary hypoplasia. Esophageal atresia, anencephaly and duodenal atresia cause polyhydramnios (fetus can't swallow)."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["AFP","Alpha-fetoprotein: raised with open neural tube defects"],["Allantois","Embryonic outpouching that becomes the urachus"],["Branchial cleft cyst","Lateral neck cyst from a persisting 2nd cleft"],["DiGeorge syndrome","22q11 deletion: 3rd and 4th pouches fail"],["Ductus arteriosus","Fetal shunt from pulmonary artery to aorta"],["Ductus venosus","Fetal shunt letting placental blood bypass the liver"],["Foramen ovale","Fetal opening between the atria"],["Gastroschisis","Uncovered abdominal wall defect beside the umbilicus"],["Gastrulation","Week 3 formation of three germ layers"],["Holoprosencephaly","Failure of forebrain hemispheres to separate"],["Meckel diverticulum","Persistent vitelline duct remnant"],["Metanephros","Permanent embryonic kidney"],["Neural crest","Migrating cells forming PNS, melanocytes, adrenal medulla"],["Omphalocele","Midline abdominal wall defect covered by peritoneum"],["Potter sequence","Oligohydramnios causing compression and lung hypoplasia"],["Pharyngeal arch","Paired embryonic neck block with its own nerve"],["Sonic hedgehog","Gene for midline and limb front-back patterning"],["Teratogen","Exposure that causes birth defects"],["Thyroglossal duct cyst","Midline neck cyst that moves with tongue protrusion"],["Ureteric bud","Forms the ureter and collecting system"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

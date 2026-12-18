@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neurophysiology revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to neurophysiology: resting membrane potential, Nernst equation, potassium and the membrane, action potential phases, voltage-gated sodium and potassium channels, refractory periods, local anesthetics, myelin and saltatory conduction, nerve fiber types, the neuromuscular junction, botulinum toxin, myasthenia gravis, Lambert-Eaton syndrome, neurotransmitters and their nuclei, sensory receptors, muscle spindle and Golgi tendon organ, reflexes and root levels, pain pathways, sleep stages and EEG waves, blood-brain barrier. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Neurophysiology, reasoned from first principles</h1>
+<p>Page 14 of the USMLE Step 1 series. A neuron is a battery that discharges in a controlled spark. Ion gradients charge the battery, gated channels release the spark, and a synapse converts the spark into a chemical message. Once you can follow the ions, toxins, drugs and diseases are just interference at a particular step. Where the wiring runs is on the <a href="https://claude.ai/artifact/5mAignsRFGNQa6vpa2StjW" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">neuroanatomy</a> page.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#membrane">The resting membrane potential</a><a href="#synapse">The neuromuscular junction</a><a href="#transmitters">Neurotransmitters: where they're made and what changes in disease</a><a href="#sensation">Sensation, reflexes and pain</a><a href="#sleep">Sleep and the EEG</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#membrane">The resting membrane potential</a><a href="#synapse">The neuromuscular junction</a><a href="#transmitters">Neurotransmitters: where they're made and what changes in disease</a><a href="#sensation">Sensation, reflexes and pain</a><a href="#sleep">Sleep and the EEG</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="membrane">
+<h2>1. The resting membrane potential</h2>
+<p>The Na⁺/K⁺-ATPase pumps 3 Na⁺ out and 2 K⁺ in, building gradients: K⁺ high inside, Na⁺ high outside. At rest the membrane is mostly permeable to <b>K⁺</b> through leak channels, so K⁺ drifts out down its gradient, leaving negative charge behind until the electrical pull back in balances the chemical push out. That balance point is the <b>equilibrium (Nernst) potential</b>: about −90 mV for K⁺ and +60 mV for Na⁺. Because the resting membrane is dominated by K⁺, resting potential sits near K⁺'s value, about <b>−70 mV</b>.</p>
+<div class="why"><b>Reason it out: why potassium levels change excitability.</b> Raise extracellular K⁺ (<b>hyperkalemia</b>) and the K⁺ gradient shrinks, so less K⁺ leaves and the resting potential rises toward threshold. At first cells fire more easily; if it stays high, sodium channels get stuck in their inactivated state and the cell can't fire at all: weakness, then cardiac arrest. <b>Hypokalemia</b> does the opposite: the membrane becomes more negative (hyperpolarized), harder to excite: weakness, ileus, and arrhythmias in the heart.</div>
+<h2>2. The action potential</h2>
+<figure>
+<svg viewBox="0 0 720 340" width="100%" role="img" aria-label="Neuronal action potential with the channel events of each phase">
+<defs><marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<rect x="60" y="20" width="400" height="290" rx="10" class="fc" opacity=".55"/>
+<g class="sm" stroke-dasharray="4 4"><line x1="60" y1="70" x2="460" y2="70"/><line x1="60" y1="210" x2="460" y2="210"/><line x1="60" y1="170" x2="460" y2="170"/><line x1="60" y1="270" x2="460" y2="270"/></g>
+<g class="small" text-anchor="end"><text x="54" y="74">+30</text><text x="54" y="174">−55</text><text x="54" y="214">−70</text><text x="54" y="274">−90</text></g>
+<text x="20" y="160" class="small" transform="rotate(-90 20 160)" text-anchor="middle">mV</text>
+<g class="small"><text x="66" y="164">threshold</text><text x="400" y="228">resting</text><text x="66" y="264">K⁺ equilibrium</text></g>
+<path d="M70 210 L150 210 C165 210 170 190 180 170 C188 140 196 80 206 72 C214 66 220 80 228 110 C240 160 252 228 268 244 C285 258 300 250 330 228 C360 214 400 210 450 210" stroke-width="4" fill="none" class="sr"/>
+<rect x="150" y="296" width="10" height="10" class="fa"/><text x="146" y="324" class="small" text-anchor="middle">stimulus</text>
+<rect x="206" y="40" width="0" height="0"/>
+<g class="small" font-weight="700" text-anchor="middle"><circle cx="186" cy="132" r="13" class="fr"/><text x="186" y="137" style="fill:#fff">1</text><circle cx="240" cy="132" r="13" class="ft"/><text x="240" y="137" style="fill:#fff">2</text><circle cx="290" cy="270" r="13" class="fa"/><text x="290" y="275" style="fill:#fff">3</text><circle cx="380" cy="190" r="13" class="fi"/><text x="380" y="195" style="fill:#fff">4</text></g>
+<g class="small">
+<rect x="490" y="24" width="228" height="64" rx="10" class="fc"/><text x="500" y="44" font-weight="700">1 Depolarization</text><text x="500" y="62">Voltage-gated Na⁺ channels open:</text><text x="500" y="78">Na⁺ rushes in (positive feedback)</text>
+<rect x="490" y="96" width="228" height="80" rx="10" class="fc"/><text x="500" y="116" font-weight="700">2 Repolarization</text><text x="500" y="134">Na⁺ channels inactivate (the</text><text x="500" y="150">"ball and chain" plugs them); slow</text><text x="500" y="166">voltage-gated K⁺ channels open</text>
+<rect x="490" y="184" width="228" height="64" rx="10" class="fc"/><text x="500" y="204" font-weight="700">3 Hyperpolarization</text><text x="500" y="222">K⁺ channels close slowly, so</text><text x="500" y="238">potential dips toward −90 mV</text>
+<rect x="490" y="256" width="228" height="64" rx="10" class="fc"/><text x="500" y="276" font-weight="700">4 Back to rest</text><text x="500" y="294">Leak channels and the pump</text><text x="500" y="310">restore the resting state</text></g>
+</svg>
+<figcaption>All or none: once threshold is reached, the spike is always the same size. Stimulus strength is coded by firing frequency, not spike height.</figcaption>
+</figure>
+<div class="two">
+<div class="box"><h4>Refractory periods</h4><b>Absolute</b>: Na⁺ channels are inactivated, so no stimulus can fire another spike; this makes conduction one-way. <b>Relative</b>: some Na⁺ channels have recovered but K⁺ is still flowing out, so a stronger-than-normal stimulus is needed.</div>
+<div class="box"><h4>Drugs and toxins at the channel</h4><b>Local anesthetics</b> (lidocaine) block Na⁺ channels from inside, preferring rapidly firing, small, unmyelinated fibers: pain goes first, then temperature, touch, pressure. Infected (acidic) tissue traps them in the charged form outside the cell, so they work poorly. <b>Tetrodotoxin</b> (pufferfish) and <b>saxitoxin</b> block Na⁺ channels; <b>ciguatoxin</b> holds them open.</div>
+</div>
+<h3>Conduction speed</h3>
+<p>Wider axons and <b>myelin</b> conduct faster. Myelin insulates the axon so current jumps between <b>nodes of Ranvier</b>, where Na⁺ channels cluster (<b>saltatory conduction</b>). Myelin is made by <b>oligodendrocytes</b> in the CNS (one cell myelinates many axons; damaged in multiple sclerosis) and <b>Schwann cells</b> in the PNS (one cell per segment; damaged in Guillain-Barré; Schwann cells allow nerve regeneration and give rise to schwannomas). Demyelination causes slowed conduction and conduction block.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Fiber</th><th>Myelin, size</th><th>Speed</th><th>Carries</th></tr></thead><tbody>
+<tr><td data-l="Fiber"><b>Aα</b></td><td data-l="Myelin">Thick</td><td data-l="Speed">Fastest</td><td data-l="Carries">Motor to skeletal muscle, muscle spindle and Golgi tendon organ</td></tr>
+<tr><td data-l="Fiber"><b>Aβ</b></td><td data-l="Myelin">Thick</td><td data-l="Speed">Fast</td><td data-l="Carries">Touch, pressure, vibration</td></tr>
+<tr><td data-l="Fiber"><b>Aδ</b></td><td data-l="Myelin">Thin</td><td data-l="Speed">Medium</td><td data-l="Carries">Sharp, well-localized "first" pain, cold</td></tr>
+<tr><td data-l="Fiber"><b>C</b></td><td data-l="Myelin">Unmyelinated, small</td><td data-l="Speed">Slowest</td><td data-l="Carries">Dull, burning "second" pain, warmth, itch, postganglionic autonomic</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="synapse" class="band">
+<h2>3. The neuromuscular junction</h2>
+<figure>
+<svg viewBox="0 0 720 330" width="100%" role="img" aria-label="Steps of neuromuscular transmission with the diseases and toxins acting at each">
+<defs><marker id="nm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs>
+<path d="M40 30 L300 30 C340 30 350 60 350 90 L350 150 C350 175 330 190 300 190 L40 190 Z" class="fp" stroke-width="2" style="stroke:var(--rose)"/>
+<text x="60" y="56" class="hd">Motor nerve terminal</text>
+<rect x="20" y="236" width="420" height="80" rx="12" class="ftb" stroke-width="2" style="stroke:#18794e"/>
+<text x="40" y="302" class="hd">Muscle end plate</text>
+<g class="fa"><circle cx="230" cy="110" r="14"/><circle cx="262" cy="140" r="14"/><circle cx="290" cy="104" r="14"/></g>
+<g class="small" text-anchor="middle" style="fill:#fff"><text x="230" y="114" style="fill:#fff">ACh</text><text x="262" y="144" style="fill:#fff">ACh</text><text x="290" y="108" style="fill:#fff">ACh</text></g>
+<rect x="76" y="176" width="34" height="18" rx="4" class="fr"/><text x="93" y="214" text-anchor="middle" class="small">Ca²⁺ channel</text>
+<g class="fi"><circle cx="230" cy="216" r="4"/><circle cx="252" cy="206" r="4"/><circle cx="276" cy="220" r="4"/><circle cx="300" cy="208" r="4"/></g>
+<g class="ft"><rect x="210" y="230" width="22" height="14" rx="3"/><rect x="250" y="230" width="22" height="14" rx="3"/><rect x="290" y="230" width="22" height="14" rx="3"/><rect x="330" y="230" width="22" height="14" rx="3"/></g>
+<text x="300" y="268" class="small">nicotinic receptors (Na⁺ in)</text>
+<rect x="374" y="226" width="40" height="14" rx="3" class="fa"/><text x="372" y="222" class="small">AChE</text>
+<g class="small">
+<rect x="470" y="10" width="248" height="62" rx="10" class="fc"/><text x="480" y="30" font-weight="700">1 Action potential arrives</text><text x="480" y="48">opens voltage-gated Ca²⁺ channels</text><text x="480" y="64" font-weight="700" style="fill:#c0392b">Lambert-Eaton: antibodies here</text>
+<rect x="470" y="80" width="248" height="62" rx="10" class="fc"/><text x="480" y="100" font-weight="700">2 Ca²⁺ triggers vesicle fusion</text><text x="480" y="118">SNARE proteins release ACh</text><text x="480" y="134" font-weight="700" style="fill:#c0392b">Botulinum toxin cleaves SNAREs</text>
+<rect x="470" y="150" width="248" height="78" rx="10" class="fc"/><text x="480" y="170" font-weight="700">3 ACh binds nicotinic receptors</text><text x="480" y="188">end plate depolarizes, muscle fires</text><text x="480" y="204" font-weight="700" style="fill:#c0392b">Myasthenia: receptor antibodies</text><text x="480" y="220" font-weight="700" style="fill:#c0392b">Blockers: rocuronium, succinylcholine</text>
+<rect x="470" y="236" width="248" height="78" rx="10" class="fc"/><text x="480" y="256" font-weight="700">4 Acetylcholinesterase ends it</text><text x="480" y="274">breaks ACh down in the cleft</text><text x="480" y="290" font-weight="700" style="fill:#18794e">Pyridostigmine, neostigmine</text><text x="480" y="306" font-weight="700" style="fill:#c0392b">Organophosphates: too much ACh</text></g>
+
+</svg>
+<figcaption>Every NMJ disease is one numbered step failing. Pre-synaptic problems (1, 2) improve with repeated use as Ca²⁺ builds up; post-synaptic problems (3) get worse with use as ACh stores run down.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th></th><th>Myasthenia gravis</th><th>Lambert-Eaton syndrome</th><th>Botulism</th></tr></thead><tbody>
+<tr><td data-l=""><b>Target</b></td><td data-l="MG">Postsynaptic nicotinic ACh receptor (antibodies; thymoma, thymic hyperplasia)</td><td data-l="LEMS">Presynaptic voltage-gated Ca²⁺ channels (small cell lung cancer)</td><td data-l="Botulism">SNARE proteins (toxin blocks ACh release)</td></tr>
+<tr><td data-l=""><b>Pattern</b></td><td data-l="MG"><b>Fatigable</b> ptosis, diplopia, bulbar weakness; worse at day's end</td><td data-l="LEMS">Proximal weakness <b>improving with use</b>; autonomic symptoms (dry mouth); reduced reflexes; eyes less affected</td><td data-l="Botulism"><b>Descending</b> flaccid paralysis starting with cranial nerves, dilated pupils; infants: honey, floppy baby, constipation</td></tr>
+<tr><td data-l=""><b>Repetitive stimulation</b></td><td data-l="MG">Decremental response</td><td data-l="LEMS">Incremental response</td><td data-l="Botulism">Incremental</td></tr>
+<tr><td data-l=""><b>Treatment</b></td><td data-l="MG">Pyridostigmine, steroids, immunosuppression, thymectomy; IVIG or plasmapheresis for crisis</td><td data-l="LEMS">Treat the cancer; 3,4-diaminopyridine (blocks K⁺ channels, prolongs Ca²⁺ entry)</td><td data-l="Botulism">Antitoxin, supportive ventilation</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+</section>
+
+<section id="transmitters" class="band">
+<h2>4. Neurotransmitters: where they're made and what changes in disease</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Transmitter</th><th>Main source</th><th>Anxiety</th><th>Depression</th><th>Other changes</th></tr></thead><tbody>
+<tr><td data-l="Transmitter"><b>Norepinephrine</b></td><td data-l="Source">Locus coeruleus (pons)</td><td data-l="Anxiety">↑</td><td data-l="Depression">↓</td><td data-l="Other">Locus coeruleus drives stress and panic; opioid withdrawal symptoms</td></tr>
+<tr><td data-l="Transmitter"><b>Dopamine</b></td><td data-l="Source">Ventral tegmental area (reward), substantia nigra pars compacta (movement)</td><td data-l="Anxiety"></td><td data-l="Depression">↓</td><td data-l="Other">↑ in schizophrenia (mesolimbic); ↓ in Parkinson disease; inhibits prolactin (tuberoinfundibular)</td></tr>
+<tr><td data-l="Transmitter"><b>Serotonin</b></td><td data-l="Source">Raphe nuclei (brainstem)</td><td data-l="Anxiety">↓</td><td data-l="Depression">↓</td><td data-l="Other">↓ in anxiety and depression; mood, sleep, appetite</td></tr>
+<tr><td data-l="Transmitter"><b>Acetylcholine</b></td><td data-l="Source">Basal nucleus of Meynert</td><td data-l="Anxiety"></td><td data-l="Depression"></td><td data-l="Other">↓ in Alzheimer disease; ↑ in REM sleep; ↑ (relative to dopamine) in Parkinson disease</td></tr>
+<tr><td data-l="Transmitter"><b>GABA</b></td><td data-l="Source">Nucleus accumbens (reward), widely in interneurons</td><td data-l="Anxiety">↓</td><td data-l="Depression"></td><td data-l="Other">↓ in Huntington disease (striatum); main inhibitory transmitter: GABA-A is a Cl⁻ channel (benzodiazepines, barbiturates, alcohol)</td></tr>
+<tr><td data-l="Transmitter"><b>Glutamate</b></td><td data-l="Source">Widespread</td><td data-l="Anxiety"></td><td data-l="Depression"></td><td data-l="Other">Main excitatory transmitter; NMDA receptor excess causes excitotoxicity (stroke, Huntington); memantine and ketamine block NMDA</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Making catecholamines.</b> Tyrosine → L-DOPA (tyrosine hydroxylase, the rate-limiting step) → dopamine (DOPA decarboxylase) → norepinephrine (dopamine β-hydroxylase, needs vitamin C and copper) → epinephrine (PNMT, induced by cortisol). Serotonin comes from tryptophan, which also makes niacin and melatonin.</div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="sensation" class="band">
+<h2>5. Sensation, reflexes and pain</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Receptor</th><th>Location</th><th>Senses</th></tr></thead><tbody>
+<tr><td data-l="Receptor"><b>Free nerve endings</b> (Aδ, C)</td><td data-l="Location">Everywhere</td><td data-l="Senses">Pain, temperature</td></tr>
+<tr><td data-l="Receptor"><b>Meissner corpuscles</b></td><td data-l="Location">Glabrous (hairless) skin: fingertips, lips</td><td data-l="Senses">Light, dynamic fine touch; adapt quickly</td></tr>
+<tr><td data-l="Receptor"><b>Pacinian corpuscles</b></td><td data-l="Location">Deep skin, joints, ligaments</td><td data-l="Senses">Vibration, pressure; adapt fastest</td></tr>
+<tr><td data-l="Receptor"><b>Merkel discs</b></td><td data-l="Location">Fingertips, hair follicles</td><td data-l="Senses">Static pressure, texture, shape; adapt slowly</td></tr>
+<tr><td data-l="Receptor"><b>Ruffini corpuscles</b></td><td data-l="Location">Finger tips, joints</td><td data-l="Senses">Skin stretch, joint angle; adapt slowly</td></tr>
+</tbody></table></div>
+<div class="two">
+<div class="box"><h4>Muscle spindle (measures length)</h4>Lies parallel to muscle fibers. Stretch excites it (type Ia afferent), which directly excites the same muscle's α motor neuron: the <b>stretch reflex</b> (knee jerk), a single synapse. γ motor neurons tighten the spindle so it stays sensitive as the muscle shortens. Loss of descending inhibition (UMN lesion) makes this loop overactive: hyperreflexia, spasticity, clonus.</div>
+<div class="box"><h4>Golgi tendon organ (measures tension)</h4>Lies in series in the tendon. High tension excites it (type Ib), which <b>inhibits</b> the same muscle through an interneuron, protecting against tearing. This explains the "clasp-knife" give in spasticity.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Reflex</th><th>Root</th></tr></thead><tbody>
+<tr><td data-l="Reflex"><b>Biceps</b></td><td data-l="Root">C5 (C6)</td></tr>
+<tr><td data-l="Reflex"><b>Brachioradialis</b></td><td data-l="Root">C6</td></tr>
+<tr><td data-l="Reflex"><b>Triceps</b></td><td data-l="Root">C7 (C8)</td></tr>
+<tr><td data-l="Reflex"><b>Patellar</b></td><td data-l="Root">L4 (L3)</td></tr>
+<tr><td data-l="Reflex"><b>Achilles</b></td><td data-l="Root">S1 (S2)</td></tr>
+<tr><td data-l="Reflex"><b>Cremasteric, anal wink</b></td><td data-l="Root">L1 to L2, S3 to S4</td></tr>
+</tbody></table></div>
+<p>Count up from the ankle: "S1, 2: buckle my shoe (Achilles); L3, 4: kick the door (patellar); C5, 6: pick up sticks (biceps); C7, 8: lay them straight (triceps)." <b>Primitive reflexes</b> (Moro, rooting, palmar grasp, Babinski) disappear in infancy as cortical inhibition matures and can reappear after frontal lobe damage.</p>
+<p><b>Pain</b>: peripheral sensitization (inflammatory mediators: prostaglandins, bradykinin, substance P) lowers nociceptor thresholds, so light touch hurts (allodynia). The dorsal horn is a gate: Aβ touch fibers can damp pain transmission (why rubbing helps), and descending pathways from the periaqueductal gray use endogenous opioids and serotonin/norepinephrine to suppress pain. <b>Referred pain</b> occurs because visceral and skin afferents converge on the same dorsal horn neurons (heart → left arm, diaphragm → shoulder tip via C3 to C5).</p>
+<div class="mcq" data-q="q7"></div>
+<div class="mcq" data-q="q8"></div>
+</section>
+
+<section id="sleep" class="band">
+<h2>6. Sleep and the EEG</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Stage</th><th>Share of sleep</th><th>EEG</th><th>Features</th></tr></thead><tbody>
+<tr><td data-l="Stage"><b>Awake, eyes open</b></td><td data-l="Share">n/a</td><td data-l="EEG">Beta (fastest, low amplitude)</td><td data-l="Features">Alert, active thinking</td></tr>
+<tr><td data-l="Stage"><b>Awake, eyes closed</b></td><td data-l="Share">n/a</td><td data-l="EEG">Alpha</td><td data-l="Features">Relaxed</td></tr>
+<tr><td data-l="Stage"><b>N1</b></td><td data-l="Share">5%</td><td data-l="EEG">Theta</td><td data-l="Features">Lightest sleep; hypnic jerks</td></tr>
+<tr><td data-l="Stage"><b>N2</b></td><td data-l="Share">45%</td><td data-l="EEG"><b>Sleep spindles, K complexes</b></td><td data-l="Features">Deeper; bruxism</td></tr>
+<tr><td data-l="Stage"><b>N3</b> (slow wave)</td><td data-l="Share">25%</td><td data-l="EEG">Delta (slowest, highest amplitude)</td><td data-l="Features">Deepest, hardest to wake; <b>sleepwalking, night terrors, bedwetting</b>; ↓ with age; GH released</td></tr>
+<tr><td data-l="Stage"><b>REM</b></td><td data-l="Share">25%</td><td data-l="EEG">Beta (looks awake)</td><td data-l="Features">Dreaming, muscle paralysis except eyes and diaphragm, erections, variable pulse and BP; every 90 minutes, longer toward morning. ACh drives it (PPRF); NE and 5-HT suppress it</td></tr>
+</tbody></table></div>
+<p>Benzodiazepines shorten N3 and REM (used for night terrors and sleepwalking). Alcohol, barbiturates and many antidepressants suppress REM, with "REM rebound" on stopping. <b>Narcolepsy</b>: loss of <b>orexin (hypocretin)</b> neurons in the lateral hypothalamus: excessive sleepiness, cataplexy (sudden loss of tone with emotion), sleep paralysis, hypnagogic hallucinations, and REM within 15 minutes of sleep onset. Treat with modafinil, stimulants, sodium oxybate. The <b>suprachiasmatic nucleus</b> sets circadian rhythm and drives melatonin release from the pineal gland.</p>
+<div class="pearl"><b>Blood-brain barrier.</b> Tight junctions between capillary endothelial cells, a basement membrane and astrocyte foot processes. Lipid-soluble, non-ionized molecules cross; glucose and amino acids need carriers. The barrier is absent in the <b>circumventricular organs</b> (area postrema, which senses toxins and triggers vomiting; OVLT, which senses osmolality; posterior pituitary; median eminence). Infarction, tumors, infection and radiation disrupt it, causing vasogenic edema.</div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A patient's serum potassium rises to 7.5 mEq/L. What happens to the resting membrane potential of nerve and muscle cells?",["It becomes more negative","It becomes less negative (depolarized), eventually inactivating sodium channels","It doesn't change","It becomes positive","Only cardiac cells are affected"],1,"Higher extracellular K⁺ reduces the gradient driving K⁺ out, so the resting potential rises toward threshold. Persistent depolarization keeps Na⁺ channels inactivated, so cells become inexcitable: weakness and cardiac arrest."],
+q2:["During which phase of the neuronal action potential is the cell unable to fire again regardless of stimulus strength?",["Hyperpolarization only","When voltage-gated sodium channels are inactivated","When potassium leak channels are open","At resting potential","During the relative refractory period"],1,"In the absolute refractory period Na⁺ channels are inactivated (plugged) and must return to the closed state before they can open again. This also makes conduction one-directional."],
+q3:["A dentist finds that lidocaine works poorly when injected into an abscessed tooth. Why?",["Abscesses contain lidocaine-degrading enzymes","Acidic tissue keeps lidocaine charged so it can't cross the nerve membrane","Inflamed nerves lack sodium channels","Pus dilutes the drug","Lidocaine is a weak acid that ionizes in alkaline tissue"],1,"Local anesthetics are weak bases that must cross the membrane uncharged to block the Na⁺ channel from inside. In acidic infected tissue more drug is protonated (charged) and stays outside the nerve."],
+q4:["A 62-year-old smoker has proximal leg weakness that improves after repeated effort, a dry mouth and reduced reflexes. Repetitive nerve stimulation shows an incremental response. Which structure is targeted by antibodies?",["Postsynaptic acetylcholine receptors","Presynaptic voltage-gated calcium channels","Acetylcholinesterase","SNARE proteins","Muscle-specific kinase"],1,"Lambert-Eaton syndrome, usually paraneoplastic from small cell lung cancer: antibodies block presynaptic Ca²⁺ channels, so less ACh is released; repeated stimulation lets Ca²⁺ build up, improving strength."],
+q5:["A 4-month-old fed honey develops constipation, poor feeding, ptosis and descending flaccid weakness. What is the mechanism?",["Antibodies to ACh receptors","Toxin cleaving SNARE proteins, preventing ACh release","Inhibition of acetylcholinesterase","Demyelination of peripheral nerves","Destruction of anterior horn cells"],1,"Infant botulism: ingested Clostridium botulinum spores colonize the gut and produce toxin that cleaves SNAREs, blocking ACh release at the NMJ and autonomic synapses."],
+q6:["A 70-year-old woman has progressive memory loss. Degeneration of which nucleus contributes to reduced cortical acetylcholine?",["Locus coeruleus","Basal nucleus of Meynert","Raphe nuclei","Ventral tegmental area","Substantia nigra"],1,"The basal nucleus of Meynert supplies cholinergic input to the cortex and degenerates in Alzheimer disease, the rationale for acetylcholinesterase inhibitors such as donepezil."],
+q7:["A patient's ankle jerk is absent on one side, with weakness of plantarflexion and numbness of the lateral foot. Which nerve root is affected?",["L4","S1","L5","L3","C7"],1,"S1 gives the Achilles reflex, plantarflexion (gastrocnemius) and sensation over the lateral foot and sole. L5 causes foot drop and big toe extension weakness without a reflex change."],
+q8:["A man with an upper motor neuron lesion has brisk reflexes and spasticity. Which explains the hyperreflexia?",["Overactive Golgi tendon organs","Loss of descending inhibition of the spindle stretch reflex arc","Increased muscle bulk","Damage to type Ia afferents","Loss of γ motor neurons"],1,"The stretch reflex (spindle Ia afferent to α motor neuron) is normally damped by descending pathways. Without them, the loop is overactive: hyperreflexia, clonus and spasticity."],
+q9:["Parents report their 6-year-old screams and sits up at night, can't be consoled and has no memory of it in the morning. In which sleep stage does this occur?",["REM","N3","N1","N2","Awake alpha"],1,"Night terrors, sleepwalking and bedwetting occur in slow-wave (N3) sleep. Nightmares occur in REM and are remembered."],
+q10:["A 19-year-old has irresistible daytime sleep attacks and collapses when laughing, without losing consciousness. Which finding is expected?",["Increased CSF orexin","Low CSF orexin (hypocretin) with REM sleep soon after falling asleep","High serum melatonin","Absent sleep spindles","Increased N3 sleep"],1,"Narcolepsy type 1 is caused by loss of hypothalamic orexin neurons. Cataplexy (emotion-triggered loss of tone) and early-onset REM are characteristic."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Action potential","All-or-none spike of depolarization along a membrane"],["Botulinum toxin","Toxin cleaving SNAREs to block ACh release"],["C fiber","Unmyelinated, slow fiber for dull pain and temperature"],["Equilibrium potential","Voltage at which an ion's chemical and electrical forces balance"],["Golgi tendon organ","Tendon receptor sensing tension; inhibits its muscle"],["K complex","Large EEG wave characteristic of N2 sleep"],["Lambert-Eaton syndrome","Antibodies to presynaptic calcium channels"],["Locus coeruleus","Pontine nucleus making norepinephrine"],["Muscle spindle","Receptor sensing muscle length; drives stretch reflex"],["Myasthenia gravis","Antibodies to postsynaptic ACh receptors"],["Narcolepsy","Orexin loss: sleep attacks and cataplexy"],["Nernst equation","Calculates an ion's equilibrium potential"],["Node of Ranvier","Gap in myelin where action potentials are regenerated"],["Oligodendrocyte","Myelinating cell of the CNS"],["Orexin","Hypothalamic wake-promoting peptide (hypocretin)"],["Raphe nuclei","Brainstem nuclei making serotonin"],["Refractory period","Time after a spike when another can't easily fire"],["Saltatory conduction","Impulses jumping between nodes of Ranvier"],["Schwann cell","Myelinating cell of the PNS"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

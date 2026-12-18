@@ -20,7 +20,8 @@
       "blurb": "Pressures, the cardiac cycle, murmurs, blood pressure control and the drugs that act on them.",
       "pages": [
        "cardiovascular-physiology",
-       "cardiovascular-pharmacology"
+       "cardiovascular-pharmacology",
+       "embryology"
       ]
      },
      {
@@ -63,11 +64,11 @@
       "color": "#b03a77",
       "blurb": "Sexual differentiation, the menstrual cycle, pregnancy and reproductive drugs.",
       "pages": [
-       "reproductive-physiology"
+       "reproductive-physiology",
+       "embryology"
       ],
       "soon": [
-       "Pregnancy, newborn and development",
-       "Embryology"
+       "Pregnancy, newborn and development"
       ]
      },
      {
@@ -85,14 +86,13 @@
       "title": "Nervous system",
       "icon": "brain",
       "color": "#2c6fbb",
-      "blurb": "Tracts, cranial nerves, stroke syndromes, basal ganglia, plus autonomic and CNS drugs.",
+      "blurb": "Tracts, cranial nerves, stroke syndromes, how neurons fire, vision and hearing, plus autonomic and CNS drugs.",
       "pages": [
        "neuroanatomy",
+       "neurophysiology",
+       "special-senses",
        "autonomic-pharmacology",
        "cns-pharmacology"
-      ],
-      "soon": [
-       "Neurophysiology and special senses"
       ]
      },
      {
@@ -170,12 +170,11 @@
      {
       "id": "msk",
       "title": "Musculoskeletal and skin",
-      "icon": "book",
+      "icon": "bone",
       "color": "#7f6a4f",
-      "blurb": "Limb anatomy, nerve injuries, bone and skin.",
-      "pages": [],
-      "soon": [
-       "Limb anatomy"
+      "blurb": "Brachial plexus, nerve injuries, the rotator cuff and knee, dermatomes.",
+      "pages": [
+       "limb-anatomy"
       ]
      }
     ]
@@ -196,10 +195,8 @@
        "respiratory-physiology",
        "endocrine-physiology",
        "reproductive-physiology",
-       "gi-physiology"
-      ],
-      "soon": [
-       "Neurophysiology and special senses"
+       "gi-physiology",
+       "neurophysiology"
       ]
      },
      {
@@ -229,16 +226,15 @@
      },
      {
       "id": "anat",
-      "title": "Anatomy and neuroscience",
+      "title": "Anatomy, neuroscience and embryology",
       "icon": "brain",
       "color": "#2c6fbb",
       "blurb": "Localizing lesions and the structures that matter.",
       "pages": [
-       "neuroanatomy"
-      ],
-      "soon": [
-       "Limb anatomy",
-       "Embryology"
+       "neuroanatomy",
+       "special-senses",
+       "limb-anatomy",
+       "embryology"
       ]
      },
      {

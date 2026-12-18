@@ -311,5 +311,21 @@
  "usmle/22-neuroanatomy.html": {
   "nav": "Neuroanatomy",
   "description": "Where tracts cross, spinal cord lesions, UMN vs LMN, cranial nerves, stroke syndromes, basal ganglia, cerebellum, CSF and herniation."
+ },
+ "usmle/23-neurophysiology.html": {
+  "nav": "Neurophysiology",
+  "description": "Membrane potentials, action potentials, nerve fibers, the neuromuscular junction and its diseases, neurotransmitters, reflexes, pain and sleep."
+ },
+ "usmle/24-special-senses.html": {
+  "nav": "Special senses",
+  "description": "Visual pathway and field defects, pupils and eye movements, glaucoma and retinal disease, hearing tests, vertigo, smell and taste."
+ },
+ "usmle/25-embryology.html": {
+  "nav": "Embryology",
+  "description": "Weeks 1 to 8, germ layers and neural crest, neural tube defects, teratogens, fetal circulation, heart defects, pharyngeal arches, gut and kidney anomalies."
+ },
+ "usmle/26-limb-anatomy.html": {
+  "nav": "Limb anatomy",
+  "description": "Brachial plexus, where arm and leg nerves get injured, claw hands, rotator cuff, knee ligaments, dermatome landmarks and compartment syndrome."
  }
 }
