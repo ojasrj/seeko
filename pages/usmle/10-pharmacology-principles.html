@@ -213,6 +213,35 @@ th{background:var(--pink);font-family:Figtree,sans-serif}
 </ul>
 <div class="mcq" data-q="q7"></div>
 <div class="mcq" data-q="q8"></div>
+<h3>When two drugs meet</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Interaction</th><th>Meaning</th><th>Example</th></tr></thead><tbody>
+<tr><td data-l="Term"><b>Additive</b></td><td data-l="Meaning">Combined effect equals the sum (2 + 2 = 4)</td><td data-l="Example">Aspirin plus acetaminophen</td></tr>
+<tr><td data-l="Term"><b>Synergistic</b></td><td data-l="Meaning">Combined effect is greater than the sum (2 + 2 = 6)</td><td data-l="Example">Benzodiazepines plus alcohol; β-lactam plus aminoglycoside</td></tr>
+<tr><td data-l="Term"><b>Permissive</b></td><td data-l="Meaning">One drug or hormone is needed for another to work fully</td><td data-l="Example">Cortisol lets catecholamines constrict vessels</td></tr>
+<tr><td data-l="Term"><b>Potentiation</b></td><td data-l="Meaning">A drug with no effect of its own boosts another</td><td data-l="Example">Clavulanate with amoxicillin</td></tr>
+<tr><td data-l="Term"><b>Antagonistic</b></td><td data-l="Meaning">Combined effect is less than either alone</td><td data-l="Example">Bacteriostatic plus bactericidal antibiotic; naloxone with morphine</td></tr>
+<tr><td data-l="Term"><b>Tachyphylaxis</b></td><td data-l="Meaning">Rapid loss of response to repeated doses (receptor desensitization or depleted stores)</td><td data-l="Example">Nitrates, ephedrine, nasal decongestants</td></tr>
+</tbody></table></div>
+<h3>Drug name endings</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Ending</th><th>Class and example</th></tr></thead><tbody>
+<tr><td data-l="Ending"><b>-olol, -alol</b></td><td data-l="Class and example">β-blocker (propranolol, labetalol)</td></tr>
+<tr><td data-l="Ending"><b>-pril, -sartan</b></td><td data-l="Class and example">ACE inhibitor (lisinopril), ARB (losartan)</td></tr>
+<tr><td data-l="Ending"><b>-dipine</b></td><td data-l="Class and example">Dihydropyridine calcium channel blocker (amlodipine)</td></tr>
+<tr><td data-l="Ending"><b>-azole</b></td><td data-l="Class and example">Antifungal (fluconazole) or PPI (omeprazole)</td></tr>
+<tr><td data-l="Ending"><b>-prazole</b></td><td data-l="Class and example">Proton pump inhibitor</td></tr>
+<tr><td data-l="Ending"><b>-tidine</b></td><td data-l="Class and example">H2 blocker (famotidine, nizatidine)</td></tr>
+<tr><td data-l="Ending"><b>-statin</b></td><td data-l="Class and example">HMG-CoA reductase inhibitor</td></tr>
+<tr><td data-l="Ending"><b>-gliflozin, -gliptin, -glitazone</b></td><td data-l="Class and example">SGLT2 inhibitor, DPP-4 inhibitor, thiazolidinedione</td></tr>
+<tr><td data-l="Ending"><b>-triptan</b></td><td data-l="Class and example">5-HT1B/1D agonist</td></tr>
+<tr><td data-l="Ending"><b>-pitant</b></td><td data-l="Class and example">NK1 blocker (aprepitant, fosaprepitant)</td></tr>
+<tr><td data-l="Ending"><b>-setron</b></td><td data-l="Class and example">5-HT3 blocker (ondansetron, granisetron)</td></tr>
+<tr><td data-l="Ending"><b>-caine</b></td><td data-l="Class and example">Local anesthetic</td></tr>
+<tr><td data-l="Ending"><b>-curium, -curonium</b></td><td data-l="Class and example">Nondepolarizing neuromuscular blocker</td></tr>
+<tr><td data-l="Ending"><b>-dronate</b></td><td data-l="Class and example">Bisphosphonate</td></tr>
+<tr><td data-l="Ending"><b>-mab, -nib</b></td><td data-l="Class and example">Monoclonal antibody, kinase inhibitor</td></tr>
+<tr><td data-l="Ending"><b>-cycline, -mycin, -floxacin</b></td><td data-l="Class and example">Tetracycline, macrolide or aminoglycoside, fluoroquinolone</td></tr>
+<tr><td data-l="Ending"><b>-vir</b></td><td data-l="Class and example">Antiviral</td></tr>
+</tbody></table></div>
 </section>
 
 <section id="tox" class="band">
@@ -306,7 +335,7 @@ document.querySelectorAll('.mcq').forEach((el,ix)=>{
 });
 function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
 upd();
-const G=[["Agonist","Drug that activates a receptor"],["Antagonist","Drug that binds a receptor without activating it, blocking agonists"],["Bioavailability","Fraction of a dose reaching the circulation unchanged"],["Clearance","Volume of plasma cleared of drug per unit time"],["CYP450","Liver enzyme family responsible for most phase I metabolism"],["EC50","Concentration giving half the maximum effect (a measure of potency)"],["Efficacy","Maximum effect a drug can produce"],["First-pass metabolism","Drug removed by gut wall and liver before reaching the circulation"],["Half-life","Time for plasma concentration to halve"],["Inducer","Drug that increases CYP450 enzyme production"],["Inhibitor (CYP450)","Drug that reduces CYP450 activity, raising other drug levels"],["Inverse agonist","Drug that lowers a receptor's baseline activity"],["Km","Substrate concentration at half Vmax; inverse of affinity"],["Loading dose","Initial larger dose to reach target level quickly"],["Maintenance dose","Regular dose replacing what is eliminated"],["NAPQI","Toxic acetaminophen metabolite neutralized by glutathione"],["Osmolar gap","Measured minus calculated osmolality; raised by toxic alcohols"],["Partial agonist","Drug that activates a receptor less than a full agonist"],["Pharmacodynamics","What a drug does to the body"],["Pharmacokinetics","What the body does to a drug"],["Phase I metabolism","Oxidation, reduction, hydrolysis (mostly CYP450)"],["Phase II metabolism","Conjugation making drugs water-soluble"],["Potency","Amount of drug needed for an effect"],["Steady state","Rate of drug in equals rate out; reached in 4 to 5 half-lives"],["Tachyphylaxis","Rapidly developing tolerance"],["Therapeutic index","TD50 ÷ ED50: margin of safety"],["Toxidrome","Recognizable cluster of signs caused by a class of poison"],["Volume of distribution","Apparent volume a drug distributes into"],["Vmax","Maximum enzyme reaction speed"],["Zero-order kinetics","Constant amount eliminated per unit time (saturated enzymes)"]];
+const G=[["Agonist", "Drug that activates a receptor"], ["Antagonist", "Drug that binds a receptor without activating it, blocking agonists"], ["Bioavailability", "Fraction of a dose reaching the circulation unchanged"], ["Clearance", "Volume of plasma cleared of drug per unit time"], ["CYP450", "Liver enzyme family responsible for most phase I metabolism"], ["EC50", "Concentration giving half the maximum effect (a measure of potency)"], ["Efficacy", "Maximum effect a drug can produce"], ["First-pass metabolism", "Drug removed by gut wall and liver before reaching the circulation"], ["Half-life", "Time for plasma concentration to halve"], ["Inducer", "Drug that increases CYP450 enzyme production"], ["Inhibitor (CYP450)", "Drug that reduces CYP450 activity, raising other drug levels"], ["Inverse agonist", "Drug that lowers a receptor's baseline activity"], ["Km", "Substrate concentration at half Vmax; inverse of affinity"], ["Loading dose", "Initial larger dose to reach target level quickly"], ["Maintenance dose", "Regular dose replacing what is eliminated"], ["NAPQI", "Toxic acetaminophen metabolite neutralized by glutathione"], ["Osmolar gap", "Measured minus calculated osmolality; raised by toxic alcohols"], ["Partial agonist", "Drug that activates a receptor less than a full agonist"], ["Pharmacodynamics", "What a drug does to the body"], ["Pharmacokinetics", "What the body does to a drug"], ["Phase I metabolism", "Oxidation, reduction, hydrolysis (mostly CYP450)"], ["Phase II metabolism", "Conjugation making drugs water-soluble"], ["Potency", "Amount of drug needed for an effect"], ["Steady state", "Rate of drug in equals rate out; reached in 4 to 5 half-lives"], ["Synergism", "Combined effect greater than the sum"], ["Tachyphylaxis", "Rapidly developing tolerance"], ["Therapeutic index", "TD50 ÷ ED50: margin of safety"], ["Toxidrome", "Recognizable cluster of signs caused by a class of poison"], ["Vmax", "Maximum enzyme reaction speed"], ["Volume of distribution", "Apparent volume a drug distributes into"], ["Zero-order kinetics", "Constant amount eliminated per unit time (saturated enzymes)"]];
 document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
 }
 </script>

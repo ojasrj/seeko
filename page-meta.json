@@ -1,415 +1,407 @@
 {
- "lab-medicine/01-lab-diagnosis-pathology-biochemistry.html": {
-  "short": "Lab Diagnosis, Pathology and Biochemistry",
-  "nav": "Lab diagnosis, general pathology and biochemistry",
-  "description": "Revision notes and MCQs on test sensitivity and specificity, molecular diagnostics, infection testing, inflammation, neoplasia, sodium, potassium and acid-base balance.",
-  "keywords": [
-   "sensitivity and specificity",
-   "reference intervals",
-   "PCR and NGS",
-   "death certification",
-   "neoplasia",
-   "hyponatraemia",
-   "hyperkalaemia",
-   "acid-base balance"
-  ]
- },
- "lab-medicine/02-microbiology-infection.html": {
-  "short": "Microbiology and Infection",
-  "nav": "Microbiology and infection",
-  "description": "Revision notes and MCQs on sepsis, antibiotic classes and resistance (MRSA, ESBL, CPE), herpesviruses, HIV, C. difficile, infection control, malaria, dengue and typhoid.",
-  "keywords": [
-   "sepsis",
-   "antibiotic resistance",
-   "MRSA",
-   "HIV",
-   "C. difficile",
-   "malaria",
-   "dengue",
-   "typhoid"
-  ]
- },
- "lab-medicine/03-haematology.html": {
-  "short": "Haematology",
-  "nav": "Haematology",
-  "description": "Haematology revision notes and MCQs: anaemia and iron studies, B12, haemolysis, thalassaemia, sickle cell, transfusion, leukaemia, lymphoma, myeloma, clotting and platelets.",
-  "keywords": [
-   "anaemia",
-   "iron studies",
-   "haemolysis",
-   "thalassaemia",
-   "sickle cell disease",
-   "blood transfusion",
-   "leukaemia",
-   "lymphoma",
-   "myeloma",
-   "coagulation"
-  ]
- },
- "lab-medicine/04-immunology.html": {
-  "short": "Immunology",
-  "nav": "Immunology",
-  "description": "Immunology revision notes and MCQs: hypersensitivity types I to IV, anaphylaxis, autoantibodies, vasculitis, SLE, rheumatoid arthritis and primary immunodeficiency.",
-  "keywords": [
-   "hypersensitivity",
-   "anaphylaxis",
-   "autoimmune disease",
-   "vasculitis",
-   "SLE",
-   "immunodeficiency",
-   "complement"
-  ]
- },
- "lab-medicine/05-cardiovascular.html": {
-  "short": "Cardiovascular Pathology",
-  "nav": "Cardiovascular",
-  "description": "Cardiovascular pathology revision notes and MCQs: atherosclerosis, MI timeline, cardiomyopathy, lipids, troponin, valve disease, endocarditis and Duke criteria, heart failure.",
-  "keywords": [
-   "atherosclerosis",
-   "myocardial infarction",
-   "cardiomyopathy",
-   "hyperlipidaemia",
-   "troponin",
-   "infective endocarditis",
-   "heart failure",
-   "pulmonary embolism"
-  ]
- },
- "lab-medicine/06-respiratory.html": {
-  "short": "Respiratory Pathology",
-  "nav": "Respiratory",
-  "description": "Respiratory revision notes and MCQs: pneumonia and CURB-65, pleural effusion, asthma, COPD, cystic fibrosis, interstitial lung disease, tuberculosis and lung cancer.",
-  "keywords": [
-   "pneumonia",
-   "CURB-65",
-   "pleural effusion",
-   "COPD",
-   "cystic fibrosis",
-   "interstitial lung disease",
-   "tuberculosis",
-   "lung cancer"
-  ]
- },
- "lab-medicine/07-head-and-neck.html": {
-  "short": "Head and Neck Pathology",
-  "nav": "Head and neck",
-  "description": "Head and neck pathology revision notes and MCQs: neck lump differential, salivary gland tumours, pleomorphic adenoma, Warthin tumour, IgG4 disease, HPV and nasopharyngeal cancer.",
-  "keywords": [
-   "neck lump",
-   "salivary gland tumours",
-   "pleomorphic adenoma",
-   "Warthin tumour",
-   "IgG4-related disease",
-   "HPV oropharyngeal cancer",
-   "nasopharyngeal carcinoma"
-  ]
- },
- "lab-medicine/08-oesophagus-stomach-liver-biliary.html": {
-  "short": "Oesophagus, Stomach, Liver and Biliary",
-  "nav": "Oesophagus, stomach, liver and biliary",
-  "description": "Revision notes and MCQs on achalasia, Barrett's, peptic ulcers, gastric cancer, LFTs and jaundice, hepatitis B serology, cirrhosis, haemochromatosis, Wilson's and liver tumours.",
-  "keywords": [
-   "Barrett's oesophagus",
-   "H. pylori",
-   "liver function tests",
-   "jaundice",
-   "hepatitis B serology",
-   "cirrhosis",
-   "haemochromatosis",
-   "hepatocellular carcinoma"
-  ]
- },
- "lab-medicine/09-small-bowel-ibd-colon-infection.html": {
-  "short": "Small Bowel, IBD, Colon and GI Infection",
-  "nav": "Small bowel, IBD, colon and GI infection",
-  "description": "GI revision notes and MCQs: coeliac disease, Crohn's vs UC, pancreatitis, malabsorption, refeeding syndrome, colorectal cancer and Lynch, diverticulitis, appendicitis, food poisoning.",
-  "keywords": [
-   "coeliac disease",
-   "inflammatory bowel disease",
-   "pancreatitis",
-   "refeeding syndrome",
-   "colorectal cancer",
-   "Lynch syndrome",
-   "appendicitis",
-   "gastroenteritis"
-  ]
- },
- "lab-medicine/10-endocrine.html": {
-  "short": "Endocrinology",
-  "nav": "Endocrine",
-  "description": "Endocrinology revision notes and MCQs: Cushing's, Addison's, Conn's, thyroid disease and cancer, acromegaly, pituitary tumours, MEN, diabetes, MODY and hypoglycaemia.",
-  "keywords": [
-   "Cushing's syndrome",
-   "Addison's disease",
-   "thyroid function tests",
-   "thyroid cancer",
-   "pituitary adenoma",
-   "MEN syndromes",
-   "diabetes",
-   "hypoglycaemia"
-  ]
- },
- "lab-medicine/11-kidney-male-urogenital.html": {
-  "short": "Kidney and Male Urogenital",
-  "nav": "Kidney and male urogenital",
-  "description": "Renal and urology revision notes and MCQs: eGFR, AKI, CKD, nephrotic vs nephritic, RTA, kidney stones, renal and bladder cancer, PSA, testicular tumours, UTI and STIs.",
-  "keywords": [
-   "acute kidney injury",
-   "nephrotic syndrome",
-   "glomerulonephritis",
-   "renal tubular acidosis",
-   "kidney stones",
-   "prostate cancer",
-   "testicular cancer",
-   "urinary tract infection"
-  ]
- },
- "lab-medicine/12-nervous-system.html": {
-  "short": "Neuropathology",
-  "nav": "Nervous system",
-  "description": "Neuropathology revision notes and MCQs: haemorrhage, stroke, brain tumours, raised ICP and brain herniation, Alzheimer's, Parkinson's, MS, Guillain-Barré, meningitis and CSF.",
-  "keywords": [
-   "subarachnoid haemorrhage",
-   "stroke",
-   "brain tumours",
-   "raised intracranial pressure",
-   "Alzheimer's disease",
-   "multiple sclerosis",
-   "meningitis",
-   "CSF interpretation"
-  ]
- },
- "lab-medicine/13-bone-and-joints.html": {
-  "short": "Bone and Joint Pathology",
-  "nav": "Bone and joints",
-  "description": "Bone and joint revision notes and MCQs: gout, pseudogout, spondyloarthropathy, bone tumours, septic arthritis, osteomyelitis, calcium and PTH, osteoporosis and Paget's.",
-  "keywords": [
-   "gout",
-   "septic arthritis",
-   "osteomyelitis",
-   "osteosarcoma",
-   "hypercalcaemia",
-   "hyperparathyroidism",
-   "osteoporosis",
-   "Paget's disease"
-  ]
- },
- "lab-medicine/14-skin-and-breast.html": {
-  "short": "Skin and Breast Pathology",
-  "nav": "Skin and breast",
-  "description": "Skin and breast revision notes and MCQs: eczema, psoriasis, SJS/TEN, cellulitis, necrotising fasciitis, BCC, SCC, melanoma, fibroadenoma, DCIS, breast cancer and HER2.",
-  "keywords": [
-   "psoriasis",
-   "Stevens-Johnson syndrome",
-   "necrotising fasciitis",
-   "melanoma",
-   "basal cell carcinoma",
-   "DCIS",
-   "breast cancer",
-   "HER2"
-  ]
- },
- "lab-medicine/15-female-genital.html": {
-  "short": "Gynaecological Pathology",
-  "nav": "Female genital",
-  "description": "Gynaecological pathology revision notes and MCQs: endometrial hyperplasia and cancer, fibroids, pre-eclampsia, molar pregnancy, HPV and CIN, cervical screening, ovarian tumours.",
-  "keywords": [
-   "endometrial cancer",
-   "fibroids",
-   "pre-eclampsia",
-   "molar pregnancy",
-   "CIN",
-   "cervical screening",
-   "ovarian cancer",
-   "ectopic pregnancy"
-  ]
- },
- "usmle/01-behavioral-health.html": {
-  "nav": "Behavioral health",
-  "description": "Psychiatric disorders, defense mechanisms, sleep, development, substance use and psychopharmacology for USMLE Step 1, reasoned from mechanism."
- },
- "usmle/02-biostatistics.html": {
-  "nav": "Biostatistics",
-  "description": "Sensitivity, specificity, predictive values, likelihood ratios, hypothesis testing, power and statistical tests, with an interactive PPV calculator."
- },
- "usmle/03-epidemiology.html": {
-  "nav": "Epidemiology",
-  "description": "Study designs, relative risk and odds ratios, bias and confounding, screening, incidence and prevalence, and rates for USMLE Step 1."
- },
- "usmle/04-ethics-communication-patient-safety.html": {
-  "nav": "Ethics, communication and patient safety",
-  "description": "Consent, capacity, confidentiality, minors, end-of-life care, breaking bad news, medical error and quality improvement in the US context."
- },
- "usmle/05-biochemistry-genetics-nutrition.html": {
-  "nav": "Biochemistry, genetics and nutrition",
-  "description": "The high-yield overview: inheritance patterns, metabolism, vitamins, lysosomal and glycogen storage diseases. Four deep dives sit underneath."
- },
- "usmle/06-metabolic-pathways.html": {
-  "nav": "Metabolic pathways",
-  "description": "Glycolysis, the TCA cycle, oxidative phosphorylation, gluconeogenesis, glycogen and the urea cycle, with the enzyme defects that break each one."
- },
- "usmle/07-lipids-lipoproteins.html": {
-  "nav": "Lipids and lipoproteins",
-  "description": "Fat digestion, chylomicrons, VLDL, LDL and HDL, cholesterol synthesis and lipid drugs, fatty acid metabolism and ketone bodies."
- },
- "usmle/08-heme-purines-pyrimidines.html": {
-  "nav": "Heme, purines and pyrimidines",
-  "description": "Heme synthesis and the porphyrias, purine and pyrimidine synthesis and salvage, gout, Lesch-Nyhan and the drugs that target these pathways."
- },
- "usmle/09-molecular-cell-biology.html": {
-  "nav": "Molecular and cell biology",
-  "description": "Chromatin, DNA replication and repair, transcription, translation, the cell cycle, collagen and cytoskeleton defects for USMLE Step 1."
- },
- "usmle/10-pharmacology-principles.html": {
-  "nav": "Pharmacology principles",
-  "description": "Pharmacokinetics, dose-response, agonists and antagonists, drug metabolism, interactions, toxicity and antidotes, from first principles."
- },
- "usmle/11-autonomic-pharmacology.html": {
-  "nav": "Autonomic pharmacology",
-  "description": "Cholinergic and adrenergic receptors, agonists and antagonists, poisoning syndromes and how to predict a drug's effect from its receptor."
- },
- "usmle/12-antimicrobials.html": {
-  "nav": "Antimicrobials",
-  "description": "Antibiotics, antifungals, antivirals and antiparasitics by mechanism, spectrum, resistance and toxicity for USMLE Step 1."
- },
- "usmle/13-cardiovascular-pharmacology.html": {
-  "nav": "Cardiovascular pharmacology",
-  "description": "Antihypertensives, diuretics, heart failure drugs, antiarrhythmics, lipid drugs and anticoagulants reasoned from physiology."
- },
- "usmle/14-cancer-drugs-immunosuppressants.html": {
-  "nav": "Cancer drugs and immunosuppressants",
-  "description": "Chemotherapy by cell cycle target, targeted therapies, monoclonal antibodies and transplant immunosuppressants with their toxicities."
- },
- "usmle/15-cns-pharmacology.html": {
-  "nav": "CNS pharmacology",
-  "description": "Antidepressants, antipsychotics, anxiolytics, antiepileptics, Parkinson and Alzheimer drugs, opioids and anesthetics."
- },
- "usmle/16-cardiovascular-physiology.html": {
-  "nav": "Cardiovascular physiology",
-  "description": "Cardiac output, Starling curves, the cardiac cycle, pressure-volume loops, heart sounds, murmurs and maneuvers, blood pressure control and shock."
- },
- "usmle/17-renal-physiology-acid-base.html": {
-  "nav": "Renal physiology and acid-base",
-  "description": "GFR and clearance, what each nephron segment does, DI vs SIADH, potassium, a stepwise acid-base method, anion gap and renal tubular acidosis."
- },
- "usmle/18-respiratory-physiology.html": {
-  "nav": "Respiratory physiology",
-  "description": "Lung volumes, obstructive vs restrictive, dead space, A-a gradient and causes of hypoxemia, V/Q, the O2 dissociation curve and poisonings."
- },
- "usmle/19-endocrine-physiology.html": {
-  "nav": "Endocrine physiology",
-  "description": "Hormone signaling, pituitary axes, CAH, Cushing and Addison, thyroid tests, calcium and PTH disorders, insulin and diabetes drugs."
- },
- "usmle/20-reproductive-physiology.html": {
-  "nav": "Reproductive physiology",
-  "description": "Sexual differentiation, the male axis, the menstrual cycle, pregnancy changes, lactation, menopause, amenorrhea, PCOS and reproductive drugs."
- },
- "usmle/21-gi-physiology.html": {
-  "nav": "GI physiology",
-  "description": "GI hormones, gastric acid secretion, pancreas and bile, bilirubin and jaundice, nutrient absorption sites, diarrhea types and motility."
- },
- "usmle/22-neuroanatomy.html": {
-  "nav": "Neuroanatomy",
-  "description": "Where tracts cross, spinal cord lesions, UMN vs LMN, cranial nerves, stroke syndromes, basal ganglia, cerebellum, CSF and herniation."
- },
- "usmle/23-neurophysiology.html": {
-  "nav": "Neurophysiology",
-  "description": "Membrane potentials, action potentials, nerve fibers, the neuromuscular junction and its diseases, neurotransmitters, reflexes, pain and sleep."
- },
- "usmle/24-special-senses.html": {
-  "nav": "Special senses",
-  "description": "Visual pathway and field defects, pupils and eye movements, glaucoma and retinal disease, hearing tests, vertigo, smell and taste."
- },
- "usmle/25-embryology.html": {
-  "nav": "Embryology",
-  "description": "Weeks 1 to 8, germ layers and neural crest, neural tube defects, teratogens, fetal circulation, heart defects, pharyngeal arches, gut and kidney anomalies."
- },
- "usmle/26-limb-anatomy.html": {
-  "nav": "Limb anatomy",
-  "description": "Brachial plexus, where arm and leg nerves get injured, claw hands, rotator cuff, knee ligaments, dermatome landmarks and compartment syndrome."
- },
- "usmle/27-bacteriology.html": {
-  "nav": "Bacteriology",
-  "description": "Cell walls and Gram stain, toxins, identification algorithms for cocci and rods, key organisms, mycobacteria, atypicals, spirochetes and zoonoses."
- },
- "usmle/28-viruses-fungi-parasites.html": {
-  "nav": "Viruses, fungi and parasites",
-  "description": "Virus families, herpesviruses, hepatitis B serology, the HIV life cycle and drug targets, opportunistic infections, fungi, protozoa and worms."
- },
- "usmle/29-immunology-in-depth.html": {
-  "nav": "Immunology",
-  "description": "MHC pathways, T-cell activation and checkpoints, T helper subsets, antibodies, cytokines, complement, hypersensitivity, immunodeficiencies and transplants."
- },
- "usmle/30-pregnancy-newborn-development.html": {
-  "nav": "Pregnancy, newborn and development",
-  "description": "Placenta and amniotic fluid, twins, prenatal screening, pregnancy complications, molar pregnancy, the newborn, TORCH, milestones, puberty and aging."
- },
- "usmle/31-general-pathology.html": {
-  "nav": "General pathology",
-  "description": "Cell adaptation and injury, necrosis and apoptosis, amyloidosis, inflammation and repair, and neoplasia: oncogenes, carcinogens, tumor markers and paraneoplastic syndromes."
- },
- "usmle/32-cardiovascular-pathology.html": {
-  "nav": "Cardiovascular pathology",
-  "description": "Hypertension, atherosclerosis, aortic disease, MI timeline and complications, ECG territories, heart blocks and arrhythmias, heart failure, cardiomyopathies, valves, pericardium and vasculitis."
- },
- "usmle/33-respiratory-pathology-pharmacology.html": {
-  "nav": "Respiratory pathology and drugs",
-  "description": "Lung development, PE and pulmonary hypertension, COPD, asthma, bronchiectasis, interstitial disease, pneumoconioses, effusions, pneumothorax, pneumonia, lung cancer and respiratory drugs."
- },
- "usmle/34-renal-pathology.html": {
-  "nav": "Renal pathology",
-  "description": "Urinary casts, nephritic and nephrotic diseases, deposit locations, AKI and FENa, interstitial nephritis, CKD, stones, infection, cystic disease, kidney and bladder tumors, diuretic effects."
- },
- "usmle/35-endocrine-pathology-pharmacology.html": {
-  "nav": "Endocrine pathology and drugs",
-  "description": "Thyroid disease and cancers, pituitary tumors, aldosteronism, adrenal crisis, pheochromocytoma, neuroblastoma, MEN, neuroendocrine tumors, diabetes complications, hypoglycemia and endocrine drugs."
- },
- "usmle/36-gi-anatomy-pathology.html": {
-  "nav": "GI anatomy and pathology",
-  "description": "Gut blood supply, ligaments, hernias, oral and salivary lesions, esophagus, gastritis and ulcers, gastric cancer, malabsorption, IBD, obstruction, ischemia, polyps, polyposis syndromes and colorectal cancer."
- },
- "usmle/37-liver-biliary-pancreas-gi-drugs.html": {
-  "nav": "Liver, gallbladder, pancreas and GI drugs",
-  "description": "Liver zones and tests, cirrhosis and portal hypertension, alcohol, NAFLD, acetaminophen, hemochromatosis, Wilson, PBC, PSC, liver tumors, gallstones, pancreatitis, pancreatic cancer and GI drugs."
- },
- "usmle/38-red-cells-anemia-hemostasis.html": {
-  "nav": "Red cells, anemia and hemostasis",
-  "description": "Blood cells, smear morphology, microcytic, macrocytic and hemolytic anemias, porphyrias, platelet and clotting disorders, thrombophilias, transfusion and anticoagulant drugs."
- },
- "usmle/39-hematologic-malignancies-cancer-drugs.html": {
-  "nav": "Blood cancers and cancer drugs",
-  "description": "Lymphomas, plasma cell disorders, leukemias, myeloproliferative and myelodysplastic disorders, tumor lysis, and chemotherapy, targeted and immune cancer drugs with their toxicities."
- },
- "usmle/40-neuropathology.html": {
-  "nav": "Neuropathology",
-  "description": "Stroke territories, intracranial bleeds, aneurysms, headaches, seizures, Parkinson, Huntington, dementias, hydrocephalus, demyelinating and motor neuron disease, neurocutaneous syndromes and brain tumors."
- },
- "usmle/41-musculoskeletal-rheumatology.html": {
-  "nav": "Bones, joints and rheumatology",
-  "description": "Bone remodeling and metabolic bone disease, childhood conditions, bone tumors, OA, RA, gout, spondyloarthropathies, lupus and connective tissue disease, myasthenia, dystrophies, and NSAIDs, bone, gout and DMARD drugs."
- },
- "usmle/42-dermatology.html": {
-  "nav": "Dermatology",
-  "description": "Skin layers and junctions, lesion terms, pigment disorders, common rashes, vascular tumors, skin infections, blistering diseases, drug reactions, skin cancers, burns and ulcers."
- },
- "usmle/43-reproductive-pathology-pharmacology.html": {
-  "nav": "Reproductive pathology and drugs",
-  "description": "Molar pregnancy, cervical dysplasia, uterine and ovarian disease and tumors, breast lesions and cancer, testicular and prostate disease, and hormonal, contraceptive and urologic drugs."
- },
- "usmle/44-infections-by-organ-system.html": {
-  "nav": "Infections by organ system",
-  "description": "Pneumonia by risk group, meningitis and CSF, endocarditis, diarrhea and food poisoning, UTI, STIs, vaginitis, PID, TORCH, childhood rashes, HIV by CD4 count, immune defects, hospital infections and vector-borne disease."
- },
- "usmle/45-thorax-abdomen-pelvis-anatomy.html": {
-  "nav": "Thorax, abdomen and pelvis anatomy",
-  "description": "Heart surfaces and coronary territories, airways and lungs, diaphragm openings, vertebral landmarks, retroperitoneum, kidneys and ureters, pelvic ligaments, gonadal drainage, erection and ejaculation, pudendal nerve and urethral injuries."
- },
- "usmle/46-cross-system-essentials.html": {
-  "nav": "Cross-system essentials",
-  "description": "Gap-filling topics: lac operon, mutation and inheritance terms, nondisjunction, cytoskeleton, lymph node and spleen, culture media, sterilization, ectoparasites, drug interactions, hypothalamic nuclei, appetite hormones, Müllerian anomalies, communication skills and lower limb nerves."
- },
- "usmle/47-loose-ends-part-2.html": {
-  "nav": "Loose ends, part 2",
-  "description": "Organelles, mitosis, the genetic code, DNA repair, lab tools, population genetics, cancer hallmarks, brain vesicles, refractive errors, croup and epiglottitis, salivary and anal disorders, smear and toxin clues, fractures and soft tissue problems, and missed drugs."
- }
+  "lab-medicine/01-lab-diagnosis-pathology-biochemistry.html": {
+    "short": "Lab Diagnosis, Pathology and Biochemistry",
+    "nav": "Lab diagnosis, general pathology and biochemistry",
+    "description": "Revision notes and MCQs on test sensitivity and specificity, molecular diagnostics, infection testing, inflammation, neoplasia, sodium, potassium and acid-base balance.",
+    "keywords": [
+      "sensitivity and specificity",
+      "reference intervals",
+      "PCR and NGS",
+      "death certification",
+      "neoplasia",
+      "hyponatraemia",
+      "hyperkalaemia",
+      "acid-base balance"
+    ]
+  },
+  "lab-medicine/02-microbiology-infection.html": {
+    "short": "Microbiology and Infection",
+    "nav": "Microbiology and infection",
+    "description": "Revision notes and MCQs on sepsis, antibiotic classes and resistance (MRSA, ESBL, CPE), herpesviruses, HIV, C. difficile, infection control, malaria, dengue and typhoid.",
+    "keywords": [
+      "sepsis",
+      "antibiotic resistance",
+      "MRSA",
+      "HIV",
+      "C. difficile",
+      "malaria",
+      "dengue",
+      "typhoid"
+    ]
+  },
+  "lab-medicine/03-haematology.html": {
+    "short": "Haematology",
+    "nav": "Haematology",
+    "description": "Haematology revision notes and MCQs: anaemia and iron studies, B12, haemolysis, thalassaemia, sickle cell, transfusion, leukaemia, lymphoma, myeloma, clotting and platelets.",
+    "keywords": [
+      "anaemia",
+      "iron studies",
+      "haemolysis",
+      "thalassaemia",
+      "sickle cell disease",
+      "blood transfusion",
+      "leukaemia",
+      "lymphoma",
+      "myeloma",
+      "coagulation"
+    ]
+  },
+  "lab-medicine/04-immunology.html": {
+    "short": "Immunology",
+    "nav": "Immunology",
+    "description": "Immunology revision notes and MCQs: hypersensitivity types I to IV, anaphylaxis, autoantibodies, vasculitis, SLE, rheumatoid arthritis and primary immunodeficiency.",
+    "keywords": [
+      "hypersensitivity",
+      "anaphylaxis",
+      "autoimmune disease",
+      "vasculitis",
+      "SLE",
+      "immunodeficiency",
+      "complement"
+    ]
+  },
+  "lab-medicine/05-cardiovascular.html": {
+    "short": "Cardiovascular Pathology",
+    "nav": "Cardiovascular",
+    "description": "Cardiovascular pathology revision notes and MCQs: atherosclerosis, MI timeline, cardiomyopathy, lipids, troponin, valve disease, endocarditis and Duke criteria, heart failure.",
+    "keywords": [
+      "atherosclerosis",
+      "myocardial infarction",
+      "cardiomyopathy",
+      "hyperlipidaemia",
+      "troponin",
+      "infective endocarditis",
+      "heart failure",
+      "pulmonary embolism"
+    ]
+  },
+  "lab-medicine/06-respiratory.html": {
+    "short": "Respiratory Pathology",
+    "nav": "Respiratory",
+    "description": "Respiratory revision notes and MCQs: pneumonia and CURB-65, pleural effusion, asthma, COPD, cystic fibrosis, interstitial lung disease, tuberculosis and lung cancer.",
+    "keywords": [
+      "pneumonia",
+      "CURB-65",
+      "pleural effusion",
+      "COPD",
+      "cystic fibrosis",
+      "interstitial lung disease",
+      "tuberculosis",
+      "lung cancer"
+    ]
+  },
+  "lab-medicine/07-head-and-neck.html": {
+    "short": "Head and Neck Pathology",
+    "nav": "Head and neck",
+    "description": "Head and neck pathology revision notes and MCQs: neck lump differential, salivary gland tumours, pleomorphic adenoma, Warthin tumour, IgG4 disease, HPV and nasopharyngeal cancer.",
+    "keywords": [
+      "neck lump",
+      "salivary gland tumours",
+      "pleomorphic adenoma",
+      "Warthin tumour",
+      "IgG4-related disease",
+      "HPV oropharyngeal cancer",
+      "nasopharyngeal carcinoma"
+    ]
+  },
+  "lab-medicine/08-oesophagus-stomach-liver-biliary.html": {
+    "short": "Oesophagus, Stomach, Liver and Biliary",
+    "nav": "Oesophagus, stomach, liver and biliary",
+    "description": "Revision notes and MCQs on achalasia, Barrett's, peptic ulcers, gastric cancer, LFTs and jaundice, hepatitis B serology, cirrhosis, haemochromatosis, Wilson's and liver tumours.",
+    "keywords": [
+      "Barrett's oesophagus",
+      "H. pylori",
+      "liver function tests",
+      "jaundice",
+      "hepatitis B serology",
+      "cirrhosis",
+      "haemochromatosis",
+      "hepatocellular carcinoma"
+    ]
+  },
+  "lab-medicine/09-small-bowel-ibd-colon-infection.html": {
+    "short": "Small Bowel, IBD, Colon and GI Infection",
+    "nav": "Small bowel, IBD, colon and GI infection",
+    "description": "GI revision notes and MCQs: coeliac disease, Crohn's vs UC, pancreatitis, malabsorption, refeeding syndrome, colorectal cancer and Lynch, diverticulitis, appendicitis, food poisoning.",
+    "keywords": [
+      "coeliac disease",
+      "inflammatory bowel disease",
+      "pancreatitis",
+      "refeeding syndrome",
+      "colorectal cancer",
+      "Lynch syndrome",
+      "appendicitis",
+      "gastroenteritis"
+    ]
+  },
+  "lab-medicine/10-endocrine.html": {
+    "short": "Endocrinology",
+    "nav": "Endocrine",
+    "description": "Endocrinology revision notes and MCQs: Cushing's, Addison's, Conn's, thyroid disease and cancer, acromegaly, pituitary tumours, MEN, diabetes, MODY and hypoglycaemia.",
+    "keywords": [
+      "Cushing's syndrome",
+      "Addison's disease",
+      "thyroid function tests",
+      "thyroid cancer",
+      "pituitary adenoma",
+      "MEN syndromes",
+      "diabetes",
+      "hypoglycaemia"
+    ]
+  },
+  "lab-medicine/11-kidney-male-urogenital.html": {
+    "short": "Kidney and Male Urogenital",
+    "nav": "Kidney and male urogenital",
+    "description": "Renal and urology revision notes and MCQs: eGFR, AKI, CKD, nephrotic vs nephritic, RTA, kidney stones, renal and bladder cancer, PSA, testicular tumours, UTI and STIs.",
+    "keywords": [
+      "acute kidney injury",
+      "nephrotic syndrome",
+      "glomerulonephritis",
+      "renal tubular acidosis",
+      "kidney stones",
+      "prostate cancer",
+      "testicular cancer",
+      "urinary tract infection"
+    ]
+  },
+  "lab-medicine/12-nervous-system.html": {
+    "short": "Neuropathology",
+    "nav": "Nervous system",
+    "description": "Neuropathology revision notes and MCQs: haemorrhage, stroke, brain tumours, raised ICP and brain herniation, Alzheimer's, Parkinson's, MS, Guillain-Barré, meningitis and CSF.",
+    "keywords": [
+      "subarachnoid haemorrhage",
+      "stroke",
+      "brain tumours",
+      "raised intracranial pressure",
+      "Alzheimer's disease",
+      "multiple sclerosis",
+      "meningitis",
+      "CSF interpretation"
+    ]
+  },
+  "lab-medicine/13-bone-and-joints.html": {
+    "short": "Bone and Joint Pathology",
+    "nav": "Bone and joints",
+    "description": "Bone and joint revision notes and MCQs: gout, pseudogout, spondyloarthropathy, bone tumours, septic arthritis, osteomyelitis, calcium and PTH, osteoporosis and Paget's.",
+    "keywords": [
+      "gout",
+      "septic arthritis",
+      "osteomyelitis",
+      "osteosarcoma",
+      "hypercalcaemia",
+      "hyperparathyroidism",
+      "osteoporosis",
+      "Paget's disease"
+    ]
+  },
+  "lab-medicine/14-skin-and-breast.html": {
+    "short": "Skin and Breast Pathology",
+    "nav": "Skin and breast",
+    "description": "Skin and breast revision notes and MCQs: eczema, psoriasis, SJS/TEN, cellulitis, necrotising fasciitis, BCC, SCC, melanoma, fibroadenoma, DCIS, breast cancer and HER2.",
+    "keywords": [
+      "psoriasis",
+      "Stevens-Johnson syndrome",
+      "necrotising fasciitis",
+      "melanoma",
+      "basal cell carcinoma",
+      "DCIS",
+      "breast cancer",
+      "HER2"
+    ]
+  },
+  "lab-medicine/15-female-genital.html": {
+    "short": "Gynaecological Pathology",
+    "nav": "Female genital",
+    "description": "Gynaecological pathology revision notes and MCQs: endometrial hyperplasia and cancer, fibroids, pre-eclampsia, molar pregnancy, HPV and CIN, cervical screening, ovarian tumours.",
+    "keywords": [
+      "endometrial cancer",
+      "fibroids",
+      "pre-eclampsia",
+      "molar pregnancy",
+      "CIN",
+      "cervical screening",
+      "ovarian cancer",
+      "ectopic pregnancy"
+    ]
+  },
+  "usmle/01-behavioral-health.html": {
+    "nav": "Behavioral health",
+    "description": "Psychiatric disorders, defense mechanisms, sleep, development, substance use and psychopharmacology for USMLE Step 1, reasoned from mechanism."
+  },
+  "usmle/02-biostatistics.html": {
+    "nav": "Biostatistics",
+    "description": "Sensitivity, specificity, predictive values, likelihood ratios, hypothesis testing, power and statistical tests, with an interactive PPV calculator."
+  },
+  "usmle/03-epidemiology.html": {
+    "nav": "Epidemiology",
+    "description": "Study designs, relative risk and odds ratios, bias and confounding, screening, incidence and prevalence, and rates for USMLE Step 1."
+  },
+  "usmle/04-ethics-communication-patient-safety.html": {
+    "nav": "Ethics, communication and patient safety",
+    "description": "Consent, capacity, confidentiality, minors, end-of-life care, breaking bad news, medical error and quality improvement in the US context."
+  },
+  "usmle/05-biochemistry-genetics-nutrition.html": {
+    "nav": "Biochemistry, genetics and nutrition",
+    "description": "The high-yield overview: inheritance patterns, metabolism, vitamins, lysosomal and glycogen storage diseases. Four deep dives sit underneath."
+  },
+  "usmle/06-metabolic-pathways.html": {
+    "nav": "Metabolic pathways",
+    "description": "Glycolysis, the TCA cycle, oxidative phosphorylation, gluconeogenesis, glycogen and the urea cycle, with the enzyme defects that break each one."
+  },
+  "usmle/07-lipids-lipoproteins.html": {
+    "nav": "Lipids and lipoproteins",
+    "description": "Fat digestion, chylomicrons, VLDL, LDL and HDL, cholesterol synthesis and lipid drugs, fatty acid metabolism and ketone bodies."
+  },
+  "usmle/08-heme-purines-pyrimidines.html": {
+    "nav": "Heme, purines and pyrimidines",
+    "description": "Heme synthesis and the porphyrias, purine and pyrimidine synthesis and salvage, gout, Lesch-Nyhan and the drugs that target these pathways."
+  },
+  "usmle/09-molecular-cell-biology.html": {
+    "nav": "Molecular and cell biology",
+    "description": "Chromatin, DNA replication and repair, transcription, translation, the cell cycle, collagen and cytoskeleton defects for USMLE Step 1."
+  },
+  "usmle/10-pharmacology-principles.html": {
+    "nav": "Pharmacology principles",
+    "description": "Pharmacokinetics, dose-response, agonists and antagonists, drug metabolism, interactions, toxicity and antidotes, from first principles."
+  },
+  "usmle/11-autonomic-pharmacology.html": {
+    "nav": "Autonomic pharmacology",
+    "description": "Cholinergic and adrenergic receptors, agonists and antagonists, poisoning syndromes and how to predict a drug's effect from its receptor."
+  },
+  "usmle/12-antimicrobials.html": {
+    "nav": "Antimicrobials",
+    "description": "Antibiotics, antifungals, antivirals and antiparasitics by mechanism, spectrum, resistance and toxicity for USMLE Step 1."
+  },
+  "usmle/13-cardiovascular-pharmacology.html": {
+    "nav": "Cardiovascular pharmacology",
+    "description": "Antihypertensives, diuretics, heart failure drugs, antiarrhythmics, lipid drugs and anticoagulants reasoned from physiology."
+  },
+  "usmle/14-cancer-drugs-immunosuppressants.html": {
+    "nav": "Cancer drugs and immunosuppressants",
+    "description": "Chemotherapy by cell cycle target, targeted therapies, monoclonal antibodies and transplant immunosuppressants with their toxicities."
+  },
+  "usmle/15-cns-pharmacology.html": {
+    "nav": "CNS pharmacology",
+    "description": "Antidepressants, antipsychotics, anxiolytics, antiepileptics, Parkinson and Alzheimer drugs, opioids and anesthetics."
+  },
+  "usmle/16-cardiovascular-physiology.html": {
+    "nav": "Cardiovascular physiology",
+    "description": "Cardiac output, Starling curves, the cardiac cycle, pressure-volume loops, heart sounds, murmurs and maneuvers, blood pressure control and shock."
+  },
+  "usmle/17-renal-physiology-acid-base.html": {
+    "nav": "Renal physiology and acid-base",
+    "description": "GFR and clearance, what each nephron segment does, DI vs SIADH, potassium, a stepwise acid-base method, anion gap and renal tubular acidosis."
+  },
+  "usmle/18-respiratory-physiology.html": {
+    "nav": "Respiratory physiology",
+    "description": "Lung volumes, obstructive vs restrictive, dead space, A-a gradient and causes of hypoxemia, V/Q, the O2 dissociation curve and poisonings."
+  },
+  "usmle/19-endocrine-physiology.html": {
+    "nav": "Endocrine physiology",
+    "description": "Hormone signaling, pituitary axes, CAH, Cushing and Addison, thyroid tests, calcium and PTH disorders, insulin and diabetes drugs."
+  },
+  "usmle/20-reproductive-physiology.html": {
+    "nav": "Reproductive physiology",
+    "description": "Sexual differentiation, the male axis, the menstrual cycle, pregnancy changes, lactation, menopause, amenorrhea, PCOS and reproductive drugs."
+  },
+  "usmle/21-gi-physiology.html": {
+    "nav": "GI physiology",
+    "description": "GI hormones, gastric acid secretion, pancreas and bile, bilirubin and jaundice, nutrient absorption sites, diarrhea types and motility."
+  },
+  "usmle/22-neuroanatomy.html": {
+    "nav": "Neuroanatomy",
+    "description": "Where tracts cross, spinal cord lesions, UMN vs LMN, cranial nerves, stroke syndromes, basal ganglia, cerebellum, CSF and herniation."
+  },
+  "usmle/23-neurophysiology.html": {
+    "nav": "Neurophysiology",
+    "description": "Membrane potentials, action potentials, nerve fibers, the neuromuscular junction and its diseases, neurotransmitters, reflexes, pain and sleep."
+  },
+  "usmle/24-special-senses.html": {
+    "nav": "Special senses",
+    "description": "Visual pathway and field defects, pupils and eye movements, glaucoma and retinal disease, hearing tests, vertigo, smell and taste."
+  },
+  "usmle/25-embryology.html": {
+    "nav": "Embryology",
+    "description": "Weeks 1 to 8, germ layers and neural crest, neural tube defects, teratogens, fetal circulation, heart defects, pharyngeal arches, gut and kidney anomalies."
+  },
+  "usmle/26-limb-anatomy.html": {
+    "nav": "Limb anatomy",
+    "description": "Brachial plexus, where arm and leg nerves get injured, claw hands, rotator cuff, knee ligaments, dermatome landmarks and compartment syndrome."
+  },
+  "usmle/27-bacteriology.html": {
+    "nav": "Bacteriology",
+    "description": "Cell walls and Gram stain, toxins, identification algorithms for cocci and rods, key organisms, mycobacteria, atypicals, spirochetes and zoonoses."
+  },
+  "usmle/28-viruses-fungi-parasites.html": {
+    "nav": "Viruses, fungi and parasites",
+    "description": "Virus families, herpesviruses, hepatitis B serology, the HIV life cycle and drug targets, opportunistic infections, fungi, protozoa and worms."
+  },
+  "usmle/29-immunology-in-depth.html": {
+    "nav": "Immunology",
+    "description": "MHC pathways, T-cell activation and checkpoints, T helper subsets, antibodies, cytokines, complement, hypersensitivity, immunodeficiencies and transplants."
+  },
+  "usmle/30-pregnancy-newborn-development.html": {
+    "nav": "Pregnancy, newborn and development",
+    "description": "Placenta and amniotic fluid, twins, prenatal screening, pregnancy complications, molar pregnancy, the newborn, TORCH, milestones, puberty and aging."
+  },
+  "usmle/31-general-pathology.html": {
+    "nav": "General pathology",
+    "description": "Cell adaptation and injury, necrosis and apoptosis, amyloidosis, inflammation and repair, and neoplasia: oncogenes, carcinogens, tumor markers and paraneoplastic syndromes."
+  },
+  "usmle/32-cardiovascular-pathology.html": {
+    "nav": "Cardiovascular pathology",
+    "description": "Hypertension, atherosclerosis, aortic disease, MI timeline and complications, ECG territories, heart blocks and arrhythmias, heart failure, cardiomyopathies, valves, pericardium and vasculitis."
+  },
+  "usmle/33-respiratory-pathology-pharmacology.html": {
+    "nav": "Respiratory pathology and drugs",
+    "description": "Lung development, PE and pulmonary hypertension, COPD, asthma, bronchiectasis, interstitial disease, pneumoconioses, effusions, pneumothorax, pneumonia, lung cancer and respiratory drugs."
+  },
+  "usmle/34-renal-pathology.html": {
+    "nav": "Renal pathology",
+    "description": "Urinary casts, nephritic and nephrotic diseases, deposit locations, AKI and FENa, interstitial nephritis, CKD, stones, infection, cystic disease, kidney and bladder tumors, diuretic effects."
+  },
+  "usmle/35-endocrine-pathology-pharmacology.html": {
+    "nav": "Endocrine pathology and drugs",
+    "description": "Thyroid disease and cancers, pituitary tumors, aldosteronism, adrenal crisis, pheochromocytoma, neuroblastoma, MEN, neuroendocrine tumors, diabetes complications, hypoglycemia and endocrine drugs."
+  },
+  "usmle/36-gi-anatomy-pathology.html": {
+    "nav": "GI anatomy and pathology",
+    "description": "Gut blood supply, ligaments, hernias, oral and salivary lesions, esophagus, gastritis and ulcers, gastric cancer, malabsorption, IBD, obstruction, ischemia, polyps, polyposis syndromes and colorectal cancer."
+  },
+  "usmle/37-liver-biliary-pancreas-gi-drugs.html": {
+    "nav": "Liver, gallbladder, pancreas and GI drugs",
+    "description": "Liver zones and tests, cirrhosis and portal hypertension, alcohol, NAFLD, acetaminophen, hemochromatosis, Wilson, PBC, PSC, liver tumors, gallstones, pancreatitis, pancreatic cancer and GI drugs."
+  },
+  "usmle/38-red-cells-anemia-hemostasis.html": {
+    "nav": "Red cells, anemia and hemostasis",
+    "description": "Blood cells, smear morphology, microcytic, macrocytic and hemolytic anemias, porphyrias, platelet and clotting disorders, thrombophilias, transfusion and anticoagulant drugs."
+  },
+  "usmle/39-hematologic-malignancies-cancer-drugs.html": {
+    "nav": "Blood cancers and cancer drugs",
+    "description": "Lymphomas, plasma cell disorders, leukemias, myeloproliferative and myelodysplastic disorders, tumor lysis, and chemotherapy, targeted and immune cancer drugs with their toxicities."
+  },
+  "usmle/40-neuropathology.html": {
+    "nav": "Neuropathology",
+    "description": "Stroke territories, intracranial bleeds, aneurysms, headaches, seizures, Parkinson, Huntington, dementias, hydrocephalus, demyelinating and motor neuron disease, neurocutaneous syndromes and brain tumors."
+  },
+  "usmle/41-musculoskeletal-rheumatology.html": {
+    "nav": "Bones, joints and rheumatology",
+    "description": "Bone remodeling and metabolic bone disease, childhood conditions, bone tumors, OA, RA, gout, spondyloarthropathies, lupus and connective tissue disease, myasthenia, dystrophies, and NSAIDs, bone, gout and DMARD drugs."
+  },
+  "usmle/42-dermatology.html": {
+    "nav": "Dermatology",
+    "description": "Skin layers and junctions, lesion terms, pigment disorders, common rashes, vascular tumors, skin infections, blistering diseases, drug reactions, skin cancers, burns and ulcers."
+  },
+  "usmle/43-reproductive-pathology-pharmacology.html": {
+    "nav": "Reproductive pathology and drugs",
+    "description": "Molar pregnancy, cervical dysplasia, uterine and ovarian disease and tumors, breast lesions and cancer, testicular and prostate disease, and hormonal, contraceptive and urologic drugs."
+  },
+  "usmle/44-infections-by-organ-system.html": {
+    "nav": "Infections by organ system",
+    "description": "Pneumonia by risk group, meningitis and CSF, endocarditis, diarrhea and food poisoning, UTI, STIs, vaginitis, PID, TORCH, childhood rashes, HIV by CD4 count, immune defects, hospital infections and vector-borne disease."
+  },
+  "usmle/45-thorax-abdomen-pelvis-anatomy.html": {
+    "nav": "Thorax, abdomen and pelvis anatomy",
+    "description": "Heart surfaces and coronary territories, airways and lungs, diaphragm openings, vertebral landmarks, retroperitoneum, kidneys and ureters, pelvic ligaments, gonadal drainage, erection and ejaculation, pudendal nerve and urethral injuries."
+  }
 }

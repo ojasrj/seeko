@@ -150,6 +150,11 @@ th{background:var(--pink);font-family:Figtree,sans-serif}
 <div class="mcq" data-q="q1"></div>
 <div class="mcq" data-q="q2"></div>
 <div class="mcq" data-q="q3"></div>
+<h3>More names</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Item</th><th>Key facts</th></tr></thead><tbody>
+<tr><td data-l="Item"><b>Thiazide-like</b></td><td data-l="Key facts">Metolazone (works even when GFR is low), chlorthalidone</td></tr>
+<tr><td data-l="Item"><b>Antihypertensives by situation</b></td><td data-l="Key facts">First line: thiazide, ACE inhibitor or ARB, dihydropyridine CCB. Nondihydropyridine CCBs (verapamil, diltiazem) slow the heart and are used for rate control, not first-line blood pressure</td></tr>
+</tbody></table></div>
 </section>
 
 <section id="raas" class="band">
@@ -211,6 +216,14 @@ th{background:var(--pink);font-family:Figtree,sans-serif}
 </div>
 <div class="mcq" data-q="q8"></div>
 <div class="mcq" data-q="q9"></div>
+<h3>More cardiovascular drugs</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Use and key adverse effects</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Milrinone</b></td><td data-l="Mechanism">PDE3 inhibitor: more cAMP in heart (stronger contraction) and vessels (dilation)</td><td data-l="Use">Acute decompensated heart failure; arrhythmias, hypotension</td></tr>
+<tr><td data-l="Drug"><b>Midodrine</b></td><td data-l="Mechanism">α1 agonist</td><td data-l="Use">Orthostatic hypotension; supine hypertension, urinary retention</td></tr>
+<tr><td data-l="Drug"><b>Fenoldopam</b></td><td data-l="Mechanism">D1 agonist: dilates arteries including renal arteries, natriuresis</td><td data-l="Use">Hypertensive emergency; hypotension, tachycardia</td></tr>
+<tr><td data-l="Drug"><b>Ibutilide</b></td><td data-l="Mechanism">Class III: prolongs repolarization</td><td data-l="Use">Converts atrial fibrillation and flutter; torsades de pointes</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="qv1"></div>
 </section>
 
 <section id="arrhythmia" class="band">
@@ -305,7 +318,8 @@ q11:["A 24-year-old woman has a regular narrow-complex tachycardia at 190/min th
 q12:["A 50-year-old man had an MI 2 years ago with reduced EF. A doctor considers flecainide for his atrial fibrillation. Why is this inappropriate?",["Flecainide causes pulmonary fibrosis","Flecainide increases mortality in structural heart disease","Flecainide is ineffective in AF","Flecainide causes hypothyroidism","Flecainide prolongs QT more than any other drug"],1,"Class IC drugs increased deaths after MI in the CAST trial (proarrhythmia in scarred myocardium). They're reserved for AF in structurally normal hearts."],
 q13:["Seven days after starting heparin for DVT, a 64-year-old woman's platelet count falls from 250,000 to 90,000/μL and she develops a new arterial thrombosis. What is the next step?",["Switch to enoxaparin","Stop heparin and start argatroban","Give platelet transfusion","Start warfarin immediately","Give protamine"],1,"Heparin-induced thrombocytopenia: antibodies against heparin-PF4 complexes activate platelets, causing thrombosis despite low platelets. Stop all heparin (including LMWH, which cross-reacts) and use a non-heparin anticoagulant such as argatroban. Warfarin alone early can cause skin necrosis; platelet transfusion may worsen thrombosis."],
 q14:["A patient starting warfarin develops painful dark skin lesions on the thighs on day 4. What is the mechanism?",["Allergy to warfarin","Rapid fall in protein C causing a temporary hypercoagulable state","Vitamin K excess","Platelet antibodies","Vasculitis"],1,"Protein C has a short half-life, so it falls before factors II, IX and X, leaving a brief prothrombotic window; microthrombi cause skin necrosis, especially with protein C deficiency. Starting with heparin 'bridging' prevents it."],
-q15:["A 74-year-old man on apixaban for atrial fibrillation has a large intracranial hemorrhage. Which agent specifically reverses his anticoagulant?",["Protamine sulfate","Andexanet alfa","Idarucizumab","Vitamin K","Tranexamic acid"],1,"Andexanet alfa is a decoy factor Xa that binds apixaban and rivaroxaban. Idarucizumab reverses dabigatran; protamine reverses heparin; vitamin K reverses warfarin."]
+q15:["A 74-year-old man on apixaban for atrial fibrillation has a large intracranial hemorrhage. Which agent specifically reverses his anticoagulant?",["Protamine sulfate","Andexanet alfa","Idarucizumab","Vitamin K","Tranexamic acid"],1,"Andexanet alfa is a decoy factor Xa that binds apixaban and rivaroxaban. Idarucizumab reverses dabigatran; protamine reverses heparin; vitamin K reverses warfarin."],
+qv1:["A patient with acute decompensated heart failure is given an inotrope that inhibits phosphodiesterase 3. Which second messenger rises?",["cGMP","cAMP","IP3","Calcium directly","DAG"],1,"Milrinone blocks PDE3, raising cAMP in cardiac muscle (stronger contraction) and vascular smooth muscle (vasodilation)."]
 };
 const L="ABCDE";let ans={};let n=0;
 const order=Object.keys(Q);
