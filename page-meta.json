@@ -395,5 +395,9 @@
  "usmle/43-reproductive-pathology-pharmacology.html": {
   "nav": "Reproductive pathology and drugs",
   "description": "Molar pregnancy, cervical dysplasia, uterine and ovarian disease and tumors, breast lesions and cancer, testicular and prostate disease, and hormonal, contraceptive and urologic drugs."
+ },
+ "usmle/44-infections-by-organ-system.html": {
+  "nav": "Infections by organ system",
+  "description": "Pneumonia by risk group, meningitis and CSF, endocarditis, diarrhea and food poisoning, UTI, STIs, vaginitis, PID, TORCH, childhood rashes, HIV by CD4 count, immune defects, hospital infections and vector-borne disease."
  }
 }
