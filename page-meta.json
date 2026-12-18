@@ -391,5 +391,9 @@
  "usmle/42-dermatology.html": {
   "nav": "Dermatology",
   "description": "Skin layers and junctions, lesion terms, pigment disorders, common rashes, vascular tumors, skin infections, blistering diseases, drug reactions, skin cancers, burns and ulcers."
+ },
+ "usmle/43-reproductive-pathology-pharmacology.html": {
+  "nav": "Reproductive pathology and drugs",
+  "description": "Molar pregnancy, cervical dysplasia, uterine and ovarian disease and tumors, breast lesions and cancer, testicular and prostate disease, and hormonal, contraceptive and urologic drugs."
  }
 }
