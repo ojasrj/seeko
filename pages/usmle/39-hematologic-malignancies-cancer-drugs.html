@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hematologic malignancies and cancer drugs revision (USMLE Step 1)</title>
+<meta name="claude:search" content="An illustrated, first-principles USMLE Step 1 guide to blood cancers and chemotherapy: leukemia versus lymphoma, Hodgkin lymphoma and Reed-Sternberg cells, non-Hodgkin lymphomas and their translocations (Burkitt, follicular, mantle cell, marginal zone, diffuse large B-cell, primary CNS lymphoma, adult T-cell leukemia/lymphoma, mycosis fungoides), plasma cell disorders (multiple myeloma, MGUS, Waldenström macroglobulinemia, amyloidosis), ALL, CLL, hairy cell leukemia, AML, acute promyelocytic leukemia, CML, myelodysplastic syndromes, myeloproliferative neoplasms (polycythemia vera, essential thrombocythemia, myelofibrosis), leukemoid reaction, Langerhans cell histiocytosis, tumor lysis syndrome, and cancer drugs: antimetabolites, alkylating agents, platinum drugs, antitumor antibiotics, microtubule inhibitors, topoisomerase inhibitors, kinase inhibitors, monoclonal antibodies, immune checkpoint inhibitors, hormonal therapy and their toxicities and rescue agents. Diagrams, a glossary and vignette MCQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f151b);--ink:light-dark(#18222c,#eaf1f7);--mut:light-dark(#4f5d6a,#a9b8c6);--rose:light-dark(#1d5fa0,#7db7ef);--pink:light-dark(#e7f0fa,#142636);--teal:light-dark(#18794e,#62d39b);--tealbg:light-dark(#e3f4ea,#0f2d1f);--line:light-dark(#dbe5ee,#2a3845);--card:light-dark(#f5f9fc,#16202a);--ok:light-dark(#1d7a3a,#6fd18e);--bad:light-dark(#b3261e,#ff8a80);--amb:light-dark(#9a5b00,#f2b84b);--ambbg:light-dark(#fff3dc,#33260c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Figtree,system-ui,sans-serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--rose);font-weight:800}h3{font-size:22px;margin-top:1.6em}h4{font-size:18px;margin-top:1.2em}
+p,li{max-width:72ch}a{color:var(--rose)}.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.t{font-weight:700}.d{color:var(--mut);font-size:.95em}
+.fr{fill:var(--rose)}.fp{fill:var(--pink)}.ft{fill:var(--teal)}.ftb{fill:var(--tealbg)}.fc{fill:var(--card)}.fi{fill:var(--ink)}.fm{fill:var(--mut)}.sk{stroke:var(--ink)}.sr{stroke:var(--rose)}.st{stroke:var(--teal)}.sm{stroke:var(--mut)}.fa{fill:var(--amb)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,#1d5fa0 0%,#18697a 55%,#18794e 100%);color:#fff;padding:40px 16px 36px}
+.hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;line-height:1.05;color:#fff}
+.hero p{color:#fff;opacity:.95}
+.hero .score{display:inline-flex;gap:10px;align-items:center;background:#fff;color:#1d5fa0;border-radius:10px;padding:10px 16px;font-weight:700;font-family:Figtree,sans-serif;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.tiles a{background:#fff;color:#174d82;text-decoration:none;border-radius:12px;padding:12px 14px;font:700 15px Figtree,sans-serif;min-height:44px}.tiles a:hover,.tiles a:focus-visible{outline:3px solid #bfe3ff}
+.map text{font:600 13px "Source Sans 3",sans-serif;fill:#22313e}
+.map a text{fill:#1d5fa0;text-decoration:underline}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero">
+<div class="in">
+<div>
+<h1>Blood cancers and cancer drugs, reasoned from first principles</h1>
+<p>Page 30 of the USMLE Step 1 series. A blood cancer is a clone frozen at one point on the blood-forming tree. Where it stopped tells you its markers, where it lives (marrow and blood, or lymph nodes) and often its signature mutation. Cancer drugs then make sense as attacks on the steps a dividing cell can't skip. General principles of neoplasia are on the <a href="https://claude.ai/artifact/4RdVGWYBVMh7Mo3q9dXfAc" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">general pathology</a> page and red cells on <a href="https://claude.ai/artifact/BrHKTyiHxPD2EtesC1nVWw" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">red cells and hemostasis</a>.</p>
+<div class="score" id="score">MCQs</div>
+</div>
+<nav class="tiles" aria-label="Topics"><a href="#map">The map: where each cancer starts</a><a href="#lymphoma">Lymphomas</a><a href="#plasma">Plasma cell disorders</a><a href="#leukemia">Leukemias</a><a href="#mpn">Myeloproliferative and myelodysplastic disorders</a><a href="#chemo">Cancer drugs</a><a href="#glossary">Glossary</a></nav>
+</div>
+</header>
+<style>
+nav.top{position:static;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav.top .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:10px 16px;white-space:nowrap}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;min-height:40px;display:inline-flex;align-items:center}
+nav.top a:hover,nav.top a:focus-visible{border-color:var(--rose);color:var(--rose)}
+@media(min-width:900px){nav.top{position:sticky;top:0}}
+main{max-width:1240px;margin:0 auto;padding:0 16px 60px}
+section{padding-top:48px}
+.band{border-top:6px solid var(--rose);margin-top:56px}
+.pearl{background:var(--tealbg);border-left:5px solid var(--teal);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+.pearl b:first-child{color:var(--teal)}
+.why{background:var(--pink);border-left:5px solid var(--rose);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}.why b:first-child{color:var(--rose)}
+.warn{background:var(--ambbg);border-left:5px solid var(--amb);padding:12px 16px;border-radius:0 10px 10px 0;margin:16px 0;max-width:80ch}
+figure{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+figcaption{color:var(--mut);font-size:15px;margin-top:8px}
+figure svg text{font-family:"Source Sans 3",sans-serif;font-size:13px;fill:var(--ink)}
+figure svg .small{font-size:12px;fill:var(--mut)}
+figure svg .hd{font-family:Figtree,sans-serif;font-weight:700;font-size:15px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:16px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:var(--pink);font-family:Figtree,sans-serif}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.box h4{margin-top:0}
+.steps{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:16px 0}
+.steps div{flex:1 1 150px;background:var(--pink);border-radius:12px;padding:10px 12px;font-size:15px;position:relative}
+.steps div b{display:block;font-family:Figtree,sans-serif;color:var(--rose)}
+.rule2{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.rule2 div{background:linear-gradient(135deg,#1d5fa0,#18794e);color:#fff;border-radius:14px;padding:12px}
+.rule2 b{font:800 32px/1 Figtree,sans-serif;display:block}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--rose)}.stack td:empty{display:none}}
+.mcq{border:2px solid var(--rose);border-radius:16px;padding:16px;margin:24px 0;max-width:860px;background:var(--bg)}
+.mcq .lab{font:700 14px Figtree,sans-serif;color:#fff;background:#1d5fa0;display:inline-block;border-radius:8px;padding:3px 10px;margin-bottom:8px}
+.mcq .stem{margin:0 0 10px;font-weight:600}
+.mcq button.o{display:flex;gap:10px;width:100%;text-align:left;font:16px/1.4 "Source Sans 3",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:6px 0;min-height:44px;cursor:pointer}
+.mcq button.o:hover:not(:disabled){border-color:var(--rose)}
+.mcq button.o:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.mcq button.o span{font-weight:700;color:var(--rose);flex:none}
+.mcq button.right{background:light-dark(#e3f5e8,#12301b);border-color:var(--ok)}
+.mcq button.wrong{background:light-dark(#fde7e5,#3a1412);border-color:var(--bad)}
+.mcq .fb{margin-top:10px;display:none}.mcq .fb.on{display:block}
+.mcq .fb b.y{color:var(--ok)}.mcq .fb b.n{color:var(--bad)}
+.mcq .reset{background:none;border:1px solid var(--line);color:var(--mut);border-radius:8px;padding:6px 12px;font:14px "Source Sans 3",sans-serif;cursor:pointer;margin-top:8px;min-height:36px}
+.tl{display:grid;grid-template-columns:150px repeat(5,minmax(0,1fr));gap:4px 0;font-size:14px;margin:14px 0}
+.tl .h{color:var(--mut);font-size:13px;text-align:center;border-bottom:1px solid var(--line);padding-bottom:4px}
+.tl .n{padding:4px 8px 4px 0;font-weight:600}
+.tl .b{border-radius:6px;margin:3px 2px;color:#fff;font-weight:600;font-size:12px;padding:2px 6px;display:flex;align-items:center}
+.tl .tox{background:var(--amb)}.tl .non{background:var(--teal)}.tl .inf{background:#1d5fa0}.tl .non{background:#18794e}
+@media(max-width:600px){.tl{grid-template-columns:96px repeat(5,minmax(0,1fr));font-size:12px}.tl .b{font-size:0;padding:0;min-height:16px}}
+</style>
+<nav class="top" aria-label="Sections"><div class="scroll"><a href="#map">The map: where each cancer starts</a><a href="#lymphoma">Lymphomas</a><a href="#plasma">Plasma cell disorders</a><a href="#leukemia">Leukemias</a><a href="#mpn">Myeloproliferative and myelodysplastic disorders</a><a href="#chemo">Cancer drugs</a><a href="#glossary">Glossary</a></div></nav>
+<main>
+<section id="map">
+<h2>1. The map: where each cancer starts</h2>
+<figure>
+<svg viewBox="0 0 1000 470" width="100%" role="img" aria-label="Each blood cancer arises from a cell at a particular point on the blood-forming tree"><defs><marker id="mk_m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" class="fi"/></marker></defs><rect x="415.0" y="17" width="170" height="38" rx="19" style="fill:#34495e"/><text x="500.0" y="41.0" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">Stem cell (CD34)</text><rect x="175.0" y="101" width="190" height="38" rx="19" style="fill:#a93226"/><text x="270.0" y="125.0" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">Myeloid progenitor</text><rect x="665.0" y="101" width="190" height="38" rx="19" style="fill:#1d5fa0"/><text x="760.0" y="125.0" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">Lymphoid progenitor</text><path d="M470 55 C470 77.5 300 77.5 300 100" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_m1)" stroke-linecap="round"/><path d="M530 55 C530 77.5 730 77.5 730 100" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_m1)" stroke-linecap="round"/><rect x="31.0" y="201" width="118" height="38" rx="19" style="fill:#c0504d"/><text x="90.0" y="225.0" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">Red cells</text><path d="M270 139 C270 169.5 90 169.5 90 200" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_m1)" stroke-linecap="round"/><rect x="161.0" y="201" width="118" height="38" rx="19" style="fill:#c0504d"/><text x="220.0" y="225.0" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">Megakaryocyte</text><path d="M270 139 C270 169.5 220 169.5 220 200" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_m1)" stroke-linecap="round"/><rect x="291.0" y="201" width="118" height="38" rx="19" style="fill:#c0504d"/><text x="350.0" y="225.0" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">Myeloblast</text><path d="M270 139 C270 169.5 350 169.5 350 200" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_m1)" stroke-linecap="round"/><rect x="411.0" y="201" width="118" height="38" rx="19" style="fill:#c0504d"/><text x="470.0" y="225.0" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">Monocyte</text><path d="M270 139 C270 169.5 470 169.5 470 200" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_m1)" stroke-linecap="round"/><rect x="585.0" y="201" width="110" height="38" rx="19" style="fill:#3b78b8"/><text x="640.0" y="225.0" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">B cell</text><path d="M760 139 C760 169.5 640 169.5 640 200" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_m1)" stroke-linecap="round"/><rect x="725.0" y="201" width="110" height="38" rx="19" style="fill:#3b78b8"/><text x="780.0" y="225.0" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">T cell</text><path d="M760 139 C760 169.5 780 169.5 780 200" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_m1)" stroke-linecap="round"/><rect x="865.0" y="201" width="110" height="38" rx="19" style="fill:#3b78b8"/><text x="920.0" y="225.0" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">NK cell</text><path d="M760 139 C760 169.5 920 169.5 920 200" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_m1)" stroke-linecap="round"/><rect x="580.0" y="281" width="120" height="38" rx="19" style="fill:#3b78b8"/><text x="640.0" y="305.0" text-anchor="middle" class="small" font-weight="700" style="fill:#fff">Plasma cell</text><path d="M640 239 L640 280" fill="none" class="sk" stroke-width="2" marker-end="url(#mk_m1)" stroke-linecap="round"/><rect x="23.900000000000006" y="262" width="132.2" height="48" rx="10" fill="#d0504a" fill-opacity=".12" stroke="#d0504a" stroke-width="1.4"/><text x="90" y="283" text-anchor="middle" class="small" font-weight="700" style="fill:#d0504a">Polycythemia vera</text><text x="90" y="301" text-anchor="middle" class="small" style="fill:#d0504a">JAK2</text><rect x="160.5" y="262" width="119.0" height="48" rx="10" fill="#d0504a" fill-opacity=".12" stroke="#d0504a" stroke-width="1.4"/><text x="220" y="283" text-anchor="middle" class="small" font-weight="700" style="fill:#d0504a">Essential</text><text x="220" y="301" text-anchor="middle" class="small" style="fill:#d0504a">thrombocythemia</text><rect x="303.7" y="262" width="92.6" height="48" rx="10" fill="#d0504a" fill-opacity=".12" stroke="#d0504a" stroke-width="1.4"/><text x="350" y="283" text-anchor="middle" class="small" font-weight="700" style="fill:#d0504a">AML, APL</text><text x="350" y="301" text-anchor="middle" class="small" style="fill:#d0504a">Myeloblasts</text><rect x="446.8" y="262" width="46.4" height="30" rx="10" fill="#d0504a" fill-opacity=".12" stroke="#d0504a" stroke-width="1.4"/><text x="470" y="283" text-anchor="middle" class="small" font-weight="700" style="fill:#d0504a">CMML</text><rect x="227.3" y="350" width="145.39999999999998" height="66" rx="10" fill="#7f6a9e" fill-opacity=".12" stroke="#7f6a9e" stroke-width="1.4"/><text x="300" y="371" text-anchor="middle" class="small" font-weight="700" style="fill:#7f6a9e">Stem cell clones:</text><text x="300" y="389" text-anchor="middle" class="small" style="fill:#7f6a9e">CML (BCR-ABL), MDS,</text><text x="300" y="407" text-anchor="middle" class="small" style="fill:#7f6a9e">myelofibrosis</text><rect x="587.1" y="350" width="105.8" height="48" rx="10" fill="#4a8fd6" fill-opacity=".12" stroke="#4a8fd6" stroke-width="1.4"/><text x="640" y="371" text-anchor="middle" class="small" font-weight="700" style="fill:#4a8fd6">Myeloma, MGUS</text><text x="640" y="389" text-anchor="middle" class="small" style="fill:#4a8fd6">Waldenström</text><rect x="733.9" y="262" width="132.2" height="48" rx="10" fill="#4a8fd6" fill-opacity=".12" stroke="#4a8fd6" stroke-width="1.4"/><text x="800" y="283" text-anchor="middle" class="small" font-weight="700" style="fill:#4a8fd6">T-ALL, ATLL</text><text x="800" y="301" text-anchor="middle" class="small" style="fill:#4a8fd6">mycosis fungoides</text><rect x="717.8" y="350" width="244.39999999999998" height="66" rx="10" fill="#4a8fd6" fill-opacity=".12" stroke="#4a8fd6" stroke-width="1.4"/><text x="840" y="371" text-anchor="middle" class="small" font-weight="700" style="fill:#4a8fd6">B-ALL, CLL, follicular,</text><text x="840" y="389" text-anchor="middle" class="small" style="fill:#4a8fd6">DLBCL, Burkitt, mantle,</text><text x="840" y="407" text-anchor="middle" class="small" style="fill:#4a8fd6">marginal zone, hairy cell, Hodgkin</text></svg>
+<figcaption><b>Leukemias</b> start in the marrow and flood the blood; <b>lymphomas</b> form solid masses in lymph nodes or other tissue. Acute leukemias are made of immature blasts (over 20% of marrow cells) and kill fast; chronic leukemias are made of more mature cells and progress slowly.</figcaption>
+</figure>
+<div class="why"><b>Reason it out: why marrow failure follows.</b> Blasts crowd out normal marrow, so patients get <b>anemia</b> (fatigue, pallor), <b>low platelets</b> (bleeding, petechiae) and <b>low working neutrophils</b> (infections), even when the white count is high. Blasts also infiltrate the liver, spleen, nodes, gums (monocytic AML), skin and CNS and testes (ALL).</div>
+</section>
+
+<section id="lymphoma" class="band">
+<h2>2. Lymphomas</h2>
+<div class="two">
+<div class="box"><b>Hodgkin lymphoma</b><br>Few malignant cells (<b>Reed-Sternberg cells</b>: large, binucleate "owl eye", <b>CD15 and CD30</b> positive, from B cells) surrounded by many reactive inflammatory cells. Localized to one group of nodes, spreading contiguously; often in the mediastinum or neck; bimodal age (young adults and over 55). <b>B symptoms</b> (fever, night sweats, weight loss) driven by cytokines. EBV in some. Good prognosis.</div>
+<div class="box"><b>Non-Hodgkin lymphoma</b><br>Many malignant cells, mostly B cells; multiple peripheral nodes, spread noncontiguous, often extranodal (gut, skin, CNS); older adults; HIV and immunosuppression; fewer B symptoms. Prognosis depends on type.</div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Hodgkin subtype</th><th>Clues</th></tr></thead><tbody>
+<tr><td data-l="Subtype"><b>Nodular sclerosis</b></td><td data-l="Clues">Commonest; young women; mediastinal mass; collagen bands and lacunar cells</td></tr>
+<tr><td data-l="Subtype"><b>Mixed cellularity</b></td><td data-l="Clues">Eosinophilia (IL-5 from RS cells), EBV</td></tr>
+<tr><td data-l="Subtype"><b>Lymphocyte rich</b></td><td data-l="Clues">Best prognosis</td></tr>
+<tr><td data-l="Subtype"><b>Lymphocyte depleted</b></td><td data-l="Clues">Worst prognosis; older people, HIV</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Non-Hodgkin type</th><th>Genetics</th><th>Clues</th></tr></thead><tbody>
+<tr><td data-l="Type"><b>Burkitt lymphoma</b></td><td data-l="Genetics">t(8;14): <b>MYC</b> next to the heavy chain promoter</td><td data-l="Clues">Adolescents and young adults; jaw mass (endemic, African, EBV) or abdominal or pelvic mass (sporadic); <b>"starry sky"</b> (sheets of dividing cells with macrophages eating apoptotic debris); very fast growth (Ki-67 near 100%)</td></tr>
+<tr><td data-l="Type"><b>Diffuse large B-cell</b></td><td data-l="Genetics">BCL2, BCL6</td><td data-l="Clues">Commonest NHL in adults; aggressive; can arise from transformed follicular lymphoma; treat with R-CHOP</td></tr>
+<tr><td data-l="Type"><b>Follicular</b></td><td data-l="Genetics">t(14;18): <b>BCL2</b> overexpressed, blocking apoptosis</td><td data-l="Clues">Adults; painless waxing and waning nodes; indolent but hard to cure</td></tr>
+<tr><td data-l="Type"><b>Mantle cell</b></td><td data-l="Genetics">t(11;14): <b>cyclin D1</b></td><td data-l="Clues">Older men; CD5⁺; aggressive</td></tr>
+<tr><td data-l="Type"><b>Marginal zone (MALT)</b></td><td data-l="Genetics">t(11;18)</td><td data-l="Clues">Arises from chronic inflammation: <b>H. pylori</b> (stomach; may regress with eradication), Sjögren (salivary glands), Hashimoto (thyroid)</td></tr>
+<tr><td data-l="Type"><b>Primary CNS lymphoma</b></td><td data-l="Genetics">EBV</td><td data-l="Clues">HIV with low CD4: single ring-enhancing brain lesion (vs toxoplasmosis, usually multiple)</td></tr>
+<tr><td data-l="Type"><b>Adult T-cell leukemia/lymphoma</b></td><td data-l="Genetics">HTLV-1</td><td data-l="Clues">Japan, West Africa, Caribbean; skin lesions, lytic bone lesions, hypercalcemia</td></tr>
+<tr><td data-l="Type"><b>Mycosis fungoides, Sézary syndrome</b></td><td data-l="Genetics">CD4⁺ T cells</td><td data-l="Clues">Skin patches and plaques with Pautrier microabscesses; Sézary syndrome adds circulating cerebriform T cells and red skin all over</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q1"></div>
+<div class="mcq" data-q="q2"></div>
+</section>
+
+<section id="plasma" class="band">
+<h2>3. Plasma cell disorders</h2>
+<figure>
+<svg viewBox="0 0 1000 300" width="100%" role="img" aria-label="Serum protein electrophoresis: a polyclonal rise versus a monoclonal M spike"><polyline points="60,249 64,247 68,244 72,237 76,225 80,206 84,182 88,154 92,127 96,107 100,100 104,107 108,127 112,154 116,182 120,206 124,225 128,237 132,244 136,247 140,249 144,250 148,250 152,250 156,250 160,250 164,249 168,246 172,241 176,235 180,232 184,235 188,241 192,246 196,249 200,250 204,250 208,249 212,246 216,241 220,233 224,224 228,217 232,217 236,224 240,233 244,241 248,246 252,249 256,250 260,250 264,249 268,247 272,243 276,237 280,228 284,220 288,215 292,214 296,220 300,228 304,236 308,242 312,245 316,246 320,245 324,244 328,243 332,241 336,238 340,235 344,232 348,229 352,225 356,222 360,219 364,216 368,213 372,212 376,210 380,210 384,210 388,212 392,213 396,216 400,219 404,222 408,225 412,229 416,232 420,235 424,238 428,241 432,243 436,244 440,246 444,247 448,248 452,248 456,249 460,249" fill="none" stroke="#1d5fa0" stroke-width="3"/><line x1="60" y1="250" x2="460" y2="250" stroke="#999"/><text x="100" y="272" text-anchor="middle" class="small" style="fill:#7f8c9b">albumin</text><text x="180" y="272" text-anchor="middle" class="small" style="fill:#7f8c9b">α1</text><text x="230" y="272" text-anchor="middle" class="small" style="fill:#7f8c9b">α2</text><text x="290" y="272" text-anchor="middle" class="small" style="fill:#7f8c9b">β</text><text x="380" y="272" text-anchor="middle" class="small" style="fill:#7f8c9b">γ</text><text x="260" y="40" text-anchor="middle" class="small" font-weight="700" style="fill:#1d5fa0">Polyclonal: broad γ rise (infection, cirrhosis)</text><polyline points="540,249 544,247 548,244 552,237 556,225 560,206 564,182 568,154 572,127 576,107 580,100 584,107 588,127 592,154 596,182 600,206 604,225 608,237 612,244 616,247 620,249 624,250 628,250 632,250 636,250 640,250 644,249 648,246 652,241 656,235 660,232 664,235 668,241 672,246 676,249 680,250 684,250 688,249 692,246 696,241 700,233 704,224 708,217 712,217 716,224 720,233 724,241 728,246 732,249 736,250 740,250 744,249 748,247 752,243 756,237 760,228 764,220 768,215 772,215 776,220 780,228 784,236 788,243 792,246 796,248 800,249 804,248 808,248 812,248 816,247 820,246 824,246 828,244 832,241 836,231 840,204 844,158 848,117 852,117 856,157 860,202 864,229 868,238 872,241 876,241 880,242 884,243 888,244 892,245 896,246 900,246 904,247 908,248 912,248 916,249 920,249 924,249 928,249 932,250 936,250 940,250" fill="none" stroke="#a93226" stroke-width="3"/><line x1="540" y1="250" x2="940" y2="250" stroke="#999"/><text x="580" y="272" text-anchor="middle" class="small" style="fill:#7f8c9b">albumin</text><text x="660" y="272" text-anchor="middle" class="small" style="fill:#7f8c9b">α1</text><text x="710" y="272" text-anchor="middle" class="small" style="fill:#7f8c9b">α2</text><text x="770" y="272" text-anchor="middle" class="small" style="fill:#7f8c9b">β</text><text x="860" y="272" text-anchor="middle" class="small" style="fill:#7f8c9b">γ</text><text x="740" y="40" text-anchor="middle" class="small" font-weight="700" style="fill:#a93226">Monoclonal: narrow M spike (myeloma, MGUS)</text><text x="880" y="110" text-anchor="start" class="small" style="fill:#a93226">one clone makes</text><text x="880" y="128" text-anchor="start" class="small" style="fill:#a93226">one antibody</text></svg>
+<figcaption>Normal antibody production comes from many clones, giving a broad hump. One malignant clone pumps out a single identical antibody (or free light chain), giving a sharp spike.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Mechanism and clues</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Multiple myeloma</b></td><td data-l="Clues">Malignant plasma cells in marrow (over 10%), usually IgG then IgA. <b>CRAB</b>: hyper<b>C</b>alcemia (cells release RANKL and IL-6, activating osteoclasts), <b>R</b>enal injury (light chain casts: "myeloma kidney"), <b>A</b>nemia, <b>B</b>one lytic "punched-out" lesions and pathologic fractures. Infections (functional antibodies fall). <b>Rouleaux</b> (red cells stacked like coins because of high protein). <b>Bence Jones</b> proteins (free light chains) in urine; AL amyloidosis. Older adults, more often in Black people. Treat with proteasome inhibitors (bortezomib), lenalidomide, steroids, daratumumab (anti-CD38), stem cell transplant</td></tr>
+<tr><td data-l="Disorder"><b>MGUS</b></td><td data-l="Clues">M spike with under 10% plasma cells and no CRAB; common in older adults; about 1% a year progress to myeloma</td></tr>
+<tr><td data-l="Disorder"><b>Waldenström macroglobulinemia</b></td><td data-l="Clues">Lymphoplasmacytic lymphoma making <b>IgM</b>: large pentamers thicken the blood (<b>hyperviscosity</b>: blurred vision, retinal hemorrhages, headache, Raynaud), no bone lesions; MYD88 mutation; plasmapheresis for hyperviscosity</td></tr>
+<tr><td data-l="Disorder"><b>Primary amyloidosis (AL)</b></td><td data-l="Clues">Light chains fold into amyloid: restrictive cardiomyopathy, nephrotic syndrome, macroglossia, periorbital purpura, carpal tunnel</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q3"></div>
+</section>
+
+<section id="leukemia" class="band">
+<h2>4. Leukemias</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Leukemia</th><th>Who and what</th><th>Markers and genetics</th></tr></thead><tbody>
+<tr><td data-l="Leukemia"><b>ALL</b></td><td data-l="Who">Commonest childhood cancer (peak 2 to 5 years); <b>Down syndrome</b> raises risk; spreads to CNS and testes; T-ALL in teenage boys with a mediastinal mass (thymus) and airway compression</td><td data-l="Markers"><b>TdT⁺</b> (an enzyme of immature lymphoblasts), CD10 (B-ALL), CD19; t(12;21) good prognosis in children; t(9;22) Philadelphia worse in adults. Excellent cure rate in children</td></tr>
+<tr><td data-l="Leukemia"><b>CLL / small lymphocytic lymphoma</b></td><td data-l="Who">Older adults, often found on a routine count; very high lymphocytes; lymphadenopathy, hepatosplenomegaly; warm autoimmune hemolysis, hypogammaglobulinemia (infections); can transform to DLBCL (Richter)</td><td data-l="Markers">Mature B cells that co-express <b>CD5</b> and CD20; <b>smudge cells</b> (fragile cells crushed on the slide); deletion 13q; ibrutinib (BTK inhibitor)</td></tr>
+<tr><td data-l="Leukemia"><b>Hairy cell leukemia</b></td><td data-l="Who">Middle-aged men; massive splenomegaly, pancytopenia, "dry tap" (marrow fibrosis), no lymphadenopathy</td><td data-l="Markers">Hairlike projections; TRAP⁺, CD11c, CD103, <b>BRAF V600E</b>; <b>cladribine</b> works very well</td></tr>
+<tr><td data-l="Leukemia"><b>AML</b></td><td data-l="Who">Older adults (median 65); risk from radiation, benzene, alkylating agents, Down syndrome (megakaryoblastic AML under 5), MDS</td><td data-l="Markers">Myeloblasts, <b>myeloperoxidase</b> positive, <b>Auer rods</b> (crystallized MPO granules)</td></tr>
+<tr><td data-l="Leukemia"><b>Acute promyelocytic leukemia</b></td><td data-l="Who">Promyelocytes full of granules release procoagulants: <b>DIC</b> is the emergency</td><td data-l="Markers">t(15;17): <b>PML-RARα</b> fusion blocks maturation at the promyelocyte stage; <b>all-trans retinoic acid</b> (vitamin A) and <b>arsenic trioxide</b> force the cells to mature. Watch for differentiation syndrome</td></tr>
+<tr><td data-l="Leukemia"><b>CML</b></td><td data-l="Who">Middle-aged adults; very high white count with all stages of myeloid maturation, <b>basophilia</b>, splenomegaly; chronic phase can turn into blast crisis (AML or ALL)</td><td data-l="Markers">t(9;22) <b>Philadelphia chromosome</b>: <b>BCR-ABL</b> is a constantly active tyrosine kinase; <b>imatinib</b> (and dasatinib, nilotinib) blocks it</td></tr>
+</tbody></table></div>
+<div class="pearl"><b>Leukemoid reaction versus CML.</b> Both cause a very high neutrophil count. In a leukemoid reaction (severe infection, steroids) the cells are normal and working: high <b>leukocyte alkaline phosphatase</b>, toxic granulation, Döhle bodies, no basophilia. In CML the cells are a malignant clone: low LAP, basophilia, BCR-ABL positive.</div>
+<div class="mcq" data-q="q4"></div>
+<div class="mcq" data-q="q5"></div>
+<div class="mcq" data-q="q6"></div>
+</section>
+
+<section id="mpn" class="band">
+<h2>5. Myeloproliferative and myelodysplastic disorders</h2>
+<p>In <b>myeloproliferative neoplasms</b> a stem cell clone makes too many mature myeloid cells; most have constitutive JAK2 signaling (the cytokine receptor pathway is switched on without the hormone). All can progress to myelofibrosis or AML. In <b>myelodysplastic syndromes</b> the clone makes too few cells, and the ones it makes are abnormal (dysplastic, such as pseudo-Pelger-Huët neutrophils with two lobes): cytopenias, risk of AML. Causes include age, prior chemotherapy and radiation.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Disorder</th><th>Clues</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Polycythemia vera</b></td><td data-l="Clues"><b>JAK2 V617F</b>: red cells made without EPO, so EPO is <b>low</b> (secondary polycythemia from hypoxia or EPO-secreting tumors has high EPO). Thick blood: clots (Budd-Chiari), headache, plethora, <b>itching after a hot bath</b> (basophil histamine), burning red hands (erythromelalgia), gout (high cell turnover). Phlebotomy, aspirin, hydroxyurea, ruxolitinib</td></tr>
+<tr><td data-l="Disorder"><b>Essential thrombocythemia</b></td><td data-l="Clues">Too many (often dysfunctional) platelets: both clotting and bleeding; JAK2, CALR or MPL mutations; diagnosis of exclusion</td></tr>
+<tr><td data-l="Disorder"><b>Primary myelofibrosis</b></td><td data-l="Clues">Megakaryocytes release growth factors (PDGF, TGF-β) that drive fibroblasts: marrow scars, <b>dry tap</b>, <b>teardrop cells</b>, blood made in the spleen and liver (massive splenomegaly); JAK2, CALR</td></tr>
+</tbody></table></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Other disorder</th><th>Clues</th></tr></thead><tbody>
+<tr><td data-l="Disorder"><b>Langerhans cell histiocytosis</b></td><td data-l="Clues">Clonal dendritic cells in children: lytic bone lesions (skull), skin rash, diabetes insipidus (pituitary), recurrent otitis; CD1a, S-100, langerin; <b>Birbeck granules</b> (tennis racket shape on electron microscopy)</td></tr>
+<tr><td data-l="Disorder"><b>Hemophagocytic lymphohistiocytosis</b></td><td data-l="Clues">Uncontrolled macrophage and T-cell activation (genetic or triggered by EBV): fever, cytopenias, splenomegaly, very high ferritin; macrophages eat blood cells</td></tr>
+<tr><td data-l="Disorder"><b>Tumor lysis syndrome</b></td><td data-l="Clues">Rapid killing of bulky fast-growing tumors (Burkitt, ALL, AML) spills cell contents: high <b>potassium</b>, <b>phosphate</b> and <b>uric acid</b> (from nucleic acids), low calcium (binds phosphate). Arrhythmias, kidney injury from urate and calcium phosphate crystals. Prevent with fluids, allopurinol, <b>rasburicase</b> (breaks down uric acid)</td></tr>
+</tbody></table></div>
+<div class="mcq" data-q="q7"></div>
+</section>
+
+<section id="chemo" class="band">
+<h2>6. Cancer drugs</h2>
+<figure>
+<svg viewBox="0 0 1000 440" width="100%" role="img" aria-label="Cell cycle phases and where chemotherapy drugs act"><path d="M300 225 L300 75 A150 150 0 0 1 375 355 Z" fill="#1d5fa0" fill-opacity=".85" stroke="#fff" stroke-width="3"/><text x="389.83110184488334" y="206.92982880546558" text-anchor="middle" class="hd" font-weight="700" style="fill:#fff">G1</text><path d="M300 225 L375 355 A150 150 0 0 1 155 264 Z" fill="#a93226" fill-opacity=".85" stroke="#fff" stroke-width="3"/><text x="264.41044079004666" y="316.92079652354965" text-anchor="middle" class="hd" font-weight="700" style="fill:#fff">S</text><path d="M300 225 L155 264 A150 150 0 0 1 194 119 Z" fill="#c27c0e" fill-opacity=".85" stroke="#fff" stroke-width="3"/><text x="210.16889815511666" y="206.92982880546558" text-anchor="middle" class="hd" font-weight="700" style="fill:#fff">G2</text><path d="M300 225 L194 119 A150 150 0 0 1 300 75 Z" fill="#6a4aa8" fill-opacity=".85" stroke="#fff" stroke-width="3"/><text x="264.41044079004666" y="145.07920347645032" text-anchor="middle" class="hd" font-weight="700" style="fill:#fff">M</text><circle cx="300" cy="225" r="44" fill="#fff" stroke="#ccc"/><text x="300" y="223" text-anchor="middle" class="small" font-weight="700">cycle</text><text x="300" y="241" text-anchor="middle" class="small" style="fill:#7f8c9b">G0 rests</text><rect x="490" y="40" width="500" height="90" rx="12" fill="#a93226" fill-opacity=".1" stroke="#a93226" stroke-width="1.6"/><text x="506" y="62" text-anchor="start" class="small" font-weight="700" style="fill:#a93226">S phase (DNA copying)</text><text x="506" y="84" text-anchor="start" class="small">Antimetabolites: methotrexate, 5-FU, cytarabine,</text><text x="506" y="104" text-anchor="start" class="small">6-mercaptopurine, azathioprine, hydroxyurea,</text><text x="506" y="124" text-anchor="start" class="small">cladribine, fludarabine</text><rect x="490" y="150" width="500" height="70" rx="12" fill="#c27c0e" fill-opacity=".1" stroke="#c27c0e" stroke-width="1.6"/><text x="506" y="172" text-anchor="start" class="small" font-weight="700" style="fill:#c27c0e">G2 phase</text><text x="506" y="194" text-anchor="start" class="small">Bleomycin (free radicals break DNA)</text><text x="506" y="214" text-anchor="start" class="small">Etoposide (topoisomerase II)</text><rect x="490" y="240" width="500" height="90" rx="12" fill="#6a4aa8" fill-opacity=".1" stroke="#6a4aa8" stroke-width="1.6"/><text x="506" y="262" text-anchor="start" class="small" font-weight="700" style="fill:#6a4aa8">M phase (spindle)</text><text x="506" y="284" text-anchor="start" class="small">Vincristine, vinblastine: stop microtubule</text><text x="506" y="304" text-anchor="start" class="small">assembly; paclitaxel, docetaxel: stop</text><text x="506" y="324" text-anchor="start" class="small">disassembly</text><rect x="490" y="345" width="500" height="70" rx="12" fill="#6c7a89" fill-opacity=".1" stroke="#6c7a89" stroke-width="1.6"/><text x="506" y="367" text-anchor="start" class="small" font-weight="700" style="fill:#6c7a89">Cell-cycle nonspecific</text><text x="506" y="389" text-anchor="start" class="small">Alkylating agents (cyclophosphamide, nitrosoureas,</text><text x="506" y="409" text-anchor="start" class="small">busulfan, cisplatin), anthracyclines, dactinomycin</text></svg>
+<figcaption>Cell-cycle-specific drugs kill only cells in their phase, so they work best on fast-growing tumors; nonspecific drugs damage DNA whatever the phase. Normal fast-dividing tissues (marrow, gut lining, hair follicles) suffer too: myelosuppression, mucositis, alopecia.</figcaption>
+</figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Drug</th><th>Mechanism</th><th>Uses and key toxicity</th></tr></thead><tbody>
+<tr><td data-l="Drug"><b>Methotrexate</b></td><td data-l="Mechanism">Inhibits dihydrofolate reductase: no thymidine</td><td data-l="Uses">Leukemia, lymphoma, choriocarcinoma, ectopic pregnancy, RA, psoriasis; myelosuppression (rescue with <b>leucovorin</b>), mucositis, liver fibrosis, lung fibrosis, teratogen</td></tr>
+<tr><td data-l="Drug"><b>5-fluorouracil</b></td><td data-l="Mechanism">Its metabolite inhibits thymidylate synthase</td><td data-l="Uses">Colon and other solid tumors, topical for basal cell carcinoma; myelosuppression; leucovorin <b>worsens</b> toxicity; hand-foot syndrome; uridine triacetate for overdose</td></tr>
+<tr><td data-l="Drug"><b>Cytarabine</b></td><td data-l="Mechanism">Pyrimidine analog that stops DNA polymerase</td><td data-l="Uses">AML, ALL; myelosuppression, cerebellar toxicity</td></tr>
+<tr><td data-l="Drug"><b>6-mercaptopurine, azathioprine</b></td><td data-l="Mechanism">Purine analogs (azathioprine becomes 6-MP)</td><td data-l="Uses">ALL, IBD, transplant; broken down by xanthine oxidase, so <b>allopurinol raises toxicity</b>; TPMT deficiency increases toxicity; pancreatitis</td></tr>
+<tr><td data-l="Drug"><b>Cladribine</b>, <b>fludarabine</b></td><td data-l="Mechanism">Purine analogs resistant to adenosine deaminase</td><td data-l="Uses">Hairy cell leukemia (cladribine), CLL; myelosuppression</td></tr>
+<tr><td data-l="Drug"><b>Hydroxyurea</b></td><td data-l="Mechanism">Inhibits ribonucleotide reductase</td><td data-l="Uses">Myeloproliferative disorders, sickle cell (raises HbF); macrocytosis, myelosuppression</td></tr>
+<tr><td data-l="Drug"><b>Cyclophosphamide</b>, <b>ifosfamide</b></td><td data-l="Mechanism">Alkylating agents that cross-link DNA; prodrugs activated in the liver</td><td data-l="Uses">Lymphoma, breast cancer, autoimmune disease; <b>hemorrhagic cystitis</b> from acrolein (prevent with <b>mesna</b> and fluids), bladder cancer, SIADH; ifosfamide nephrotoxic and neurotoxic</td></tr>
+<tr><td data-l="Drug"><b>Nitrosoureas</b> (carmustine, lomustine)</td><td data-l="Mechanism">Alkylating, lipid-soluble: cross the blood-brain barrier</td><td data-l="Uses">Brain tumors (glioblastoma); CNS toxicity</td></tr>
+<tr><td data-l="Drug"><b>Busulfan</b></td><td data-l="Mechanism">Alkylating</td><td data-l="Uses">Conditioning before stem cell transplant; pulmonary fibrosis, hyperpigmentation</td></tr>
+<tr><td data-l="Drug"><b>Cisplatin, carboplatin, oxaliplatin</b></td><td data-l="Mechanism">Platinum cross-links DNA</td><td data-l="Uses">Testicular, ovarian, lung, bladder cancers; <b>nephrotoxicity</b> (prevent with chloride diuresis, <b>amifostine</b>), <b>ototoxicity</b>, peripheral neuropathy, vomiting</td></tr>
+<tr><td data-l="Drug"><b>Doxorubicin, daunorubicin</b></td><td data-l="Mechanism">Anthracyclines: free radicals, intercalate DNA, block topoisomerase II</td><td data-l="Uses">Solid tumors, leukemia, lymphoma; <b>dilated cardiomyopathy</b> (prevent with <b>dexrazoxane</b>, an iron chelator), red urine, myelosuppression</td></tr>
+<tr><td data-l="Drug"><b>Bleomycin</b></td><td data-l="Mechanism">Free radicals break DNA strands</td><td data-l="Uses">Testicular cancer, Hodgkin; <b>pulmonary fibrosis</b>, skin hyperpigmentation; little myelosuppression</td></tr>
+<tr><td data-l="Drug"><b>Dactinomycin</b></td><td data-l="Mechanism">Intercalates DNA</td><td data-l="Uses">Childhood tumors: Wilms, Ewing, rhabdomyosarcoma; myelosuppression</td></tr>
+<tr><td data-l="Drug"><b>Vincristine, vinblastine</b></td><td data-l="Mechanism">Bind tubulin, block polymerization: no spindle</td><td data-l="Uses">Lymphoma, ALL; vincristine: <b>peripheral neuropathy</b>, paralytic ileus; vinblastine: myelosuppression</td></tr>
+<tr><td data-l="Drug"><b>Paclitaxel, docetaxel</b></td><td data-l="Mechanism">Stabilize microtubules so they can't break down</td><td data-l="Uses">Breast, ovarian cancers; myelosuppression, neuropathy, hypersensitivity</td></tr>
+<tr><td data-l="Drug"><b>Etoposide</b>, <b>irinotecan, topotecan</b></td><td data-l="Mechanism">Inhibit topoisomerase II (etoposide) or I (irinotecan, topotecan)</td><td data-l="Uses">Lung, testicular, colon, ovarian cancers; myelosuppression; irinotecan severe diarrhea</td></tr>
+<tr><td data-l="Drug"><b>Imatinib</b>, <b>other kinase inhibitors</b></td><td data-l="Mechanism">BCR-ABL and c-KIT (imatinib); EGFR (erlotinib); BRAF (vemurafenib); BTK (ibrutinib); VEGF receptor (sunitinib, sorafenib)</td><td data-l="Uses">CML, GIST; lung cancer; melanoma; CLL; renal cell carcinoma and HCC. Fluid retention (imatinib), rash (EGFR inhibitors)</td></tr>
+<tr><td data-l="Drug"><b>Rituximab</b></td><td data-l="Mechanism">Anti-CD20</td><td data-l="Uses">B-cell lymphomas, CLL, RA, ITP; reactivation of hepatitis B, progressive multifocal leukoencephalopathy</td></tr>
+<tr><td data-l="Drug"><b>Trastuzumab</b></td><td data-l="Mechanism">Anti-HER2</td><td data-l="Uses">HER2⁺ breast and gastric cancers; reversible cardiotoxicity (heart failure)</td></tr>
+<tr><td data-l="Drug"><b>Bevacizumab</b>, <b>cetuximab</b></td><td data-l="Mechanism">Anti-VEGF (stops new vessels); anti-EGFR</td><td data-l="Uses">Colorectal, renal cancers, wet macular degeneration; bevacizumab: hemorrhage, poor wound healing, GI perforation. Cetuximab only for KRAS wild-type tumors; rash</td></tr>
+<tr><td data-l="Drug"><b>Checkpoint inhibitors</b></td><td data-l="Mechanism">Block brakes on T cells: ipilimumab (CTLA-4), nivolumab and pembrolizumab (PD-1), atezolizumab (PD-L1)</td><td data-l="Uses">Melanoma, lung, renal cancers; autoimmune side effects (colitis, hepatitis, pneumonitis, thyroiditis, hypophysitis, dermatitis)</td></tr>
+<tr><td data-l="Drug"><b>Hormonal therapy</b></td><td data-l="Mechanism">Tamoxifen (estrogen antagonist in breast, agonist in uterus and bone), raloxifene; anastrozole, letrozole (aromatase inhibitors); leuprolide (GnRH analog), flutamide, abiraterone</td><td data-l="Uses">ER⁺ breast cancer: tamoxifen raises endometrial cancer and clot risk; aromatase inhibitors cause osteoporosis. Prostate cancer: androgen blockade</td></tr>
+<tr><td data-l="Drug"><b>Others</b></td><td data-l="Mechanism">Bortezomib (proteasome inhibitor); all-trans retinoic acid; alemtuzumab (anti-CD52); interleukin-2 (aldesleukin, capillary leak)</td><td data-l="Uses">Myeloma, mantle cell; APL; CLL, MS; renal cell carcinoma and melanoma</td></tr>
+</tbody></table></div>
+<div class="warn"><b>Matching toxicity to drug</b> (a favorite exam move): cardiomyopathy (anthracyclines, trastuzumab), pulmonary fibrosis (bleomycin, busulfan, methotrexate), hemorrhagic cystitis (cyclophosphamide, ifosfamide), nephrotoxicity and ototoxicity (cisplatin), neuropathy (vincristine, taxanes, cisplatin), myelosuppression (most, but little with bleomycin and vincristine).</div>
+<div class="mcq" data-q="q8"></div>
+<div class="mcq" data-q="q9"></div>
+<div class="mcq" data-q="q10"></div>
+</section>
+<section id="glossary" class="band"><h2>Glossary</h2><div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody id="gl"></tbody></table></div><p class="d" style="margin-top:24px">Follows the Behavioral Health section of the USMLE Content Outline (2026), with the pharmacology Step 1 tests alongside it. Check drug choices and doses against current US guidelines and prescribing information.</p></section>
+</main>
+<script>
+{
+const Q={
+q1:["A 25-year-old woman has a mediastinal mass and night sweats. Biopsy shows large binucleate cells that are CD15 and CD30 positive in a background of inflammatory cells and collagen bands. What is the diagnosis?",["Burkitt lymphoma","Nodular sclerosis Hodgkin lymphoma","T-cell ALL","Diffuse large B-cell lymphoma","Thymoma"],1,"Reed-Sternberg cells (CD15, CD30) with collagen bands and lacunar cells define nodular sclerosis, the commonest Hodgkin subtype in young women."],
+q2:["A 60-year-old man has lymphadenopathy; the lymphoma cells are CD5 positive and overexpress cyclin D1. Which translocation is present?",["t(14;18)","t(11;14)","t(8;14)","t(9;22)","t(15;17)"],1,"Mantle cell lymphoma: t(11;14) places cyclin D1 next to the immunoglobulin heavy chain promoter, pushing cells through G1."],
+q3:["A 70-year-old has back pain, anemia, raised calcium, creatinine 2.5 and stacked red cells on smear. What does a urine test detect that a dipstick misses?",["Albumin","Free light chains (Bence Jones protein)","Glucose","Hemoglobin","Myoglobin"],1,"Multiple myeloma releases free light chains, which dipsticks (sensitive to albumin) miss; they cause cast nephropathy."],
+q4:["A 4-year-old with Down syndrome has pallor, petechiae, bone pain and blasts that are TdT and CD10 positive. What is the diagnosis?",["AML","B-cell ALL","CLL","CML","Hairy cell leukemia"],1,"TdT marks immature lymphoblasts; CD10 (CALLA) marks B-ALL, the commonest childhood cancer, more frequent in Down syndrome."],
+q5:["A 40-year-old has bleeding gums, DIC and blasts full of granules with many Auer rods. Which drug induces the malignant cells to mature?",["Imatinib","All-trans retinoic acid","Cladribine","Rituximab","Hydroxyurea"],1,"APL, t(15;17) PML-RARα, blocks maturation; ATRA (and arsenic) relieves the block so promyelocytes mature."],
+q6:["A 50-year-old has fatigue, massive splenomegaly, WBC 150,000 with all stages of myeloid cells and basophilia, and low leukocyte alkaline phosphatase. Which drug targets the cause?",["Ruxolitinib","Imatinib","ATRA","Bortezomib","Ibrutinib"],1,"CML is driven by the BCR-ABL tyrosine kinase from t(9;22); imatinib blocks it."],
+q7:["A man has a hematocrit of 60%, itching after hot showers and burning red fingers. Which finding best separates his condition from secondary polycythemia?",["High hemoglobin","Low erythropoietin","Splenomegaly","High red cell mass","Raised uric acid"],1,"Polycythemia vera (JAK2 V617F) makes red cells independently of EPO, so EPO is suppressed; hypoxic or tumor-driven polycythemia has high EPO."],
+q8:["A patient receiving cyclophosphamide develops painful hematuria. Which agent should have been given to prevent it?",["Leucovorin","Mesna","Dexrazoxane","Amifostine","Rasburicase"],1,"Acrolein from cyclophosphamide damages bladder lining; mesna binds acrolein in urine."],
+q9:["After treatment for Hodgkin lymphoma, a man develops a dry cough and restrictive lung disease. Which drug is most likely responsible?",["Vincristine","Bleomycin","Doxorubicin","Dacarbazine","Prednisone"],1,"Bleomycin causes pulmonary fibrosis through free-radical damage; doxorubicin damages the heart."],
+q10:["A child with ALL on 6-mercaptopurine is started on allopurinol for tumor lysis prevention without a dose change and develops severe marrow suppression. Why?",["Allopurinol inhibits TPMT","Allopurinol inhibits xanthine oxidase, which breaks down 6-MP","Allopurinol activates 6-MP","Allopurinol causes marrow suppression on its own","Drug displaces 6-MP from albumin"],1,"Xanthine oxidase metabolizes 6-MP and azathioprine; blocking it raises their levels, so the dose must be reduced."]
+};
+const L="ABCDE";let ans={};let n=0;
+const order=Object.keys(Q);
+document.querySelectorAll('.mcq').forEach((el,ix)=>{
+ const k=el.dataset.q;const q0=Q[k];if(!q0)return;let h=0;for(const c of k+q0[0])h=(h*31+c.charCodeAt(0))>>>0;const idx=q0[1].map((_,i)=>i);for(let i=idx.length-1;i>0;i--){h^=h<<13;h>>>=0;h^=h>>>17;h^=h<<5;h>>>=0;const j=h%(i+1);[idx[i],idx[j]]=[idx[j],idx[i]];}const q=[q0[0],idx.map(i=>q0[1][i]),idx.indexOf(q0[2]),q0[3]];
+ const num=ix+1;
+ el.innerHTML='<div class="lab">Question '+num+'</div><p class="stem"></p>'+q[1].map((o,i)=>'<button class="o" data-i="'+i+'"><span>'+L[i]+'</span><em style="font-style:normal"></em></button>').join('')+'<div class="fb"><p><b></b> <span class="ex"></span></p></div><button class="reset" hidden>Try again</button>';
+ el.querySelector('.stem').textContent=q[0];
+ el.querySelectorAll('button.o em').forEach((e,i)=>e.textContent=q[1][i]);
+ const bs=[...el.querySelectorAll('button.o')],fb=el.querySelector('.fb'),rs=el.querySelector('.reset');
+ bs.forEach(b=>b.addEventListener('click',()=>{
+  const i=+b.dataset.i;bs.forEach(x=>x.disabled=true);
+  bs[q[2]].classList.add('right');if(i!==q[2])b.classList.add('wrong');
+  const h=fb.querySelector('b');
+  if(i===q[2]){h.className='y';h.textContent='Correct.';}else{h.className='n';h.textContent='Not quite: the answer is '+L[q[2]]+'.';}
+  fb.querySelector('.ex').textContent=q[3];fb.classList.add('on');rs.hidden=false;
+  ans[k]=i===q[2];upd();
+ }));
+ rs.addEventListener('click',()=>{bs.forEach(x=>{x.disabled=false;x.classList.remove('right','wrong')});fb.classList.remove('on');rs.hidden=true;delete ans[k];upd();});
+});
+function upd(){const v=Object.values(ans);document.getElementById('score').textContent='MCQs: '+v.length+' of '+order.length+' answered, '+v.filter(Boolean).length+' correct';}
+upd();
+const G=[["Auer rod","Crystallized myeloperoxidase in AML blasts"],["BCR-ABL","Fusion tyrosine kinase in CML"],["Bence Jones protein","Free light chain in urine"],["Birbeck granule","Tennis-racket granule in Langerhans cell histiocytosis"],["CRAB","Calcium, renal, anemia, bone: myeloma damage"],["Dry tap","Failed marrow aspiration due to fibrosis"],["JAK2","Kinase mutated in myeloproliferative neoplasms"],["LAP","Leukocyte alkaline phosphatase"],["M spike","Monoclonal protein peak"],["MGUS","Monoclonal gammopathy of undetermined significance"],["Philadelphia chromosome","t(9;22)"],["Reed-Sternberg cell","Malignant cell of Hodgkin lymphoma"],["Rouleaux","Stacked red cells from high protein"],["Smudge cell","Fragile CLL cell crushed on a slide"],["Starry sky","Burkitt lymphoma pattern"],["TdT","Marker of immature lymphoblasts"],["Tumor lysis syndrome","Electrolyte surge after killing many tumor cells"]];
+document.getElementById('gl').innerHTML=G.map(g=>'<tr><td><b>'+g[0]+'</b></td><td>'+g[1]+'</td></tr>').join('');
+}
+</script>
+</body>
+</html>

@@ -375,5 +375,9 @@
  "usmle/38-red-cells-anemia-hemostasis.html": {
   "nav": "Red cells, anemia and hemostasis",
   "description": "Blood cells, smear morphology, microcytic, macrocytic and hemolytic anemias, porphyrias, platelet and clotting disorders, thrombophilias, transfusion and anticoagulant drugs."
+ },
+ "usmle/39-hematologic-malignancies-cancer-drugs.html": {
+  "nav": "Blood cancers and cancer drugs",
+  "description": "Lymphomas, plasma cell disorders, leukemias, myeloproliferative and myelodysplastic disorders, tumor lysis, and chemotherapy, targeted and immune cancer drugs with their toxicities."
  }
 }

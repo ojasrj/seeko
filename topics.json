@@ -117,7 +117,8 @@
        "immunology-in-depth",
        "heme-purines-pyrimidines",
        "cancer-drugs-immunosuppressants",
-       "red-cells-anemia-hemostasis"
+       "red-cells-anemia-hemostasis",
+       "hematologic-malignancies-cancer-drugs"
       ]
      },
      {
@@ -213,7 +214,8 @@
        "endocrine-pathology-pharmacology",
        "gi-anatomy-pathology",
        "liver-biliary-pancreas-gi-drugs",
-       "red-cells-anemia-hemostasis"
+       "red-cells-anemia-hemostasis",
+       "hematologic-malignancies-cancer-drugs"
       ],
       "soon": [
        "Organ system pathology pages"
@@ -235,7 +237,8 @@
        "respiratory-pathology-pharmacology",
        "endocrine-pathology-pharmacology",
        "liver-biliary-pancreas-gi-drugs",
-       "red-cells-anemia-hemostasis"
+       "red-cells-anemia-hemostasis",
+       "hematologic-malignancies-cancer-drugs"
       ]
      },
      {
