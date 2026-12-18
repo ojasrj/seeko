@@ -78,7 +78,8 @@
       "blurb": "GI hormones, acid secretion, bile and bilirubin, absorption and diarrhea.",
       "pages": [
        "gi-physiology",
-       "gi-anatomy-pathology"
+       "gi-anatomy-pathology",
+       "liver-biliary-pancreas-gi-drugs"
       ]
      },
      {
@@ -209,7 +210,8 @@
        "respiratory-pathology-pharmacology",
        "renal-pathology",
        "endocrine-pathology-pharmacology",
-       "gi-anatomy-pathology"
+       "gi-anatomy-pathology",
+       "liver-biliary-pancreas-gi-drugs"
       ],
       "soon": [
        "Organ system pathology pages"
@@ -229,7 +231,8 @@
        "cancer-drugs-immunosuppressants",
        "cns-pharmacology",
        "respiratory-pathology-pharmacology",
-       "endocrine-pathology-pharmacology"
+       "endocrine-pathology-pharmacology",
+       "liver-biliary-pancreas-gi-drugs"
       ]
      },
      {

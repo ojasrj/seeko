@@ -367,5 +367,9 @@
  "usmle/36-gi-anatomy-pathology.html": {
   "nav": "GI anatomy and pathology",
   "description": "Gut blood supply, ligaments, hernias, oral and salivary lesions, esophagus, gastritis and ulcers, gastric cancer, malabsorption, IBD, obstruction, ischemia, polyps, polyposis syndromes and colorectal cancer."
+ },
+ "usmle/37-liver-biliary-pancreas-gi-drugs.html": {
+  "nav": "Liver, gallbladder, pancreas and GI drugs",
+  "description": "Liver zones and tests, cirrhosis and portal hypertension, alcohol, NAFLD, acetaminophen, hemochromatosis, Wilson, PBC, PSC, liver tumors, gallstones, pancreatitis, pancreatic cancer and GI drugs."
  }
 }
