@@ -57,3 +57,9 @@ Each page links to its own deck (`/flashcards?deck=page-address`).
 - A new USMLE page you forget to add to `topics.json` still appears, in an "Other topics" group, so nothing goes missing.
 
 Icons available: heart, lungs, kidney, gland, repro, stomach, brain, people, drop, bug, dna, chart, pill, book.
+
+## Notes and offline copy
+
+- Every topic page gets a **My notes** button (bottom right), an **Add a note to this section** link under each heading, and "select text to add to my notes". Notes are stored in the browser (`localStorage` key `mynotes`). The widget lives in `notes_widget.html` and is added to each page by `build.py`.
+- `/notes` (built from `notes_template.html`) lists every note, with search, Markdown download, JSON backup and restore, and print.
+- `build.py` also writes `dist/revision-notes-offline.zip`: every page with links rewritten to work from `file://`, flashcard decks inlined, and a READ ME file. The hub and page footers link to it.

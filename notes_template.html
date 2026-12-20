@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My notes | {{NAME}}</title><meta name="robots" content="noindex">{{FAV}}{{FONTS}}
+<style>{{BASECSS}}
+.hb{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 20px}
+.b{display:inline-block;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:700 15px Figtree,sans-serif;cursor:pointer;text-decoration:none}
+.b.pri{background:var(--acc);border-color:var(--acc);color:var(--bg)}.b.warn{color:light-dark(#b3261e,#ff8a80)}
+#f{flex:1 1 260px;padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px "Source Sans 3",system-ui,sans-serif}
+.pg{border:1px solid var(--line);border-left:6px solid var(--c,var(--acc));border-radius:14px;padding:16px 20px;margin:0 0 16px;background:var(--card)}
+.pg h2{font:800 22px Figtree,sans-serif;margin:0 0 2px}.pg h2 a{color:inherit;text-decoration:none}.pg .meta{color:var(--mut);font-size:14px;margin:0 0 10px}
+.pg h3{font:700 16px Figtree,sans-serif;margin:14px 0 4px}.pg h3 a{color:var(--c,var(--acc))}
+.txt{white-space:pre-wrap;overflow-wrap:anywhere;margin:0}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:14px;color:var(--mut)}
+#msg{color:var(--mut);font-size:15px}
+@media print{header.h,.tools,footer{display:none}.pg{break-inside:avoid}}
+</style></head><body>
+<header class="h"><div><h1>My notes</h1><p>Everything you have written on the topic pages, in one place. Add notes on any page with the <b>My notes</b> button or the <b>Add a note</b> link under each heading.</p>
+<div class="hb"><a class="btn" href="/">All revision topics</a></div></div></header>
+<main>
+<div class="tools"><input id="f" type="search" placeholder="Search your notes" aria-label="Search your notes">
+<button class="b pri" id="md" type="button">Download as Markdown</button><button class="b" id="bk" type="button">Back up notes</button>
+<label class="b" for="rs">Restore backup</label><input id="rs" type="file" accept=".json,application/json" hidden>
+<button class="b" id="pr" type="button">Print</button><button class="b warn" id="clr" type="button">Delete all notes</button><span id="msg" role="status"></span></div>
+<div id="out"></div>
+<p id="hint" style="color:var(--mut);font-size:15px;margin-top:24px">Notes are kept in this browser on this device. Use <b>Back up notes</b> to save a file, then <b>Restore backup</b> on another device, another browser or the offline copy. Restoring merges with what is already here; where the same note exists in both, the newer one is kept.</p>
+</main><footer>{{FOOTER}}</footer>
+<script type="application/json" id="pages">{{PAGES}}</script>
+<script>
+(function(){
+function L(s){return location.protocol==='file:'?(s?s+'.html':'index.html'):'/'+s}
+document.querySelectorAll('a[href="/"]').forEach(function(a){a.href=L('')});
+var P=JSON.parse(document.getElementById('pages').textContent),order={};P.forEach(function(p,i){order[p.s]=i});var byS={};P.forEach(function(p){byS[p.s]=p});
+var KEY='mynotes';function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return{}}}
+function store(a){try{localStorage.setItem(KEY,JSON.stringify(a));return true}catch(e){return false}}
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+var out=document.getElementById('out'),f=document.getElementById('f'),msg=document.getElementById('msg');
+function keys(a){return Object.keys(a).sort(function(x,y){return (order[x]==null?1e9:order[x])-(order[y]==null?1e9:order[y])})}
+function draw(){var a=load(),q=f.value.trim().toLowerCase(),h='',n=0;
+  keys(a).forEach(function(s){var d=a[s],p=byS[s]||{t:d.title||s,c:'',x:''};var parts=[];
+    if(d.p&&(!q||(d.p+p.t).toLowerCase().indexOf(q)>-1))parts.push('<p class="txt">'+esc(d.p)+'</p>');
+    Object.keys(d.s||{}).forEach(function(id){var x=d.s[id];if(!x||!x.t)return;if(q&&(x.t+' '+x.h+' '+p.t).toLowerCase().indexOf(q)<0)return;
+      parts.push('<h3><a href="'+L(s)+'#'+encodeURIComponent(id)+'">'+esc(x.h||id)+'</a></h3><p class="txt">'+esc(x.t)+'</p>')});
+    if(!parts.length)return;n++;
+    h+='<article class="pg" style="--c:'+(p.c||'var(--acc)')+'"><h2><a href="'+L(s)+'">'+esc(p.t)+'</a></h2><p class="meta">'+esc(p.x||'')+(d.u?' · last edited '+new Date(d.u).toLocaleDateString():'')+' · <a href="'+L(s)+'#mynotes">Edit on the page</a></p>'+parts.join('')+'</article>'});
+  out.innerHTML=h||'<div class="empty">'+(q?'No notes match that search.':'No notes yet. Open any topic and press <b>My notes</b>, or use <b>Add a note to this section</b> under a heading.')+'</div>'}
+f.oninput=draw;draw();
+function dl(name,text,type){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:type}));a.download=name;document.body.appendChild(a);a.click();a.remove()}
+var today=new Date().toISOString().slice(0,10);
+document.getElementById('md').onclick=function(){var a=load(),md='# My revision notes\n\n';keys(a).forEach(function(s){var d=a[s],p=byS[s]||{t:d.title||s};md+='# '+p.t+'\n\n';if(d.p)md+=d.p+'\n\n';Object.keys(d.s||{}).forEach(function(id){var x=d.s[id];if(x&&x.t)md+='## '+(x.h||id)+'\n\n'+x.t+'\n\n'})});dl('my-revision-notes-'+today+'.md',md,'text/markdown')};
+document.getElementById('bk').onclick=function(){dl('revision-notes-backup-'+today+'.json',JSON.stringify({kind:'revision-notes',v:1,saved:Date.now(),notes:load()},null,1),'application/json');msg.textContent='Backup downloaded.'};
+document.getElementById('rs').onchange=function(e){var file=e.target.files[0];if(!file)return;var r=new FileReader();r.onload=function(){try{var j=JSON.parse(r.result);var inc=j.notes||j;var a=load(),added=0;
+  Object.keys(inc).forEach(function(s){var d=inc[s];if(!d||typeof d!=='object')return;var cur=a[s];
+    if(!cur){a[s]=d;added++;return}
+    if(d.p&&(!cur.p||(d.u||0)>(cur.u||0)))cur.p=d.p;cur.s=cur.s||{};
+    Object.keys(d.s||{}).forEach(function(id){if(!cur.s[id]||!cur.s[id].t||(d.u||0)>(cur.u||0)){cur.s[id]=d.s[id];added++}});cur.u=Math.max(cur.u||0,d.u||0)});
+  msg.textContent=store(a)?'Restored: '+added+' notes added or updated.':'Could not save: browser storage is off.';draw()}catch(err){msg.textContent='That file is not a notes backup.'}e.target.value=''};r.readAsText(file)};
+document.getElementById('pr').onclick=function(){window.print()};
+document.getElementById('clr').onclick=function(){if(confirm('Delete every note on this device? Download a backup first if you might want them later.')){store({});draw();msg.textContent='All notes deleted.'}};
+})();
+</script></body></html>

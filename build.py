@@ -16,6 +16,8 @@ LINKS = json.load(open(os.path.join(ROOT, 'artifact-links.json'))) if os.path.ex
 TOPICS = json.load(open(os.path.join(ROOT, 'topics.json'))) if os.path.exists(os.path.join(ROOT, 'topics.json')) else {}
 TODAY = datetime.date.today().isoformat()
 e = html.escape
+NOTESW = open(os.path.join(ROOT, 'notes_widget.html'), encoding='utf-8').read()
+OFFZIP = 'revision-notes-offline.zip'
 FAV = '<link rel="icon" href="/favicon.svg" type="image/svg+xml">'
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">')
@@ -213,6 +215,7 @@ for sec, files in sections:
             return 'data-unlinked="1"'
         s = re.sub(r'href="https://claude\.ai/(?:code/)?artifact/([A-Za-z0-9-]+)"(?: target="_blank")?(?: rel="noopener")?', relink, s)
         s = re.sub(r'<a data-unlinked="1"[^>]*>(.*?)</a>', r'\1', s, flags=re.S)
+        s = re.sub(r'href=\\"https://claude\.ai/(?:code/)?artifact/([A-Za-z0-9-]+)\\"(?: target=\\"_blank\\")?(?: rel=\\"noopener\\")?', lambda mo: ('href=\\"/' + LINKS[mo.group(1)] + '\\"') if mo.group(1) in LINKS else '', s)
 
         title = f"{short}: Revision Notes and MCQs | {sec['suffix']}"
         url = f'{SITE}/{slug}'
@@ -267,10 +270,13 @@ for sec, files in sections:
                  'localStorage.setItem("lastPage",JSON.stringify({s:' + json.dumps(slug) + ',t:' + json.dumps(p['nav']) + '}))}catch(_){}</script>')
         foot = (fam + fcbox + f'<nav aria-label="Topic navigation" style="max-width:1240px;margin:24px auto 0;padding:0 16px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font:600 16px Figtree,sans-serif">{pn}</nav>'
                 f'<footer style="max-width:1240px;margin:24px auto 0;padding:24px 16px 40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)">'
-                f'<p><a href="/">All revision topics</a> · <a href="/flashcards">All flashcards</a></p><p>{sec["footer"]}</p></footer>' + visit)
+                f'<p><a href="/">All revision topics</a> · <a href="/flashcards">All flashcards</a> · <a href="/notes">My notes</a> · <a href="/{OFFZIP}" download data-online>Download the whole site for offline use</a> · <a href="/{slug}.html" download="{slug}.html" data-online>Download this page</a></p><p>{sec["footer"]}</p></footer>' + visit)
         s = s.replace('</main>', '</main>\n' + foot, 1) if '</main>' in s else s.replace('</body>', foot + '</body>', 1)
         if 'claude' in s.lower():
             warn(f'{p["key"]}: still mentions "claude" somewhere; check the page')
+        mn = '<script>window.MN=' + json.dumps({'slug': slug, 'title': p['nav'], 'color': p['color']}) + '</script>' + NOTESW
+        i = s.rfind('</body>')
+        s = s[:i] + mn + s[i:] if i > -1 else s + mn
         open(os.path.join(OUT, slug + '.html'), 'w', encoding='utf-8').write(s)
 
 # ---------- hub ----------
@@ -463,7 +469,7 @@ hub = f'''<!DOCTYPE html>
 <style>{BASECSS}{HUBCSS}</style></head><body>
 <header class="h"><div><h1>{e(CFG["name"])}</h1><p>{CFG["intro"]}</p><p>{len(pages)} topics, {total} practice MCQs with explanations, {ncards} flashcards</p>
 <div class="hs" role="search">{SEARCHICON}<input id="q" type="search" autocomplete="off" placeholder="Search a topic or term: anion gap, murmurs, warfarin..." aria-label="Search topics and terms"><div id="res" hidden></div></div>
-<div class="hb"><a class="btn" href="/flashcards">Start flashcards</a><a class="ghost" id="cont" hidden href="/"></a></div></div></header>
+<div class="hb"><a class="btn" href="/flashcards">Start flashcards</a><a class="ghost" href="/notes">My notes</a><a class="ghost" href="/{OFFZIP}" download data-online>Download for offline use</a><a class="ghost" id="cont" hidden href="/"></a></div><p data-online style="font-size:15px;opacity:.9;margin:10px 0 0">Offline copy: unzip the download and open <b>index.html</b>. It works without internet, including MCQs, flashcards and notes.</p></div></header>
 <main>{hubsec}</main><footer>{CFG["footer"]}</footer>
 <script type="application/json" id="idx">{json.dumps(idx, ensure_ascii=False).replace("</", "<\\/")}</script>
 {HUBJS}</body></html>'''
@@ -487,4 +493,46 @@ open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding=
                                                    + ''.join(f'<url><loc>{SITE}/{u}</loc><lastmod>{d}</lastmod></url>\n' for u, d in urls) + '</urlset>\n')
 open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n')
 open(os.path.join(OUT, '404.html'), 'w').write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found</title><meta name="robots" content="noindex">{FAV}</head><body style="font:18px/1.6 system-ui,sans-serif;max-width:60ch;margin:15vh auto;padding:0 16px"><h1>Page not found</h1><p><a href="/">Go to all revision topics</a></p></body></html>')
+
+# ---------- notes page ----------
+npages = [{"s": p['slug'], "t": p['nav'], "c": p['color'], "x": p['sec']['title']} for p in pages]
+nt = open(os.path.join(ROOT, 'notes_template.html'), encoding='utf-8').read()
+nt = (nt.replace('{{BASECSS}}', BASECSS).replace('{{FONTS}}', FONTS).replace('{{FAV}}', FAV).replace('{{NAME}}', e(CFG['name']))
+        .replace('{{FOOTER}}', CFG['footer']).replace('{{PAGES}}', json.dumps(npages, ensure_ascii=False).replace('</', '<\\/')))
+open(os.path.join(OUT, 'notes.html'), 'w', encoding='utf-8').write(nt)
+
+# ---------- offline copy (zip) ----------
+import zipfile
+def offline(html, name):
+    def fix(mo):
+        attr, path, rest = mo.group(1), mo.group(2), mo.group(3) or ''
+        if path == '':
+            target = 'index.html'
+        elif '.' in path.split('/')[-1]:
+            target = path
+        else:
+            target = path + '.html'
+        return f'{attr}="{target}{rest}"'
+    html = re.sub(r'(href|src)="/(?!/)([^"#?]*)([?#][^"]*)?"', fix, html)
+    html = re.sub(r'href=\\"/([a-z0-9-]+)\\"', r'href=\\"\1.html\\"', html)
+    html = html.replace("c.href='/'+lp.s", "c.href=lp.s+'.html'").replace('href="/\'+h.p.s+\'"', 'href="\'+h.p.s+\'.html"')
+    # strip online-only bits (download links and offline hint)
+    html = re.sub(r'(?: · )?<a [^>]*data-online[^>]*>.*?</a>', '', html, flags=re.S)
+    html = re.sub(r'<p data-online[^>]*>.*?</p>', '', html, flags=re.S)
+    if name == 'flashcards.html':
+        html = html.replace("fetch('/decks.json').then(r=>r.json())", 'Promise.resolve(window.DECKS)')
+        html = html.replace('</head>', '<script>window.DECKS=' + json.dumps(decks, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script></head>', 1)
+    return html
+zpath = os.path.join(OUT, OFFZIP)
+folder = 'Revision notes offline/'
+with zipfile.ZipFile(zpath, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+    for fn in sorted(os.listdir(OUT)):
+        fp = os.path.join(OUT, fn)
+        if fn in (OFFZIP, 'sitemap.xml', 'robots.txt', '404.html', 'decks.json') or os.path.isdir(fp):
+            continue
+        if fn.endswith('.html'):
+            z.writestr(folder + fn, offline(open(fp, encoding='utf-8').read(), fn))
+        else:
+            z.write(fp, folder + fn)
+    z.writestr(folder + 'READ ME FIRST.txt', f"{CFG['name']} (offline copy, built {TODAY})\n\nOpen index.html in any web browser to start. Everything works without internet:\nnotes pages, diagrams, MCQs, flashcards and your own notes.\n\nYour notes and flashcard progress are saved in the browser you use to open these files.\nTo move notes between the website and this copy, use Back up notes and Restore backup on the My notes page.\n\nFonts fall back to your system fonts when you are offline.\n")
 print(f'Built {len(pages)} pages, {total} MCQs, {ncards} flashcards for {SITE}')
